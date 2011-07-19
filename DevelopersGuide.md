@@ -76,7 +76,7 @@ The OpenTripPlanner project is composed of a number of different modules. These 
 
 ## Tickets and checkins
 
-All checkins should reference a specific ticket (decided in #175). For example, `"Fixes #9999 (spaceships aren't support by routing engine)"`. If no ticket exists for the feature or bug your code implements or fixes, you should [create a new ticket](http://www.opentripplanner.org/newticket) prior to checking in.
+All checkins should reference a specific ticket (decided in #175). For example, `"Fixes #9999 (spaceships aren't supported by routing engine)"`. If no ticket exists for the feature or bug your code implements or fixes, you should [create a new ticket](http://www.opentripplanner.org/newticket) prior to checking in.
 
 
 
