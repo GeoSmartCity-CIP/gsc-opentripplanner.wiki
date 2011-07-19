@@ -42,17 +42,39 @@ See the NYC [demo](http://demo.opentripplanner.org), and also a list of other [w
 
 <br>Hint: right-click with your mouse to select start and end points.
 
-## Download
+## Pre-Build Binary Download
 
 ![image](https://github.com/openplans/OpenTripPlanner/wiki/Demos/screenshot.png)
 
-$ wget http://svn.opentripplanner.org/releases/current.zip  (90 megs)
+$ wget http://maps5.trimet.org/otp-dev/otp.zip  (90 megs)
 
- [2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes), [5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes)
+
+
+<br>
+
+Please see the following tutorials:
+
+<br>
+
+[2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes)
+
+<br>
+
+[5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes)
+
+<br>
 
 ## Code Repository
 
 $ svn co https://svn.opentripplanner.org/trunk opentripplanner
+
+
+
+<br>
+
+Please see the GraphBuilder tutorial.
+
+<br>
 
 
 
