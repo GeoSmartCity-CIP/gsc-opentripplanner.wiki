@@ -14,7 +14,7 @@ Easiest way to build a graph and get the web ui up and running is the following:
 
  1. *Download* https://svn.opentripplanner.org/releases/current.zip (large 90M file) 
 
-    extract current.zip to c:/
+    extract current.zip to c:\
 
 
 
