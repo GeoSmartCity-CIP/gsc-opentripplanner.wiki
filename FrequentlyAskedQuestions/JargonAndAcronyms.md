@@ -4,6 +4,32 @@
 
 What does xyz mean?
 
+## Transit Authorities
+
+### KCM
+
+King County Metro
+
+<br> http://metro.kingcounty.gov/
+
+<br> Public transit authority of King County, WA. Covers Seattle.
+
+### RTD
+
+Regional Transportation District
+
+<br> http://www.rtd-denver.com/
+
+<br> Bus and light rail authority for Denver, Boulder, and surrounding Colorado cities.
+
+### UTA
+
+Utah Transit Authority
+
+<br> http://www.rideuta.com/
+
+<br> Bus and rail authority for Salt Lake City, UT and the surrounding area.
+
 ## Transit and Geographic Jargon
 
 ### GTFS
@@ -39,21 +65,5 @@ Open Street Map
 ### OTP
 
 Open Trip Planner (aka, this project)
-
-### RTD
-
-Regional Transportation District
-
-<br> http://www.rtd-denver.com/
-
-<br> Bus and light rail authority for Denver, Boulder, and surrounding Colorado cities.
-
-### UTA
-
-Utah Transit Authority
-
-<br> http://www.rideuta.com/
-
-<br> Bus and rail authority for Salt Lake City, UT and the surrounding area.
 
 ## Technical Jargon
