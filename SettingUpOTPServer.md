@@ -138,7 +138,7 @@ metricsSystem : 'english', // => feet, miles
 
 
 
-Replace path to the graph-bundle file by the path to the new folder you created (*folder XX*)
+Replace path to the graph-bundle folder by path to the new folder you created (*folder XX*)
 
 ## 4. Build the graph 
 
