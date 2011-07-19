@@ -24,7 +24,9 @@ The software currently:
 
 See the [Status](https://github.com/openplans/OpenTripPlanner/wiki/Status) page for more information and the [Roadmap](http://www.opentripplanner.org/roadmap) for what's next.  
 
-# OpenTripPlanner (OTP)
+
+
+<h1 style="font-size: 160%; font-variant: small-caps; letter-spacing: 0.13em; font-family: 'Lucida Grande', Verdana, Geneva, Lucida, Helvetica, sans-serif;">OpenTripPlanner (OTP)</h1>
 
 An open source multi-modal trip planner, which runs on both Linux and Windows operating systems.  (Looking for information on OpenTripPlanner for your agency?  Then visit [OpenTripPlanner.com](http://opentripplanner.com/)).
 
