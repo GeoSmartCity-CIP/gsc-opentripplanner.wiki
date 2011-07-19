@@ -24,7 +24,7 @@ The software currently:
 
 
 
-See the [Status](https://github.com/openplans/OpenTripPlanner/wiki/Status) page for more information and the [Roadmap](http://www.opentripplanner.org/roadmap) to see what's next.  
+See the [Status](https://github.com/openplans/OpenTripPlanner/wiki/Status) page for more information and the [Roadmap](http://www.opentripplanner.org/roadmap) for what's next.  
 
 ## Welcome
 
