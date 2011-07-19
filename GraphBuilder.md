@@ -256,7 +256,7 @@ If the configuration file looks a lot like a [Spring IoC Container configuration
 
 
 
-So what's going on here?  We've configured two beans. The first is a GraphBundle object that determines the directory where the graph will be written.  The second bean is where the bulk of the configuration takes place as we configure the GraphBuildTask bean.  We first pass in a reference to the GraphBundle.  Next, we specify a list of graph builders, which can be any bean that implements `org.opentripplanner.graph_builder.services.GraphBuilder`.
+So what's going on here?  We've configured two beans (objects, roughly).  The first is a GraphBundle object that determines the directory where the graph will be written.  The second bean is where the bulk of the configuration takes place as we configure the GraphBuildTask bean.  We first pass in a reference to the GraphBundle.  Next, we specify a list of graph builders, which can be any bean that implements `org.opentripplanner.graph_builder.services.GraphBuilder`.
 
 
 
@@ -265,6 +265,20 @@ OpenTripPlanner includes a number of useful builders by default.  In the example
 
 
 When you execute the GraphBuilderMain application, it should pick up your configuration and run each of the graph builder plugins in-turn and then write the resulting graph to the graph bundle output directory you specified.
+
+
+
+=Graph bundles=
+
+    <bean id="graphBundle" class="org.opentripplanner.model.GraphBundle">
+
+        <property name="path" value="/tmp/graph-bundle" />
+
+    </bean>
+
+
+
+A graph bundle is a **directory** where the graph is stored.  Right now it only contains one file, but this may change as OTP evolves.
 
 # Available Graph Builder Plugins
 
@@ -344,7 +358,11 @@ In this example, ways with the tag highway=motorway can only be traversed by car
 
 
 
-Default permissions vary by country. See
+By default, only ways with the highway tag, or railway=platform, are traversable at all.
+
+
+
+Correct permissions vary by country. See
 
 [the OpenStreetMap wiki](http://wiki.openstreetmap.org/wiki/OSM_tags_for_routing/Access-Restrictions) for some guidance.
 
