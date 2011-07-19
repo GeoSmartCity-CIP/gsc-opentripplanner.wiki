@@ -1,42 +1,58 @@
-Below is the proposed agenda for the OpenTripPlanner working group meeting in Portland. We will be gathering Wednesday, July 13th through Friday, July 15th at TriMet's office (directions and room information to follow). 
+## **Proposed Agenda for OpenTripPlanner Workshop July 13-15, 2011** 
+
+==  ==## **Meeting Location**
+
+TriMet Holgate Facility, Conference Rooms Sellwood & Ankeny
+
+4421 SE 17th Avenue, Portland, OR 97202
+
+Directions and Travel Information []
+
+## **Wednesday July 13, 2011**
+
+**9:00am       Breakfast (hosted by Open Plans)**
 
 
 
-**Wednesday 13th:**
+9:30am       Group introductions and OTP project overview. Each participant provides a brief description of their work.
 
 
 
-9-10am: Breakfast
+10:45am      Brief Break 
 
 
 
-10 -11am: Group introductions and OTP project overview. Each participant provides a brief description of their work.
+11:00am      Overview of recent OTP developments: a brief, semi-technical talk about routing optimization, new features and other contributions.
 
 
 
-11am-12:30pm: Overview of recent OTP developments: a brief, semi-technical talk about routing optimization,  new features and other contributions.
+11:30am      Document overview of "Open Trip Planner 2009-2011 RTO Grant Final Report" 
+
+             Two-year project overview, including analysis of route-able networks, OTP trip evaluation results, and scope for next two years 
 
 
 
-12:30-1:30pm: Lunch
+**12:30pm      Lunch (hosted by TriMet)** 
 
 
 
-1:30-3:30pm:  Detailed reports from OTP related work:
+1:30pm       Detailed reports from OTP related work:
 
  * CUTR’s “Enabling Cost-Effective Multimodal Trip Planners Through Open Transit Data”
 
- * TriMet’s  OpenStreetMapdata collection project
+ * TriMet’s  Open Street Map Improvement Project 
 
  * David Emory's demo of vector-based transit mapping software.
 
-3:30-3:45:  Break
+
+
+3:30pm       Break
 
 
 
-3:45-5:30pm: Data collection and management
+4:00-5:30pm  Data collection and management
 
- * Round-table discussion on data challenges and future needs for management tools
+ * Round-table discussion on data challenges and future needs for management tools 
 
  * Demo of open source tools  under development for the Atlanta metro region.
 
@@ -44,63 +60,65 @@ Below is the proposed agenda for the OpenTripPlanner working group meeting in Po
 
 
 
-6pm: Happy Hour/Dinner TBD
+6pm          Happy Hour/Dinner TBD
 
- 
+## **Thursday July 14, 2011**
 
-
-
-**Thursday 14th:**
+**9:00am       Breakfast (hosted by Open Plans)**
 
 
 
-9-10am: Breakfast
+9:30am       Planning for year ahead and OTP feature roadmap.
 
 
 
-10-11:30am: Planning for year ahead and OTP feature roadmap.
+10:45am      Brief Break 
 
 
 
-11:30am-12:30pm: Base maps, OpenStreetMap and geocoding: current status and next steps.
+11:00am      Continued - Planning for year ahead and OTP feature roadmap.
 
 
 
-12:30-1:30pm: Lunch
+11:30am      Base maps, OpenStreetMap and geocoding: current status and next steps.
 
 
 
-1:30-3:30pm:  Formalizing an OTP stakeholders group to guide future development.
+**12:30pm      Lunch (hosted by Open Plans)**
 
 
 
-3:30-3:45:  Break
+1:30pm       Formalizing an OTP stakeholders group to guide future development.
 
 
 
-3:45-5:30pm: Routing and optimization technical discussion. Detailed review of recent changes and future plans.
+3:30pm       Break
+
+
+
+4:00-5:30pm  Routing and optimization technical discussion. Detailed review of recent changes and future plans.
+
+
+
+6pm          Happy Hour/Dinner TBD
 
 
 
 
 
-6pm: Happy Hour/Dinner TBD
+**Friday July 15, 2011**
 
 
 
-**Friday 15th:**
+9:00am       Breakfast (hosted by Open Plans)
 
 
 
-9-10am: Breakfast
+9:30am      10am-12:30pm: Improving OTP development process, source code management, release process , etc.
 
 
 
-10am-12:30pm: Improving OTP development process, source code management, release process , etc.
-
-
-
-12:30-1:30pm: Lunch and Wrap-up
+12:30-1:30pm Lunch and Wrap-up
 
  
 
