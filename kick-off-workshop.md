@@ -26,8 +26,6 @@
 
  * [http://ride.trimet.org](http://ride.trimet.org) - TriMet system map / new trip planner
 
-![image](https://github.com/openplans/OpenTripPlanner/wiki/kick-off-workshop/workshop2.jpg)
-
  * [http://transitandtrails.org](http://transitandtrails.org)
 
  * [http://tripplanner.kingcounty.gov](http://tripplanner.kingcounty.gov) - King Cty's trip planner
@@ -39,4 +37,6 @@
  * [http://groups.google.com/group/transit-developers](http://groups.google.com/group/transit-developers) - Transit developers google group
 
  * [http://ridethecity.com](http://ridethecity.com) - Ride the City: Bike routing app in NYC
+
+![image](https://github.com/openplans/OpenTripPlanner/wiki/kick-off-workshop/workshop2.jpg)
 
