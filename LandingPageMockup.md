@@ -46,9 +46,13 @@ See the OTP [NYC demo](http://demo.opentripplanner.org), plus other [working ins
 
 ![image](https://github.com/openplans/OpenTripPlanner/wiki/Demos/screenshot.png)
 
-$ wget http://maps5.trimet.org/otp-dev/otp.zip  (90 megs)
 
 
+http://maps5.trimet.org/otp-dev/otp.zip  (90 megs)
+
+<br>
+
+<br>
 
 Please see the following tutorials:
 
