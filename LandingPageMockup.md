@@ -68,7 +68,7 @@ Please see the GraphBuilder tutorial.
 
 ## About
 
-Released under the [LGPL](http://www.gnu.org/licenses/lgpl-3.0.txt), the project is a collaborative effort among [TriMet](http://trimet.org), [OpenPlans](http://openplans.org), and the developers of [FivePoints](http://fpdev.org/), [OneBusAway](http://onebusaway.org/), [Graphserver](http://bmander.github.com/graphserver/), and [byCycle](http://project.bycycle.org/).
+[OpenTripPlanner](https://github.com/openplans/OpenTripPlanner/wiki/About) is released under the [LGPL](http://www.gnu.org/licenses/lgpl-3.0.txt), the project is a collaborative effort among [TriMet](http://trimet.org), [OpenPlans](http://openplans.org), and the developers of [FivePoints](http://fpdev.org/), [OneBusAway](http://onebusaway.org/) and [Graphserver](http://bmander.github.com/graphserver/).
 
 
 
