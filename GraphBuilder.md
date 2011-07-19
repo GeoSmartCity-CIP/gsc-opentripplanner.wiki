@@ -406,7 +406,7 @@ In this case, use the JoinedFeatureConverter.
 
            <property name="bicycleSafetyConverter">
 
-                <bean class="org.opentripplanner.graph_builder.services.shapefile.JoinedFeatureConverter">
+                <bean class="org.opentripplanner.graph_builder.impl.shapefile.JoinedFeatureConverter">
 
                   <property name="mainKey" value="SEG_ID" />
 
