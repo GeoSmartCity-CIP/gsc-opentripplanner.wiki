@@ -128,6 +128,8 @@ ELEVATION DATA
 
  1. NOTE: NED downloads take a real long time, and the graph building is really slow...
 
+ 1. NOTE: Those outside the US can also potentially use another elevation data set...see http://opentripplanner.org/wiki/GraphBuilder#Elevationdata for (not much) more information.
+
  1. etc...  see instructions above for running your new graph though otp ...
 
 
