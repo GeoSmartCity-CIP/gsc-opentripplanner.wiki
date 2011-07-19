@@ -10,19 +10,21 @@ Most details about this project will be recorded here:
 
  * [About OpenTripPlanner](https://github.com/openplans/OpenTripPlanner/wiki/About)
 
- * [Installation instructions](https://github.com/openplans/OpenTripPlanner/wiki/Install)
-
- * [Developers Guide](https://github.com/openplans/OpenTripPlanner/wiki/DevelopersGuide)
-
  * [Project decision-making and voting](https://github.com/openplans/OpenTripPlanner/wiki/DecisionMaking)
+
+ * [Draft project scope and plan](https://github.com/openplans/OpenTripPlanner/wiki/ProjectPlan)
 
  * [Kick-off workshop, July 15-17, 2009](https://github.com/openplans/OpenTripPlanner/wiki/kick-off-workshop)
 
  * [Branding](https://github.com/openplans/OpenTripPlanner/wiki/OpenTripPlanner)
 
- * [Draft API](https://github.com/openplans/OpenTripPlanner/wiki/API)
 
- * [Draft project scope and plan](https://github.com/openplans/OpenTripPlanner/wiki/ProjectPlan)
+
+ * [Installation instructions](https://github.com/openplans/OpenTripPlanner/wiki/Install)
+
+ * [Developers Guide](https://github.com/openplans/OpenTripPlanner/wiki/DevelopersGuide)
+
+ * [Draft API](https://github.com/openplans/OpenTripPlanner/wiki/API)
 
  * [[Tutorials]]
 
