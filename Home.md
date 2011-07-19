@@ -14,6 +14,8 @@ Most details about this project will be recorded here:
 
  * [Branding](https://github.com/openplans/OpenTripPlanner/wiki/OpenTripPlanner)
 
+ * [Draft API](https://github.com/openplans/OpenTripPlanner/wiki/API)
+
 ## Project Communication
 
 Stay in touch with this project using the following mailing list:
