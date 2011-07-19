@@ -1,3 +1,7 @@
+Below are the notes from the brainstorming an prioritization session done using sticky notes. I've done my best to transcribe these faithfully; where there was no ambiguity or loss of information, I combined notes and simplified the text. For everything else, I copied the text verbatim.
+
+
+
 ||**Name**||**Category**||**Positive**||**Negative**||
 
 ||Informative error messages/provide solutions, not error messages||User-facing||12||0||
