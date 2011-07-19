@@ -812,6 +812,18 @@ The configurations above are intended for testing your graph.  For production us
 
 
 
+The only modes that can be optimized for are non-transit modes: walking, biking, and car.  For multimodal trips including transit, the non-transit portions of the trip will be automatically optimized if the mode of that portion has been optimized.  For example, in a walking plus transit trip, with the configuration below, the walking portion of the trip will be optimized.
+
+
+
+The contraction factor offers a tradeoff of memory used and graph building time against trip planning performance.  The range is 0 to 1, with 0 meaning no speed improvement at all, and 1 meaning the maximum possible speed improvement.  The scale is not linear: 0.5 means a tiny improvement in performance for a small cost in memory usage. 0.95 is the smallest value that is reasonable to consider.  0.992 took a few hours to build the graph for Portland, but provided excellent performance.
+
+
+
+Ordinary graph building does not benefit from multiple cores, but the performance optimization phase will use as many cores as you have.  
+
+
+
     <bean id="graphBuilderTask" class="org.opentripplanner.graph_builder.GraphBuilderTask">
 
         <property name="modes">
