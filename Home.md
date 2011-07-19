@@ -40,7 +40,7 @@ Chat with us via IRC on Freenode channel `#opentripplanner` or [chat through the
 
 ## Demos
 
-See the OTP [NYC demo](http://demo.opentripplanner.org), plus other [working instances](https://github.com/openplans/OpenTripPlanner/wiki/Demos) of OTP. 
+See the OTP [NYC demo](http://demo.opentripplanner.org), plus other [working demos](https://github.com/openplans/OpenTripPlanner/wiki/Demos) of OTP. 
 
 ## Download
 
