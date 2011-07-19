@@ -6,6 +6,8 @@ The following issues were produced by workshop participants on [July 15, 2009](h
 
 Feedback:
 
+
+
  * Customer feedback to improve routes
 
  * "Trip not planned" as planning tool
@@ -20,6 +22,8 @@ Feedback:
 
 Data:
 
+
+
  * Agency format of data & cooperation -- all mix of data structures into a commmon DB (and definitions of fields)
 
  * Barriers, roadway, topography
@@ -32,17 +36,19 @@ Data:
 
  * ADA data collection and levels of ADA - Visually impaired vs. wheelchair at a stop that may service a bus w/ curbcuts vs. subway or lr platform w/ oeh (?)
 
- * Interagency / cross-agency trip planning (+2)
+ * Interagency / cross-agency trip planning (+3)
 
  * Integration with more transportation providers, both public and private
 
- * Need for standardized data formats
+ * Need for standardized data formats across systems (+1)
 
  * Incorporate near time info to trip planner
 
 
 
 Routing:
+
+
 
  * Support for driving / zipcar (+1)
 
@@ -62,9 +68,13 @@ Routing:
 
  * Deviated fixed routes.  Define flexible service zones and allow end-user to find this.
 
+ * Bad geocoding
+
 
 
 Design & user experience:
+
+
 
  * Easy user interface for first-time transit user
 
@@ -74,9 +84,15 @@ Design & user experience:
 
  * Ability to compare trip options such as: bus only; car w/par & bus; bike & bus
 
+ * Needs good printing
+
+ * Hard to compare routing options
+
 
 
 Platform:
+
+
 
  * Open system that allows easy addition of new applications & features
 
@@ -85,6 +101,8 @@ Platform:
 
 
 Administration:
+
+
 
  * Quicker application of data improvement
 
@@ -96,15 +114,20 @@ Administration:
 
 Mobile:
 
+
+
  * Interactive system map -- sort of a "you are here" with dynamic GIS data for different modes
 
  * Missing: (for mobile device trip planners):  Ability to adjust / re-plan trip when you miss a bus or a vehicle is late (kind of like how a car GPS re-routes when you take a different turn)
+
+ * Needs mobile version
 
 
 
 Other:
 
+
+
  * "What-ifs" - transit planning support
 
  * Usage logging / friends
-
