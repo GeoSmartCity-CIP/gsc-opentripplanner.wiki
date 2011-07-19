@@ -394,6 +394,32 @@ The [OSM Wiki](http://wiki.openstreetmap.org/wiki/Key:cycleway) has more informa
 
 OTP does not yet support slope override for OSM.
 
+### OSM API server
+
+By default, OTP downloads the OSM data from the OSM API server.  In some very densely mapped regions, this may fail because the API server has a limit on how much data it will return per call.  In this case, you may run a local API server and point OTP to it.  You might also choose a different API server if the main server is down or slow.  See the [OSM server status](http://wiki.openstreetmap.org/wiki/Xapi#Servers) page for a list of servers.
+
+
+
+To choose another server, edit your graph builder config as follows:
+
+<bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
+
+  <!-- all of the usual stuff -->
+
+
+
+  <property name="downloader">
+
+    <bean class="org.opentripplanner.graph_builder.impl.osm.OSMDownloader">
+
+      <property name="apiBaseUrl" value="http://osmxapi.hypercube.telascience.org/api/0.6/" />
+
+    </bean>
+
+  </property>
+
+</bean>
+
 ## Street Data - Shapefile
 
 Graph builder class: `org.opentripplanner.graph_builder.impl.shapefile.ShapefileStreetGraphBuilderImpl` 
