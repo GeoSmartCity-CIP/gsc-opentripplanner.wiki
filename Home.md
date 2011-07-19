@@ -38,7 +38,7 @@ See the [Status](https://github.com/openplans/OpenTripPlanner/wiki/Status) page 
 
  * Join our [mailing list](http://groups.google.com/group/opentripplanner-users) or [developer list](http://groups.google.com/group/opentripplanner-dev)
 
- * Explore [live demos](https://github.com/openplans/OpenTripPlanner/wiki/Demos) of the software
+ * Explore [live demos](https://github.com/openplans/OpenTripPlanner/wiki/Demos) of the software and [provide feedback](mailto:feedback@opentripplanner.org)
 
 
 
