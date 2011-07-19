@@ -48,7 +48,7 @@ Under the *Arguments* tab, put the path to the `graph-config.xml` file you just 
 
 ### Configure and run the web app
 
-The last thing you need to do is configure and run the web app in Eclipse. See RunningTheWebappInEclipse.
+The last thing you need to do is configure and run the web app in Eclipse. See RunningTheWebappInEclipse or RunningTheWebappInTomcat.
 
 ### More Details
 
