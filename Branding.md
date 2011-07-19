@@ -1,3 +1,5 @@
+# Branding
+
 *Note: This page is a stub. It is presently used just to store prior branding work for posterity. When in the future we revisit project branding, we can update this space.*
 
 ## Logo ideas
