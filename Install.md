@@ -2,7 +2,7 @@
 
 *Note: OpenTripPlanner is still very early in its development and is not yet ready for general use. These instructions are geared towards developers who want to check out the project.*
 
-### 0. GettingStartedEclipse
+### 0. Ready Eclipse for an OTP/Maven Development world
 
 Read GettingStartedEclipse to help best get an eclipse development environment ready for OTP.
 
