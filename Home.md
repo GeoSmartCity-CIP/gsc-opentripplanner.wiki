@@ -34,6 +34,8 @@ This project will aim to collaborate with following existing open source transit
 
  * [demo](http://new.atltransit.com/)
 
+ * [architectural diagram](attachment:fivepoints_arch.jpg)
+
 ### [Graphserver](http://graphserver.sourceforge.net/)
 
  * [code](http://github.com/bmander/graphserver/tree/master)
@@ -41,6 +43,8 @@ This project will aim to collaborate with following existing open source transit
  * [mailing list](http://groups.google.com/group/graphserver/)
 
  * [demo](http://myttc.ca/)
+
+ * [architectural diagram](attachment:graphserver_arch.jpg)
 
 ### [One Bus Away](http://onebusaway.org/)
 
@@ -52,4 +56,8 @@ This project will aim to collaborate with following existing open source transit
 
  * [demo](http://onebusaway.org)
 
+ * [architectural diagram](attachment:onebusaway_arch.jpg) and [description](http://code.google.com/p/onebusaway/wiki/HighLevelArchitecture)
+
 ### [TriMet's existing trip planner](http://ride.trimet.org/)
+
+ * [architectural diagram](attachment:trimet_arch.jpg)
