@@ -4,7 +4,7 @@ If you would like to attend the workshop via webex, or have problems with the we
 
  
 
-please contact Bibiana McHugh at mchughb@trimet.org. 
+please contact Bibiana McHugh at mchughb @ trimet.org 
 
 
 
