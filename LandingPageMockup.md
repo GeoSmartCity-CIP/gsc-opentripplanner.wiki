@@ -18,7 +18,7 @@ The software currently:
 
  * Plans trips in about 100ms in a moderate sized city
 
- * Exposes a [RESTful API](http://www.opentripplanner.org/apidoc) (XML and JSON), which other apps or front-ends can build on
+ * Exposes a RESTful API (XML and JSON), which other apps or front-ends can build on
 
 
 
@@ -83,6 +83,8 @@ As of May 2011, the code is under active development, with a variety of [working
  * [Installation instructions](https://github.com/openplans/OpenTripPlanner/wiki/Install) (how to get a development environment set up)
 
  * [Developers Guide](https://github.com/openplans/OpenTripPlanner/wiki/DevelopersGuide) (code conventions, how to submit patches, etc)
+
+ * [RESTful API Documentation](http://www.opentripplanner.org/apidoc)
 
  * [[Tutorials]] (complete list of development tutorials)
 
