@@ -60,6 +60,8 @@ Please see the following tutorials:
 
  * [5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes)
 
+ * [A note on webapp translations](https://github.com/openplans/OpenTripPlanner/wiki/Translation)
+
 ## Code Repository
 
 $ svn co https://svn.opentripplanner.org/trunk opentripplanner
