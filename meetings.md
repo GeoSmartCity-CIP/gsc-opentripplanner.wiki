@@ -4,7 +4,7 @@ We have brief technical conference call meetings Fridays at 1:30pm PST/4:30pm ES
 
 
 
-**Next meeting:** [December 4](https://github.com/openplans/OpenTripPlanner/wiki/m12-4-09) (*note: we will **not** have a meeting on Friday, November 27 because of the holiday*)
+**Next meeting:** [December 4](https://github.com/openplans/OpenTripPlanner/wiki/m12-4-09)
 
 ### How the agenda works*
 
