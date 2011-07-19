@@ -28,7 +28,7 @@ See the [Status](https://github.com/openplans/OpenTripPlanner/wiki/Status) page 
 
 An open source multi-modal trip planner, which runs on both Linux and Windows operating systems.  (Looking for information on OpenTripPlanner for your agency?  Then visit [OpenTripPlanner.com](http://opentripplanner.com/)).
 
-## Talk
+## Contact Info
 
 Direct questions and comments to the [user mailing list](http://groups.google.com/group/opentripplanner-users).  Chat with us via IRC `#opentripplanner` on Freenode or [chat through the web](http://webchat.freenode.net/?channels=opentripplanner) 
 
