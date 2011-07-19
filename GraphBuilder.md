@@ -166,83 +166,11 @@ GraphBuilder expects a path to an XML file that defines the recipes for building
 
                     </property>
 
-    		<property name="defaultAccessPermissions">
+                    <property name="defaultAccessPermissionsSource">
 
-                    <map>
+                        <bean class="org.opentripplanner.graph_builder.impl.osm.DefaultOSMStreetTraversalPermissionsSource" />
 
-                        <entry key="highway=motorway"        value="CAR" />
-
-                        <entry key="highway=motorway_link"   value="CAR" />
-
-                        <entry key="highway=trunk"           value="CAR" />
-
-                        <entry key="highway=trunk_link"      value="CAR" />
-
-    
-
-                        <entry key="highway=primary"         value="ALL" />
-
-                        <entry key="highway=primary_link"    value="ALL" />
-
-                        <entry key="highway=secondary"       value="ALL" />
-
-                        <entry key="highway=secondary_link"  value="ALL" />
-
-                        <entry key="highway=tertiary"        value="ALL" />
-
-                        <entry key="highway=tertiary_link"   value="ALL" />
-
-                        <entry key="highway=unclassified"    value="ALL" />
-
-                        <entry key="highway=residential"     value="ALL" />
-
-                        <entry key="highway=living_street"   value="ALL" />
-
-                        <entry key="highway=road"            value="ALL" />
-
-                        <entry key="highway=service"         value="ALL" />
-
-                        <entry key="highway=byway"           value="ALL" />
-
-                        <entry key="highway=track"           value="ALL" />
-
-                        <entry key="highway=mini_roundabout" value="ALL" />
-
-                        <entry key="highway=cycleway"       value="PEDESTRIAN_AND_BICYCLE" />
-
-                        <entry key="cycleway=track"          value="PEDESTRIAN_AND_BICYCLE" />
-
-                        <entry key="highway=pedestrian"      value="PEDESTRIAN_AND_BICYCLE" />
-
-                        <entry key="highway=path"            value="PEDESTRIAN_AND_BICYCLE" />
-
-                        <entry key="highway=bridleway"       value="PEDESTRIAN_AND_BICYCLE" />
-
-    
-
-                        <entry key="highway=footway"         value="PEDESTRIAN" />
-
-                        <entry key="highway=steps"           value="PEDESTRIAN" />
-
-    
-
-                        <entry key="railway=platform"        value="PEDESTRIAN_AND_BICYCLE" />
-
-                        <entry key="highway=platform"        value="PEDESTRIAN_AND_BICYCLE" />
-
-    
-
-                        <entry key="highway=construction"    value="NONE" />
-
-                        <entry key="highway=raceway"         value="NONE" />
-
-    
-
-                        <entry key="__default__" value="ALL" />
-
-    			</map>
-
-    		    </property>
+                    </property>
 
                 </bean>
 
@@ -336,7 +264,23 @@ Each way in OSM (which roughly corresponds to a street segment) has certain tags
 
 ### Permissions
 
-To set the permissions for OpenStreetMap data, use the defaultAccessPermission.  Here's an example:
+To set the permissions for OpenStreetMap data, you have a couple options:
+
+
+
+You can use the "defaultAccessPermissionsSource" property to specify a `StreetTraversalPermissionsSource` that provides a set of street traversal permissions.  We've collected a good default set in `org.opentripplanner.graph_builder.impl.osm.DefaultOSMStreetTraversalPermissionsSource`:
+
+
+
+<property name="defaultAccessPermissionsSource">
+
+    <bean class="org.opentripplanner.graph_builder.impl.osm.DefaultOSMStreetTraversalPermissionsSource" />
+
+</property>
+
+
+
+You can also specify more fine-grained permissions.  To set the permissions for OpenStreetMap data, you can use the `defaultAccessPermission` property.  Here's an example:
 
 
 
@@ -348,7 +292,7 @@ To set the permissions for OpenStreetMap data, use the defaultAccessPermission. 
 
         <map>
 
-            <entry key="highway=motorway"        value="CAR" />
+            <entry key="highway=motorway" value="CAR" />
 
             ...
 
