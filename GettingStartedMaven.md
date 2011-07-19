@@ -124,6 +124,12 @@ If you want to temporarily disable unit tests, add the following to your Maven c
 
 -DskipTests
 
+
+
+If you want to skip the integration tests, set an environment variable BUILD_NUMBER
+
+export BUILD_NUMBER=42
+
 ## Running Specific Tests
 
 If you want to run only a specific unit test, add the following to your Maven command line:
