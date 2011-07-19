@@ -12,6 +12,34 @@ http://tomcat.apache.org/download-55.cgi
 
 Uncompress the software package somewhere permanent.
 
+## Ubuntu Users
+
+Alternatively, you can install tomcat from the Ubuntu repositories and tweak slightly to make Eclipse happy.
+
+sudo aptitude install tomcat6
+
+
+
+Stop the tomcat (you want to run it from eclipse)
+
+sudo /etc/init.d/tomcat6 stop
+
+
+
+And do a few tweaks from tsaid: http://stackoverflow.com/questions/447289/problem-creating-a-tomcat-6-server-in-eclipse-form-ubuntu/2077524#2077524
+
+sudo apt-get install tomcat6
+
+cd /usr/share/tomcat6
+
+sudo ln -s /var/lib/tomcat6/conf conf
+
+sudo ln -s /etc/tomcat6/policy.d/03catalina.policy conf/catalina.policy
+
+sudo ln -s /var/log/tomcat6 log
+
+sudo chmod -R 777 /usr/share/tomcat6/conf
+
 # Installing the Server Runtime in Eclipse
 
 Under the general Eclipse "Preferences..." menu item ("Window -> Preferences..." on Windows and Linux, "Eclipse -> Preferences" on Mac OS X), browse to "Server -> Runtime Environments", as shown in the following figure:
@@ -35,6 +63,10 @@ Once selected, you need to specify the path to your download of Tomcat:
 
 
 ![image](https://github.com/openplans/OpenTripPlanner/wiki/SettingUpATomcatServerInEclipse/ServerRuntimePath.png)
+
+### Ubuntu Users
+
+If you installed from the repositories with the above instructions, your installation directory is /usr/share/tomcat6
 
 # Creating a New Server Instance
 
