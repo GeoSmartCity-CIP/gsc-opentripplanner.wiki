@@ -1,6 +1,6 @@
 # OpenTripPlanner
 
-An issue-tracker and wiki for an **open source multi-modal trip planner** to be developed in collaboration among [TriMet](http://trimet.org), [The Open Planning Project](http://openplans.org), and the developers of [FivePoints](http://fpdev.org/), [OneBusAway](http://onebusaway.org/) and [Graphserver](http://graphserver.sourceforge.net/). **[Learn more](https://github.com/openplans/OpenTripPlanner/wiki/About)**
+An issue-tracker and wiki for an **open source multi-modal trip planner** to be developed in collaboration among [TriMet](http://trimet.org), [The Open Planning Project](http://openplans.org), and the developers of [FivePoints](http://fpdev.org/), [OneBusAway](http://onebusaway.org/), [Graphserver](http://graphserver.sourceforge.net/), and [byCycle](http://project.bycycle.org/). **[Learn more](https://github.com/openplans/OpenTripPlanner/wiki/About)**
 
 ## Documentation
 
@@ -79,6 +79,16 @@ Additionally, the project aims to collaborate with the following existing open s
  * [demo](http://onebusaway.org)
 
  * [architectural diagram](attachment:onebusaway_arch.jpg) and [description](http://code.google.com/p/onebusaway/wiki/HighLevelArchitecture)
+
+### [byCycle](http://project.bycycle.org)
+
+ * [code](http://project.bycycle.org/browser)
+
+ * [wiki](http://project.bycycle.org/wiki)
+
+ * [blog](http://blog.bycycle.org/)
+
+ * [demo](http://bycycle.org/)
 
 ### [TriMet's existing trip planner](http://ride.trimet.org/)
 
