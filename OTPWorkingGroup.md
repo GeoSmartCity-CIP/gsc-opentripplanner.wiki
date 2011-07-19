@@ -4,6 +4,8 @@ Below is the proposed agenda for the OpenTripPlanner working group meeting in Po
 
 **Wednesday 13th:**
 
+
+
 9-10am: Breakfast
 
 
@@ -22,11 +24,11 @@ Below is the proposed agenda for the OpenTripPlanner working group meeting in Po
 
 1:30-3:30pm:  Detailed reports from OTP related work:
 
-CUTR’s “Enabling Cost-Effective Multimodal Trip Planners Through Open Transit Data”
+ * CUTR’s “Enabling Cost-Effective Multimodal Trip Planners Through Open Transit Data”
 
-TriMet’s  OpenStreetMapdata collection project
+ * TriMet’s  OpenStreetMapdata collection project
 
-David Emory's demo of vector-based transit mapping software.
+ * David Emory's demo of vector-based transit mapping software.
 
 3:30-3:45:  Break
 
@@ -34,17 +36,23 @@ David Emory's demo of vector-based transit mapping software.
 
 3:45-5:30pm: Data collection and management
 
-Round-table discussion on data challenges and future needs for management tools
+ * Round-table discussion on data challenges and future needs for management tools
 
-Demo of open source tools  under development for the Atlanta metro region.
+ * Demo of open source tools  under development for the Atlanta metro region.
 
-Real time schedule updates and service changes.
+ * Real time schedule updates and service changes.
+
+
 
 6pm: Happy Hour/Dinner TBD
 
  
 
+
+
 **Thursday 14th:**
+
+
 
 9-10am: Breakfast
 
@@ -74,13 +82,17 @@ Real time schedule updates and service changes.
 
 
 
+
+
 6pm: Happy Hour/Dinner TBD
 
 
 
 **Friday 15th:**
 
- 9-10am: Breakfast
+
+
+9-10am: Breakfast
 
 
 
