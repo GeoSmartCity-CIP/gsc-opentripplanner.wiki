@@ -66,3 +66,5 @@ http://dogg.ie/read/simple-osm-geocoder <br>
 
 http://svn.openstreetmap.org/applications/utils/export/osm2pgsql/gazetteer/ <br>
 
+http://www.geocoder.com.uy/geocoder_servicios.php <br>
+
