@@ -68,7 +68,7 @@ The main class expects the path to an XML file that defines the recipes for buil
 
                                 <!-- The region to collect OSM data -->
 
-                                <bean class="org.opentripplanner.graph_builder.impl.osm.FixedRegionSourceImpl">
+                                <bean class="org.opentripplanner.graph_builder.impl.FixedRegionSourceImpl">
 
                                     <property name="latFrom" value="47.64231867751335" />
 
