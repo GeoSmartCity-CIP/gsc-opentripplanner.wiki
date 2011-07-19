@@ -18,10 +18,6 @@ mvn integration-test -DskipTests
 
 
 
-**Note for 32-bit Windows users:** By default, running `mvn integration-test` uses a relatively large GTFS dataset from Portland and requires about 2GB of RAM. This step will likely fail for users with less than 2GB of RAM and those running the 32-bit version of Windows XP (this will be fixed by ticket #267; in the meantime, please ask for help on the mailing list). 
-
-
-
 If this succeeds, you should see the following output
 
 
