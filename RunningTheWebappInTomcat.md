@@ -34,6 +34,10 @@ Add the following:
 
 
 
+         permission java.lang.RuntimePermission "accessClassInPackage.sun.reflect.generics.reflectiveObjects";
+
+
+
          /* there aren't fatal -> webapp still runs w/o them... */
 
          permission java.util.PropertyPermission "org.geotools.referencing.epsg-datasource", "read";
