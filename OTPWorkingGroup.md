@@ -1,8 +1,8 @@
 ## Proposed Agenda for OpenTripPlanner Workshop July 13-15, 2011
 
-Web Conference Registration and Information <br>
+Web Conference Information (registration not required today) <br>
 
-[	https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=661984429]
+[https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=666790132](https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=666790132)
 
 
 
@@ -92,7 +92,7 @@ Directions and Travel Information [http://opentripplanner.org/raw-attachment/wik
 
                 1339 NW Flanders,  Portland, OR 97209<br>
 
-                503-222-5910 <br>
+                 <br>
 
                 Stop ID 2046 on Line 17 
 
