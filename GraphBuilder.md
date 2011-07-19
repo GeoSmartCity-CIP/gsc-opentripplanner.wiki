@@ -232,11 +232,7 @@ If the configuration file looks a lot like a [Spring IoC Container configuration
 
 
 
-So what's going on here?  We've configured two beans. The first is a GraphBundle object that determines the directory where the graph will be written.  The second bean is where the bulk of the configuration takes place as we configure the GraphBuildTask bean.  We first pass in a reference to the GraphBundle.  Next, we specify a list of graph builders, which can be any bean that implements:
-
-
-
-org.opentripplanner.graph_builder.services.GraphBuilder
+So what's going on here?  We've configured two beans. The first is a GraphBundle object that determines the directory where the graph will be written.  The second bean is where the bulk of the configuration takes place as we configure the GraphBuildTask bean.  We first pass in a reference to the GraphBundle.  Next, we specify a list of graph builders, which can be any bean that implements `org.opentripplanner.graph_builder.services.GraphBuilder`.
 
 
 
@@ -410,7 +406,7 @@ By default, the ShapefileStreetSchema allows travel in both directions of a stre
 
 
 
-We specify the shapefile path as in the first example.  In the second example, we specify different column names for street id and name ("StreetCode" and "Street" respectively).  The new addition is the specification of a permissionsConverter.  Though you can plug-in your own implementation, we went with the `CaseBasedTraversalPermissionConverter`, which allows us to set traversal permissions using a simple case-based ruleset from an attribute value.  Specifically, we are using the value of the "TrafDir" column to tell us how traffic can proceed along both directions of a given street.  By default, we only allow transit by pedestrians and bicyclists.  However, based on the value of "TrafDir" we can specify both the forward and reverse permission.  Street Traversal permissions are defined in `org.opentripplanner.routing.edgetype.StreetTraversalPermission` and include:
+We specify the shapefile path as in the first example.  In the second example, we specify different column names for street id and name ("StreetCode" and "Street" respectively).  The new addition is the specification of a `permissionsConverter`.  Though you can plug-in your own implementation, we went with the `CaseBasedTraversalPermissionConverter`, which allows us to set traversal permissions using a simple case-based ruleset from an attribute value.  Specifically, we are using the value of the "TrafDir" column to tell us how traffic can proceed along both directions of a given street.  By default, we only allow transit by pedestrians and bicyclists.  However, based on the value of "TrafDir" we can specify both the forward and reverse permission.  Street traversal permissions are defined in `org.opentripplanner.routing.edgetype.StreetTraversalPermission` ([Javadoc](http://opentripplanner.org/javadoc/org/opentripplanner/routing/edgetype/StreetTraversalPermission.html)) and include:
 
 
 
@@ -488,7 +484,7 @@ Sometimes your bike lane data will be in a separate shapefile from your streets.
 
 
 
-In this case, use the JoinedFeatureConverter.  
+In this case, use the `JoinedFeatureConverter` ([Javadoc](http://opentripplanner.org/javadoc/org/opentripplanner/graph_builder/impl/shapefile/JoinedFeatureConverter.html)).  
 
            <property name="bicycleSafetyConverter">
 
@@ -524,7 +520,7 @@ In this case, use the JoinedFeatureConverter.
 
 ## Transit Data - GTFS
 
-Graph builder class: `org.opentripplanner.graph_builder.impl.GtfsGraphBuilderImpl`
+Graph builder class: `org.opentripplanner.graph_builder.impl.GtfsGraphBuilderImpl` ([Javadoc](http://opentripplanner.org/javadoc/org/opentripplanner/graph_builder/impl/GtfsGraphBuilderImpl.html)) 
 
 
 
@@ -612,7 +608,7 @@ Note that when using multiple bundles it is necessary to include the *defaultAge
 
 ## Street + Transit Data Linkage
 
-Graph builder class: `org.opentripplanner.graph_builder.impl.TransitToStreetNetworkGraphBuilderImpl`
+Graph builder class: `org.opentripplanner.graph_builder.impl.TransitToStreetNetworkGraphBuilderImpl` ([Javadoc](http://opentripplanner.org/javadoc/org/opentripplanner/graph_builder/impl/TransitToStreetNetworkGraphBuilderImpl.html))
 
 ### Advanced Example
 
@@ -721,6 +717,10 @@ The following shows an advanced example that builds a graph from a transit GTFS 
 </beans>
 
 ## Elevation data
+
+Graph builder class: `org.opentripplanner.graph_builder.impl.ned.NEDGraphBuilderImpl` ([Javadoc](http://opentripplanner.org/javadoc/org/opentripplanner/graph_builder/impl/ned/NEDGraphBuilderImpl.html))
+
+
 
 OTP can download data from the National Elevation Dataset, and use it to help create bike routes with fewer hills.
 
