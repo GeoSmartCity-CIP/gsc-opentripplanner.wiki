@@ -108,7 +108,7 @@ ELEVATION DATA
 
 ==============
 
- 1. If you want to add elevation data (for the U.S. only, I believe...not totally sure about that) to your graph, we'll again edit graph-builder.xml
+ 1. If you want to add elevation data (for the U.S. only -- see http://ned.usgs.gov for more) to your graph, we'll again edit graph-builder.xml
 
  1. open graph-builder.xml in a text editor
 
