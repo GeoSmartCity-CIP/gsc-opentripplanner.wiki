@@ -4,7 +4,7 @@
 
 ### Introduction
 
-This set of tutorials is designed to guide you through the process of getting started with OpenTripPlanner. After you followed these instructions, you will have a development environment for OpenTripPlanner set up and will also be able to do rudimentary multi-modal trip planning using the web UI.
+This set of tutorials is designed to guide you through the process of getting started with OpenTripPlanner. After you have followed these instructions, you will have a development environment for OpenTripPlanner set up and will also be able to do rudimentary multi-modal trip planning using the web UI.
 
 
 
