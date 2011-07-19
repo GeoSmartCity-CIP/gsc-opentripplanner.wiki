@@ -12,10 +12,6 @@ The OpenTripPlanner project uses [Apache Maven](http://maven.apache.org/) to man
 
  * It's also possible to work with the project entirely from the Maven command line.  For more details, see GettingStartedMaven.
 
-
-
-While it's possible to work with the project entirely from the command-line (see GettingStartedMaven)
-
 ### 1. Project dependencies 
 
 OpenTripPlanner (OTP) is written in Java (version 1.6) and uses [Maven](http://maven.apache.org/) for its build process and [Subversion](http://subversion.tigris.org/) for version control. Before going forward, you should make sure you have both of these packages installed and working correctly. Instructions for installing Maven are available on its [download page](http://maven.apache.org/download.html) and for Subversion in the excellent [Subversion Book](http://svnbook.red-bean.com/en/1.5/svn.intro.install.html).
