@@ -24,3 +24,5 @@
 
  * [http://www.urbansim.org](http://www.urbansim.org) - Simulation model for integrated planning and analysis of urban development
 
+ * [http://groups.google.com/group/transit-developers](http://groups.google.com/group/transit-developers) - Transit developers google group
+
