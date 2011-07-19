@@ -252,6 +252,10 @@ The `FileBasedOpenStreetMapProviderImpl` has a `path` property that can be used 
 
 The `RegionBasedOpenStreetMapProviderImpl` expects a `regionsSource` property that will include specification of regions where OSM data will automatically be downloaded using the public OSM REST API.
 
+
+
+The `OpenStreetMapGraphBuilderImpl` has a `defaultAccessPermissions` map property, where default permissions may be set for OSM tags. (The special tag `__default__` is used when no tag is matched.) The tags are iterated over in the order they were defined, with the first matching tag's permission used.
+
 ## Street Data - Shapefile
 
 Graph builder class: `org.opentripplanner.graph_builder.impl.shapefile.ShapefileStreetGraphBuilderImpl` 
@@ -338,15 +342,15 @@ By default, the ShapefileStreetSchema allows travel in both directions of a stre
 
                         <property name="attributeName" value="TrafDir" />
 
-                        <property name="defaultPermission" value="PEDESTRIAN_AND_BICYCLE_ONLY" />
+                        <property name="defaultPermission" value="PEDESTRIAN_AND_BICYCLE" />
 
                         <property name="permissions">
 
                             <map>
 
-                                <entry key="W" value="ALL,PEDESTRIAN_ONLY" />
+                                <entry key="W" value="ALL,PEDESTRIAN" />
 
-                                <entry key="A" value="PEDESTRIAN_ONLY,ALL" />
+                                <entry key="A" value="PEDESTRIAN,ALL" />
 
                                 <entry key="T" value="ALL,ALL" />
 
@@ -370,17 +374,23 @@ We specify the shapefile path as in the first example.  In the second example, w
 
 
 
+ * NONE
+
  * ALL
 
- * PEDESTRIAN_ONLY
+ * PEDESTRIAN
 
- * BICYCLE_ONLY
+ * BICYCLE
 
  * CROSSHATCHED //this street exists in both Beszel and Ul Qoma; traffic direction may depend on which city you're in.
 
- * PEDESTRIAN_AND_BICYCLE_ONLY
+ * PEDESTRIAN_AND_BICYCLE
 
- * CAR_ONLY
+ * PEDESTRIAN_AND_CAR
+
+ * BICYCLE_AND_CAR
+
+ * CAR
 
 
 
