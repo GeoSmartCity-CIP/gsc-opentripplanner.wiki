@@ -24,6 +24,8 @@ Most details about this project will be recorded here:
 
  * [Draft project scope and plan](https://github.com/openplans/OpenTripPlanner/wiki/ProjectPlan)
 
+ * [[Tutorials]]
+
 ## Project Communication
 
 Stay in touch with this project using the following mailing lists:
