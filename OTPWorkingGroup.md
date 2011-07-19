@@ -158,7 +158,7 @@ Directions and Travel Information [http://opentripplanner.org/raw-attachment/wik
 
 
 
-**7:00         Dinner at Typhoon**  <br>
+**7:00         Dinner at Typhoon** (3 blocks south of Saucebox) <br>
 
              410 Southwest Broadway, Portland, OR <br>
 
