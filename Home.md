@@ -1,6 +1,6 @@
 # TripPlanner
 
-An issue-tracker and wiki for the **open source multi-modal trip planner** to be developed in collaboration among [TriMet](http://trimet.org), [The Open Planning Project](http://openplans.org), and the developers of existing open source transit tools.
+An issue-tracker and wiki for the **open source multi-modal trip planner** to be developed in collaboration among [TriMet](http://trimet.org), [The Open Planning Project](http://openplans.org), and the developers of [FivePoints](http://fpdev.org/) and [Graphserver](http://graphserver.sourceforge.net/). 
 
 ## Documentation
 
@@ -20,7 +20,7 @@ Stay in touch with this project using the following mailing lists:
 
 ## Code
 
-This project will aim to collaborate with following existing open source projects (among others):
+This project will aim to collaborate with following existing open source transit/routing projects (among others):
 
 ### [FivePoints](http://fpdev.org/)
 
