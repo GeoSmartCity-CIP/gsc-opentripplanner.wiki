@@ -36,7 +36,7 @@ Directions and Travel Information [http://opentripplanner.org/attachment/wiki/OT
 
  * Hi-level two-year project overview 
 
- * Analysis of route-able networks
+ * Analysis of routable networks
 
  * OTP trip evaluation results
 
