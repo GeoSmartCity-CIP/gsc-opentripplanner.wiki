@@ -96,4 +96,4 @@ Additionally, the project aims to collaborate with the following existing open s
 
 ### [TriMet's existing trip planner](http://ride.trimet.org/)
 
- * [architectural diagram](attachment:trimet_arch.jpg)
+ * [architectural diagram](attachment:trimet_arch1.jpg)
