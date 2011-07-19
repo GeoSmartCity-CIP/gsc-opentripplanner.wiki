@@ -2,6 +2,14 @@
 
 An issue-tracker and wiki for OpenTripPlanner, an **open source multi-modal trip planner** released under the [LGPL](http://www.gnu.org/licenses/lgpl-3.0.txt). The project is a collaborative effort among [TriMet](http://trimet.org), [The Open Planning Project](http://openplans.org), and the developers of [FivePoints](http://fpdev.org/), [OneBusAway](http://onebusaway.org/), [Graphserver](http://graphserver.sourceforge.net/), and [byCycle](http://project.bycycle.org/). **[Learn more](https://github.com/openplans/OpenTripPlanner/wiki/About)**
 
+## Status
+
+OpenTripPlanner is presently at version 0.1.  It can plan trips via bicycle, walking, and public transit.  It can plan wheelchair accessible trips.  It takes into account elevation, transit mode preferences, and maximum walking times, as well as bicycle safety features (bike lanes) where available.  It plans trips in a medium-sized city in under 100 milliseconds.  And it's got a whiz-bang front-end featuring a slippy map.
+
+
+
+Please see the [Roadmap](http://www.opentripplanner.org/roadmap) to see what's next.  
+
 ## Documentation
 
 Most details about this project will be recorded here:
