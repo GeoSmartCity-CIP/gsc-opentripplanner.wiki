@@ -62,7 +62,7 @@ $ wget https://svn.opentripplanner.org/releases/current.zip
 
 Released under the [LGPL](http://www.gnu.org/licenses/lgpl-3.0.txt), the project is a collaborative effort among [TriMet](http://trimet.org), [OpenPlans](http://openplans.org), and the developers of [FivePoints](http://fpdev.org/), [OneBusAway](http://onebusaway.org/), [Graphserver](http://bmander.github.com/graphserver/), and [byCycle](http://project.bycycle.org/).
 
-## For developers
+## Developer Information
 
  * [Installation instructions](https://github.com/openplans/OpenTripPlanner/wiki/Install) (how to get a development environment set up)
 
