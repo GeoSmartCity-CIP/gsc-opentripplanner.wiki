@@ -12,6 +12,10 @@ Make sure that your GraphBuilder is built from an up-to-date copy of the source 
 
 If you're having performance problems, please read the [#Performance](#Performance) section.
 
+
+
+If you are interested in the internal details of the graph, see [[GraphStructure]].
+
 # Running the GraphBuilder
 
 The GraphBuilder application is contained in the `opentripplanner-graph-builder` module. 
