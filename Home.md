@@ -34,7 +34,13 @@ You can also join our IRC channel, `#opentripplanner`, on Freenode. You can conn
 
 ## Code
 
-This project will aim to collaborate with the following existing open source transit/routing projects (among others):
+[Browse the source](source:) or check out the code via Subversion:
+
+svn co http://svn.opentripplanner.org/trunk opentripplanner
+
+
+
+Additionally, the project aims to collaborate with the following existing open source transit/routing projects (among others):
 
 ### [FivePoints](http://fpdev.org/)
 
