@@ -103,3 +103,7 @@ Everything should be working at this point, but there are a number of things tha
 
 
 Beyond that, there are many more features that could be added. Accessibility information, real time locations, and service alerts could all be valuable for a system map.
+
+
+
+Further development of system map would be helped by some kind of in-browser vector graphic rendering: DisplayingVectorGraphics
