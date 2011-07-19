@@ -2,10 +2,6 @@
 
 
 
-* http://systemmap.opentripplanner.org/
-
-
-
 * http://goeuropa.eu/iplaner2/
 
 
