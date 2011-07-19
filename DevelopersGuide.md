@@ -44,9 +44,9 @@ The OpenTripPlanner project is composed of a number of different modules. These 
 
 ## Developer Docs
 
-[Javadoc](http://opentripplanner.org/javadoc/)
+ * [Documentation for the RESTful web service API](http://opentripplanner.org/apidoc/)
 
-[API docs](http://opentripplanner.org/apidoc/)
+ * [Javadoc documentation for the entire project](http://opentripplanner.org/javadoc/)
 
 ## Tickets and checkins
 
