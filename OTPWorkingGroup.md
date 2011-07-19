@@ -146,27 +146,37 @@ Directions and Travel Information [http://opentripplanner.org/raw-attachment/wik
 
 
 
-6pm          Saucebox Cafe & Bar 
+**6pm          Saucebox Cafe & Bar** <br>
 
-             214 Southwest Broadway, Portland, OR 
+             214 Southwest Broadway, Portland, OR <br>
 
-             503-241-3393  ‎ 
+             503-241-3393  ‎<br>
 
-             Stop ID 2046 on Line 17 
+             Stop ID  on Line 17  is closed so bus will stop at NW Broadway between Couch & Davis <br>
 
 
 
-**7:00         Dinner at Typhoon**              410 Southwest Broadway, Portland, OR 
 
-             503-224-8285 
 
-             Stop ID 2046 on Line 17 
+**7:00         Dinner at Typhoon**  <br>
+
+             410 Southwest Broadway, Portland, OR <br>
+
+             503-224-8285 <br>
+
+             Stop ID 7747 on Line 17 <br>
+
+
 
 
 
              Link to Planned Trip from Workshop Event to Saucebox <br>
 
-             [SE 17th Avenue&toPlace=214 sw broadway](http://ride.trimet.org/?fromPlace=4421)
+             [http://ride.trimet.org?fromPlace=4421+SE+17th+Avenue&toPlace=214+Southwest+Broadway](http://ride.trimet.org?fromPlace=4421+SE+17th+Avenue&toPlace=214+Southwest+Broadway)
+
+
+
+<br>
 
 ## Friday July 15, 2011
 
