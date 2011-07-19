@@ -26,11 +26,7 @@ See the [Status](https://github.com/openplans/OpenTripPlanner/wiki/Status) page 
 
 # OpenTripPlanner (OTP)
 
-An open source multi-modal trip planner, which runs on both Linux and Windows operating systems.
-
-
-
-Looking for information on OpenTripPlanner for your agency?  Then visit [OpenTripPlanner.com](http://opentripplanner.com/).
+An open source multi-modal trip planner, which runs on both Linux and Windows operating systems.  (Looking for information on OpenTripPlanner for your agency?  Then visit [OpenTripPlanner.com](http://opentripplanner.com/)).
 
 ## Mailing List
 
