@@ -336,7 +336,7 @@ To set the permissions for OpenStreetMap data, use the defaultAccessPermission. 
 
                     </map>
 
-                <property>
+                </property>
 
 
 
@@ -378,7 +378,7 @@ Bicycle safety is also controlled by tags.
 
                     </map>
 
-                <property>
+                </property>
 
 
 
