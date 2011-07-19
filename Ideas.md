@@ -56,6 +56,14 @@ This is another implement-the-research project.  Imagine that you have two train
 
 What trips are being planned? What areas are underserved?  It would be awesome to track statistics of trip planning geographically and temporally, and compare the lengths of similar trips at different times of day against the number of trips being planned for that time of day.  This project breaks down relatively simply: first, figure out what data to collect, then collect it, then present it, then analyze it.  
 
+
+
+==Graph building help==
+
+
+
+We need an awesome GUI tool to create graphs.
+
 ## Other ideas?
 
 Interested in any of these?  Have other ideas?  Drop by our IRC channel during US EST daytime, or catch us on the mailing list.
