@@ -10,7 +10,7 @@ Make sure you have an up-to-date copy of the source tree, ideally checked out an
 
 # Running the GraphBuilder
 
-The GraphBuilder application is contained in the `onebusaway-graph-builder` module and is run using the following Main Class:
+The GraphBuilder application is contained in the `opentripplanner-graph-builder` module and is run using the following Main Class:
 
 
 
