@@ -24,7 +24,7 @@ The OpenTripPlanner project is composed of a number of different modules. These 
 
 
 
- * *opentripplanner-webapp*. A front-end web application and user interface that communicates with the opentripplanner-api-webapp. The code is based on [TriMet's existing trip planner UI](http://ride.trimet.org). 
+ * *opentripplanner-webapp*. A front-end web application and user interface that communicates with the opentripplanner-api-webapp. The code is based on [TriMet's existing trip planner UI](http://ride.trimet.org).  Future plans call for a (set of) MobileDevice ui(s).
 
 
 
