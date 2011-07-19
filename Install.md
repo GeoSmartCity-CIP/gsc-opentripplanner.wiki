@@ -16,6 +16,14 @@ Before we start, a quick and very high-level overview of what we're going to do.
 
 
 
+ * Use SVN to grab the code from 
+
+svn co  https://svn.opentripplanner.org/trunk opentripplanner
+
+
+
+
+
  * Install Eclipse along with several plugins that will make development much easier. We will also install and configure Tomcat, which we will run inside of Eclipse to test out the OpenTripPlanner API and web front-end.
 
 
