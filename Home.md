@@ -82,7 +82,7 @@ Please see the GraphBuilder tutorial.
 
 
 
-As of May 2011, the code is under active development, with a variety of [working instances](https://github.com/openplans/OpenTripPlanner/wiki/Demos) from around the world.
+As of May 2011, the code is under active development, with a variety of [working demos](https://github.com/openplans/OpenTripPlanner/wiki/Demos) from around the world.
 
 
 
