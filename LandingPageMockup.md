@@ -54,11 +54,11 @@ Please see the following tutorials:
 
 <br>
 
-  [2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes)
+[2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes)
 
 <br>
 
- [5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes)
+[5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes)
 
 <br>
 
@@ -68,7 +68,7 @@ $ svn co https://svn.opentripplanner.org/trunk opentripplanner
 
 
 
- Please see the GraphBuilder tutorial.
+Please see the GraphBuilder tutorial.
 
 <br>
 
