@@ -30,7 +30,7 @@
 
  
 
- * [GipuzkoaTransit is an Android app](http://mugipuzkoa.com/gipuzkoatransit-en) for Public Transit in [Gipuzkoa, Spain](http://en.wikipedia.org/wiki/Gipuzkoa)
+ * [GipuzkoaTransit is an Android app](http://mugipuzkoa.com/gipuzkoatransit-en) that uses the OTP routing engine for Public Transit in [Gipuzkoa, Spain](http://en.wikipedia.org/wiki/Gipuzkoa)
 
 
 
