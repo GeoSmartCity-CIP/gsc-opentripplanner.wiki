@@ -22,7 +22,7 @@ Stay in touch with this project using the following mailing list:
 
 
 
-You can also join our IRC channel, `#tripplanner`, on Freenode. You can connect using your favorite IRC client or [chat through the web](http://webchat.freenode.net/?channels=tripplanner) (just enter a username and click *Connect*).
+You can also join our IRC channel, `#opentripplanner`, on Freenode. You can connect using your favorite IRC client or [chat through the web](http://webchat.freenode.net/?channels=opentripplanner) (just enter a username and click *Connect*).
 
 ## Code
 
