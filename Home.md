@@ -46,6 +46,10 @@ We're presently applying to Google Summer Of Code 2010, and we have a list of [[
 
 ## Project Participation
 
+![image](https://github.com/openplans/OpenTripPlanner/wiki/Demos/screenshot.png)
+
+
+
 Stay in touch with this project using the following mailing lists:
 
 
