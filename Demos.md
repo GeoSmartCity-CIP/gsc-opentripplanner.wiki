@@ -22,7 +22,7 @@
 
 
 
- * [Pune (India) Bus Guide](http://punebusguide.org/guide)
+ * [Pune (India) Bus Guide](http://punebusguide.org/guide/)
 
 
 
