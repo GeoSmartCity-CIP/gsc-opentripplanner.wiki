@@ -100,7 +100,7 @@ If the data has been modified since it was loaded the last time, the new data wi
 
  * Atomically move/delete the new data over the old;
 
- * Immediately poll the planner (wget http://host.tld/webapp/metadata?routerId=new-york) to force a reload and wait until it's done;
+ * Immediately poll the planner (wget http://host.tld/webapp/ws/metadata?routerId=new-york) to force a reload and wait until it's done;
 
  * Process the next one.
 
