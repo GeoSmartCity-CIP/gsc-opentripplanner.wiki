@@ -26,25 +26,29 @@ The software currently:
 
 See the [Status](https://github.com/openplans/OpenTripPlanner/wiki/Status) page for more information and the [Roadmap](http://www.opentripplanner.org/roadmap) for what's next.  
 
-
-
-<h1>OpenTripPlanner (OTP)</h1> 
+# OpenTripPlanner (OTP)
 
 The open-source multi-modal trip planner.
 
 ## Mailing List
 
-Direct questions and comments to the user [mailing list](http://groups.google.com/group/opentripplanner-users).
+Direct questions and comments to the [user mailing list](http://groups.google.com/group/opentripplanner-users).
 
 ## Demos
 
-See the NYC [demo](http://demo.opentripplanner.org), and also a list of other [live demos](https://github.com/openplans/OpenTripPlanner/wiki/Demos) of OTP.  
+See the NYC [demo](http://demo.opentripplanner.org), and also a list of other [live demos](https://github.com/openplans/OpenTripPlanner/wiki/Demos) of OTP. 
+
+
 
 Hint: right-click with your mouse to select start and end points.
 
 ## Download
 
-<pre style="background-color:#F5F5F5"> $ wget  </pre> 
+$ wget https://svn.opentripplanner.org/releases/current.zip
+
+
+
+[2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes) [5 minute dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes)
 
 ## Code Repository
 
