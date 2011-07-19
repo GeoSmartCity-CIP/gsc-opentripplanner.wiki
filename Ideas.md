@@ -28,14 +28,6 @@ Another way to use vehicle location information would be to use historical data 
 
 One starting point would simply be to label generated routes with their likelihood of arriving on time, and a confidence interval if available.   Once routes are labeled, routing arrival times can be adjusted to reflect expected delays.
 
-## Implementing highway networks
-
-Highway networks or other well-understood optimizations could make routing on large networks much faster.  [Schultes's Ph.D dissertation](http://algo2.iti.kit.edu/schultes/hwy/schultes_diss.pdf) provides an excellent review of the literature, before introducing a new optimization method for making routing faster.  OTP is presently only tested on small street networks, but we hope to eventually scale to plan trips across the US or Europe.  
-
-
-
-This would involve changes to the most core parts of OpenTripPlanner, so it's a delicate project.  But it's also relatively well-understood, and should only affect street network routing, so it's definitely a feasible project.
-
 ## Accessibility for the blind
 
 How can we make it easier for blind and vision-impaired people to navigate transit?
@@ -46,7 +38,7 @@ This is a somewhat exploratory project.  The first steps are straightforward: te
 
 ## Better wheelchair and movement-impaired accessibility
 
-Right now, all we do is check accessibility of stops.  We would like to do a lot more.  Tickets #199, #200, #201, and #202 describe the work that needs to be done.  #199, using slope to determine wheelchair accessibility, would be a fantastic starter project for someone new to OTP.  The rest would require more data, although it's possible that Portland's sidewalk network has curb cuts for #200.  
+Right now, all we do is check accessibility of stops, trips, and streets by slope.  We would like to do a lot more.  Tickets #200, #201, and #202 describe the work that needs to be done.
 
 ## Making slippy maps work on mobile browsers
 
@@ -54,7 +46,7 @@ We have a slippy map using OpenLayers.  Making OpenLayers work on mobile khtml-b
 
 ## Fine-tuning transit preferences
 
-FivePoints has the "bike triangle", which allows users to balance their preferences among short distances, low slopes, and good bike lanes.  A transit version of the triangle would balance among walk distance, total trip time, and waiting time.  This would require changing how OTP computes the cost of pretty much all edges.  It would also entail some front-end work to allow manipulation of the preferences.
+FivePoints has the "bike triangle", which allows users to balance their preferences among short distances, low slopes, and good bike lanes.  A transit version of the triangle would balance among walk distance, total trip time, and waiting time.  This would require changing how OTP computes the cost of pretty much all edges.  It would also entail some front-end work to allow manipulation of the preferences.  Finally, it would require an overhaul of the contraction hierarchy code.
 
 ## Frequency-based routing
 
