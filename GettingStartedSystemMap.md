@@ -100,7 +100,7 @@ Everything should be working at this point, but there are a number of things tha
 
  * Line/stop styling. Since geoserver is serving the geometry data, the styles can be customized to a very large degree. You'll want to look at [sld](http://geoserver.org/display/GEOSDOC/OGC+SLD+Explanations+and+Samples)
 
- * Logo - In config.js, set the logo parameter to the url to a custom logo
+ * Logo - In config.js, set the logo parameter to the url for a custom logo
 
  * Custom route icons - set the useCustomIconsForAgencies parameter in the config.js file. This should be set to a list of gtfs agency ids, and are customizable at the agency level. The filesystem structure needs to look like: custom/<agency id>/<mode>/<route>(-<big>|-<marker>).png . These need to be case sensitive. If things aren't working, check to see what url the client is trying to fetch for the image, and name the image appropriately.
 
