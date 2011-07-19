@@ -52,9 +52,9 @@ CUSTOM GRAPH
 
  1. open graph-build.xml in a text editor -- we're going to make two edits
 
- 1. edit #1 - 
+ 1. edit 1 - 
 
- 1. edit #2 -
+ 1. edit 2 -
 
 
 
