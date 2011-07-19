@@ -636,7 +636,7 @@ This builder constructs a graph from a list of one or more GTFS bundles. Each bu
 
 
 
-By default, bikes may only be taken along on transit trips if the GTFS data allows them to be. If the GTFS data doesn't contain appropriate data, but the actual transit trips do allows bikes to be taken along, a `defaultBikesAllowed` property my be specified to allow bikes.
+By default, bikes may only be taken along on transit trips if the GTFS data allows them to be. If the GTFS data doesn't contain appropriate data, but the actual transit trips do allows bikes to be taken along, a `defaultBikesAllowed` property may be specified to allow bikes.
 
 
 
