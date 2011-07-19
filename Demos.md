@@ -4,7 +4,9 @@
 
 
 
- * [Poznan demo with custom user interface](http://goeuropa.eu/iplaner2)
+ * [Video demo of Poznan's trip planner (with custom user interface)](http://goeuropa.eu/iplaner2)
+
+ * [Actual Poznan trip planner application](http://iplaner.pl/iPlaner2/)
 
 
 
