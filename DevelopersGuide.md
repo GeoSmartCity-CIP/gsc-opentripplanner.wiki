@@ -27,3 +27,23 @@ If you use Eclipse, you should do the following to make sure your code is automa
  5. Click `Import...`, select the `formatter.xml` file you downloaded above, and click `Open`.
 
  6. Click `OK` to close the `Properties` window.
+
+### Contributing to the project
+
+OpenTripPlanner is a community based open source project, and we welcome all who wish to contribute. There are several ways to get involved:
+
+
+
+ * [Create a Trac account](http://www.opentripplanner.org/register). This will let you create tickets and edit the wiki.
+
+ * Join the [developer mailing list](http://groups.google.com/group/opentripplanner-dev) (and the [commits list](http://groups.google.com/group/opentripplanner-commits), too, if you like). 
+
+ * Fix typos and improve the documentation on the wiki.
+
+ * [File a bug or new feature request](http://www.opentripplanner.org/newticket).
+
+ * Become a committer. If you'd like to contribute code to the project beyond the occasional patch, you can request commit rights for the project. Before doing so, you should:
+
+  1. Make yourself known to the rest of the community by introducing yourself on the mailing list, hanging out in the IRC channel, and/or joining one of our weekly conference calls.
+
+  2. Submit at least one patch to the mailing list for review. It doesn't have to be perfect, and it doesn't have be huge, but it should do something useful (e.g., fix a bug, add a new feature, make the code faster/more efficient, etc).  
