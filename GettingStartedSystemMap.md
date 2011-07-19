@@ -2,47 +2,39 @@
 
 # Setting up the system map (EXPERIMENTAL)
 
-The system map is an experimental module. The api and implementation are in flux. Use at your own risk.
+The system map is an experimental module. The API and implementation are in flux. Use at your own risk.
 
 
 
-That being said, here are some instructions for getting up and running with the system map. There are a number of moving parts, and there may be different ways to set up particular steps. This page lists one way to get everything set up.
+That being said, these instructions will help you get up and running with the system map. There are a number of moving parts, and there may be other ways to set up particular steps. This page lists one way to get everything set up.
 
-## Open Trip Planner install
+## OpenTripPlanner install
 
-First, you'll need to have the open trip planner itself up and running. You can find information on how to get up and running here:
-
- * GettingStartedEclipse
-
- * GettingStartedMaven
+First, you'll need to have OpenTripPlanner itself up and running. You can find information on how to get up and running on the GettingStartedEclipse pag. (If you prefer not to use Eclipse, you follow the instructions on the GettingStartedMaven page instead.)
 
 ## Geoserver
 
-The system map also requires geoserver to be set up. Well technically, it just requires a wms server that returns custom responses, but it has been tested with geoserver.
+The system map also requires GeoServer to be set up. (Technically it just requires a WMS server that returns custom responses, however it has only been tested with GeoServer.)
 
 
 
-You can install geoserver however you'd like. You can download a .war file and stick it in tomcat, the latest release and run it manually, or you can install from source.
+You can install GeoServer a number of different ways. You can [download the latest release](http://geoserver.org/display/GEOS/Stable) as a .war file and stick it in Tomcat and run it manually. Alternatively, or you can install from source.
 
 
 
-The url to serve the wms tiles and respond to wms getfeatureinfo requests will need to be exposed to the client through a url. But other urls, like the url to the admin interface, don't have to be exposed.
+The URL to serve the WMS tiles and respond to WMS getfeatureinfo requests will need to be exposed to the client. Other URLs, like the URL to the admin interface, do not need to be exposed.
+
+### Load GTFS data
+
+Once GeoServer is installed, the GTFS data must be made available to GeoServer. One way is to use [gtfsdb](http://gtfsdb.com) to store the data in PostGIS.
 
 
 
-http://geoserver.org/
-
-### Load gtfs data
-
-Once geoserver is installed, the gtfs data must be made available to geoserver. One way is to use [gtfsdb](http://gtfsdb.com) to store the data in postgis.
-
-
-
-When it's in the database, add a postgis store under a new workspace. Then add layers for the routes and stops. You should name the route and stop layers "routes" and "stops". Currently the api extended is hardcoded to expect its responses to contain those strings. You'll need the names of the layers and the geoserver url at a later step, when the config.js in webapp is configured. If you want to take advantage of highlighting stops and routes the user interacted with, you should create 2 more layers which also point to the routes and stops data. These can be named whatever, but I've used "routes_highlighted" and "stops_highlighted".
+When it's in the database, add a PostGIS store under a new workspace. Then add layers for the routes and stops. You should name the route and stop layers "routes" and "stops". Currently the api extended is hardcoded to expect its responses to contain those strings. You'll need the names of the layers and the geoserver url at a later step, when the config.js in webapp is configured. If you want to take advantage of highlighting stops and routes the user interacted with, you should create two more layers which also point to the routes and stops data. These can be named anything, but I've used "routes_highlighted" and "stops_highlighted".
 
 ### Data dir modifications
 
-Before getting into what these data modifications are, a little background as to the reason for them. Since the shape data will be served as wms, when the user interacts with the map, a wms getfeatureinfo request is sent to the server to find out if there are any features there. In a straight geoserver environment, geoserver will respond back with some html if the user interacted with a feature. In our environment, the request will first go to the api extended. The api extended will then pass the request over to geoserver, which will respond back with the ids of the features, if any, that were requested. The extended api will then look up the appropriate gtfs information for the response, and pass that back to the client. There are other strategies for this as well. For example, a custom geoserver extension could have geoserver look up this information, and return the appropriate response directly. But currently the api extended handles assembling the information from different sources back into a response to the client.
+Before getting into what these data modifications are, a little background as to the reason for them. Since the shape data will be served as WMS, when the user interacts with the map, a WMS getfeatureinfo request is sent to the server to find out if there are any features there. In a straight GeoServer environment, geoserver will respond back with some html if the user interacted with a feature. In our environment, the request will first go to the api extended. The api extended will then pass the request over to geoserver, which will respond back with the ids of the features, if any, that were requested. The extended api will then look up the appropriate gtfs information for the response, and pass that back to the client. There are other strategies for this as well. For example, a custom geoserver extension could have geoserver look up this information, and return the appropriate response directly. But currently the api extended handles assembling the information from different sources back into a response to the client.
 
 
 
