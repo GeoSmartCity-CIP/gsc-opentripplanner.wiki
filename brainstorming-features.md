@@ -4,6 +4,10 @@ Below are the notes from the brainstorming an prioritization session done using 
 
 
 
+The **Positive** and **Negative** columns correspond to the number of green and red dots the sticky received, respectively.
+
+
+
 ||**Name**||**Category**||**Positive**||**Negative**||
 
 ||Informative error messages/provide solutions, not error messages||User-facing||12||0||
@@ -133,4 +137,3 @@ Below are the notes from the brainstorming an prioritization session done using 
 ||Support for pre-defined trips||User-facing||0||1||
 
 ||Persistent UI||User-facing||0||0||
-
