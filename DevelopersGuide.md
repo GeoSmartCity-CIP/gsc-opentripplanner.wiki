@@ -38,6 +38,10 @@ The OpenTripPlanner project is composed of a number of different modules. These 
 
  * *opentripplanner-integration*. A set of integration sets useful used both for testing that the entire system works together and for getting started with the project quickly. The tests will automatically generate a compiled graph using GTFS and OSM data for Portland and run the API and trip planner web app so you can try out planning trips.
 
+
+
+ * *opentripplanner-api-extended* Exposes a RESTful API used by the optional system map view in the webapp. **Note:** This module is *experimental*, and both its implementation and the interface it exposes are subject to change substantially.
+
 ## Tickets and checkins
 
 All checkins should reference a specific ticket (decided in #175). For example, `"Fixes #9999 (spaceships aren't support by routing engine)"`. If no ticket exists for the feature or bug your code implements or fixes, you should [create a new ticket](http://www.opentripplanner.org/newticket) prior to checking in.
