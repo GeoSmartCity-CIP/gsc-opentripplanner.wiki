@@ -38,11 +38,11 @@ Below are the members of the OpenTripPlanner working group.
 
 ||Steve Krippner ||GIS Program Manager||King County Metro Transit||Stephen.Krippner@kingcounty.gov ||
 
-||Chris Holmes||OpenGeo President||TOPP||cholmes@opengeo.org ||
+||Chris Holmes||OpenGeo President||OpenPlans||cholmes@opengeo.org ||
 
-||Nicholas Bergson-Shilcock||Developer||TOPP||nicholasbs@openplans.org ||
+||Nicholas Bergson-Shilcock||Developer||OpenPlans||nicholasbs@openplans.org ||
 
-||Nick Grossman||Labs Manager||TOPP||nickyg@openplans.org ||
+||Nick Grossman||Labs Manager||OpenPlans||nickyg@openplans.org ||
 
 ||Jim Wehinger||New York State DOT Contractor||Telvent||Jim.Wehinger@telvent.com||
 
