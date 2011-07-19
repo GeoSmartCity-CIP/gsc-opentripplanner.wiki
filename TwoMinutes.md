@@ -20,4 +20,4 @@ Intent is to get OTP running on your system with pre-built data (for Portland, O
 
 
 
-See the FiveMinute deep dive into OTP for instructions on how to build your own Graph.obj
+See the FiveMinutes deep dive into OTP for instructions on how to build your own Graph.obj
