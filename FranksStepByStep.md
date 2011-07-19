@@ -1,28 +1,44 @@
 **JUMP START OTP w/pre-built binaries**
 
+<br>
+
 First try this: TwoMinutes
 
+<br>
+
 Then try: FiveMinutes
+
+<br>
 
 
 
 **BUILD OTP** (on your local PC)
 
+<br>
 
 
 
+<br>
 
 
+
+<br>
 
 
 
 =================================================================
+
+<br>
 
 NOTE: below are old instructions that don't seem to work anymore
 
+<br>
+
 =================================================================
 
+<br>
 
+<br>
 
 
 
