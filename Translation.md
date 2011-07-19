@@ -4,7 +4,7 @@ The OTP javascript webapp can be switch between different languages.  Things to 
 
 
 
- * The available languages are here :  http://opentripplanner.org/browser/trunk/opentripplanner-webapp/src/main/webapp/js/otp/locale
+ * The languages currently available are here :  http://opentripplanner.org/browser/trunk/opentripplanner-webapp/src/main/webapp/js/otp/locale
 
  * To switch between languages, one needs to change the variable 'otp.config.locale' in file [config.js (line 11)](http://opentripplanner.org/browser/trunk/opentripplanner-webapp/src/main/webapp/js/otp/config.js)
 
