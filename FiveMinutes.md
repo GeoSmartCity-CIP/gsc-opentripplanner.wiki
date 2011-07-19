@@ -34,6 +34,8 @@ PORTLAND GRAPH
 
  1. bin/startup.sh (or bin\startup.bat for Windows users), then open  http://localhost:8080/opentripplanner-webapp in a web browser to see OTP route around your new graph...
 
+ 1. See GraphStructure and GraphBuilder for more information on content and configuration of Graph.obj
+
 
 
 <br>
@@ -69,6 +71,8 @@ CUSTOM GRAPH
  1. run bin/graph-vis.sh (or bin\graph-viz.bat for Windows users) to view your new Graph.obj 
 
  1. bin/startup.sh (or bin\startup.bat for Windows users), then open  http://localhost:8080/opentripplanner-webapp in a web browser to see OTP route around your new graph...
+
+ 1. See GraphStructure and GraphBuilder for more information on content and configuration of Graph.obj
 
 
 
