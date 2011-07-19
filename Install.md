@@ -32,7 +32,7 @@ The first thing you will need to do is make sure you have Eclipse installed as w
 
 ### Install Tomcat and setup Eclipse integration
 
-The next thing you need to do is install the Tomcat servlet container and set it up to run inside of Eclipse. Follow the instructions on SettingUpATomcatServerInEclipse, making sure to add both the `opentripplanner-api-webapp` and the `opentripplanner-webapp` project modules to the server. Don't worry about starting the server yet, we'll do that in a later step.
+The next thing you need to do is install the Tomcat servlet container and set it up to run inside of Eclipse. Follow the instructions on [[SettingUpATomcatServerInEclipse]], making sure to add both the `opentripplanner-api-webapp` and the `opentripplanner-webapp` project modules to the server. Don't worry about starting the server yet, we'll do that in a later step.
 
 ### Build the transit and street graph
 
