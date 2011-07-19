@@ -1,5 +1,9 @@
 # Kick-off workshop, July 15-17, 2009
 
+(complete notes still being compiled)
+
+
+
  * Presentations -- see "attachments" section at the bottom of this page
 
  * Group exercise: [Problems with current trip planners](https://github.com/openplans/OpenTripPlanner/wiki/problems-with-current-trip-planners)
@@ -12,7 +16,7 @@
 
  * [http://trimet.org/apps](http://trimet.org/apps) - TriMet App Center
 
- * [http://onebusaway.org](http://onebusaway.org) - One Bus Away 
+ * [http://onebusaway.org](http://onebusaway.org) - One Bus Away
 
  * [http://bycycle.org](http://bycycle.org) - byCycle trip planner
 
@@ -29,4 +33,3 @@
  * [http://groups.google.com/group/transit-developers](http://groups.google.com/group/transit-developers) - Transit developers google group
 
  * [http://ridethecity.com](http://ridethecity.com) - Ride the City: Bike routing app in NYC
-
