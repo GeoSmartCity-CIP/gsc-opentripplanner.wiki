@@ -1,6 +1,10 @@
 # Developers Guide
 
-*Note: This page will ultimately be a full developers guide with information necessary to help developers new to OpenTripPlanner get up and running as easily as possible. For now it's mostly a stub.*
+[[TOC()]([TOC())]
+
+
+
+This page contains developer-centric information about the OpenTripPlanner project.
 
 ## Getting the code and installation
 
