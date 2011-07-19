@@ -20,6 +20,8 @@ Next, you'll need to have a few Eclipse plugins installed to help with developme
 
  * WST plugins - Web Standards Tools, part of Eclipse's [Web Tools Project](http://www.eclipse.org/webtools/)
 
+ * For the unitiated, this isn't very helpful. Please spell out in more detail how to install the necessary parts of WST.
+
 
 
 You can install plugins by using the the 'Help -> Install New Software...' menu item.  Each of the plugins above mentions an 'Install/Update Site' url that you can add to Eclipse to find the plugin.
