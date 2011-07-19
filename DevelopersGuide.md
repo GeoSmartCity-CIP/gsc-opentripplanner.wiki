@@ -8,7 +8,29 @@ This page contains developer-centric information about the OpenTripPlanner proje
 
 ## Getting the code and installation
 
-See the [installation instructions](https://github.com/openplans/OpenTripPlanner/wiki/Install) for details on how to check out the code and run the tests.
+See the [installation instructions](https://github.com/openplans/OpenTripPlanner/wiki/Install) for details on how to check out the code and get set up with a development environment.
+
+## Contributing to the project
+
+OpenTripPlanner is a community based open source project, and we welcome all who wish to contribute. There are several ways to get involved:
+
+
+
+ * [Create a Trac account](http://www.opentripplanner.org/register). This will let you create tickets and edit the wiki.
+
+ * Join the [developer mailing list](http://groups.google.com/group/opentripplanner-dev) (and the [commits list](http://groups.google.com/group/opentripplanner-commits), too, if you like). 
+
+ * Fix typos and improve the documentation on the wiki.
+
+ * [File a bug or new feature request](http://www.opentripplanner.org/newticket).
+
+ * Submit patches.  If you're not yet a committer, please attach patches to the relevant Trac ticket.
+
+ * Become a committer. If you'd like to contribute code to the project beyond the occasional patch, you can request commit rights for the project. Before doing so, you should:
+
+  1. Make yourself known to the rest of the community by introducing yourself on the [mailing list](http://groups.google.com/group/opentripplanner-dev), hanging out in the IRC channel, and/or joining one of our weekly [conference calls](https://github.com/openplans/OpenTripPlanner/wiki/meetings).
+
+  2. Submit at least one patch to the mailing list for review. It doesn't have to be perfect, and it doesn't have be huge, but it should do something useful (e.g., fix a bug, add a new feature, make the code faster/more efficient, etc).  
 
 ## Project modules
 
@@ -127,25 +149,3 @@ As of #206, we follow [Crockford's JavaScript code conventions](http://javascrip
 
 
 *Note: There is still a lot of code following other style conventions. We are reformatting as we write new code and refactor.*
-
-## Contributing to the project
-
-OpenTripPlanner is a community based open source project, and we welcome all who wish to contribute. There are several ways to get involved:
-
-
-
- * [Create a Trac account](http://www.opentripplanner.org/register). This will let you create tickets and edit the wiki.
-
- * Join the [developer mailing list](http://groups.google.com/group/opentripplanner-dev) (and the [commits list](http://groups.google.com/group/opentripplanner-commits), too, if you like). 
-
- * Fix typos and improve the documentation on the wiki.
-
- * [File a bug or new feature request](http://www.opentripplanner.org/newticket).
-
- * Submit patches.  If you're not yet a committer, please attach patches to the relevant Trac ticket.
-
- * Become a committer. If you'd like to contribute code to the project beyond the occasional patch, you can request commit rights for the project. Before doing so, you should:
-
-  1. Make yourself known to the rest of the community by introducing yourself on the [mailing list](http://groups.google.com/group/opentripplanner-dev), hanging out in the IRC channel, and/or joining one of our weekly [conference calls](https://github.com/openplans/OpenTripPlanner/wiki/meetings).
-
-  2. Submit at least one patch to the mailing list for review. It doesn't have to be perfect, and it doesn't have be huge, but it should do something useful (e.g., fix a bug, add a new feature, make the code faster/more efficient, etc).  
