@@ -1,6 +1,6 @@
 <br>
 
-## Proposed Agenda for OpenTripPlanner Workshop July 13-15, 2011
+## OpenTripPlanner Workshop July 13-15, 2011
 
 Thursday Web Conference Information (No reg required, use password otp2011) <br>
 
@@ -30,7 +30,17 @@ TriMet Holgate Facility, Conference Rooms Sellwood & Ankeny<br>
 
 
 
-Directions and Travel Information [http://opentripplanner.org/raw-attachment/wiki/OTPWorkingGroup/OTP%20Workshop%20Travel%20Info.doc](http://opentripplanner.org/raw-attachment/wiki/OTPWorkingGroup/OTP%20Workshop%20Travel%20Info.doc)<br>
+Directions and Travel Information [http://opentripplanner.org/raw-attachment/wiki/OTPWorkingGroup/OTP%20Workshop%20Travel%20Info.doc](http://opentripplanner.org/raw-attachment/wiki/OTPWorkingGroup/OTP%20Workshop%20Travel%20Info.doc)
+
+
+
+<br>
+
+<br>
+
+## AGENDA
+
+<br>
 
 ## **Wednesday July 13, 2011**
 
