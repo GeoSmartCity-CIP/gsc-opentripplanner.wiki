@@ -12,7 +12,7 @@ OpenTripPlanner is an open source multi-modal trip planner. It brings together w
 
 ## Who's behind this?
 
-OpenTripPlanner is an open source project and is a collaborative effort among many individuals, transit agencies, and non-profit organizations. Developers working on OpenTripPlanner hail from [TriMet](http://trimet.org/), [The Open Planning Project](http://openplans.org), Graphserver, FivePoints, byCycle, and OneBusAway, among others. The [working group page](WorkingGroup) has a more complete listing of people who have contributed to the project. The official kickoff for the project was a transit workshop in Portland hosted by TriMet, the regional transportation authority.
+OpenTripPlanner is an open source project and is a collaborative effort among many individuals, transit agencies, and non-profit organizations. Developers working on OpenTripPlanner hail from [TriMet](http://trimet.org/), [OpenPlans](http://openplans.org), Graphserver, FivePoints, byCycle, and OneBusAway, among others. The [working group page](WorkingGroup) has a more complete listing of people who have contributed to the project. The official kickoff for the project was a transit workshop in Portland hosted by TriMet, the regional transportation authority.
 
 
 
