@@ -46,7 +46,7 @@ See the NYC [demo](http://demo.opentripplanner.org), and also a list of other [w
 
 ![image](https://github.com/openplans/OpenTripPlanner/wiki/Demos/screenshot.png)
 
-$ wget http://svn.opentripplanner.org/releases/current.zip
+$ wget http://svn.opentripplanner.org/releases/current.zip  (90 megs)
 
  [2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes), [5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes)
 
@@ -62,7 +62,15 @@ Released under the [LGPL](http://www.gnu.org/licenses/lgpl-3.0.txt), the project
 
 As of March 2011, the code is under active development, with a variety of [working instances](https://github.com/openplans/OpenTripPlanner/wiki/Demos) from around the world.
 
-## .## .## .## Stakeholders and User Information
+
+
+<p>&nbsp;</p>
+
+<p>&nbsp;</p>
+
+<p>&nbsp;</p>
+
+## Stakeholders and User Information
 
  * [OpenTripplanner.com](http://opentripplanner.com/) has information for agencies, live demos, and details on commercial support for OTP.
 
