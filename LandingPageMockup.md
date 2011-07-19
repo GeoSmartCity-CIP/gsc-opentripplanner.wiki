@@ -64,7 +64,7 @@ Released under the [LGPL](http://www.gnu.org/licenses/lgpl-3.0.txt), the project
 
 As of March 2011, the code is under active development, with a variety of [working instances](https://github.com/openplans/OpenTripPlanner/wiki/Demos) from around the world.
 
-## .## .## Stakeholders and User Information
+## .## .## .## Stakeholders and User Information
 
  * [OpenTripplanner.com](http://opentripplanner.com/) has information for agencies, live demos, and details on commercial support for OTP.
 
