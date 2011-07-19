@@ -10,6 +10,14 @@ This page contains developer-centric information about the OpenTripPlanner proje
 
 See the [installation instructions](https://github.com/openplans/OpenTripPlanner/wiki/Install) for details on how to check out the code and get set up with a development environment.
 
+
+
+You can also just check the project out of svn at:
+
+
+
+https://svn.opentripplanner.org/trunk
+
 ## Contributing to the project
 
 OpenTripPlanner is a community based open source project, and we welcome all who wish to contribute. There are several ways to get involved:
