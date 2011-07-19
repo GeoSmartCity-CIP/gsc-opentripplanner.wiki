@@ -26,6 +26,12 @@
 
 
 
+ * [Granada, Spain](http://www.ingartek.com/otp-granada)
+
+ * [Consorcio de Transporte Metropolitano del Área de Granada](http://www.ctagr.com) (CTAGR)
+
+
+
  * [Smartrip Transport for Dublin journey planner](http://www.smartrip.ie)
 
 
@@ -39,6 +45,3 @@
  * [GipuzkoaTransit is an Android app](http://mugipuzkoa.com/gipuzkoatransit-en) that uses the OTP routing engine for Public Transit in [Gipuzkoa, Spain](http://en.wikipedia.org/wiki/Gipuzkoa)
 
 ## Deployments in progress
-
- * Granada, Spain - [Consorcio de Transporte Metropolitano del Área de Granada](http://www.ctagr.com) (CTAGR)
-
