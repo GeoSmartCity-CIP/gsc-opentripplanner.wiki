@@ -38,7 +38,7 @@ Reserve the following keys:
 
  * UA-11476476-1 == project documentation uses.
 
- * UA-11476476-2 == trip planner demo code.
+ * UA-11476476-2 == trip planner demo code (demo.opentripplanner.org).
 
 
 
