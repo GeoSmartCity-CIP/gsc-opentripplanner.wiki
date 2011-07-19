@@ -76,6 +76,14 @@ If you want to temporarily disable unit tests, add the following to your Maven c
 
 -DskipTests
 
+## Running Specific Tests
+
+If you want to run only a specific unit test, add the following to your Maven command line:
+
+
+
+-Dtest=TestIWantToRun
+
 ## Tips and Tricks for Working with Multiple Modules
 
 Most maven commands, such as `compile`, `test`, `package`, and `install` will run on the entire project tree, including all sub-modules.  This can be tedious when you are working with just one specific module.  However, if you change into the directory of one of the specific modules and execute a Maven command (for example, `mvn package`), you will often get complaints from Maven that it can't find dependencies for other modules within the project.  Annoying, I agree.
