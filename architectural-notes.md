@@ -1,5 +1,9 @@
 We began with extensive discussion and diagraming of the system architectures of [FivePoints](http://fpdev.org), [Graphserver](http://graphserver.sourceforge.net/), and [OneBusAway](http://code.google.com/p/onebusaway), as well as a high-level overview of TriMet's existing system. The developers all spoke to the relative strengths and weaknesses of their projects, both technical and otherwise. We then iterated through a couple designs for how an ideal trip planner would be built, focusing on the requirements that had been outlined previously during the workshop. Finally, we discussed which pieces of the various projects made the most sense to use and where they fit into our new system diagram.
 
+### Draft system diagram
+
+![image](https://github.com/openplans/OpenTripPlanner/wiki/architectural-notes/draft_architecture.JPG)
+
 ### Tentative plan
 
  * The graph manager and router server will be taken largely from Graphserver, as this is the area where Graphserver is the most robust and modular.
