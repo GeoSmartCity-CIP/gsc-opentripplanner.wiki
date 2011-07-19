@@ -16,6 +16,8 @@ Next, you'll need to have a few Eclipse plugins installed to help with developme
 
  * SVN plugin - we recommend subclipse at http://subclipse.tigris.org/
 
+ * Eclipse update site: http://subclipse.tigris.org/update_1.6.x
+
  * Maven plugin - use M2Eclipse at http://m2eclipse.codehaus.org/
 
  * Eclipse update site: http://m2eclipse.sonatype.org/update/
