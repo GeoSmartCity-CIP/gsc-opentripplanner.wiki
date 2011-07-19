@@ -12,7 +12,7 @@ We would like to thank [everyone who attended](https://github.com/openplans/Open
 
 
 
-Developer contributions to the project include:
+The project's community is growing tremendously. We have received bug reports and code contributions from Spain, Poland, Hungary, Uruguay, and the Netherlands, as well as half a dozen states in the US. Developers who have contributed extensively include:
 
 
 
@@ -24,4 +24,4 @@ Developer contributions to the project include:
 
  * David Emory has shared his knowledge and code from Five Points and is working on some truly exciting biking features, including elevation visualizations.
 
- * David Turner has built core pieces of the routing engine, contributing everything from narrative generation to accessibility support
+ * David Turner has built core pieces of the routing engine, contributing everything from narrative generation to accessibility support.
