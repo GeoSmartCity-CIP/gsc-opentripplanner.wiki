@@ -58,6 +58,8 @@ http://opengeodata.org/osm-routing <br>
 
 http://wiki.openstreetmap.org/wiki/Gosmore <br>
 
+http://blog.gmane.org/gmane.comp.gis.openstreetmap.routing/<br>
+
 <br>
 
 
