@@ -32,7 +32,7 @@ Directions and Travel Information [http://opentripplanner.org/attachment/wiki/OT
 
 
 
-11:30am      Document overview of "Open Trip Planner 2009-2011 RTO Grant Final Report" including summaries of: 
+11:30am      Document overview of "OTP 2009-2011 RTO Grant Final Report" including summaries of: 
 
  * Hi-level two-year project overview 
 
