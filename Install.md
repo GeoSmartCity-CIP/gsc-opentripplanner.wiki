@@ -2,6 +2,10 @@
 
 *Note: OpenTripPlanner is still very early in its development and is not yet ready for general use. These instructions are geared towards developers who want to check out the project.*
 
+### 0. GettingStartedEclipse
+
+Read GettingStartedEclipse to help best get an eclipse development environment ready for OTP.
+
 ### 1. Project dependencies 
 
 OpenTripPlanner (OTP) is written in Java (version 1.6) and uses [Maven](http://maven.apache.org/) for its build process and [Subversion](http://subversion.tigris.org/) for version control. Before going forward, you should make sure you have both of these packages installed and working correctly. Instructions for installing Maven are available on its [download page](http://maven.apache.org/download.html) and for Subversion in the excellent [Subversion Book](http://svnbook.red-bean.com/en/1.5/svn.intro.install.html).
