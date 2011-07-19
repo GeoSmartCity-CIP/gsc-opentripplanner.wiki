@@ -82,7 +82,7 @@ Most maven commands, such as `compile`, `test`, `package`, and `install` will ru
 
 
 
-The solution is the [Maven Reactor plugin]([http://maven.apache.org/plugins/maven-reactor-plugin/), which is built in to Maven and is designed to allow working with just a subset of Maven modules.
+The solution is the [Maven Reactor plugin](http://maven.apache.org/plugins/maven-reactor-plugin/), which is built in to Maven and is designed to allow working with just a subset of Maven modules.
 
 
 
