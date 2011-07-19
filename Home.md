@@ -1,3 +1,9 @@
+**For information about the OTP Workshop in Portland, OR<br>
+
+July 13-15, 2011 go to [http://opentripplanner.org/wiki/OTPWorkingGroup](http://opentripplanner.org/wiki/OTPWorkingGroup)**
+
+
+
 #NewsFlash
 
 # Status
