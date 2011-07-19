@@ -32,6 +32,10 @@ Next, you'll need to have a few Eclipse plugins installed to help with developme
 
  * On Ubuntu 9.10 (using its packaged version of Eclipse 3.5), I had to add http://download.eclipse.org/releases/galileo/ as an "Available Software Site" to get the Maven plugin to install (to satisfy one of its dependencies). The site can be added by going to Window > Preferences > Install/Update > Available Software.
 
+ * If using the packaged version of Eclipse from Fedora, you might have to also install AspectJ (for the ajdt libraries): http://www.eclipse.org/ajdt/downloads/
+
+ * Eclipse update site: http://download.eclipse.org/tools/ajdt/35/dev/update
+
  * WST plugins (optional) - Web Standards Tools, part of Eclipse's [Web Tools Project](http://www.eclipse.org/webtools/), helpful for work on the OpenTripPlanner web interfaces
 
  * If these weren't included with your Eclipse distribution already, you can install them by selecting the "Galileo" update site and installing everything under "Web, XML, and Java EE Development"
