@@ -44,6 +44,8 @@ See the NYC [demo](http://demo.opentripplanner.org), and also a list of other [w
 
 <br>Hint: right-click with your mouse to select start and end points.
 
+![image](https://github.com/openplans/OpenTripPlanner/wiki/Demos/screenshot.png)
+
 ## Download
 
 $ wget http://svn.opentripplanner.org/releases/current.zip
@@ -52,11 +54,7 @@ $ wget http://svn.opentripplanner.org/releases/current.zip
 
 ## Code Repository
 
-svn co https://svn.opentripplanner.org/trunk opentripplanner
-
-
-
-![image](https://github.com/openplans/OpenTripPlanner/wiki/Demos/screenshot.png)
+$ svn co https://svn.opentripplanner.org/trunk opentripplanner
 
 ## About
 
