@@ -1,6 +1,6 @@
 # TripPlanner
 
-An issue-tracker and wiki for the **open source multi-modal trip planner** to be developed in collaboration among [TriMet](http://trimet.org), [The Open Planning Project](http://openplans.org), and the developers of [FivePoints](http://fpdev.org/) and [Graphserver](http://graphserver.sourceforge.net/).
+An issue-tracker and wiki for the **open source multi-modal trip planner** to be developed in collaboration among [TriMet](http://trimet.org), [The Open Planning Project](http://openplans.org), and the developers of existing open source transit tools.
 
 ## Documentation
 
@@ -8,13 +8,19 @@ An issue-tracker and wiki for the **open source multi-modal trip planner** to be
 
 ## Discussion lists
 
-[Developer discussion list](http://lists.topplabs.org/tripplanner-dev). To join, send a message with the subject `subscribe` to `tripplanner-dev@lists.topplabs.org`. [Browse the archives online](http://lists.topplabs.org/tripplanner-dev).
+Stay in touch with this project using the following mailing lists:
 
 
 
-[Advisors discussion list](http://lists.topplabs.org/tripplanner-advisors). To join, send a message with the subject `subscribe` to `tripplanner-advisors@lists.topplabs.org`. [Browse the archives online](http://lists.topplabs.org/tripplanner-advisors).
+[Developer discussion list](http://lists.topplabs.org/tripplanner-dev). This list is for folks interested in a technical conversation, including lots of details.  To join, send a message with the subject **`subscribe`** to **`tripplanner-dev@lists.topplabs.org`**. [Browse the archives online](http://lists.topplabs.org/tripplanner-dev).
+
+
+
+[Advisors discussion list](http://lists.topplabs.org/tripplanner-advisors). This list is for folks interested in a higher-level discussion about multi-modal trip planning and related issues.  To join, send a message with the subject **`subscribe`** to **`tripplanner-advisors@lists.topplabs.org`**. [Browse the archives online](http://lists.topplabs.org/tripplanner-advisors).
 
 ## Code
+
+This project will aim to collaborate with following existing open source projects (among others):
 
 ### [FivePoints](http://fpdev.org/)
 
