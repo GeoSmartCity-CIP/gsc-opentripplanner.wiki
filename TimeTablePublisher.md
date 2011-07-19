@@ -1,1 +1,1 @@
-timetablepublisher.org
+http://timetablepublisher.org
