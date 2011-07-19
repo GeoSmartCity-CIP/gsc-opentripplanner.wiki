@@ -60,7 +60,7 @@ For street data, whether OSM or shapefile, there are some common properties: per
 
 
 
-**Street segments**: Streets are broken into segments.  A segment is a portion of a street between two consecutive intersections -- for example, Lexington Avenue between 27th St and 28th St is one street segment.  This is complicated by the way that street networks are stored. For OSM, consecutive street segments that share attributes can be stored together as one "way".  For example, if 8th Ave has the same name, street type, bike lane, etc between W 12th and W 14th St, it may be stored as one way.  This is not a problem -- it's just worth knowing.  Conversely, in shapefiles, a street segment may be broken at an overpass even if there is no intersection.  This does require special handling, since we want to ensure that, even though two streets meet at the same point, they don't intersect if one passes over the other.
+**Street segments**: Streets are broken into segments.  A segment is a portion of a street between two consecutive intersections (or between a dead end and the first intersection thereafter) -- for example, Lexington Avenue between 27th St and 28th St is one street segment.  This is complicated by the way that street networks are stored. For OSM, consecutive street segments that share attributes can be stored together as one "way".  For example, if 8th Ave has the same name, street type, bike lane, etc between W 12th and W 14th St, it may be stored as one way.  This is not a problem -- it's just worth knowing.  Conversely, in shapefiles, a street segment may be broken at an overpass even if there is no intersection.  This does require special handling, since we want to ensure that, even though two streets meet at the same point, they don't intersect if one passes over the other.
 
 
 
@@ -418,13 +418,17 @@ Graph builder class: `org.opentripplanner.graph_builder.impl.shapefile.Shapefile
 
 
 
-This builder can construct a street network from shapfile data.  The plugin needs two pieces to function:
+This builder can construct a street network from shapefile data.  The plugin needs two pieces to function:
 
 
 
  * A shapefile datasource
 
  * A schema that tells us how to map shapefile-specific field values into street names and travel permissions
+
+
+
+A shapefile must have at least one feature per street segment; OTP will not attempt to compute intersections.  It's OK if a street segment is broken into multiple consecutive features, as sometimes happens due to non-standard address numbering.
 
 
 
