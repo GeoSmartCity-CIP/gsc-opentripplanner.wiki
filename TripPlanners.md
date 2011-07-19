@@ -52,7 +52,15 @@ http://openrouteservice.org/ <br>
 
 
 
-http://opengeodata.org/osm-routing
+**Misc** <br>
+
+http://opengeodata.org/osm-routing <br>
+
+http://wiki.openstreetmap.org/wiki/Gosmore <br>
+
+<br>
+
+
 
 
 
