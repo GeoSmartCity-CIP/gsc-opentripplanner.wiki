@@ -27,3 +27,18 @@ There are lots of ways to help out. As the project is in very early stages of de
 ## What languages does OTP use?
 
 On the back-end, the primary language is Java, with some additional tools written in Python. Front-end work will be done in JavaScript.
+
+## Google Analytics Account
+
+I (Frank Purcell) grabbed a GA key for http://opentripplanner.org, UA-11476476
+
+
+
+Reserve the following keys: 
+
+ * UA-11476476-1 == project documentation uses.
+
+ * UA-11476476-2 == trip planner demo code.
+
+
+
