@@ -161,3 +161,109 @@ Graph builder class: `org.opentripplanner.graph_builder.impl.GtfsGraphBuilderImp
 ## Street + Transit Data Linkage
 
 Graph builder class: `org.opentripplanner.graph_builder.impl.TransitToStreetNetworkGraphBuilderImpl`
+
+# Advanced Example
+
+The following shows an advanced example that builds a graph from a transit GTFS feed and uses the set of transit stops in that feed to automatically download OSM data to provide street coverage for ~ 1 mile around each transit stop.
+
+
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+
+    xmlns:context="http://www.springframework.org/schema/context"
+
+    xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.5.xsd
+
+           http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-2.5.xsd">
+
+
+
+    <bean id="graphBundle" class="org.opentripplanner.model.GraphBundle">
+
+        <property name="path" value="/Users/bdferris/oba/data/otp/graph-bundle" />
+
+    </bean>
+
+
+
+    <bean id="gtfsBuilder" class="org.opentripplanner.graph_builder.impl.GtfsGraphBuilderImpl">
+
+        <property name="gtfsBundles">
+
+            <bean id="gtfsBundles" class="org.opentripplanner.graph_builder.model.GtfsBundles">
+
+                <property name="bundles">
+
+                    <list>
+
+                        <bean class="org.opentripplanner.graph_builder.model.GtfsBundle">
+
+                            <property name="path" value="/Users/bdferris/oba/data/gtfs/sound_transit/20090917" />
+
+                        </bean>
+
+                    </list>
+
+                </property>
+
+            </bean>
+
+        </property>
+
+    </bean>
+
+
+
+    <bean id="osmBuilder" class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
+
+        <property name="provider">
+
+            <bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
+
+                <property name="regionsSource">
+
+                    <bean class="org.opentripplanner.graph_builder.impl.TransitStopsRegionsSourceImpl" />
+
+                </property>
+
+                <property name="cacheDirectory" value="/tmp/osm" />
+
+            </bean>
+
+        </property>
+
+    </bean>
+
+
+
+    <bean id="transitStreetLink" class="org.opentripplanner.graph_builder.impl.TransitToStreetNetworkGraphBuilderImpl" />
+
+
+
+    <bean id="graphBuilderTask" class="org.opentripplanner.graph_builder.GraphBuilderTask">
+
+        <property name="graphBundle" ref="graphBundle" />
+
+        <property name="graphBuilders">
+
+            <list>
+
+                <!-- GTFS comes before OSM, because we use the loaded set of stops to determine our OSM coverage -->
+
+                <ref bean="gtfsBuilder" />
+
+                <ref bean="osmBuilder" />
+
+                <ref bean="transitStreetLink" />
+
+            </list>
+
+        </property>
+
+    </bean>
+
+
+
+</beans>
