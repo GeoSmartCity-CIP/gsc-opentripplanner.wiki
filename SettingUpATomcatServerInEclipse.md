@@ -14,7 +14,7 @@ Uncompress the software package somewhere permanent.
 
 # Installing the Server Runtime in Eclipse
 
-Under the general Eclipse "Preferences..." menu item, browse to "Server -> Runtime Environments", as shown in the following figure:
+Under the general Eclipse "Preferences..." menu item ("Window -> Preferences..." on Windows and Linux, "Eclipse -> Preferences" on Mac OS X), browse to "Server -> Runtime Environments", as shown in the following figure:
 
 
 
