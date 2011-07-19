@@ -20,7 +20,7 @@ We began with extensive discussion and diagramming of the system architectures o
 
 
 
- * The public UI will come in part from FivePoints (and possibly some of TriMet's). This could be factored out into a collection of JavaScript widgets, perhaps as an extension of GeoExt (e.g., as "GeoExt Transit").
+ * The public UI will come in part from FivePoints (and possibly some of TriMet's). This could be factored out into a collection of JavaScript widgets, perhaps as an extension of GeoExt (e.g., as "GeoExt Transit"). (See tickets #8 and #9.)
 
 ### Open questions
 
@@ -30,4 +30,4 @@ Throughout our work several technical discussions began which it quickly became 
 
 
 
- * Design of the API(s). What, exactly, needs to be supported and how should it be exposed?
+ * Design of the API(s). What, exactly, needs to be supported and how should it be exposed? (See ticket #4.)
