@@ -66,7 +66,7 @@ The OpenTripPlanner project is composed of a number of different modules. These 
 
 
 
- * *opentripplanner-gui*. A graphical interface for visualizing graph data compiled by the [opentripplanner-graph-builder](https://github.com/openplans/OpenTripPlanner/wiki/GraphBuilder) module. This is mostly helpful for troubleshooting and debugging purposes, as it allows you to quickly explore a graph.
+ * *[opentripplanner-gui](https://github.com/openplans/OpenTripPlanner/wiki/VizGui)*. A graphical interface for visualizing graph data compiled by the [opentripplanner-graph-builder](https://github.com/openplans/OpenTripPlanner/wiki/GraphBuilder) module. This is mostly helpful for troubleshooting and debugging purposes, as it allows you to quickly explore a graph.
 
 
 
