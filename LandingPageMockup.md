@@ -42,10 +42,6 @@ See the NYC [demo](http://demo.opentripplanner.org), and also a list of other [w
 
 <br>Hint: right-click with your mouse to select start and end points.
 
-
-
-<p>&nbsp;</p>
-
 ## Pre-Build Binary Download
 
 ![image](https://github.com/openplans/OpenTripPlanner/wiki/Demos/screenshot.png)
@@ -63,8 +59,6 @@ Please see the following tutorials:
 <br>
 
 [5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes)
-
-<br>
 
 
 
