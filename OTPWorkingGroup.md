@@ -126,7 +126,7 @@ Directions and Travel Information [http://opentripplanner.org/raw-attachment/wik
 
 ## Friday July 15, 2011
 
-**8:30am       CTO Question and Answer Session** 
+**8:30am       CIO Consortium Question and Answer Session** 
 
 
 
