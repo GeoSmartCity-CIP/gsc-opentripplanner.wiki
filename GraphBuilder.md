@@ -90,6 +90,112 @@ The main class expects the path to an XML file that defines the recipes for buil
 
                     </property>
 
+
+
+                    <!-- NOTE: Default permissions change by country, see
+
+                    http://wiki.openstreetmap.org/wiki/OSM_tags_for_routing/Access-Restrictions
+
+                    for some guidance.
+
+    
+
+                    The following values are iterated over *in order*. and  the first matching
+
+                    key/value combination is used.
+
+    		-->
+
+    		<property name="defaultAccessPermissions">
+
+                    <map>
+
+                        <entry key="highway=motorway"        value="CAR" />
+
+                        <entry key="highway=motorway_link"   value="CAR" />
+
+                        <entry key="highway=trunk"           value="CAR" />
+
+                        <entry key="highway=trunk_link"      value="CAR" />
+
+    
+
+                        <entry key="highway=primary"         value="ALL" />
+
+                        <entry key="highway=primary_link"    value="ALL" />
+
+                        <entry key="highway=secondary"       value="ALL" />
+
+                        <entry key="highway=secondary_link"  value="ALL" />
+
+                        <entry key="highway=tertiary"        value="ALL" />
+
+                        <entry key="highway=tertiary_link"   value="ALL" />
+
+                        <entry key="highway=unclassified"    value="ALL" />
+
+                        <entry key="highway=residential"     value="ALL" />
+
+                        <entry key="highway=living_street"   value="ALL" />
+
+                        <entry key="highway=road"            value="ALL" />
+
+                        <entry key="highway=service"         value="ALL" />
+
+                        <entry key="highway=byway"           value="ALL" />
+
+                        <entry key="highway=track"           value="ALL" />
+
+                        <entry key="highway=mini_roundabout" value="ALL" />
+
+
+
+                        <!-- Theoretically, cycleways are for bikes only, but
+
+    					 that isn't so in reality...
+
+                        <entry key="highway=cycleway"        value="BICYCLE" />
+
+    			-->
+
+
+
+                        <entry key="highway=cycleway"       value="PEDESTRIAN_AND_BICYCLE" />
+
+                        <entry key="cycleway=track"          value="PEDESTRIAN_AND_BICYCLE" />
+
+                        <entry key="highway=pedestrian"      value="PEDESTRIAN_AND_BICYCLE" />
+
+                        <entry key="highway=path"            value="PEDESTRIAN_AND_BICYCLE" />
+
+                        <entry key="highway=bridleway"       value="PEDESTRIAN_AND_BICYCLE" />
+
+    
+
+                        <entry key="highway=footway"         value="PEDESTRIAN" />
+
+                        <entry key="highway=steps"           value="PEDESTRIAN" />
+
+    
+
+                        <entry key="railway=platform"        value="PEDESTRIAN_AND_BICYCLE" />
+
+                        <entry key="highway=platform"        value="PEDESTRIAN_AND_BICYCLE" />
+
+    
+
+                        <entry key="highway=construction"    value="NONE" />
+
+                        <entry key="highway=raceway"         value="NONE" />
+
+    
+
+                        <entry key="__default__" value="ALL" />
+
+    			</map>
+
+    		    </property>
+
                 </bean>
 
             </list>
