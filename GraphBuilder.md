@@ -8,6 +8,10 @@ Trip planning operates on an object called a graph, which specifies all of the l
 
 Make sure that your GraphBuilder is built from an up-to-date copy of the source tree.  If you want to build in Eclipse, see GettingStartedEclipse.
 
+
+
+If you're having performance problems, please read the [#Performance](#Performance) section.
+
 # Running the GraphBuilder
 
 The GraphBuilder application is contained in the `opentripplanner-graph-builder` module. 
