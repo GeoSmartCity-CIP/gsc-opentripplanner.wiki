@@ -1,6 +1,6 @@
 # Problems with current trip planners
 
-The following issues were produced by workshop participants on July 15, 2009.  Transcribed here, then grouped after-the-fact.
+The following issues were produced by workshop participants on [July 15, 2009](https://github.com/openplans/OpenTripPlanner/wiki/kick-off-workshop).  Transcribed here, then grouped after-the-fact.
 
 
 
