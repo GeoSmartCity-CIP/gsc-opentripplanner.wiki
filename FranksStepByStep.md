@@ -12,7 +12,7 @@ Then try: FiveMinutes
 
 
 
-**BUILD OTP** (on your local PC)
+**BUILD OTP from a Command Line**
 
 <br>
 
