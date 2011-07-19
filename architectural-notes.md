@@ -1,3 +1,9 @@
+==Status==
+
+
+
+This document is from the kickoff meeting of the project.  It does not necessarily reflect the current architecture.
+
 ### Overview
 
 We began with extensive discussion and diagramming of the system architectures of [FivePoints](http://fpdev.org), [Graphserver](http://graphserver.sourceforge.net/), and [OneBusAway](http://code.google.com/p/onebusaway), as well as a high-level overview of TriMet's existing system. The developers all spoke to the relative strengths and weaknesses of their projects, both technical and otherwise. We then iterated through a couple designs for how an ideal trip planner would be built, focusing on the requirements that had been outlined previously during the workshop. Finally, we discussed which pieces of the various projects made the most sense to use and where they fit into our new system diagram.
