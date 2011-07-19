@@ -40,7 +40,7 @@ We also have technical [conference calls](https://github.com/openplans/OpenTripP
 
 [Browse the source](source:) or check out the code via Subversion:
 
-svn co http://svn.opentripplanner.org/trunk opentripplanner
+svn co https://svn.opentripplanner.org/trunk opentripplanner
 
 
 
