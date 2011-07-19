@@ -28,7 +28,7 @@ There are lots of ways to help out. As the project is in very early stages of de
 
 ## What languages does OTP use?
 
-On the back-end, the primary language is Java, with some additional tools written in Python. Front-end work will be done in JavaScript.
+On the back-end, the primary language is Java, with some additional tools written in Python. Front-end work is done in JavaScript.
 
 ## What license is OTP released under?
 
