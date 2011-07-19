@@ -50,6 +50,10 @@ If you have already checked out the OpenTripPlanner source code using an externa
 
 
 
+![image](https://github.com/openplans/OpenTripPlanner/wiki/GettingStartedEclipse/EclipseImport.png)
+
+
+
 Browse to the root folder of the source tree and then select all the projects of interest:
 
 
