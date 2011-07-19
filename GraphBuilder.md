@@ -312,19 +312,11 @@ An example for building the graph from an OSM file would include a provider with
 
 The `RegionBasedOpenStreetMapProviderImpl` expects a `regionsSource` property that will include specification of regions where OSM data will automatically be downloaded using the public OSM REST API.
 
-
-
-===Tags===
-
-
+### Tags
 
 Each way in OSM (which roughly corresponds to a street segment) has certain tags associated with it.  The tags are of the form key=value.  For example, highway=footway means that a path is for pedestrians only.
 
-
-
-===Permissions ===
-
-
+### Permissions
 
 To set the permissions for OpenStreetMap data, use the defaultAccessPermission.  Here's an example:
 
@@ -360,11 +352,7 @@ Default permissions vary by country. See
 
 The values in the map are iterated over **in order* and the first matching key/value combination is used. The special tag `__default__` is used when no tag is matched. 
 
-
-
-===Bicycle safety===
-
-
+### Bicycle safety
 
 Bicycle safety is also controlled by tags.
 
@@ -402,11 +390,7 @@ A street that allows contraflow biking without a bike lane (cycleway=opposite) h
 
 The [OSM Wiki](http://wiki.openstreetmap.org/wiki/Key:cycleway) has more information about possible values.
 
-
-
-===Slope override===
-
-
+### Slope override
 
 OTP does not yet support slope override for OSM.
 
