@@ -38,19 +38,17 @@ Direct questions and comments to the [user mailing list](http://groups.google.co
 
 See the NYC [demo](http://demo.opentripplanner.org), and also a list of other [live demos](https://github.com/openplans/OpenTripPlanner/wiki/Demos) of OTP. 
 
-Hint: right-click with your mouse to select start and end points.
+<br>Hint: right-click with your mouse to select start and end points.
 
 ## Download
 
-$ wget https://svn.opentripplanner.org/releases/current.zip
+$ wget http://svn.opentripplanner.org/releases/current.zip
 
-
-
-[2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes) [5 minute dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes)
+ [2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes), [5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes)
 
 ## Code Repository
 
-<a href="http://github.com/graphserver/graphserver/tree/master">http://github.com/graphserver/graphserver/tree/master</a> 
+svn co https://svn.opentripplanner.org/trunk opentripplanner
 
 
 
