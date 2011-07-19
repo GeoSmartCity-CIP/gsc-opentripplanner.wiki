@@ -82,6 +82,10 @@ When everything works correctly, you should see each OpenTripPlanner maven modul
 
 Note that on initial checkout, it may take a while to initially build all the projects in your workspace.  In the background, the Maven plugin is downloading all the project dependencies (there are a quite a few).  This bulk download only happens once.
 
+
+
+![image](https://github.com/openplans/OpenTripPlanner/wiki/GettingStartedEclipse/ResultingProjectsInEclipse.png)
+
 ## What Next?
 
 You might look at:
@@ -93,8 +97,6 @@ You might look at:
  * GraphBuilder
 
 
-
-![image](https://github.com/openplans/OpenTripPlanner/wiki/GettingStartedEclipse/ResultingProjectsInEclipse.png)
 
 
 
