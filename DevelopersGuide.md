@@ -82,6 +82,8 @@ The OpenTripPlanner project is composed of a number of different modules. These 
 
  * [Javadoc documentation for the entire project](http://opentripplanner.org/javadoc/)
 
+ * [Graph Structure](https://github.com/openplans/OpenTripPlanner/wiki/GraphStructure)
+
 
 
 If you're not super familiar with transit, GIS, etc, you may want to learn some of the jargon
