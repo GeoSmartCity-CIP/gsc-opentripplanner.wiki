@@ -74,7 +74,7 @@ You can now plan your trip like you would with any trip planner, with a couple o
 
 
 
- * The "from" and "to" fields aren't hooked up to a geocoder yet, so you can't plan using street addresses.  You can enter lat-lon locations or optionally you can specify a OpenTripPlanner graph Vertex id as the starting or ending point.
+ * The "from" and "to" fields aren't hooked up to a geocoder yet, so you can't plan using street addresses.  You can right-click on points on the map and select "Start a trip here" or "End a trip here" to set the starting and ending locations. You can also manually enter lat-lon locations (either comma- or space-separated) or specify an OpenTripPlanner graph Vertex id as the starting or ending point.
 
  * The various trip constraints concerning walking distance and travel mode aren't necessarily implemented yet.
 
