@@ -44,6 +44,10 @@ How can we make it easier for blind and vision-impaired people to navigate trans
 
 This is a somewhat exploratory project.  The first steps are straightforward: test out OpenTripPlanner using standard screenreaders, and fix what doesn't work.  It would also be useful to develop a testing procedure that ensures that we don't reintroduce accessibility bugs of this kind in the future.  Finally, if you have innovative ideas about accessibility, please let us know.
 
+## Better wheelchair and movement-impaired accessibility
+
+Right now, all we do is check accessibility of stops.  We would like to do a lot more.  Tickets #199, #200, #201, and #202 describe the work that needs to be done.  #199, using slope to determine wheelchair accessibility, would be a fantastic starter project for someone new to OTP.  The rest would require more data, although it's possible that Portland's sidewalk network has curb cuts for #200.  
+
 ## Making slippy maps work on mobile browsers
 
 We have a slippy map using OpenLayers.  Making OpenLayers work on mobile khtml-based web browsers would mean OTP could be used on the go.  This work will need to be relatively high-performance, as mobile devices are slow.  Also, it must play well with existing touchscreen gestures.  
