@@ -54,3 +54,9 @@ Easiest way to build a graph and get the web ui up and running is the following:
 
 
 
+ 7. Step #4 built c:\otp\Graph.obj, which is just an example centered on Portland, Oregon.  Try editing c:\otp\graph-builder.xml by adding your local transit agency's GTFS data (and don't forget to also edit the region source, which is fixed to downtown PDX ... read the comments starting around line 60 in graph-builder.xml).  Best of luck.
+
+
+
+
+
