@@ -1021,3 +1021,7 @@ Ordinary graph building does not benefit from multiple cores, but the performanc
     <property name="contractionFactor" value="0.992" />
 
 </bean>
+
+
+
+For geeks in the audience, the technique used is core-based contraction hierarchies.

@@ -1,5 +1,9 @@
 ## Demos
 
+ * [Smartrip Transport for Dublin journey planner](http://www.smartrip.ie)
+
+
+
  * [New York City subway and system map demo](http://demo.opentripplanner.org)
 
 
