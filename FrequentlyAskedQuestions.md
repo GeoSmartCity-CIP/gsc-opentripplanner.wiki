@@ -1,3 +1,5 @@
+[[TOC]([TOC)]
+
 # Frequently Asked Questions
 
 ## What's a trip planner?
