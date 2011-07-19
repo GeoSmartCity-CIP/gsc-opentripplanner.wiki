@@ -50,7 +50,7 @@ $ wget http://maps5.trimet.org/otp-dev/otp.zip  (90 megs)
 
 
 
-Please see the following tutorials:
+ Please see the following tutorials:
 
 <br>
 
@@ -58,7 +58,7 @@ Please see the following tutorials:
 
 <br>
 
-    [5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes)
+ [5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes)
 
 <br>
 
@@ -68,7 +68,7 @@ $ svn co https://svn.opentripplanner.org/trunk opentripplanner
 
 
 
-Please see the GraphBuilder tutorial.
+ Please see the GraphBuilder tutorial.
 
 <br>
 
