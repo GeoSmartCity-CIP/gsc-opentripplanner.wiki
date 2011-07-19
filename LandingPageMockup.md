@@ -44,13 +44,11 @@ $ wget http://maps5.trimet.org/otp-dev/otp.zip  (90 megs)
 
 
 
-Please see the following tutorials
+Please see the following tutorials:
 
-<br>[2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes)
+ * [2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes)
 
-<br>[5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes)
-
-<br>
+ * [5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes)
 
 ## Code Repository
 
