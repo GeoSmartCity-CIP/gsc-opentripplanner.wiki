@@ -92,6 +92,8 @@ OpenTripPlanner is a community based open source project, and we welcome all who
 
  * [File a bug or new feature request](http://www.opentripplanner.org/newticket).
 
+ * Submit patches.  If you're not yet a committer, please attach patches to the relevant Trac ticket.
+
  * Become a committer. If you'd like to contribute code to the project beyond the occasional patch, you can request commit rights for the project. Before doing so, you should:
 
   1. Make yourself known to the rest of the community by introducing yourself on the [mailing list](http://groups.google.com/group/opentripplanner-dev), hanging out in the IRC channel, and/or joining one of our weekly [conference calls](https://github.com/openplans/OpenTripPlanner/wiki/meetings).
