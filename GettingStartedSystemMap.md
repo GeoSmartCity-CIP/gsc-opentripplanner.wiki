@@ -58,6 +58,10 @@ So what needs to be customized is geoserver's response back to the extended api.
 
  * content.ftl - <#list features as feature> ${feature.fid} </#list>
 
+
+
+Instead of passing back html, geoserver should now pass back a whitespace separated list of ids. The responses should look like: "stops.R01" or "routes.N". An easy way to verify if it's working is to look at the openlayers layer preview for the routes and stops and click on a particular feature. The responses here are what geoserver will respond with for the extended api. If you see an html table, that means the freemarker template customizations aren't being applied.
+
 ## Configuring the opentripplanner-api-extended
 
 Find the configuration file for the extended api: opentripplanner-api-extended/src/main/resources/org/opentripplanner/api/extended/application-context.xml . Edit the path to the gtfs file, and specify the base wms url for geoserver. This is the url that the extended api will use when forwarding the wms requests to geoserver, so it should represent how the machine running the api-extended will access the machine running geoserver (it can be an internal ip address).
