@@ -62,8 +62,6 @@ Please see the following tutorials:
 
  <br>
 
- <br>
-
 ## Code Repository
 
 $ svn co https://svn.opentripplanner.org/trunk opentripplanner
