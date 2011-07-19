@@ -60,6 +60,10 @@ What does running `mvn integration-test -DskipTests` do, exactly?
 
 To experiment with different data sets after running the above, edit the `opentripplanner-integration/src/main/resources/graph-builder.xml` file and rerun `mvn integration-test`. For example, you can switch to using GTFS data for another transit agency. If you don't have shapefiles for that region, you can configure the graph builder to automatically download OpenStreetMap data, though this can significantly increase the amount of time it takes to initially build the graph since it has to download a substantial amount of street data. See the GraphBuilder page for more on editing its configuration files.
 
+
+
+Note that by default, the command line pipeline will not rebuild the graph if the graph file already exists.  For most developers who are not debugging the graph builder itself, this setup saves you from having to rebuild the graph each time you want to test out some code.  However, there are times you will want to generate a new graph.  To do so, just delete the existing graph.  It can be found, by default, at `opentripplanner-integration/target/graph-bundle/Graph.obj`.  If you are working on the the graph builder itself and ALWAYS want to force a rebuild of the graph, you can add a property to your `opentripplanner-integration/src/main/resources/graph-builder.xml` file.  For the `graphBuilderTask` bean config, add a property that specifies "alwaysRebuild" equal to "true" (use the xml snippet: `<property name="alwaysRebuild" value="true" />`).
+
 ## Project Structure
 
 The OpenTripPlanner project uses a Maven aggregator/multi-module layout (http://maven.apache.org/pom.html#Aggregation) to organize the various components of the system.  Taking a look at the project directory structure, you will see the following directories and files.
