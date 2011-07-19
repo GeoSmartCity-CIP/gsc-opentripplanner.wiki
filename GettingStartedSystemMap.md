@@ -28,6 +28,19 @@ You can install geoserver however you'd like. You can download a .war file and s
 
 http://geoserver.org/
 
-### Geoserver data
+### Load gtfs data
 
-Once geoserver is installed, the gtfs data must be made available to geoserver. One way is to use [gtfsdb](http://gtfsdb.com)
+Once geoserver is installed, the gtfs data must be made available to geoserver. One way is to use [gtfsdb](http://gtfsdb.com) to store the data in postgis.
+
+
+
+When it's in the database, add a postgis store under a new workspace. Then add layers for the routes and stops. You'll need the names of the layers and the geoserver url at a later step, when the config.js in webapp is configured.
+
+### Data dir modifications
+
+Before getting into what these data modifications are, a little background as to the reason for them. Since the data will be served as wms, when the user interacts with the map, a wms getfeatureinfo request is sent to the server. In a straight geoserver environment, geoserver will respond back with some html if the user interacted with a feature. In our environment, the request will first go to the api extended. The api extended will then pass the request over to geoserver, which will respond back with the ids of the features, if any, that were requested. The extended api will then look up the appropriate gtfs information for the response, and pass that back to the client. There are other strategies for this as well. A custom geoserver extension could have geoserver look up this information, and return the appropriate response directly.
+
+
+
+So what needs to be customized is geoserver's response back to the extended api. Geoserver uses [freemarker](http://geoserver.org/display/GEOSDOC/Freemarker+templates) templates to customize the response. Here are the steps required for these customizations:
+
