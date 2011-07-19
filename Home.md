@@ -30,7 +30,7 @@ Stay in touch with this project using the following mailing list:
 
 
 
-[Developer discussion list](http://groups.google.com/group/opentripplanner-dev).  This list is for folks interested in a technical conversation about multi-modal trip planning, including lots of details.
+[Developer discussion list](http://groups.google.com/group/opentripplanner-dev).  This list is for folks interested in a technical conversation about multi-modal trip planning, including lots of details. We also have an [SVN commit list](http://groups.google.com/group/opentripplanner-commits) so you can get an email every time code is checked into the repository, if you're into that kind of thing.
 
 
 
