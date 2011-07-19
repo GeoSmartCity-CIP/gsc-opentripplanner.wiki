@@ -14,7 +14,7 @@ svn co https://svn.opentripplanner.org/trunk opentripplanner
 
 cd opentripplanner
 
-mvn integration-test -DskipTests
+mvn integration-test -DskipTests -P interactive
 
 
 
@@ -43,6 +43,10 @@ What does running `mvn integration-test -DskipTests` do, exactly?
 
 
  * Next, the `-DskipTests` flag tells Maven not to run the standard suite of unit tests (using this flag is by no means necessary -- it just saves some time).
+
+
+
+ * The `-P interactive` tell the interaction test to run in interactive mode, which means that Maven will pause after everything starts up so you can interact with it.
 
 
 
