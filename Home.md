@@ -26,11 +26,15 @@ Most details about this project will be recorded here:
 
 ## Project Communication
 
-Stay in touch with this project using the following mailing list:
+Stay in touch with this project using the following mailing lists:
 
 
 
-[Developer discussion list](http://groups.google.com/group/opentripplanner-dev).  This list is for folks interested in a technical conversation about multi-modal trip planning, including lots of details. We also have an [SVN commit list](http://groups.google.com/group/opentripplanner-commits) so you can get an email every time code is checked into the repository, if you're into that kind of thing.
+ * [Developer discussion list](http://groups.google.com/group/opentripplanner-dev).  The development mailing list (though general project questions/inquiries are also welcome).
+
+ * [SVN commit list](http://groups.google.com/group/opentripplanner-commits). So you can get an email every time code is checked into the repository, if you're into that kind of thing.
+
+ * [Build status list](http://groups.google.com/group/opentripplanner-buildbot). So you can get an email every time [the build](http://hb.opentripplanner.org) fails.
 
 
 
