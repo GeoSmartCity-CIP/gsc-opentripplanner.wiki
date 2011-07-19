@@ -712,7 +712,7 @@ The following shows an advanced example that builds a graph from a transit GTFS 
 
     <bean id="graphBundle" class="org.opentripplanner.model.GraphBundle">
 
-        <property name="path" value="/Users/bdferris/oba/data/otp/graph-bundle" />
+        <property name="path" value="/path/to/store/graph-bundle" />
 
     </bean>
 
@@ -730,7 +730,7 @@ The following shows an advanced example that builds a graph from a transit GTFS 
 
                         <bean class="org.opentripplanner.graph_builder.model.GtfsBundle">
 
-                            <property name="path" value="/Users/bdferris/oba/data/gtfs/sound_transit/20090917" />
+                            <property name="path" value="/path/to/gtfs.zip" />
 
                         </bean>
 
@@ -824,7 +824,7 @@ You could also manually download the data, or use some other source of elevation
 
     <bean id="graphBundle" class="org.opentripplanner.model.GraphBundle">
 
-        <property name="path" value="/Users/bdferris/oba/data/otp/graph-bundle" />
+        <property name="path" value="/path/to/store/graph-bundle" />
 
     </bean>
 
@@ -836,7 +836,7 @@ You could also manually download the data, or use some other source of elevation
 
 	<bean class="org.opentripplanner.graph_builder.impl.ned.NEDGridCoverageFactoryImpl">
 
-	  <property name="cacheDirectory" value="/Users/bdferris/oba/data/otp/ned" />
+	  <property name="cacheDirectory" value="/path/to/cache/ned" />
 
 	</bean>
 
@@ -858,7 +858,7 @@ You could also manually download the data, or use some other source of elevation
 
                 </property>
 
-                <property name="cacheDirectory" value="/tmp/osm" />
+                <property name="cacheDirectory" value="/path/to/cache/osm" />
 
             </bean>
 
