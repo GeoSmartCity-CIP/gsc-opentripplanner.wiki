@@ -16,7 +16,7 @@
 
  * [Spain's Ingartek](http://www.ingartek.com/opentripplanner-webapp/)
 
+## Deployments in progress
 
-
- * Granada, Spain - [Consorcio de Transporte Metropolitano del Área de Granada](http://www.ctagr.com)
+ * Granada, Spain - [Consorcio de Transporte Metropolitano del Área de Granada](http://www.ctagr.com) (CTAGR)
 
