@@ -36,8 +36,6 @@ Direct questions and comments to the [user mailing list](http://groups.google.co
 
 See the NYC [demo](http://demo.opentripplanner.org), and also a list of other [working instances](https://github.com/openplans/OpenTripPlanner/wiki/Demos) of OTP. 
 
-<br>Hint: right-click with your mouse to select start and end points.
-
 ## Binary Executables
 
 ![image](https://github.com/openplans/OpenTripPlanner/wiki/Demos/screenshot.png)
@@ -48,15 +46,11 @@ $ wget http://maps5.trimet.org/otp-dev/otp.zip  (90 megs)
 
 Please see the following tutorials:
 
+  <br>[2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes)
+
+  <br>[5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes)
+
 <br>
-
-[2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes)
-
-<br>
-
-[5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes)
-
- <br>
 
 ## Code Repository
 
