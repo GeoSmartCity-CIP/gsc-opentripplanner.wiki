@@ -50,11 +50,11 @@ CUSTOM GRAPH
 
  1. cd /otp
 
- 1. open graph-build.xml in a text editor -- we're going to make two edits
+ 1. open graph-builder.xml in a text editor -- we're going to make two edits
 
- 1. edit 1 - 
+ 1. edit 1 - change the GTFS url on/about line 17, from http://developer1.trimet.org/schedule/gtfs.zip to your desired gtfs.zip url path.
 
- 1. edit 2 -
+ 1. edit 2 - get the OTP graph builder to find the correct .osm data for your region (and not use the or-wa.osm data).  There are two options 
 
 
 
