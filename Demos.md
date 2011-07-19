@@ -24,6 +24,10 @@
 
  * [Pune (India) Bus Guide](http://punebusguide.org/guide)
 
+
+
+ * [Ottawa Green Trip Planner](http://athabasca.uwaterloo.ca/greentripplanner/)
+
 ## Deployments in progress
 
  * Granada, Spain - [Consorcio de Transporte Metropolitano del Área de Granada](http://www.ctagr.com) (CTAGR)
