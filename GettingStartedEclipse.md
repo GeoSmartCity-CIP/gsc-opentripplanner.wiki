@@ -24,6 +24,10 @@ Next, you'll need to have a few Eclipse plugins installed to help with developme
 
  * Maven SCM handler for Subclipse
 
+ * If you want to work on the web interfaces, you must include these *Maven Project Configurators* components:
+
+ * Maven Integration for WTP
+
  * On Ubuntu 9.10 (using its packaged version of Eclipse 3.5), I had to add http://download.eclipse.org/releases/galileo/ as an "Available Software Site" to get the Maven plugin to install (to satisfy one of its dependencies). The site can be added by going to Window > Preferences > Install/Update > Available Software.
 
  * WST plugins (optional) - Web Standards Tools, part of Eclipse's [Web Tools Project](http://www.eclipse.org/webtools/), helpful for work on the OpenTripPlanner web interfaces
