@@ -42,7 +42,7 @@ The graph builder configuration file describes what data and settings are used t
 
 
 
-==Data sources==
+==== Data sources ====
 
 
 
@@ -50,7 +50,7 @@ The trip planner uses data from many sources: transit data from GTFS, street dat
 
 
 
-==Streets==
+==== Streets ===
 
 For street data, whether OSM or shapefile, there are some common properties: permissions, bicycle safety, slope override.  Each importer will have its own way of handling these properties, discussed under the section on that importer.  This terminology provides a common background.
 
