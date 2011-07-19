@@ -6,6 +6,14 @@ What does xyz mean?
 
 ## Transit and Geographic Jargon
 
+### GTFS
+
+Google Transit Feed Specification
+
+<br>[http://groups.google.com/group/gtfs-changes/browse_thread/thread/a1bffb3083af3b15 renamed General Transit Feed Specification?}
+
+<br>Common format for transit schedules and related data.
+
 ### NED
 
 National Elevation Dataset
