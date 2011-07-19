@@ -28,6 +28,12 @@
 
  * [Ottawa Green Trip Planner](http://athabasca.uwaterloo.ca/greentripplanner/)
 
+
+
+ * [University of South Florida's (USF) Center for Urban Transportation Research (CUTR) demo for Tampa, Florida, USA](http://opentripplanner.usf.edu/)
+
+ * Implemented as part of a [research project](http://www.locationaware.usf.edu/ongoing-research/open-transit-data/) under the Florida Department of Transportation and National Center for Transit Research
+
 ## Deployments in progress
 
  * Granada, Spain - [Consorcio de Transporte Metropolitano del Área de Granada](http://www.ctagr.com) (CTAGR)
