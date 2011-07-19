@@ -36,7 +36,7 @@ Direct questions and comments to the [user mailing list](http://groups.google.co
 
 See the NYC [demo](http://demo.opentripplanner.org), and also a list of other [working instances](https://github.com/openplans/OpenTripPlanner/wiki/Demos) of OTP. 
 
-## Download Executables
+## Download
 
 ![image](https://github.com/openplans/OpenTripPlanner/wiki/Demos/screenshot.png)
 
