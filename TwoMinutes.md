@@ -1,12 +1,12 @@
 # Two Minute Introduction to OTP
 
-Intent is to get OTP running on your system with pre-built data (for Portland, Oregon) fairly quickly.
+Intent is to get OTP running on your system with pre-built binaries and data (for Portland, Oregon), so you can see OTP running fairly quickly (hopefully in less than 10 minutes, network delays downloading things aside). 
 
 
 
  1. Download http://maps5.trimet.org/otp-dev/otp.zip (~90 megs).
 
- 1. Unzip the contents to the / directory (or C:\ for Windows users).
+ 1. Unzip the contents to the / directory (or C:\ for Windows users).  This will create a /otp directory with the pre-build OTP binaries.
 
  1. Download a pre-built Graph.org file from http://maps5.trimet.org/otp-dev/Graph.obj (~300 megs)
 
