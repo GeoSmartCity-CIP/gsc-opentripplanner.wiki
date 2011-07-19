@@ -4,17 +4,61 @@
 
 Maven is a command-line tool for building Java projects.  Start by making sure you are using a recent version Maven, which you can find at http://maven.apache.org/
 
-## Checking Out the Source from Subversion
+## Quick Start
 
-Using your SVN tool of choice, checkout the OpenTripPlanner project from the source repository:
+If you'd like to build, deploy, and try out the trip planner locally without using Eclipse or reading lots of documentation, run the following:
 
 
 
 svn co https://svn.opentripplanner.org/trunk opentripplanner
 
+cd opentripplanner
+
+mvn integration-test -DskipTests
 
 
-This will check out the current trunk of the source tree into the `opentripplanner` directory.
+
+If this succeeds, you should see the following output
+
+
+
+...
+
+[INFO](INFO) [{execution: tomcat-execution}](cargo:start)
+
+[INFO](INFO) Press Ctrl-C to stop the container...
+
+
+
+You should now be able to browse to http://localhost:8080/opentripplanner-webapp and try planning some trips. Note that since there is no geocoder provided with the project, the easiest way to specify starting and ending locations is to right (or control) click on the map and choose either "Start a trip here" or "End a trip here." Note also that the first trip you plan may take 10 to 15 seconds to complete because some additional information is loaded on the initial request. Subsequent requests should be considerably faster.
+
+
+
+What does running `mvn integration-test -DskipTests` do, exactly?
+
+
+
+ * First, it compiles the `opentripplanner-routing`, `opentripplanner-api-webapp`, `opentripplanner-graph-builder`, and `opentripplanner-webapp` modules.
+
+
+
+ * Next, the `-DskipTests` flag tells Maven not to run the standard suite of unit tests (using this flag is by no means necessary -- it just saves some time).
+
+
+
+ * It then compiles a `Graph.obj` file using the `opentripplanner-graph-builder` module. `opentripplanner-graph-builder` is a command-line application that is run with a single argument, the path to a graph configuration XML file. By default, the integration test looks for the file `opentripplanner-integration/src/main/resources/graph-builder.xml`. If no such file exists, it copies the file `opentripplanner-integration/src/defaults/resources/graph-builder.xml` to that location and uses it to build the graph. The default config file uses a limited set of GTFS data from Portland in conjunction with the Portland street centerline shapefile to build a combined street and transit graph (you should inspect the `graph-builder.xml` file or read the GraphBuilder page to better understand how this works).
+
+
+
+ * Next, it checks for the file `opentripplanner-integration/src/main/resoureces/data-sources.xml`. If this file does not exist, it copies a default file from `opentripplanner-integration/src/defaults/resources/data-sources.xml`. This file is used by `opentripplanner-api-webapp` to tell it where to find the `Graph.obj` that was created in the previous step.
+
+
+
+ * Lastly, `mvn integration-test` downloads and configures the Tomcat servlet container and deploys the `opentripplanner-webapp-api` and `opentripplanner-api` .war files.
+
+
+
+To experiment with different data sets after running the above, edit the `opentripplanner-integration/src/main/resources/graph-builder.xml` file and rerun `mvn integration-test`. For example, you can switch to using GTFS data for another transit agency. If you don't have shapefiles for that region, you can configure the graph builder to automatically download OpenStreetMap data, though this can significantly increase the amount of time it takes to initially build the graph since it has to download a substantial amount of street data. See the GraphBuilder page for more on editing its configuration files.
 
 ## Project Structure
 
