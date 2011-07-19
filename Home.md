@@ -1,6 +1,6 @@
-# TripPlanner
+# OpenTripPlanner
 
-An issue-tracker and wiki for an **open source multi-modal trip planner** to be developed in collaboration among [TriMet](http://trimet.org), [The Open Planning Project](http://openplans.org), and the developers of [FivePoints](http://fpdev.org/), [OneBusAway](http://onebusaway.org/) and [Graphserver](http://graphserver.sourceforge.net/).
+An issue-tracker and wiki for an **open source multi-modal trip planner** to be developed in collaboration among [TriMet](http://trimet.org), [The Open Planning Project](http://openplans.org), and the developers of [FivePoints](http://fpdev.org/), [OneBusAway](http://onebusaway.org/) and [Graphserver](http://graphserver.sourceforge.net/). **[Learn more](https://github.com/openplans/OpenTripPlanner/wiki/About)**
 
 ## Documentation
 
