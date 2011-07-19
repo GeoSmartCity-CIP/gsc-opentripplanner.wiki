@@ -16,4 +16,4 @@ TODO - link to Troubleshooting section of GraphBuilder
 
 ## Configure and run the web app
 
-TODO - link to the Troubleshooting section of RunningTheWebappInEclipse or RunningTheWebAppInTomcat
+TODO - link to the Troubleshooting section of RunningTheWebappInEclipse or RunningTheWebappInTomcat
