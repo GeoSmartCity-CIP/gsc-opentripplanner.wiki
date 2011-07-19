@@ -46,11 +46,9 @@ We're presently applying to Google Summer Of Code 2010, and we have a list of [[
 
 ## For developers
 
-![image](https://github.com/openplans/OpenTripPlanner/wiki/Demos/screenshot.png)
-
-
-
  * [Installation instructions](https://github.com/openplans/OpenTripPlanner/wiki/Install) (how to get a development environment set up)
+
+![image](https://github.com/openplans/OpenTripPlanner/wiki/Demos/screenshot.png)
 
  * [Developers Guide](https://github.com/openplans/OpenTripPlanner/wiki/DevelopersGuide) (code conventions, how to submit patches, etc)
 
