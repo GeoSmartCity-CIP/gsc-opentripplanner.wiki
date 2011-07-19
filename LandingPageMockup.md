@@ -72,9 +72,7 @@ Please see the GraphBuilder tutorial.
 
 <br>
 
-
-
-<p>&nbsp;</p>
+<br>
 
 ## About
 
