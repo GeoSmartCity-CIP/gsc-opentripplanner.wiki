@@ -50,6 +50,10 @@ Under the *Arguments* tab, put the path to the `graph-config.xml` file you just 
 
 The last thing you need to do is configure and run the web app in Eclipse. See RunningTheWebappInEclipse or RunningTheWebappInTomcat.
 
+### Troubleshooting
+
+TODO - Having problems getting your own instance of OpenTripPlanner up and running?  Check out the Troubleshooting section to see if there's a known fix for your problem.
+
 ### More Details
 
 For a list of all tutorials, see [[Tutorials]].
