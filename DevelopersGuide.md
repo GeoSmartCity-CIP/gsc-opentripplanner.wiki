@@ -82,6 +82,8 @@ The OpenTripPlanner project is composed of a number of different modules. These 
 
  * [Javadoc documentation for the entire project](http://opentripplanner.org/javadoc/)
 
+ * [[MultipleGraphs]] - How to use multiple graphs within a single webapp
+
  * [Graph Structure](https://github.com/openplans/OpenTripPlanner/wiki/GraphStructure)
 
 
