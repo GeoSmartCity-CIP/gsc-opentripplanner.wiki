@@ -50,7 +50,7 @@ $ wget http://maps5.trimet.org/otp-dev/otp.zip  (90 megs)
 
 
 
- Please see the following tutorials:
+Please see the following tutorials:
 
 <br>
 
