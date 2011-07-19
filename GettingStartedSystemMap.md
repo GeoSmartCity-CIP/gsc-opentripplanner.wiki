@@ -44,3 +44,17 @@ Before getting into what these data modifications are, a little background as to
 
 So what needs to be customized is geoserver's response back to the extended api. Geoserver uses [freemarker](http://geoserver.org/display/GEOSDOC/Freemarker+templates) templates to customize the response. Here are the steps required for these customizations:
 
+ * In your data dir, find your workspace, and the layers in this workspace
+
+ * For each layer, you'll need to add three freemarker templates:
+
+ * header.ftl - empty file
+
+ * footer.ftl - empty file
+
+ * content.ftl - <#list features as feature>
+
+                      ${feature.fid}
+
+                    </#list>
+
