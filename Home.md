@@ -8,7 +8,7 @@ July 13-15, 2011 go to [http://opentripplanner.org/wiki/OTPWorkingGroup](http://
 
 # Status
 
-[OpenTripPlanner](https://github.com/openplans/OpenTripPlanner/wiki/About) is presently at **version 0.3**.
+[OpenTripPlanner](https://github.com/openplans/OpenTripPlanner/wiki/About) is presently at **version 0.4.2**.
 
 
 
