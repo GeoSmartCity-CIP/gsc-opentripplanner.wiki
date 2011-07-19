@@ -84,7 +84,25 @@ Directions and Travel Information [http://opentripplanner.org/raw-attachment/wik
 
 
 
-6pm          Happy Hour/Dinner TBD
+**6:00pm          Happy Hour and Dinner**
+
+                Rogue Distillery & Public House<br>
+
+                Reservation for OTP Group in Will's Room<br>
+
+                1339 NW Flanders,  Portland, OR 97209<br>
+
+                503-222-5910 <br>
+
+                Stop ID 2046 on Line 17 
+
+Link to Planned Trip from Workshop Event to Dinner at Rogue<br>
+
+[http://ride.trimet.org/?fromPlace=4421%20SE%2017th%20Avenue&toPlace=1339%20Northwest%20Flanders%20Street](http://ride.trimet.org/?fromPlace=4421%20SE%2017th%20Avenue&toPlace=1339%20Northwest%20Flanders%20Street)
+
+ 
+
+<br>
 
 ## **Thursday July 14, 2011**
 
