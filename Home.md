@@ -10,6 +10,8 @@ Most details about this project will be recorded here:
 
  * [About OpenTripPlanner](https://github.com/openplans/OpenTripPlanner/wiki/About)
 
+ * [Installation instructions](https://github.com/openplans/OpenTripPlanner/wiki/Install)
+
  * [Kick-off workshop, July 15-17, 2009](https://github.com/openplans/OpenTripPlanner/wiki/kick-off-workshop)
 
  * [Branding](https://github.com/openplans/OpenTripPlanner/wiki/OpenTripPlanner)
