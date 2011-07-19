@@ -146,6 +146,140 @@ The `FileBasedOpenStreetMapProviderImpl` has a `path` property that can be used 
 
 The `RegionBasedOpenStreetMapProviderImpl` expects a `regionsSource` property that will include specification of regions where OSM data will automatically be downloaded using the public OSM REST API.
 
+## Street Data - Shapefile
+
+Graph builder class: `org.opentripplanner.graph_builder.impl.shapefile.ShapefileStreetGraphBuilderImpl` 
+
+
+
+This builder can construct a street network from shapfile data.  The plugin needs an two pieces to function:
+
+
+
+  # A shapefile datasource
+
+  # A schema that tells us how to map shapefile-specific field values into street names and travel permissions
+
+
+
+Let's jump right into an example to show you how to wire things up.  The following example is for a Portland, OR street shapefile:
+
+
+
+<bean id="shapefileStreetBuilder" class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileStreetGraphBuilderImpl">
+
+    <!-- Shapefile data source -->
+
+    <property name="featureSourceFactory">
+
+        <bean class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileFeatureSourceFactoryImpl">
+
+            <property name="path" value="path/to/your/shapes/Streets_pdx.shp" />
+
+        </bean>
+
+    </property>
+
+    <!-- Schema -->
+
+    <property name="schema">
+
+        <bean class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileStreetSchema">
+
+            <property name="idAttribute" value="FULL_NAME" />
+
+            <property name="nameAttribute" value="FULL_NAME" />
+
+        </bean>
+
+    </property>
+
+</bean>
+
+
+
+In the above example, we read shapefile data from a path in our filesystem.  The schema mapping is very simple.  We specify that we read the street id and name both from the "FULL_NAME" column of the shapefile.  Since the shapefile didn't include an actual id column, we just reused the street name as an id.
+
+
+
+By default, the ShapefileStreetSchema allows travel in both directions of a street for pedestrians, bicycles, and cars.  Let's look at an example with more complex rules.  The following example is for a NYC street shapefile:
+
+
+
+    <bean id="shapefileStreetBuilder" class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileStreetGraphBuilderImpl">
+
+        <property name="featureSourceFactory">
+
+            <bean class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileFeatureSourceFactoryImpl">
+
+                <property name="path" value="path/to/nyc/streets/streets.shp" />
+
+            </bean>
+
+        </property>
+
+        <property name="schema">
+
+            <bean class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileStreetSchema">
+
+                <property name="idAttribute" value="StreetCode" />
+
+                <property name="nameAttribute" value="Street" />
+
+                <property name="permissionConverter">
+
+                    <bean class="org.opentripplanner.graph_builder.impl.shapefile.CaseBasedTraversalPermissionConverter">
+
+                        <property name="attributeName" value="TrafDir" />
+
+                        <property name="defaultPermission" value="PEDESTRIAN_AND_BICYCLE_ONLY" />
+
+                        <property name="permisssions">
+
+                            <map>
+
+                                <entry key="W" value="ALL,PEDESTRIAN_ONLY" />
+
+                                <entry key="A" value="PEDESTRIAN_ONLY,ALL" />
+
+                                <entry key="T" value="ALL,ALL" />
+
+                            </map>
+
+                        </property>
+
+                    </bean>
+
+                </property>
+
+            </bean>
+
+        </property>
+
+    </bean>
+
+
+
+We specify the shapefile path as in the first example.  In the second example, we specify different column names for street id and name ("StreetCode" and "Street" respectively).  The new addition is the specification of a permissionsConverter.  Though you can plug-in your own implementation, we went with the `CaseBasedTraversalPermissionConverter`, which allows us to set traversal permissions using a simple case-based ruleset from an attribute value.  Specifically, we are using the value of the "TrafDir" column to tell us how traffic can proceed along both directions of a given street.  By default, we only allow transit by pedestrians and bicyclists.  However, based on the value of "TrafDir" we can specify both the forward and reverse permission.  Street Traversal permissions are defined in `org.opentripplanner.routing.edgetype.StreetTraversalPermission` and include:
+
+
+
+ * ALL,
+
+ * PEDESTRIAN_ONLY,
+
+ * BICYCLE_ONLY,
+
+ * CROSSHATCHED, //this street exists in both Beszel and Ul Qoma; traffic direction may depend on which city you're in.
+
+ * PEDESTRIAN_AND_BICYCLE_ONLY,
+
+ * CAR_ONLY
+
+
+
+Note the comma separating the travel permissions in the case map.
+
 ## Transit Data - GTFS
 
 Graph builder class: `org.opentripplanner.graph_builder.impl.GtfsGraphBuilderImpl`
