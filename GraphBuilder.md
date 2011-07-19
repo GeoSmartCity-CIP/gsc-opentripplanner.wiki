@@ -736,6 +736,8 @@ Note that when using multiple bundles it is necessary to include the *defaultAge
 
 Graph builder class: `org.opentripplanner.graph_builder.impl.TransitToStreetNetworkGraphBuilderImpl` ([Javadoc](http://opentripplanner.org/javadoc/org/opentripplanner/graph_builder/impl/TransitToStreetNetworkGraphBuilderImpl.html))
 
+For memory and performance reasons, we recommend that you use OptimizeTransitGraphBuilderImpl after TransitToStreetNetworkGraphBuilderImpl.  This will compress the transit schedules.  
+
 ### Advanced Example
 
 The following shows an advanced example that builds a graph from a transit GTFS feed and uses the set of transit stops in that feed to automatically download OSM data to provide street coverage for ~ 1 mile around each transit stop.
