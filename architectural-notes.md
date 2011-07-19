@@ -26,7 +26,7 @@ We began with extensive discussion and diagramming of the system architectures o
 
 Throughout our work several technical discussions began which it quickly became obvious we could not resolve in the brief period of time we had available. We decided to temporarily table those discussions and pick them up again on the mailing list. These included:
 
- * The resource layer. What should its interface be? Should this a registry, a relational database, or something else?
+ * The resource layer. What should its interface be? Should this be a registry, a relational database, or something else?
 
 
 
