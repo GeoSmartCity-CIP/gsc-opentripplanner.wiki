@@ -1,0 +1,48 @@
+# Frequently Asked Questions
+
+## What's a trip planner?
+
+A trip planner helps you figure out how best to get where you want to go. A multi-modal trip planner lets you plan routes using multiple "modes," for example, on foot, bike, train, bus, or some combination thereof. A good multi-modal trip planner allows you to easily tailor your trip to your preferences, for example by eliminating transfers, walking a more scenic path, or only riding buses with bike storage.
+
+## What is OpenTripPlanner?
+
+OpenTripPlanner is an open source multi-modal trip planner. It brings together work from a number of existing open source projects, including [Graphserver](http://graphserver.sourceforge.net/), [OneBusAway](http://code.google.com/p/onebusaway), and [FivePoints](http://fpdev.org/), and aims to be easy-to-use, flexible, reliable, and fast.
+
+## Who's behind this?
+
+OpenTripPlanner is an open source project and is a collaborative effort among many individuals, transit agencies, and non-profit organizations. Developers working on OpenTripPlanner hail from [TriMet](http://trimet.org/), [The Open Planning Project](http://openplans.org), Graphserver, FivePoints, byCycle, and OneBusAway, among others. The [working group page](WorkingGroup) has a more complete listing of people who have contributed to the project. The official kickoff for the project was a transit workshop in Portland hosted by TriMet, the regional transportation authority.
+
+
+
+At its core, the project is driven by transit enthusiasts.
+
+## Why are you doing this?
+
+We want to make transit easy, convenient, and enjoyable, and we think a high-quality trip planner is an important part of achieving that goal (see ticket #1). 
+
+## How can I help?
+
+There are lots of ways to help out. As the project is in very early stages of development, the best thing to do is [join the developer mailing list](http://groups.google.com/group/opentripplanner-dev) and help shape things from the ground up. You can also contribute to the wiki or stop by our IRC channel (`#opentripplanner` on Freenode or [chat through the web](http://webchat.freenode.net/?channels=opentripplanner))
+
+## What languages does OTP use?
+
+On the back-end, the primary language is Java, with some additional tools written in Python. Front-end work will be done in JavaScript.
+
+## What license is OTP released under?
+
+OpenTripPlanner is released under [version 3 of the LGPL](http://www.gnu.org/licenses/lgpl-3.0.txt).
+
+## Google Analytics Account
+
+I (Frank Purcell) grabbed a GA key for http://opentripplanner.org, UA-11476476
+
+
+
+Reserve the following keys: 
+
+ * UA-11476476-1 == project documentation uses.
+
+ * UA-11476476-2 == trip planner demo code (demo.opentripplanner.org).
+
+
+
