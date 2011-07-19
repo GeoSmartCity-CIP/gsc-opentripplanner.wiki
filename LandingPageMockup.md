@@ -54,7 +54,7 @@ Please see the following tutorials:
 
 <br>
 
-    [2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes)
+  [2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes)
 
 <br>
 
