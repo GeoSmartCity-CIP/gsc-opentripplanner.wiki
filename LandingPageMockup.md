@@ -42,7 +42,7 @@ See the NYC [demo](http://demo.opentripplanner.org), and also a list of other [w
 
 <br>Hint: right-click with your mouse to select start and end points.
 
-## Pre-Build Binary Download
+## Binary Executables
 
 ![image](https://github.com/openplans/OpenTripPlanner/wiki/Demos/screenshot.png)
 
