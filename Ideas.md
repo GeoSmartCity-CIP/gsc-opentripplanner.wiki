@@ -16,6 +16,6 @@
 
  * Frequency-based routing, using [hyperpaths](http://w3.uniroma1.it/guido.gentile/Pubblicazioni/53%20DynHypStopModel%20(MTITS2009).pdf).
 
-
+* analytics.  What trips are being planned? What areas are underserved?
 
 Interested in any of these?  Have other ideas?  Drop by our IRC channel during US EST daytime, or catch us on the mailing list.
