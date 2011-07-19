@@ -34,7 +34,15 @@ Browse to "trunk" within the OpenTripPlanner SVN repository entry, right click o
 
 
 
+![image](https://github.com/openplans/OpenTripPlanner/wiki/GettingStartedEclipse/CheckoutTrunkAsMavenProject.png)
+
+
+
 The next dialog gives you a couple options for modifying the checkout.  The most important option is probably to make sure "Check out All projects" is selected, so all the individual Maven module projects within the OpenTripPlanner source tree will be checked out as individual projects.  See the figure below:
+
+
+
+![image](https://github.com/openplans/OpenTripPlanner/wiki/GettingStartedEclipse/MavenProjectCheckoutOptions.png)
 
 ## Importing Existing Source into Eclipse
 
@@ -44,6 +52,10 @@ If you have already checked out the OpenTripPlanner source code using an externa
 
 Browse to the root folder of the source tree and then select all the projects of interest:
 
+
+
+![image](https://github.com/openplans/OpenTripPlanner/wiki/GettingStartedEclipse/ImportMavenProjects.png)
+
 ## The Result
 
 When everything works correctly, you should see each OpenTripPlanner maven module checked out as an individual Eclipse project in your workspace:
@@ -51,6 +63,12 @@ When everything works correctly, you should see each OpenTripPlanner maven modul
 
 
 Note that on initial checkout, it may take a while to initially build all the projects in your workspace.  In the background, the Maven plugin is downloading all the project dependencies (there are a quite a few).  This bulk download only happens once.
+
+
+
+![image](https://github.com/openplans/OpenTripPlanner/wiki/GettingStartedEclipse/ResultingProjectsInEclipse.png)
+
+
 
 
 
