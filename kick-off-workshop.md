@@ -8,6 +8,8 @@
 
  * Group exercise: [Problems with current trip planners](https://github.com/openplans/OpenTripPlanner/wiki/problems-with-current-trip-planners)
 
+ * Group exercise [Brainstorming and prioritization session](https://github.com/openplans/OpenTripPlanner/wiki/brainstorming-features)
+
  * [Technical and architectural notes](https://github.com/openplans/OpenTripPlanner/wiki/architectural-notes) from developer workshop session
 
 ## Links to sites/tools mentioned
