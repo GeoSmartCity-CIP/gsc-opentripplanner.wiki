@@ -32,7 +32,7 @@ Next, you'll need to have a few Eclipse plugins installed to help with developme
 
  * Maven Integration for WTP
 
- * On Ubuntu 9.10 (using its packaged version of Eclipse 3.5), I had to add http://download.eclipse.org/releases/galileo/ as an "Available Software Site" to get the Maven plugin to install (to satisfy one of its dependencies). The site can be added by going to Window > Preferences > Install/Update > Available Software.
+ * On Ubuntu 9.10 (using its packaged version of Eclipse 3.5), I had to add http://download.eclipse.org/releases/galileo/ as an "Available Software Site" to get the Maven plugin to install (to satisfy one of its dependencies). The site can be added by going to Window > Preferences > Install/Update > Available Software. You might also have to make [this modification](http://tathagatadg.blogspot.com/2010/03/subclipse-16x-and-eclipse-35-on-ubuntu.html) to your Eclipse installation to make it run properly on Ubuntu (tested on 9.10 Karmic Koala). 
 
  * If using the packaged version of Eclipse from Fedora, you might have to also install AspectJ (for the ajdt libraries): http://www.eclipse.org/ajdt/downloads/
 
