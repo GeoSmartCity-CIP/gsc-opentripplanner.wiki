@@ -1,10 +1,26 @@
 ## Demos
 
- * [Smartrip Transport for Dublin journey planner](http://www.smartrip.ie)
-
-
-
  * [New York City subway and system map demo](http://demo.opentripplanner.org)
+
+
+
+ * [Pune (India) Bus Guide](http://punebusguide.org/guide/)
+
+
+
+ * [Spain's Ingartek](http://www.ingartek.com/opentripplanner-webapp/)
+
+
+
+ * [Portland TriMet demo](http://maps5.trimet.org/otp/)
+
+
+
+ * [Ottawa Green Trip Planner](http://athabasca.uwaterloo.ca/greentripplanner/)
+
+ 
+
+ * [Smartrip Transport for Dublin journey planner](http://www.smartrip.ie)
 
 
 
@@ -14,29 +30,13 @@
 
 
 
- * [Portland TriMet demo](http://maps5.trimet.org/otp/)
-
-
-
- * [Spain's Ingartek](http://www.ingartek.com/opentripplanner-webapp/)
-
-
-
- * [Pune (India) Bus Guide](http://punebusguide.org/guide/)
-
-
-
- * [Ottawa Green Trip Planner](http://athabasca.uwaterloo.ca/greentripplanner/)
-
- 
-
- * [GipuzkoaTransit is an Android app](http://mugipuzkoa.com/gipuzkoatransit-en) that uses the OTP routing engine for Public Transit in [Gipuzkoa, Spain](http://en.wikipedia.org/wiki/Gipuzkoa)
-
-
-
  * [University of South Florida's (USF) Center for Urban Transportation Research (CUTR) demo for Tampa, Florida, USA](http://opentripplanner.usf.edu/)
 
  * Implemented as part of a [research project](http://www.locationaware.usf.edu/ongoing-research/open-transit-data/) under the Florida Department of Transportation and National Center for Transit Research
+
+
+
+ * [GipuzkoaTransit is an Android app](http://mugipuzkoa.com/gipuzkoatransit-en) that uses the OTP routing engine for Public Transit in [Gipuzkoa, Spain](http://en.wikipedia.org/wiki/Gipuzkoa)
 
 ## Deployments in progress
 
