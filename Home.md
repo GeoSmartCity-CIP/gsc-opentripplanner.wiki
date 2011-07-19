@@ -44,13 +44,17 @@ See the [Status](https://github.com/openplans/OpenTripPlanner/wiki/Status) page 
 
 We're presently applying to Google Summer Of Code 2010, and we have a list of [[Ideas]] for projects.
 
-## Project Participation
+## For developers
 
 ![image](https://github.com/openplans/OpenTripPlanner/wiki/Demos/screenshot.png)
 
 
 
-**For developers:**
+ * [Installation instructions](https://github.com/openplans/OpenTripPlanner/wiki/Install) (how to get a development environment set up)
+
+ * [Developers Guide](https://github.com/openplans/OpenTripPlanner/wiki/DevelopersGuide) (code conventions, how to submit patches, etc)
+
+ * [[Tutorials]] (complete list of development tutorials)
 
  * Mailing lists
 
@@ -68,40 +72,12 @@ We're presently applying to Google Summer Of Code 2010, and we have a list of [[
 
  * Join our [weekly conference calls](https://github.com/openplans/OpenTripPlanner/wiki/meetings) (Friday afternoons)
 
- * [Developers Guide](https://github.com/openplans/OpenTripPlanner/wiki/DevelopersGuide) (code conventions, how to submit patches, etc)
-
-
-
-**For stakeholders and users:**
+## For stakeholders and users
 
  * [OpenTripPlanner mailing list](http://groups.google.com/group/opentripplanner-users) (for getting help with and discussing the software)
 
- * [Frequently asked questions (FAQ)](https://github.com/openplans/OpenTripPlanner/wiki/FrequentlyAskedQuestions)
+ * [Frequently asked questions (FAQ)](https://github.com/openplans/OpenTripPlanner/wiki/FrequentlyAskedQuestions) (what is a trip planner?  who's behind this?)
 
-## Documentation
+ * [Phase One project plan](https://github.com/openplans/OpenTripPlanner/wiki/ProjectPlan)
 
-Most details about this project will be recorded here:
-
-
-
- * [About OpenTripPlanner](https://github.com/openplans/OpenTripPlanner/wiki/About)
-
- * [Project decision-making and voting](https://github.com/openplans/OpenTripPlanner/wiki/DecisionMaking)
-
- * [Draft project scope and plan](https://github.com/openplans/OpenTripPlanner/wiki/ProjectPlan)
-
- * [Kick-off workshop, July 15-17, 2009](https://github.com/openplans/OpenTripPlanner/wiki/kick-off-workshop)
-
- * [Branding](https://github.com/openplans/OpenTripPlanner/wiki/Branding)
-
-
-
- * [Installation instructions](https://github.com/openplans/OpenTripPlanner/wiki/Install)
-
- * [Developers Guide](https://github.com/openplans/OpenTripPlanner/wiki/DevelopersGuide)
-
- * [Draft API](https://github.com/openplans/OpenTripPlanner/wiki/API)
-
- * [[Tutorials]]
-
- * [[Demos]]
+ * [Kick-off workshop](https://github.com/openplans/OpenTripPlanner/wiki/kick-off-workshop) (notes from the workshop that launched this project)
