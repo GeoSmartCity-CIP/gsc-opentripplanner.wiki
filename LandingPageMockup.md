@@ -68,20 +68,6 @@ As of March 2011, the code is under active development, with a variety of [worki
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>
-
-## Stakeholders and User Information
-
- * [OpenTripplanner.com](http://opentripplanner.com/) has information for agencies, live demos, and details on commercial support for OTP.
-
- * [OpenTripPlanner mailing list](http://groups.google.com/group/opentripplanner-users) (for getting help with and discussing the software)
-
- * [Frequently asked questions (FAQ)](https://github.com/openplans/OpenTripPlanner/wiki/FrequentlyAskedQuestions) (what is a trip planner?  who's behind this?)
-
- * [Phase One project plan](https://github.com/openplans/OpenTripPlanner/wiki/ProjectPlan)
-
- * [Kick-off workshop](https://github.com/openplans/OpenTripPlanner/wiki/kick-off-workshop) (notes from the workshop that launched this project)
-
 ## Developer Information
 
  * [Installation instructions](https://github.com/openplans/OpenTripPlanner/wiki/Install) (how to get a development environment set up)
@@ -105,4 +91,22 @@ As of March 2011, the code is under active development, with a variety of [worki
  * You can connect using your favorite IRC client or [chat through the web](http://webchat.freenode.net/?channels=opentripplanner) (just enter a username and click *Connect*)
 
  * Check out and contribute to [future ideas for the software](http://opentripplanner.org/wiki/Ideas)
+
+
+
+<p>&nbsp;</p>
+
+<p>&nbsp;</p>
+
+## Stakeholders and User Information
+
+ * [OpenTripplanner.com](http://opentripplanner.com/) has information for agencies, live demos, and details on commercial support for OTP.
+
+ * [OpenTripPlanner mailing list](http://groups.google.com/group/opentripplanner-users) (for getting help with and discussing the software)
+
+ * [Frequently asked questions (FAQ)](https://github.com/openplans/OpenTripPlanner/wiki/FrequentlyAskedQuestions) (what is a trip planner?  who's behind this?)
+
+ * [Phase One project plan](https://github.com/openplans/OpenTripPlanner/wiki/ProjectPlan)
+
+ * [Kick-off workshop](https://github.com/openplans/OpenTripPlanner/wiki/kick-off-workshop) (notes from the workshop that launched this project)
 
