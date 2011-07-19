@@ -38,7 +38,7 @@ Direct questions and comments to the user [mailing list](http://groups.google.co
 
 ## Demos
 
-Explore [live demos](https://github.com/openplans/OpenTripPlanner/wiki/Demos) of the software and [provide feedback](mailto:feedback@opentripplanner.org)
+Explore [live demos](https://github.com/openplans/OpenTripPlanner/wiki/Demos) of the software and [provide feedback](mailto:feedback@opentripplanner.org).
 
 ## Download
 
