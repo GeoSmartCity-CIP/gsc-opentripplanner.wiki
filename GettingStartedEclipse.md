@@ -16,7 +16,9 @@ Next, you'll need to have a few Eclipse plugins installed to help with developme
 
  * Eclipse update site: http://m2eclipse.sonatype.org/update/
 
- * XXX: List which M2Eclipse components should be installed
+ * Must include these Maven 'optional' components:
+
+ * Maven SCM handler for Subclipse
 
  * WST plugins - Web Standards Tools, part of Eclipse's [Web Tools Project](http://www.eclipse.org/webtools/)
 
