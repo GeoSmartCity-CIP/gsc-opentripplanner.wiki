@@ -2,7 +2,7 @@ A lot of these ideas are big projects where a simple beginning would be a big he
 
 
 
- * Geocoding: 
+==Geocoding==
 
 We need a high-quality way to go from an address to a latitude/longitude (or, in the case of multiple entrances, multiple latitude/longitudes).  A good base for this is [Geocoder::US](http://github.com/geocommons/geocoder), a Ruby geocoder.  The initial project would be to get Geocoder::US running on JRuby.  There are a few directions to go from there.  One useful task would be generalizing the database from just SQLite to also support PostGIS.  
 
@@ -16,7 +16,7 @@ Finally, it would be useful to provide multiple matches for addresses, especiall
 
 
 
- * Integrating real-time AVL and system error/delay information. 
+==Integrating real-time AVL and system error/delay information==
 
 
 
@@ -28,7 +28,7 @@ First, for cities that have delay information on the web, a button could be disp
 
 
 
- * Integrating historical AVL or other historical on-time information.  
+==Integrating historical AVL or other historical on-time information==
 
 
 
@@ -40,11 +40,19 @@ One starting point would simply be to label generated routes with their likeliho
 
 
 
- * Implementing highway networks or another optimization from the literature to make routing faster.  [Schultes's Ph.D dissertation](http://algo2.iti.kit.edu/schultes/hwy/schultes_diss.pdf) provides an excellent review of the literature, before introducing a new optimization method for making routing faster.  OTP is presently only tested on small street networks, but we hope to eventually scale to plan trips across the US or Europe.  
+==Implementing highway networks==
 
 
 
- * Accessibility for the blind.  How can we make it easier for blind and vision-impaired people to navigate transit?
+Highway networks or other well-understood optimizations could make routing on large networks much faster.  [Schultes's Ph.D dissertation](http://algo2.iti.kit.edu/schultes/hwy/schultes_diss.pdf) provides an excellent review of the literature, before introducing a new optimization method for making routing faster.  OTP is presently only tested on small street networks, but we hope to eventually scale to plan trips across the US or Europe.  
+
+
+
+==Accessibility for the blind==
+
+
+
+How can we make it easier for blind and vision-impaired people to navigate transit?
 
 
 
@@ -52,19 +60,29 @@ This is a somewhat exploratory project
 
 
 
- * Making slippy maps work on mobile browsers
+==Making slippy maps work on mobile browsers==
 
 
 
 
 
+==A transit version of the FivePoints bike triangle with walk distance /  total trip time / wait time as the corners==
 
 
- * A transit version of the FivePoints bike triangle with walk distance /  total trip time / wait time as the corners
 
- * Frequency-based routing, using [hyperpaths](http://w3.uniroma1.it/guido.gentile/Pubblicazioni/53%20DynHypStopModel%20(MTITS2009).pdf).
+==Frequency-based routing==
 
- * Analytics.  What trips are being planned? What areas are underserved?
+
+
+using [hyperpaths](http://w3.uniroma1.it/guido.gentile/Pubblicazioni/53%20DynHypStopModel%20(MTITS2009).pdf).
+
+
+
+==Analytics==
+
+
+
+ What trips are being planned? What areas are underserved?
 
 
 
