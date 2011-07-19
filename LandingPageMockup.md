@@ -78,7 +78,5 @@ Released under the [LGPL](http://www.gnu.org/licenses/lgpl-3.0.txt), the project
 
  * You can connect using your favorite IRC client or [chat through the web](http://webchat.freenode.net/?channels=opentripplanner) (just enter a username and click *Connect*)
 
- * Join our [weekly conference calls](https://github.com/openplans/OpenTripPlanner/wiki/meetings) (Friday afternoons)
-
  * Check out and contribute to [future ideas for the software](http://opentripplanner.org/wiki/Ideas)
 
