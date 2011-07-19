@@ -2,7 +2,7 @@
 
 ## Setting Up Eclipse
 
-To start, make sure you are using the latest version of Eclipse, available at http://eclipse.org/downloads/
+To start, make sure you are using the latest version of Eclipse, available at [http://eclipse.org/downloads/](http://eclipse.org/downloads/).  If you are using Ubuntu 10.04 or greater, please use the Ubuntu package of Eclipse.
 
 
 
