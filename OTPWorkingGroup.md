@@ -1,20 +1,26 @@
-## **Proposed Agenda for OpenTripPlanner Workshop July 13-15, 2011** 
+## Proposed Agenda for OpenTripPlanner Workshop July 13-15, 2011
 
-==  ==## **Meeting Location**
+**Meeting Location**
 
-TriMet Holgate Facility, Conference Rooms Sellwood & Ankeny
 
-4421 SE 17th Avenue, Portland, OR 97202
 
-Directions and Travel Information []
+TriMet Holgate Facility, Conference Rooms Sellwood & Ankeny<br>
+
+
+
+4421 SE 17th Avenue, Portland, OR 97202<br>
+
+
+
+Directions and Travel Information []<br>
 
 ## **Wednesday July 13, 2011**
 
-**9:00am       Breakfast (hosted by Open Plans)**
+9:00am       Breakfast (hosted by Open Plans)<br>
 
 
 
-9:30am       Group introductions and OTP project overview. Each participant provides a brief description of their work.
+**9:30am       Group introductions and OTP project overview.**  Each participant provides a brief description of their work.
 
 
 
@@ -26,9 +32,15 @@ Directions and Travel Information []
 
 
 
-11:30am      Document overview of "Open Trip Planner 2009-2011 RTO Grant Final Report" 
+11:30am      Document overview of "Open Trip Planner 2009-2011 RTO Grant Final Report" including summaries of: 
 
-             Two-year project overview, including analysis of route-able networks, OTP trip evaluation results, and scope for next two years 
+ * Hi-level two-year project overview 
+
+ * Analysis of route-able networks
+
+ * OTP trip evaluation results
+
+ * Scope for next two years 
 
 
 
@@ -64,11 +76,11 @@ Directions and Travel Information []
 
 ## **Thursday July 14, 2011**
 
-**9:00am       Breakfast (hosted by Open Plans)**
+9:00am       Breakfast (hosted by Open Plans)
 
 
 
-9:30am       Planning for year ahead and OTP feature roadmap.
+**9:30am       Planning for year ahead and OTP feature roadmap.**
 
 
 
@@ -102,23 +114,25 @@ Directions and Travel Information []
 
 6pm          Happy Hour/Dinner TBD
 
-
-
-
-
-**Friday July 15, 2011**
-
-
+## Friday July 15, 2011
 
 9:00am       Breakfast (hosted by Open Plans)
 
 
 
-9:30am      10am-12:30pm: Improving OTP development process, source code management, release process , etc.
+**9:30am       Improving OTP development process, source code management, release process , etc.**
 
 
 
-12:30-1:30pm Lunch and Wrap-up
+10:45am      Brief Break 
+
+
+
+11:00am      Continued - Improving OTP development process, source code management, release process , etc.
+
+
+
+**12:30-1:30pm Lunch and Wrap-up**
 
  
 
