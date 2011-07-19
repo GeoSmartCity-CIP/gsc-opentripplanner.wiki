@@ -1,6 +1,6 @@
 ## Proposed Agenda for OpenTripPlanner Workshop July 13-15, 2011
 
-Web Conference Information (registration not required today) <br>
+Web Conference Information (password otp2011) <br>
 
 [https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=666790132](https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=666790132)
 
@@ -118,9 +118,7 @@ Link to Planned Trip from Workshop Event to Dinner at Rogue<br>
 
 
 
-11:00am      Continued - Planning for year ahead: public engagement/research (TRB papers, EC multi-modal).
-
-
+11:00am      Analytical Tools
 
 11:30am      Base maps, OpenStreetMap and geocoding: current status and next steps.
 
