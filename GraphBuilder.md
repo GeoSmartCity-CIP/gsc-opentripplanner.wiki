@@ -234,7 +234,7 @@ By default, the ShapefileStreetSchema allows travel in both directions of a stre
 
                         <property name="defaultPermission" value="PEDESTRIAN_AND_BICYCLE_ONLY" />
 
-                        <property name="permisssions">
+                        <property name="permissions">
 
                             <map>
 
