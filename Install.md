@@ -36,7 +36,7 @@ The next thing you need to do is install the Tomcat servlet container and set it
 
 ### Build the transit and street graph
 
-You can learn more about the `opentripplanner-graph-builder` module on the GraphBuilder page. For the purposes of this tutorial, you need to create a {{graph-config.xml}}} file based on [this sample file](https://github.com/openplans/OpenTripPlanner/wiki/GraphBuilder#AdvancedExample), updating the path to the GTFS zip file to the be correct for the data you want to use. You will also need to update  thepath to where to which you want to write the compiled graph. 
+You can learn more about the `opentripplanner-graph-builder` module on the GraphBuilder page. For the purposes of this tutorial, you need to create a `graph-config.xml` file based on [this sample file](https://github.com/openplans/OpenTripPlanner/wiki/GraphBuilder#AdvancedExample), updating the path to the GTFS zip file to the be correct for the data you want to use. You will also need to update  thepath to where to which you want to write the compiled graph. 
 
 
 
