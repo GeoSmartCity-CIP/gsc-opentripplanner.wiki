@@ -1,6 +1,6 @@
 # Five Minute Deep-Dive into OTP
 
-If you haven't already, please see the TwoMinutes introduction first to grab a pre-built version of OTP, and get it running (with Portland/TriMet data)
+If you haven't already, please see the [2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes) first to grab a pre-built version of OTP, and get it running (with Portland/TriMet data).
 
 
 
