@@ -630,6 +630,24 @@ Graph builder class: `org.opentripplanner.graph_builder.impl.GtfsGraphBuilderImp
 
 This builder constructs a graph from a list of one or more GTFS bundles. Each bundle includes either a *path* or *url* property that specifies the location of the GTFS data. When using multiple GTFS bundles, you must also specify a *defaultAgencyId*, as shown in Example 2 below.
 
+
+
+==== Transit bikability ====
+
+
+
+By default, bikes may only be taken along on transit trips if the GTFS data allows them to be. If the GTFS data doesn't contain appropriate data, but the actual transit trips do allows bikes to be taken along, a `defaultBikesAllowed` property my be specified to allow bikes.
+
+
+
+<bean class="org.opentripplanner.graph_builder.model.GtfsBundle">
+
+    <property name="url" value="http://developer.trimet.org/schedule/GTFS/20100117/google_transit.zip" />
+
+    <property name="defaultBikesAllowed" value="true />
+
+</bean>
+
 ### Example 1. Using a remote GTFS file
 
 The following configures a GTFS builder using a single remote GTFS file. 
