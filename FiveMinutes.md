@@ -52,9 +52,9 @@ CUSTOM GRAPH
 
  1. open graph-builder.xml in a text editor -- we're going to make two edits
 
- 1. edit 1 - change the GTFS url on/about line 17, from http://developer1.trimet.org/schedule/gtfs.zip to your desired gtfs.zip url path.
+ 1. edit !#1 - change the GTFS url on/about line 17, from http://developer1.trimet.org/schedule/gtfs.zip to your desired gtfs.zip url path.
 
- 1. edit 2 - specify the OSM data for your region (not the or-wa.osm data).  You have two options for acquiring OSM data for your region: 
+ 1. edit !#2 - specify the OSM data for your region (not the or-wa.osm data).  You have two options for acquiring OSM data for your region: 
 
     <br>  a) if you have an existing .osm file for your region, edit the path from or-wa.osm to that file on line 66 of graph-builder.xml.  (BTW, here's the url I use for or-wa.osm -- http://jxapi.openstreetmap.org/xapi/api/0.6/map?bbox=-123.4,44.8,-121.5,45.8).
 
