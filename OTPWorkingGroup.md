@@ -64,7 +64,7 @@ Directions and Travel Information [http://opentripplanner.org/attachment/wiki/OT
 
 
 
-4:00-5:30pm  Data collection and management
+4:00-5:30pm  GTFS Data collection and management
 
  * Round-table discussion on data challenges and future needs for management tools 
 
