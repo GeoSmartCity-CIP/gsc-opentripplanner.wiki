@@ -56,8 +56,65 @@ CUSTOM GRAPH
 
  1. edit 2 - get the OTP graph builder to find the correct .osm data for your region (not the or-wa.osm data).  You have two options: a) if you have an existing .osm file for your region, edit the path to that file on line 66; b) let OTP download the .osm data for your region (based on the stop locations within your gtfs.zip file) -- to make that change, you need to un-comment the RegionBasedOpenStreetMapProviderImpl provider on line 45, and then comment out the StreamedFileBasedOpenStreetMapProviderImpl provider on line 65.  
 
+ 1. cd to /otp
+
+ 1. bin/build-graph.sh (or bin/build-graph.bat for Windows users)
+
+ 1. etc...  see instructions above...
 
 
 
 
- 
+
+<br>
+
+<br>
+
+ELEVATION DATA
+
+<br>
+
+==============
+
+ 1. If you want to add elevation data (for the U.S. only, I believe...not totally sure about that) to your graph, we'll again edit graph-builder.xml
+
+ 1. open graph-builder.xml in a text editor
+
+ 1. uncomment the 'nedBuilder' ref on line 118.
+
+ 1. cd to /otp
+
+ 1. bin/build-graph.sh
+
+ 1. NED downloads take a real long time, and the graph building is really slow...
+
+
+
+
+
+<br>
+
+<br>
+
+CONTRACTION
+
+<br>
+
+==============
+
+ 1. We can speed up routing by optimizing the graph.  The trade-off is slower graph building.
+
+ 1. We'll again edit graph-builder.xml, and rebuild our graph.
+
+ 1. open graph-builder.xml in a text editor
+
+ 1. uncomment the 'contraction hierarchies' section on line 93.
+
+ 1. cd to /otp
+
+ 1. bin/build-graph.sh
+
+ 1. contraction hierarchies really help to speed up long-distance walk and bike routing (sometimes by many order of magnitude).
+
+
+
