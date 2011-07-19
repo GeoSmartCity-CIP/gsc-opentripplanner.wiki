@@ -406,7 +406,7 @@ By default, the ShapefileStreetSchema allows travel in both directions of a stre
 
 
 
-We specify the shapefile path as in the first example.  In the second example, we specify different column names for street id and name ("StreetCode" and "Street" respectively).  The new addition is the specification of a `permissionsConverter`.  Though you can plug-in your own implementation, we went with the `CaseBasedTraversalPermissionConverter`, which allows us to set traversal permissions using a simple case-based ruleset from an attribute value.  Specifically, we are using the value of the "TrafDir" column to tell us how traffic can proceed along both directions of a given street.  By default, we only allow transit by pedestrians and bicyclists.  However, based on the value of "TrafDir" we can specify both the forward and reverse permission.  Street traversal permissions are defined in `org.opentripplanner.routing.edgetype.StreetTraversalPermission` ([Javadoc](http://opentripplanner.org/javadoc/org/opentripplanner/routing/edgetype/StreetTraversalPermission.html)) and include:
+We specify the shapefile path as in the first example.  In the second example, we specify different column names for street id and name ("StreetCode" and "Street" respectively).  The new addition is the specification of a `permissionsConverter`.  Though you can plug-in your own implementation, we went with the `CaseBasedTraversalPermissionConverter`, which allows us to set traversal permissions using a simple case-based ruleset from an attribute value.  Specifically, we are using the value of the "TrafDir" column to tell us how traffic can proceed along both directions of a given street.  By default, we only allow transit by pedestrians and bicyclists.  However, based on the value of "TrafDir" we can specify both the forward and reverse permission.  Street traversal permissions are defined in `org.opentripplanner.routing.edgetype.StreetTraversalPermission` ([Javadoc](http://opentripplanner.org/javadoc/org/opentripplanner/routing/edgetype/StreetTraversalPermission.html)) and are:
 
 
 
@@ -417,8 +417,6 @@ We specify the shapefile path as in the first example.  In the second example, w
  * PEDESTRIAN
 
  * BICYCLE
-
- * CROSSHATCHED //this street exists in both Beszel and Ul Qoma; traffic direction may depend on which city you're in.
 
  * PEDESTRIAN_AND_BICYCLE
 
