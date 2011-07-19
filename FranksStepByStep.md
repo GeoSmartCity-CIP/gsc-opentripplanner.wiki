@@ -4,9 +4,11 @@
 
 <br>
 
-=========
+======================
 
-1. install apache maven (need a recent version, like 2.2.1...else you'll run into a lot of problems that are not readily apparent)
+
+
+1. install apache maven -- IMPORTANT: you need a recent mvn version (eg: 2.2.1), else you'll run into a lot of problems that are hard to debug (I've made this mistake twice...grr).
 
 
 
@@ -50,6 +52,22 @@ NOTE: if you don't have either of these XML files in /opentripplanner/opentrippl
 
 
 
+<br><br>
+
+**SERVER SETUP of OTP**
+
+<br>
+
+======================
+
+
+
 7. Move the following over to the server (that has TOMCAT installed on it):
 
-  
+ * Contents of folder (c:)/home/otp/graph to server (same path)
+
+ * 
+
+
+
+8. xxx
