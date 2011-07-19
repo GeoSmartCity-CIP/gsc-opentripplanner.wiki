@@ -26,6 +26,10 @@ If you are using a 64-bit data model (see following section) the amount of memor
 
 Without getting into the details (better covered elsewhere on the web), a 32-bit model will consume less memory than a 64-bit model for the same task, but is incapable of making use of more than 4GiB of memory. In practice, this limit is often much lower, around 1.6GiB (see above). If your graph builder run, server, etc. does not fit in about 1.5GiB of memory, you will probably need to use a 64-bit model.
 
+
+
+Graph building uses more memory than merely running, and the graph format is independent of the data model.  This means that you might be able to build your graph on a big machine using a 64-bit model, and run on a smaller machine with a 32-bit model.
+
 # Client / Server JVM
 
 The most common current JVMs (Hotspot) do what's called just-in-time (JIT) compilation, using one of two strategies. The "client" JVM does less optimisation but starts up faster, and the "server" JVM will highly optimize the code, watching during execution for clues on how to speed things up. The server JVM requires a warmup period while it optimizes execution, but is a much better choice for computation-oriented software like OTP. It can double the speed of path searches and CPU-intensive graph building operations like contraction. If you are running on a "server class" machine (2+ processor cores and 2+ GiB of RAM) Java should detect this automatically and use the server JVM, but on some platforms it will default to the client JVM. Specifying the -server argument will ensure that you don't needlessly compromise performance.
