@@ -118,6 +118,10 @@ Directions and Travel Information [http://opentripplanner.org/raw-attachment/wik
 
 ## Friday July 15, 2011
 
+8:30am       CTO Question and Answer Session 
+
+
+
 9:00am       Breakfast (hosted by Open Plans)
 
 
