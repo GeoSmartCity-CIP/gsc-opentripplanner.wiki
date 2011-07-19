@@ -1,6 +1,6 @@
 ## Installation
 
-*Note: OpenTripPlanner is still very early in its development and is not yet ready for general use. These instructions are geared towards developers who want to check out the project.*
+*Note: OpenTripPlanner is still very early in its development and is not yet ready for general use. These instructions are geared towards developers who want to set up a development environment using Eclipse. If you'd prefer to work exclusively from the command line, check out GettingStartedMaven.*
 
 ### Introduction
 
