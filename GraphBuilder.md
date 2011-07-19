@@ -2,7 +2,7 @@
 
 # Graph Builder
 
-The GraphBuilder is a command line tool for configuring and building the trip planner graph and any other artifacts necessary for trip planning.  The tool takes an XML configuration file that describes what features will be included in the graph and where the graph will be saved.
+Trip planning operates on an object called a graph, which specifies all of the locations in your region, and how to get from one to another.  The GraphBuilder is a command line tool for configuring and building the trip planner graph and any other artifacts necessary for trip planning.  The tool takes an XML configuration file that describes what features will be included in the graph and where the graph will be saved.
 
 
 
@@ -35,6 +35,58 @@ java -Xmx1024M -jar graph-builder.jar /path/to/my/graph-config.xml
 
 
 Where `/path/to/my/graph-config.xml` is the path to your config file (see below for details).
+
+### Graph concepts
+
+The graph builder configuration file describes what data and settings are used to build the graph.  
+
+
+
+==Data sources==
+
+
+
+The trip planner uses data from many sources: transit data from GTFS, street data from OpenStreetMap or shapefiles, and elevation data from the National Elevation Dataset.  Each data source has its own configuration options.
+
+
+
+==Streets==
+
+For street data, whether OSM or shapefile, there are some common properties: permissions, bicycle safety, slope override.  Each importer will have its own way of handling these properties, discussed under the section on that importer.  This terminology provides a common background.
+
+
+
+**Street segments**: Streets are broken into segments.  A segment is a portion of a street between two consecutive intersections -- for example, Lexington avenue between 27th St and 28th St is one street segment.  This is complicated by the way that street networks are stored. For OSM, consecutive street segments that share attributes can be stored together as one "way".  For example, if 8th Ave has the same name, street type, bike lane, etc between W 12th and W 14th St, it may be stored as one way.  This is not a problem -- it's just worth knowing.  Conversely, in shapefiles, a street segment may be broken at an overpass even if there is no intersection.  This does require special handling, since we want to ensure that, even though two streets meet at the same point, they don't intersect if one passes over the other.
+
+
+
+**Permissions**: What types of users can traverse a given street segment.  For instance, an attribute can be used to make certain street segments traversable by bikes only in one direction. Alternatively, a street type attribute could be used to make certain segments (e.g., highways) inaccessible to pedestrians. Street traversal permissions are defined in `org.opentripplanner.routing.edgetype.StreetTraversalPermission` ([Javadoc](http://opentripplanner.org/javadoc/org/opentripplanner/routing/edgetype/StreetTraversalPermission.html)) and are:
+
+
+
+ * NONE
+
+ * ALL
+
+ * PEDESTRIAN
+
+ * BICYCLE
+
+ * PEDESTRIAN_AND_BICYCLE
+
+ * PEDESTRIAN_AND_CAR
+
+ * BICYCLE_AND_CAR
+
+ * CAR
+
+
+
+**Bicycle safety**: The relative safety of street segments for bicycling. A standard street has a safety of 1.  Safer streets have safeties between 0 and 1; more dangerous streets have safeties higher than 1.  Safety is per unit distance traveled, so a very short path along a dangerous street could still be safer than a longer path along a safe street.  The bicycle safety value only affects the relative weights given to street segments and does not affect the street segments' traversal permissions. That is, even if you say that all streets marked as "DANGEROUS" are 100 times less safe than a regular street, it is still possible that the trip planner will recommend a segment marked "DANGEROUS." If you want to guarantee that certain streets are never used by certain modes of transportation, you should do so using the permissions.
+
+
+
+**slope override**: Slope data comes from a source that is not aware of the street network.  It reflects the slope of the ground, even if the road is a bridge above the ground, or a tunnel underneath it.  The slope override can be used to set the slope to 0 on street segments that do not follow the ground.
 
 ### Graph configuration files
 
@@ -110,22 +162,6 @@ GraphBuilder expects a path to an XML file that defines the recipes for building
 
                     </property>
 
-
-
-                    <!-- NOTE: Default permissions change by country, see
-
-                    http://wiki.openstreetmap.org/wiki/OSM_tags_for_routing/Access-Restrictions
-
-                    for some guidance.
-
-    
-
-                    The following values are iterated over *in order*. and  the first matching
-
-                    key/value combination is used.
-
-    		-->
-
     		<property name="defaultAccessPermissions">
 
                     <map>
@@ -167,18 +203,6 @@ GraphBuilder expects a path to an XML file that defines the recipes for building
                         <entry key="highway=track"           value="ALL" />
 
                         <entry key="highway=mini_roundabout" value="ALL" />
-
-
-
-                        <!-- Theoretically, cycleways are for bikes only, but
-
-    					 that isn't so in reality...
-
-                        <entry key="highway=cycleway"        value="BICYCLE" />
-
-    			-->
-
-
 
                         <entry key="highway=cycleway"       value="PEDESTRIAN_AND_BICYCLE" />
 
@@ -290,7 +314,101 @@ The `RegionBasedOpenStreetMapProviderImpl` expects a `regionsSource` property th
 
 
 
-The `OpenStreetMapGraphBuilderImpl` has a `defaultAccessPermissions` map property, where default permissions may be set for OSM tags. (The special tag `__default__` is used when no tag is matched.) The tags are iterated over in the order they were defined, with the first matching tag's permission used.
+===Tags===
+
+
+
+Each way in OSM (which roughly corresponds to a street segment) has certain tags associated with it.  The tags are of the form key=value.  For example, highway=footway means that a path is for pedestrians only.
+
+
+
+===Permissions ===
+
+
+
+To set the permissions for OpenStreetMap data, use the defaultAccessPermission.  Here's an example:
+
+
+
+                        <bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
+
+                ...
+
+    		<property name="defaultAccessPermissions">
+
+                    <map>
+
+                        <entry key="highway=motorway"        value="CAR" />
+
+                        ...
+
+                    </map>
+
+                <property>
+
+
+
+In this example, ways with the tag highway=motorway can only be traversed by car.
+
+
+
+Default permissions vary by country. See
+
+[the OpenStreetMap wiki](http://wiki.openstreetmap.org/wiki/OSM_tags_for_routing/Access-Restrictions) for some guidance.
+
+    
+
+The values in the map are iterated over **in order* and the first matching key/value combination is used. The special tag `__default__` is used when no tag is matched. 
+
+
+
+===Bicycle safety===
+
+
+
+Bicycle safety is also controlled by tags.
+
+
+
+                        <bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
+
+                ...
+
+    		<property name="safetyFeatures">
+
+                    <map>
+
+
+
+                        <entry key="cycleway=lane"          value="0.3,0.3" />
+
+                        <entry key="cycleway=opposite_lane" value="1.0,0.3" />
+
+                        <entry key="cycleway=opposite"      value="1.0,2.0" />
+
+                        ...
+
+                    </map>
+
+                <property>
+
+
+
+In this example, a street with a bike lane has a safety of 0.3 in both directions, while a contraflow bike lane has a safety of 0.3 only in the reverse direction (the other direction will be forbidden to bikes using the permissions, so its safety value doesn't matter).
+
+A street that allows contraflow biking without a bike lane (cycleway=opposite) has a safety of 2 in the direction opposite traffic, because head-on crashes are more dangerous.  
+
+
+
+The [OSM Wiki](http://wiki.openstreetmap.org/wiki/Key:cycleway) has more information about possible values.
+
+
+
+===Slope override===
+
+
+
+OTP does not yet support slope override for OSM.
 
 ## Street Data - Shapefile
 
@@ -406,25 +524,7 @@ By default, the ShapefileStreetSchema allows travel in both directions of a stre
 
 
 
-We specify the shapefile path as in the first example.  In the second example, we specify different column names for street id and name ("StreetCode" and "Street" respectively).  The new addition is the specification of a `permissionsConverter`.  Though you can plug-in your own implementation, we went with the `CaseBasedTraversalPermissionConverter`, which allows us to set traversal permissions using a simple case-based ruleset from an attribute value.  Specifically, we are using the value of the "TrafDir" column to tell us how traffic can proceed along both directions of a given street.  By default, we only allow transit by pedestrians and bicyclists.  However, based on the value of "TrafDir" we can specify both the forward and reverse permission.  Street traversal permissions are defined in `org.opentripplanner.routing.edgetype.StreetTraversalPermission` ([Javadoc](http://opentripplanner.org/javadoc/org/opentripplanner/routing/edgetype/StreetTraversalPermission.html)) and are:
-
-
-
- * NONE
-
- * ALL
-
- * PEDESTRIAN
-
- * BICYCLE
-
- * PEDESTRIAN_AND_BICYCLE
-
- * PEDESTRIAN_AND_CAR
-
- * BICYCLE_AND_CAR
-
- * CAR
+We specify the shapefile path as in the first example.  In the second example, we specify different column names for street id and name ("StreetCode" and "Street" respectively).  The new addition is the specification of a `permissionsConverter`.  Though you can plug-in your own implementation, we went with the `CaseBasedTraversalPermissionConverter`, which allows us to set traversal permissions using a simple case-based ruleset from an attribute value.  Specifically, we are using the value of the "TrafDir" column to tell us how traffic can proceed along both directions of a given street.  By default, we only allow transit by pedestrians and bicyclists.  However, based on the value of "TrafDir" we can specify both the forward and reverse permission.  
 
 
 
@@ -466,15 +566,15 @@ Note the comma separating the travel permissions in the case map.
 
 
 
-**permissionConverter** (optional): The converter to use when setting the traversal permissions for street segments. For instance, a direction attribute can be used to make certain streets traversable by bikes only in one direction. Alternatively, a street type attribute could be used to make certain streets (e.g., highways) inaccessible to pedestrians. For cases like these, you can use a `CaseBasedTraversalPermissionConverter`. If you want to set the traversal permissions based on a combination of different attributes in the shapefile (e.g., street type and street direction), you can use a `CompositeConverter` along with multiple `CaseBasedTraversalPermissionConverter`s.
+**permissionConverter** (optional): The converter to use when setting the traversal permissions for street segments. The simplest thing to do is to use a `CaseBasedTraversalPermissionConverter`. If you want to set the traversal permissions based on a combination of different attributes in the shapefile (e.g., street type and street direction), you can use a `CompositeConverter` along with multiple `CaseBasedTraversalPermissionConverter`s.
 
 
 
-**bicycleSafetyConverter** (optional): The converter to use when setting the relative safety of street segments for bicycling. For example, you can specify that separated bike lanes are twice as safe as regular streets, and that streets marked in the shapefile as "DANGEROUS" are 10 less safe than a regular street. This information will be used by the trip planner when planning bike trips based on safety to prefer separated bike lanes and avoid dangerous streets. *Note:* The `bicycleSafetyConverter` only affects the relative weights given to street segments and does not affect the street segments' traversal permissions. That is, even if you say that all streets marked as "DANGEROUS" are 100 times less safe than a regular street, it is still possible that the trip planner will recommend a segment marked "DANGEROUS." If you want to guarantee that certain streets are never used by certain modes of transportation, you should do so using the `permissionConverter`.
+**bicycleSafetyConverter** (optional): The converter to use when setting the relative safety of street segments for bicycling.
 
 
 
-**slopeOverrideConverter** (optional): Converter to use to override the slope associated with certain streets segments. This is useful in helping to correct erroneous elevation data. For instance, a `slopeOverrideConverter` can be used to set the slope of all bridges and underpasses to zero (i.e., flat) when the slope calculated from the elevation data is off.
+**slopeOverrideConverter*' (optional): Converter to use to override the slope associated with certain streets segments. 
 
 ### Joined shapefiles
 
