@@ -1,5 +1,9 @@
 ## Proposed Agenda for OpenTripPlanner Workshop July 13-15, 2011
 
+If you would like to attend the workshop via webex, or have problems with the webex conference, please contact Bibiana McHugh at mchughb@trimet.org. 
+
+
+
 **Meeting Location**
 
 
