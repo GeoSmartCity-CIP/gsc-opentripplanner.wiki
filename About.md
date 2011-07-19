@@ -23,3 +23,7 @@ We want to make transit easy, convenient, and enjoyable, and we think a high-qua
 ## How can I help?
 
 There are lots of ways to help out. As the project is in very early stages of development, the best thing to do is [join the developer mailing list](http://groups.google.com/group/opentripplanner-dev) and help shape things from the ground up. You can also contribute to the wiki or stop by our IRC channel (`#opentripplanner` on Freenode or [chat through the web](http://webchat.freenode.net/?channels=opentripplanner))
+
+## What languages does OTP use?
+
+On the back-end, the primary language is Java, with some additional tools written in Python. Front-end work will be done in JavaScript.
