@@ -18,7 +18,7 @@ Stay in touch with this project using the following mailing list:
 
 
 
-[Developer discussion list](http://lists.topplabs.org/tripplanner-dev).  This list is for folks interested in a technical conversation about multi-modal trip planning, including lots of details.  <br>To join, send a message with the subject **`subscribe`** to **`tripplanner-dev@lists.topplabs.org`**. [Browse the archives online](http://lists.topplabs.org/tripplanner-dev).
+[Developer discussion list](http://groups.google.com/group/opentripplanner-dev).  This list is for folks interested in a technical conversation about multi-modal trip planning, including lots of details.
 
 
 
