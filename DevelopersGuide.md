@@ -32,6 +32,10 @@ OpenTripPlanner is a community based open source project, and we welcome all who
 
   2. Submit at least one patch to the mailing list for review. It doesn't have to be perfect, and it doesn't have be huge, but it should do something useful (e.g., fix a bug, add a new feature, make the code faster/more efficient, etc).  
 
+## Project proposals and decision making
+
+Decisions are made by the OpenTripPlanner community through a proposal and informal voting process on the  project mailing list. [Learn more](https://github.com/openplans/OpenTripPlanner/wiki/DecisionMaking).
+
 ## Project modules
 
 The OpenTripPlanner project is composed of a number of different modules. These are:
