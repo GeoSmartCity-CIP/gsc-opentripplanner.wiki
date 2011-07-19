@@ -1,5 +1,9 @@
 [[PageOutline]([PageOutline)]
 
+# Prerequisites
+
+See SettingUpEclipse.
+
 # Download Tomcat
 
 We target everything to the Java Servlet spec v2.4.  Though you can use most any compliant container, we use the Tomcat 5.5 series by default.  Download the latest version here:
