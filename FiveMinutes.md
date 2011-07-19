@@ -28,7 +28,7 @@ PORTLAND GRAPH
 
  1. NOTE: this takes awhile...but you should end up with a new Graph.obj file.
 
- 1. from here, you can run graph-vis.sh (or graph-viz.bat) to view your Graph.obj ... or ...
+ 1. run bin/graph-vis.sh (or bin\graph-viz.bat for Windows users) to view your new Graph.obj 
 
  1. bin/startup.sh (or bin\startup.bat for Windows users), then open  http://localhost:8080/opentripplanner-webapp in a web browser to see OTP route around the Portland area...
 
@@ -59,6 +59,8 @@ CUSTOM GRAPH
     <br>  b) let OTP download the .osm data for your region (based on the stop locations within your gtfs.zip file) -- to make that change, you need to un-comment the RegionBasedOpenStreetMapProviderImpl provider on line 45 of graph-builder.xml, and then comment out the StreamedFileBasedOpenStreetMapProviderImpl provider on line 65 of graph-builder.xml.  
 
  1. cd to /otp
+
+ 1. run bin/graph-vis.sh (or bin\graph-viz.bat for Windows users) to view your new Graph.obj 
 
  1. bin/build-graph.sh (or bin\build-graph.bat for Windows users)
 
