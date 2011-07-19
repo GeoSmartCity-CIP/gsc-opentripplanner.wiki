@@ -20,7 +20,7 @@
 
  
 
- * [Actual Poznan trip planner application](http://iplaner.pl/iPlaner2/)
+ * [Poznan trip planner application](http://iplaner.pl/iPlaner2/)
 
  * [Video demo of Poznan's trip planner (with custom user interface)](http://goeuropa.eu/iplaner2)
 
