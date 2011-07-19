@@ -1,16 +1,44 @@
-## Developers Guide
+# Developers Guide
 
 *Note: This page will ultimately be a full developers guide with information necessary to help developers new to OpenTripPlanner get up and running as easily as possible. For now it's mostly a stub.*
 
-### Getting the code and installation
+## Getting the code and installation
 
 See the [installation instructions](https://github.com/openplans/OpenTripPlanner/wiki/Install) for details on how to check out the code and run the tests.
 
-### Comments & Code Documentation
+## Project modules
+
+The OpenTripPlanner project is composed of a number of different modules. These are:
+
+
+
+ * *opentripplanner-routing*.  The core routing engine. This includes the vertex and edge classes and interfaces that compose the graph structure and the algorithms used for finding the shortest path in the graph.
+
+
+
+ * *[opentripplanner-graph-builder](https://github.com/openplans/OpenTripPlanner/wiki/GraphBuilder)*. This is a command-line utility used for turning raw transit and street data into a compiled graph that can be routed on. See the GraphBuilder page for more details.
+
+
+
+ * *opentripplanner-api-webapp* A web application that exposes a RESTful API for making requests to the trip planner. This module requires the opentripplanner-routing module as well as a graph object compiled by the [opentripplanner-graph-builder](https://github.com/openplans/OpenTripPlanner/wiki/GraphBuilder) module.
+
+
+
+ * *opentripplanner-webapp*. A front-end web application and user interface that communicates with the opentripplanner-api-webapp. The code is based on [TriMet's existing trip planner UI](http://ride.trimet.org). 
+
+
+
+ * *opentripplanner-gui*. A graphical interface for visualizing graph data compiled by the [opentripplanner-graph-builder](https://github.com/openplans/OpenTripPlanner/wiki/GraphBuilder) module. This is mostly helpful for troubleshooting and debugging purposes, as it allows you to quickly explore a graph.
+
+
+
+ * *opentripplanner-integration*. A set of integration sets useful used both for testing that the entire system works together and for getting started with the project quickly. The tests will automatically generate a compiled graph using GTFS and OSM data for Portland and run the API and trip planner web app so you can try out planning trips.
+
+## Comments & code documentation
 
 As a matter of [policy](ticket:93), all new methods, classes, and fields should include comments explaining what they are for and any other pertinent information. For Java code, the comments should use the [JavaDoc conventions](http://java.sun.com/j2se/javadoc/writingdoccomments). When documenting fields with getters and setters, the comments should go with the getter.
 
-### Code style
+## Code style
 
 OpenTripPlanner uses the same code formatting and style as used by both the [GeoTools](http://www.geotools.org/) and [GeoServer](htp://geoserver.org) projects. It's a minor variant of the [Sun coding convention](http://java.sun.com/docs/codeconv/). Notably, **we do not use tabs** and we allow for lines up to 100 characters wide. 
 
@@ -32,7 +60,7 @@ If you use Eclipse, you should do the following to make sure your code is automa
 
  6. Click `OK` to close the `Properties` window.
 
-### Contributing to the project
+## Contributing to the project
 
 OpenTripPlanner is a community based open source project, and we welcome all who wish to contribute. There are several ways to get involved:
 
