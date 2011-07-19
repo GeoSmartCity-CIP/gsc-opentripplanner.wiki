@@ -32,7 +32,7 @@ The open-source multi-modal trip planner.
 
 
 
-  Looking for information on OpenTripPlanner for your agency?  Then visit [OpenTripPlanner.com](http://opentripplanner.com/). 
+Looking for information on OpenTripPlanner for your agency?  Then visit [OpenTripPlanner.com](http://opentripplanner.com/).
 
 ## Mailing List
 
