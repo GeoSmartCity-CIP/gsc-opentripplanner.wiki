@@ -96,6 +96,8 @@ As of May 2011, the code is under active development, with a variety of [working
 
  * [[Tutorials]] (complete list of development tutorials)
 
+ * [FAQ](http://opentripplanner.org/wiki/FrequentlyAskedQuestions)
+
  * Mailing lists
 
  * [Developer discussion list](http://groups.google.com/group/opentripplanner-dev)
