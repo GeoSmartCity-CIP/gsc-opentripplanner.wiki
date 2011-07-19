@@ -30,6 +30,10 @@ See the [Status](https://github.com/openplans/OpenTripPlanner/wiki/Status) page 
 
 The open-source multi-modal trip planner.
 
+
+
+  Looking for information on OpenTripPlanner for your agency?  Then visit [OpenTripPlanner.com](http://opentripplanner.com/). 
+
 ## Mailing List
 
 Direct questions and comments to the [user mailing list](http://groups.google.com/group/opentripplanner-users).
