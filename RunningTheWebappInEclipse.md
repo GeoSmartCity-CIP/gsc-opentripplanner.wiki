@@ -66,7 +66,7 @@ The interface should looking something like:
 
 
 
-[[image(PlanYourTrip.png)]([image(PlanYourTrip.png))]
+![image](https://github.com/openplans/OpenTripPlanner/wiki/RunningTheWebappInEclipse/PlanYourTrip.png)
 
 
 
@@ -84,7 +84,7 @@ If your trip is successfully planned, you should see something like:
 
 
 
-[[image(TripResults.png)]([image(TripResults.png))]
+![image](https://github.com/openplans/OpenTripPlanner/wiki/RunningTheWebappInEclipse/TripResults.png)
 
 
 
