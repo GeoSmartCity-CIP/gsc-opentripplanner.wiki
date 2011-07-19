@@ -6,7 +6,7 @@ To produce JSON output, make your request with the header 'Accept : application/
 
 
 
-curl --header "Accept: application/json" "http://maps5.trimet.org/osm?mode=BICYCLE&toPlace=45.504966095685%2C-122.65434928842&fromPlace=45.511522523642%2C-122.64763303705"
+curl --header "Accept: application/json" "http://maps5.trimet.org/osm?mode=BICYCLE&toPlace=45.504966%2C-122.654349&fromPlace=45.5115225%2C-122.647633"
 
 
 
@@ -14,5 +14,5 @@ vs.
 
 
 
-curl --header "Accept: text/xml" "http://maps5.trimet.org/osm?mode=BICYCLE&toPlace=45.504966095685%2C-122.65434928842&fromPlace=45.511522523642%2C-122.64763303705"
+curl --header "Accept: text/xml" "http://maps5.trimet.org/osm?mode=BICYCLE&toPlace=45.504966%2C-122.654349&fromPlace=45.5115225%2C-122.647633"
 
