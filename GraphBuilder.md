@@ -892,7 +892,7 @@ You could also manually download the data, or use some other source of elevation
 
 ## Performance
 
-The configurations above are intended for testing your graph.  For production use, we have an option which makes trip planning faster, at the cost of making graph building much slower.  To use it, first decide which modes you wish to optimize for.  The tradeoff is between on one hand graph building speed and memory usage, and on the other hand trip number of modes.  More modes means slower and larger graphs.
+The configurations above are intended for testing your graph.  For production use, we have an option which makes trip planning faster, at the cost of making graph building much slower.  To use it, first decide which modes you wish to optimize for.  The tradeoff is between on one hand graph building speed and memory usage, and on the other hand trip number of modes.  More modes means slower and larger graphs.  Larger graphs will also take up more space on disk, but this should rarely matter, as disk space is much cheaper than RAM.
 
 
 
