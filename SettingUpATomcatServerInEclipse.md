@@ -18,7 +18,7 @@ Under the general Eclipse "Preferences..." menu item, browse to "Server -> Runti
 
 
 
-![image](https://github.com/openplans/OpenTripPlanner/wiki/SettingUpATomcatServerInEclipse/ServerRuntimeEnvironments)
+![image](https://github.com/openplans/OpenTripPlanner/wiki/SettingUpATomcatServerInEclipse/ServerRuntimeEnvironments.png)
 
 
 
@@ -26,7 +26,7 @@ Click "Add" to add a new runtime.  Select the "Apache Tomcat v5.5" runtime.
 
 
 
-![image](https://github.com/openplans/OpenTripPlanner/wiki/SettingUpATomcatServerInEclipse/SelectAServerRuntime)
+![image](https://github.com/openplans/OpenTripPlanner/wiki/SettingUpATomcatServerInEclipse/SelectAServerRuntime.png)
 
 
 
@@ -34,7 +34,7 @@ Once selected, you need to specify the path to your download of Tomcat:
 
 
 
-![image](https://github.com/openplans/OpenTripPlanner/wiki/SettingUpATomcatServerInEclipse/ServerRuntimePath)
+![image](https://github.com/openplans/OpenTripPlanner/wiki/SettingUpATomcatServerInEclipse/ServerRuntimePath.png)
 
 # Creating a New Server Instance
 
@@ -42,7 +42,7 @@ We need to open the "Server" view so that we can add a new server instance.  In 
 
 
 
-![image](https://github.com/openplans/OpenTripPlanner/wiki/SettingUpATomcatServerInEclipse/AddNewServer)
+![image](https://github.com/openplans/OpenTripPlanner/wiki/SettingUpATomcatServerInEclipse/AddNewServer.png)
 
 
 
@@ -66,7 +66,7 @@ In the Server Locations tab, change to "Use a custom location" and select a more
 
  
 
-![image](https://github.com/openplans/OpenTripPlanner/wiki/SettingUpATomcatServerInEclipse/SetServerPath)
+![image](https://github.com/openplans/OpenTripPlanner/wiki/SettingUpATomcatServerInEclipse/SetServerPath.png)
 
 
 
@@ -78,7 +78,7 @@ We now want to add project modules to the server so the server can host their co
 
 
 
-![image](https://github.com/openplans/OpenTripPlanner/wiki/SettingUpATomcatServerInEclipse/AddWebappModules)
+![image](https://github.com/openplans/OpenTripPlanner/wiki/SettingUpATomcatServerInEclipse/AddWebappModules.png)
 
 
 
