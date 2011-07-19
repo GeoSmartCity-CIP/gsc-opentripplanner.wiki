@@ -18,7 +18,7 @@ Under the general Eclipse "Preferences..." menu item, browse to "Server -> Runti
 
 
 
-**image goes here**
+![image](https://github.com/openplans/OpenTripPlanner/wiki/SettingUpATomcatServerInEclipse/ServerRuntimeEnvironments)
 
 
 
@@ -26,7 +26,7 @@ Click "Add" to add a new runtime.  Select the "Apache Tomcat v5.5" runtime.
 
 
 
-**image goes here**
+![image](https://github.com/openplans/OpenTripPlanner/wiki/SettingUpATomcatServerInEclipse/SelectAServerRuntime)
 
 
 
@@ -34,7 +34,7 @@ Once selected, you need to specify the path to your download of Tomcat:
 
 
 
-**image goes here**
+![image](https://github.com/openplans/OpenTripPlanner/wiki/SettingUpATomcatServerInEclipse/ServerRuntimePath)
 
 # Creating a New Server Instance
 
@@ -42,11 +42,11 @@ We need to open the "Server" view so that we can add a new server instance.  In 
 
 
 
-**image goes here**
+![image](https://github.com/openplans/OpenTripPlanner/wiki/SettingUpATomcatServerInEclipse/AddNewServer)
 
 
 
-Keep the host name as "localhost", select the "Apache Tomcat v5.5 Server" as the type, name the server whatever you like ("onebusaway" perhaps?), and make sure the Server runtime you installed is selected in the drop down list.  Click "Finish" and there should now be a server entry with the name you specified in the "Servers" window.
+Keep the host name as "localhost", select the "Apache Tomcat v5.5 Server" as the type, name the server whatever you like ("opentripplanner" perhaps?), and make sure the Server runtime you installed is selected in the drop down list.  Click "Finish" and there should now be a server entry with the name you specified in the "Servers" window.
 
 # More Server Setup
 
@@ -66,7 +66,7 @@ In the Server Locations tab, change to "Use a custom location" and select a more
 
  
 
-**image goes here**
+![image](https://github.com/openplans/OpenTripPlanner/wiki/SettingUpATomcatServerInEclipse/SetServerPath)
 
 
 
@@ -78,11 +78,11 @@ We now want to add project modules to the server so the server can host their co
 
 
 
-**image goes here**
+![image](https://github.com/openplans/OpenTripPlanner/wiki/SettingUpATomcatServerInEclipse/AddWebappModules)
 
 
 
-Add any or all of the OneBusAway webapp projects that you wish to work with.
+Add any or all of the OpenTripPlanner webapp projects that you wish to work with.
 
 # Starting and Stopping the Server
 
