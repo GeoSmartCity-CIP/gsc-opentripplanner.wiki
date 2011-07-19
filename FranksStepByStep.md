@@ -1,3 +1,29 @@
+**JUMP START OTP w/pre-built binaries**
+
+First try this: TwoMinutes
+
+Then try: FiveMinutes
+
+
+
+**BUILD OTP** (on your local PC)
+
+
+
+
+
+
+
+
+
+=================================================================
+
+NOTE: below are old instructions that don't seem to work anymore
+
+=================================================================
+
+
+
 
 
 **BUILD OTP** (on your local PC)
@@ -52,22 +78,3 @@ NOTE: if you don't have either of these XML files in /opentripplanner/opentrippl
 
 
 
-<br><br>
-
-**SERVER SETUP of OTP**
-
-<br>
-
-======================
-
-
-
-7. Move the following over to the server (that has TOMCAT installed on it):
-
- * Contents of folder (c:)/home/otp/graph to server (same path)
-
- * 
-
-
-
-8. xxx
