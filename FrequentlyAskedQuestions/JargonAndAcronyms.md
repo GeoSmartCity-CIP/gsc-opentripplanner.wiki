@@ -10,7 +10,9 @@ What does xyz mean?
 
 Google Transit Feed Specification
 
-<br>[http://groups.google.com/group/gtfs-changes/browse_thread/thread/a1bffb3083af3b15 renamed General Transit Feed Specification?}
+<br>[renamed](http://groups.google.com/group/gtfs-changes/browse_thread/thread/a1bffb3083af3b15) General Transit Feed Specification ?
+
+<br>http://code.google.com/transit/spec/transit_feed_specification.html
 
 <br>Common format for transit schedules and related data.
 
