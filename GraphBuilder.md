@@ -18,6 +18,14 @@ org.opentripplanner.graph_builder.GraphBuilderMain
 
 
 
+To run the module in Eclipse, select the opentripplanner-graph-builder module in Eclipse and then choose Run -> Run Configurations. You'll get the run configuration window. Select Java Application from the left pane and then click the "New launch configuration" button (the little document icon with a +). This will create a new configuration, which should have project already filled in as "opentripplanner-graph-builder" (if it doesn't, you can click browse to set it manually). Click "Search" next to the field for the main class; this should automatically find the GraphBuilderMain class for you.
+
+
+
+The last thing you'll want to do is click on the "Arguments" tab and put the full path to your XML config file under "Program arguments" and put "-Xmx1024m" under "VM arguments" (that sets the max RAM for the graph building process to 1GB; you can set this to be more or less depending on how much RAM you have and how big of a graph you're building).
+
+
+
 The main class expects the path to an XML file that defines the recipes for building the graph.  Let's start with a simple example:
 
 
