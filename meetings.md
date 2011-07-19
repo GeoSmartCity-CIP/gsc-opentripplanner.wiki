@@ -4,7 +4,7 @@ We have brief technical conference call meetings Fridays at 1:30pm PST/4:30pm ES
 
 
 
-**Next meeting:** [March 26, 2010](https://github.com/openplans/OpenTripPlanner/wiki/m3-26-10)
+**Next meeting:** [April 9, 2010](https://github.com/openplans/OpenTripPlanner/wiki/m4-9-10)
 
 ### How the agenda works*
 
@@ -15,6 +15,8 @@ We have brief technical conference call meetings Fridays at 1:30pm PST/4:30pm ES
 *Agenda items'': Anyone is welcome to add an item to the agenda. Every agenda item should be associated with a ticket; if a ticket doesn't already exist for what you want to discuss, create a new one. You can add a ticket to the agenda by adding a special keyword to the ticket in the form `agenda-MM-DD-YY`. For example, if you wanted to add an item to the meeting for October 30, 2009, you would add the keyword `agenda-10-30-09` to the ticket. 
 
 ### Previous meetings
+
+ * [March 26, 2010](https://github.com/openplans/OpenTripPlanner/wiki/m3-26-10)
 
  * [March 19, 2010](https://github.com/openplans/OpenTripPlanner/wiki/m3-19-10)
 
