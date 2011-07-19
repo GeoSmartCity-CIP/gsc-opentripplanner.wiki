@@ -62,6 +62,8 @@ As a matter of [policy](ticket:93), all new methods, classes, and fields should 
 
 ## Code style
 
+### Java
+
 OpenTripPlanner uses the same code formatting and style as used by both the [GeoTools](http://www.geotools.org/) and [GeoServer](htp://geoserver.org) projects. It's a minor variant of the [Sun coding convention](http://java.sun.com/docs/codeconv/). Notably, **we do not use tabs** and we allow for lines up to 100 characters wide. 
 
 
@@ -81,6 +83,44 @@ If you use Eclipse, you should do the following to make sure your code is automa
  5. Click `Import...`, select the `formatter.xml` file you downloaded above, and click `Open`.
 
  6. Click `OK` to close the `Properties` window.
+
+### JavaScript
+
+As of #206, we follow [Crockford's JavaScript code conventions](http://javascript.crockford.com/code.html). Further guidelines include:
+
+
+
+ * All .js source files should contain one class only
+
+ * Capitalize the class name, as well as the source file name (a la Java)
+
+ * Include the GNU LGPL header at top of file, i.e., `/* This program is free software:...*/`
+
+ * Include the namespace definition in each and every file: `otp.namespace("otp.configure");`
+
+ * Include a class comment. For example,                                                                                                      
+
+/**
+
+ * Configure Class
+
+ *
+
+ * Purpose is to allow a generic configuration object to be read via AJAX/JSON, and inserted into an Ext Store
+
+ * The implementation is TriMet route map specific...but replacing ConfigureStore object (or member variables) with
+
+ * another implementation, will give this widget flexibility for other uses beyond the iMap.
+
+ *
+
+ * @class
+
+ */
+
+
+
+*Note: There is still a lot of code following other style conventions. We are reformatting as we write new code and refactor.*
 
 ## Contributing to the project
 
