@@ -12,21 +12,21 @@
 
 
 
- * [Portland TriMet demo](http://maps5.trimet.org/otp/)
-
-
-
  * [Ottawa Green Trip Planner](http://athabasca.uwaterloo.ca/greentripplanner/)
 
+
+
+ * [Portland TriMet demo](http://maps5.trimet.org/otp/)
+
  
-
- * [Smartrip Transport for Dublin journey planner](http://www.smartrip.ie)
-
-
 
  * [Actual Poznan trip planner application](http://iplaner.pl/iPlaner2/)
 
  * [Video demo of Poznan's trip planner (with custom user interface)](http://goeuropa.eu/iplaner2)
+
+
+
+ * [Smartrip Transport for Dublin journey planner](http://www.smartrip.ie)
 
 
 
