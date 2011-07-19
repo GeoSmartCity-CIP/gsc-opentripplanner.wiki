@@ -12,7 +12,7 @@ Easiest way to build a graph and get the web ui up and running is the following:
 
 
 
- 2. download https://svn.opentripplanner.org/releases/current.zip to the c:/ directory
+ 2. download https://svn.opentripplanner.org/releases/current.zip (large 90M file) to the c:/ directory
 
     unzip current.zip
 
