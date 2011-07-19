@@ -44,9 +44,9 @@ See the NYC [demo](http://demo.opentripplanner.org), and also a list of other [w
 
 <br>Hint: right-click with your mouse to select start and end points.
 
-![image](https://github.com/openplans/OpenTripPlanner/wiki/Demos/screenshot.png)
-
 ## Download
+
+![image](https://github.com/openplans/OpenTripPlanner/wiki/Demos/screenshot.png)
 
 $ wget http://svn.opentripplanner.org/releases/current.zip
 
