@@ -4,7 +4,7 @@ If you haven't already, please see the [2 minute introduction](https://github.co
 
 
 
-The intent of this 5 minute lesson is to build your own Graph.obj, first using the TriMet data...then using a transit agency GTFS file or your choosing.  Going past our 5 minutes, we'll dive into adding elevation data to your graph, and performance tuning via contraction hierarchies (see below).
+The intent of this 5 minute lesson is to build your own Graph.obj, first using the TriMet data...then using a transit agency GTFS file of your choosing.  Going past our 5 minutes, we'll dive into adding elevation data to your graph, and performance tuning via contraction hierarchies (see below).
 
 
 
