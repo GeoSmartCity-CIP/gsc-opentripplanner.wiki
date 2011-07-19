@@ -1,7 +1,5 @@
 # Developers Guide
 
-[[TOC()]([TOC())]
-
 
 
 This page contains developer-centric information about the OpenTripPlanner project.
@@ -90,7 +88,7 @@ The OpenTripPlanner project is composed of a number of different modules. These 
 
 If you're not super familiar with transit, GIS, etc, you may want to learn some of the jargon
 
-<br> [Jargon and Acronyms](FrequentlyAskedQuestions/JargonAndAcronyms)
+<br> [[JargonAndAcronyms]]
 
 ## Tickets and checkins
 
@@ -150,24 +148,16 @@ As of #206, we follow [Crockford's JavaScript code conventions](http://javascrip
 
  * Include a class comment. For example,                                                                                                      
 
-/**
-
- * Configure Class
-
- *
-
- * Purpose is to allow a generic configuration object to be read via AJAX/JSON, and inserted into an Ext Store
-
- * The implementation is TriMet route map specific...but replacing ConfigureStore object (or member variables) with
-
- * another implementation, will give this widget flexibility for other uses beyond the iMap.
-
- *
-
- * @class
-
- */
-
-
+{{{
+    /**
+     * Configure Class
+     *
+     * Purpose is to allow a generic configuration object to be read via AJAX/JSON, and inserted into an Ext Store
+     * The implementation is TriMet route map specific...but replacing ConfigureStore object (or member variables) with
+     * another implementation, will give this widget flexibility for other uses beyond the iMap.
+     *
+     * @class
+     */
+}}}
 
 *Note: There is still a lot of code following other style conventions. We are reformatting as we write new code and refactor.*
