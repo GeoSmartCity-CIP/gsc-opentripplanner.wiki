@@ -34,6 +34,10 @@ The OpenTripPlanner project is composed of a number of different modules. These 
 
  * *opentripplanner-integration*. A set of integration sets useful used both for testing that the entire system works together and for getting started with the project quickly. The tests will automatically generate a compiled graph using GTFS and OSM data for Portland and run the API and trip planner web app so you can try out planning trips.
 
+## Tickets and checkins
+
+All checkins should reference a specific ticket (decided in #175). For example, `"Fixes #9999 (spaceships aren't support by routing engine)"`. If no ticket exists for the feature or bug your code implements or fixes, you should [create a new ticket](http://www.opentripplanner.org/newticket) prior to checking in.
+
 ## Comments & code documentation
 
 As a matter of [policy](ticket:93), all new methods, classes, and fields should include comments explaining what they are for and any other pertinent information. For Java code, the comments should use the [JavaDoc conventions](http://java.sun.com/j2se/javadoc/writingdoccomments). When documenting fields with getters and setters, the comments should go with the getter.
