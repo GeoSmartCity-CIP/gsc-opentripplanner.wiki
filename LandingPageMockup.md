@@ -34,13 +34,15 @@ The open-source multi-modal trip planner.
 
 ## Mailing List
 
-Direct technical questions and comments to the user list <a href="http://groups.google.com/group/graphserver">OpenTripPlanner Google Group</a>.
-
-User questions and comments to the <a href="http://groups.google.com/group/graphserver">OpenTripPlanner Google Group</a>.
+Direct questions and comments to the user [mailing list](http://groups.google.com/group/opentripplanner-users).
 
 ## Download
 
 <pre style="background-color:#F5F5F5"> $ wget  </pre> 
+
+## Demos
+
+Explore [live demos](https://github.com/openplans/OpenTripPlanner/wiki/Demos) of the software and [provide feedback](mailto:feedback@opentripplanner.org)
 
 ## Code Repository
 
@@ -54,5 +56,11 @@ User questions and comments to the <a href="http://groups.google.com/group/graph
 
 released under the [LGPL](http://www.gnu.org/licenses/lgpl-3.0.txt). The project is a collaborative effort among [TriMet](http://trimet.org), [OpenPlans](http://openplans.org), and the developers of [FivePoints](http://fpdev.org/), [OneBusAway](http://onebusaway.org/), [Graphserver](http://bmander.github.com/graphserver/), and [byCycle](http://project.bycycle.org/).
 
+## Contact
 
+IRC channel
+
+ * `#opentripplanner` on Freenode
+
+ * You can connect using your favorite IRC client or [chat through the web](http://webchat.freenode.net/?channels=opentripplanner) (just enter a username and click *Connect*)
 
