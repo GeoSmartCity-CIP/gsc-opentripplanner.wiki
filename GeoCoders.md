@@ -36,7 +36,7 @@ http://www.ibm.com/developerworks/opensource/library/j-spatial/index.html <br>
 
 **Open Data**<br>
 
-[GeoNames](http://www.geonames.org/) <br>
+[GeoNames](http://www.geonames.org/) (services: http://www.geonames.org/export/ws-overview.html) <br>
 
 http://wiki.osgeo.org/wiki/Public_Geospatial_Data_Project <br>
 
