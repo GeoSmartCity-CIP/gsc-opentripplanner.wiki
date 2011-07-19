@@ -4,7 +4,7 @@ An issue-tracker and wiki for OpenTripPlanner, an **open source multi-modal trip
 
 ## Status
 
-OpenTripPlanner is presently at version 0.1.  It can plan trips via bicycle, walking, and public transit.  It can plan wheelchair accessible trips.  It takes into account elevation, transit mode preferences, and maximum walking times, as well as bicycle safety features (bike lanes) where available.  Transit data comes from GTFS, and street data can come from [Open Street Map](http://www.openstreetmap.org) or ESRI Shapefiles. It plans trips in a medium-sized city in under 100 milliseconds.  And it's got a whiz-bang front-end featuring a slippy map.
+OpenTripPlanner is presently at version 0.2.  It can plan trips via bicycle, walking, and public transit.  It can plan wheelchair accessible trips.  It takes into account elevation, transit mode preferences, and maximum walking distances, as well as bicycle safety features (bike lanes) where available.  Transit data comes from GTFS, and street data can come from [OpenStreetMap](http://www.openstreetmap.org) or ESRI Shapefiles. It plans trips in a medium-sized city in under 100 milliseconds. The back-end exposes a RESTful API that supports both JSON and XML responses. And it's got a whiz-bang front-end featuring a slippy map.
 
 
 
