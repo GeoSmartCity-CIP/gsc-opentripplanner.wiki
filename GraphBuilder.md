@@ -2,15 +2,7 @@
 
 # Graph Builder
 
-The GraphBuidler is a command line tool for configuring and building the trip planner graph and any other artifacts necessary for trip planning.  The tool takes an XML configuration file that describes what features will be included in the graph and where the graph will be saved.
-
-
-
-**NOTE: The GraphBuilder is currently only available in the following svn branch:**
-
-
-
-https://svn.opentripplanner.org/branches/bdferris/graph-builder
+The GraphBuilder is a command line tool for configuring and building the trip planner graph and any other artifacts necessary for trip planning.  The tool takes an XML configuration file that describes what features will be included in the graph and where the graph will be saved.
 
 
 
