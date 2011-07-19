@@ -52,9 +52,5 @@ So what needs to be customized is geoserver's response back to the extended api.
 
  * footer.ftl - empty file
 
- * content.ftl - <#list features as feature>
-
-                      ${feature.fid}
-
-                    </#list>
+ * content.ftl - <#list features as feature>${feature.fid} </#list>
 
