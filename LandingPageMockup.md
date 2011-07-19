@@ -50,3 +50,9 @@ User questions and comments to the <a href="http://groups.google.com/group/graph
 
 ![image](https://github.com/openplans/OpenTripPlanner/wiki/Demos/screenshot.png)
 
+## About
+
+released under the [LGPL](http://www.gnu.org/licenses/lgpl-3.0.txt). The project is a collaborative effort among [TriMet](http://trimet.org), [OpenPlans](http://openplans.org), and the developers of [FivePoints](http://fpdev.org/), [OneBusAway](http://onebusaway.org/), [Graphserver](http://bmander.github.com/graphserver/), and [byCycle](http://project.bycycle.org/).
+
+
+
