@@ -30,7 +30,7 @@ You can also join our IRC channel, `#opentripplanner`, on Freenode. You can conn
 
 ## Code
 
-This project will aim to collaborate with following existing open source transit/routing projects (among others):
+This project will aim to collaborate with the following existing open source transit/routing projects (among others):
 
 ### [FivePoints](http://fpdev.org/)
 
