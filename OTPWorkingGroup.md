@@ -1,12 +1,24 @@
 ## Proposed Agenda for OpenTripPlanner Workshop July 13-15, 2011
 
-Web Conference Information (password otp2011) <br>
+Thursday Web Conference Information (No reg required, use password otp2011) <br>
 
 [https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=666790132](https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=666790132)
 
 
 
+Friday Web conference info <br>
+
+Please register first on left side of this page:<br>
+
+
+
+[https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=661984429](https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=661984429)
+
+
+
 Problems with the webex conference contact Bibiana McHugh at mchughb @ trimet.org 
+
+
 
 
 
