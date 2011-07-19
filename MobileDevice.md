@@ -1,0 +1,1 @@
+Phone / Tablet hardware, for example GoogleAndroid.
