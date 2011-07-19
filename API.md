@@ -12,6 +12,10 @@
 
  * Should there be an option to return multiple routes? If so, should all information (e.g., the narrative, geometry, etc) be returned at once for all routes? If not, how should this be handled?
 
+ * How to handle multiple languages (English, Spanish, etc)?
+
+ * How to handle calls from mobile clients which may only want text-based instructions
+
 ### get_trip
 
 *Input:* (`origin`, `destination`, `TravelOptions`, `ReturnOptions`)
