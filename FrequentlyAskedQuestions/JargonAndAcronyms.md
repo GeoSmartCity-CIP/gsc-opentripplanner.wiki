@@ -4,7 +4,7 @@
 
 What does xyz mean?
 
-## Transit Jargon
+## Transit and Geographic Jargon
 
 ### OTP
 
@@ -19,5 +19,15 @@ National Elevation Dataset
 <br> Used to grab the elevation of GPS coordinates for the United States.
 
 <br> Necessary because consumer GPS are not good at collecting accurate elevation readings.
+
+### OSM
+
+Open Street Map
+
+<br> http://www.openstreetmap.org/
+
+<br> Project to create free, editable maps of the world
+
+<br> Data is available under Creative Commons (CC-BY-SA) 
 
 ## Technical Jargon
