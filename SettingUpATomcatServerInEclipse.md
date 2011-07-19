@@ -2,7 +2,7 @@
 
 # Prerequisites
 
-See SettingUpEclipse.
+See GettingStartedEclipse.
 
 # Download Tomcat
 
