@@ -1,27 +1,55 @@
 
 
-**BUILD OTP**
+**BUILD OTP** (on your local PC)
 
 <br>
 
 =========
 
-0. install apache maven (need a recent version, like 2.2.1...else you'll run into a lot of problems that are not readily apparent)
+1. install apache maven (need a recent version, like 2.2.1...else you'll run into a lot of problems that are not readily apparent)
 
 
 
-1. svn co https://svn.opentripplanner.org/trunk opentripplanner
+2. svn co https://svn.opentripplanner.org/trunk opentripplanner
 
 
 
-2. edit the following:
+3. edit the following:
 
- -
+ * opentripplanner/opentripplanner-integration/pom.xml (~line 148 ... change comments so that cargo.jvmargs is pointing to the longer debug argument string)
+
+ * opentripplanner/opentripplanner-gui/pom.xml (!line 63 ... comment out the huge waste of time jar-with-dependencies plugin)
+
+ * opentripplanner/opentripplanner-graph-builder/pom.xml (!line 93 ... comment out the huge waste of time jar-with-dependencies plugin)
 
 
 
-3. mvn integration-test -DskipTests (NOTE: case is very important here)
+
+
+4. Edit two XML files in /opentripplanner/opentripplanner-integration/src/main/resources/(graph-builder.xml & data-sources.xml).  We want to have the graph in a reliable place on both development and production servers.  I designated this:
 
 
 
-4.  
+    <bean id="graphBundle" class="org.opentripplanner.model.GraphBundle">
+
+        <property name="path" value="/home/otp/graph" />
+
+    </bean>
+
+
+
+NOTE: if you don't have either of these XML files in /opentripplanner/opentripplanner-integration/src/main/resources, look in the directory /opentripplanner/opentripplanner-integration/src/defaults/resources/ and edit the files there.
+
+
+
+5. mvn integration-test -DskipTests (NOTE: case is very important here)
+
+
+
+6. http://localhost:8080/opentripplanner-api-webapp/ws/plan?fromPlace=45.52123,-122.67611&toPlace=45.514284,-122.68019
+
+
+
+7. Move the following over to the server (that has TOMCAT installed on it):
+
+  
