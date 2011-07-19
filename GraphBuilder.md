@@ -436,6 +436,52 @@ We specify the shapefile path as in the first example.  In the second example, w
 
 Note the comma separating the travel permissions in the case map.
 
+
+
+==== Options available for the ShapefileStreetSchema ====
+
+
+
+**nameAttribute** (required): The attribute (e.g., "FULL_NAME") in the shapefile whose values should be used to name the streets (e.g., "Degraw St.").
+
+
+
+**nameConverter** (optional): A converter to use to extract the street name attribute from the shapefile. Specifying a `nameConverter` is optional, however, if you do specify one, you should *not* specify a `nameAttribute`. The most common use of a `nameConverterer` is to handle data sets that have unnamed streets for which you want to provide a default value. For example, the following configuration would name streets using the values in the FULL_NAME attribute. If FULL_NAME is missing for a street segment, it will name the segment "Unnamed street."
+
+
+
+<property name="nameConverter">
+
+    <bean class="org.opentripplanner.graph_builder.impl.shapefile.StringAttributeFeatureConverter">
+
+       <property name="attributeName" value="FULL_NAME" />
+
+       <property name="defaultValue" value="Unnamed street" />
+
+    </bean>
+
+</property>
+
+
+
+**idAttribute** (required): The attribute (e.g., "LOCALID") in the shapefile that uniquely identifies the feature. 
+
+
+
+**idConverter** (optional): The converter to use to extract the ID attribute from the shapefile. See the description for `nameConverter` above. If you specify an `idConverter`, you should *not* specify a separate `idAttribute`.
+
+
+
+**permissionConverter** (optional): The converter to use when setting the traversal permissions for street segments. For instance, a direction attribute can be used to make certain streets traversable by bikes only in one direction. Alternatively, a street type attribute could be used to make certain streets (e.g., highways) inaccessible to pedestrians. For cases like these, you can use a `CaseBasedTraversalPermissionConverter`. If you want to set the traversal permissions based on a combination of different attributes in the shapefile (e.g., street type and street direction), you can use a `CompositeConverter` along with multiple `CaseBasedTraversalPermissionConverter`s.
+
+
+
+**bicycleSafetyConverter** (optional): The converter to use when setting the relative safety of street segments for bicycling. For example, you can specify that separated bike lanes are twice as safe as regular streets, and that streets marked in the shapefile as "DANGEROUS" are 10 less safe than a regular street. This information will be used by the trip planner when planning bike trips based on safety to prefer separated bike lanes and avoid dangerous streets. *Note:* The `bicycleSafetyConverter` only affects the relative weights given to street segments and does not affect the street segments' traversal permissions. That is, even if you say that all streets marked as "DANGEROUS" are 100 times less safe than a regular street, it is still possible that the trip planner will recommend a segment marked "DANGEROUS." If you want to guarantee that certain streets are never used by certain modes of transportation, you should do so using the `permissionConverter`.
+
+
+
+**slopeOverrideConverter** (optional): Converter to use to override the slope associated with certain streets segments. This is useful in helping to correct erroneous elevation data. For instance, a `slopeOverrideConverter` can be used to set the slope of all bridges and underpasses to zero (i.e., flat) when the slope calculated from the elevation data is off.
+
 ### Joined shapefiles
 
 Sometimes your bike lane data will be in a separate shapefile from your streets.  In this case, you want to *join* the files.  Each street segment will have some key, which will appear in both files (perhaps under different names).  
