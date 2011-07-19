@@ -2,7 +2,7 @@
 
 ## Setting Up Eclipse
 
-To start, make sure you are using the latest version of Eclipse, available at http://eclipse.org/downloads/
+To start, make sure you are using the latest version of Eclipse, available at http://eclipse.org/downloads/ .  If you plan on doing development work on the OpenTripPlanner web interfaces (either the REST API or the user webapp), it might be helpful to download the "Eclipse IDE for Java EE Developers" flavor of Eclipse, as it includes many of the necessary plugins for webapp development.
 
 
 
@@ -24,7 +24,7 @@ Next, you'll need to have a few Eclipse plugins installed to help with developme
 
  * WST plugins - Web Standards Tools, part of Eclipse's [Web Tools Project](http://www.eclipse.org/webtools/)
 
- * For the unitiated, this isn't very helpful. Please spell out in more detail how to install the necessary parts of WST.
+ * If these weren't included with your Eclipse distribution already, you can install them by selecting the "Galileo" update site and installing everything under "Web, XML, and Java EE Development"
 
 
 
