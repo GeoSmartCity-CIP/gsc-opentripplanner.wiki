@@ -20,9 +20,11 @@ Next, you'll need to have a few Eclipse plugins installed to help with developme
 
  * Maven plugin - use M2Eclipse at http://m2eclipse.codehaus.org/
 
- * Eclipse update site: http://m2eclipse.sonatype.org/update/
+ * Eclipse update site: http://m2eclipse.sonatype.org/sites/m2e/
 
  * Must include these Maven 'optional' components:
+
+ * Eclipse OPTIONAL COMPONENTS update site: http://m2eclipse.sonatype.org/sites/m2e-extras
 
  * Maven SCM handler for Subclipse
 
