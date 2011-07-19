@@ -392,7 +392,25 @@ The [OSM Wiki](http://wiki.openstreetmap.org/wiki/Key:cycleway) has more informa
 
 ### Slope override
 
-OTP does not yet support slope override for OSM.
+Just add a list of tags for which slope should be ignored.  The classic case of this is, of course, bridges, but there may be others.
+
+
+
+   <bean id="osmBuilder" class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
+
+...
+
+        <property name="slopeOverride">
+
+          <list>
+
+            <value>bridge=yes</value>
+
+          </list>
+
+        </property>
+
+    </bean>
 
 ### OSM API server
 
