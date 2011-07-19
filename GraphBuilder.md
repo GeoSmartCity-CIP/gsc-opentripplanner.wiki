@@ -806,3 +806,44 @@ You could also manually download the data, or use some other source of elevation
 
 </beans>
 
+## Performance
+
+The configurations above are intended for testing your graph.  For production use, we have an option which makes trip planning faster, at the cost of making graph building much slower.  To use it, first decide which modes you wish to optimize for.  The tradeoff is between on one hand graph building speed and memory usage, and on the other hand trip number of modes.  More modes means slower and larger graphs.
+
+
+
+    <bean id="graphBuilderTask" class="org.opentripplanner.graph_builder.GraphBuilderTask">
+
+        <property name="modes">
+
+          <list>
+
+          <bean class="org.opentripplanner.routing.contraction.ModeAndOptimize">
+
+            <constructor-arg><value>WALK</value></constructor-arg>
+
+            <constructor-arg><value>QUICK</value></constructor-arg>
+
+          </bean>
+
+          <bean class="org.opentripplanner.routing.contraction.ModeAndOptimize">
+
+            <constructor-arg><value>BICYCLE</value></constructor-arg>
+
+            <constructor-arg><value>QUICK</value></constructor-arg>
+
+          </bean>
+
+          <bean class="org.opentripplanner.routing.contraction.ModeAndOptimize">
+
+            <constructor-arg><value>BICYCLE</value></constructor-arg>
+
+            <constructor-arg><value>SAFE</value></constructor-arg>
+
+          </bean>
+
+          </list>
+
+        </property>
+
+        <property name="contractionFactor" value="0.992" />
