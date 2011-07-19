@@ -28,6 +28,10 @@ There are lots of ways to help out. As the project is in very early stages of de
 
 On the back-end, the primary language is Java, with some additional tools written in Python. Front-end work will be done in JavaScript.
 
+## What license is OTP released under?
+
+OpenTripPlanner is released under [version 3 of the LGPL](http://www.gnu.org/licenses/lgpl-3.0.txt).
+
 ## Google Analytics Account
 
 I (Frank Purcell) grabbed a GA key for http://opentripplanner.org, UA-11476476
