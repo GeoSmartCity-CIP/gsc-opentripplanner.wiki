@@ -4,11 +4,11 @@ Intent is to get OTP running on your system with pre-built data (for Portland, O
 
 
 
- 1. Download http://maps5.trimet.org/otp-dev/current.zip (~30 megs).
+ 1. Download http://maps5.trimet.org/otp-dev/current.zip (~90 megs).
 
  1. Unzip the contents to the / directory (or C:\ for Windows users).
 
- 1. Download a pre-built Graph.org file from http://maps5.trimet.org/otp-dev/Graph.obj (~90 megs)
+ 1. Download a pre-built Graph.org file from http://maps5.trimet.org/otp-dev/Graph.obj (~300 megs)
 
  1. Move Graph.obj to /otp/Graph.obj
 
