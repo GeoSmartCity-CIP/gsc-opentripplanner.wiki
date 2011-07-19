@@ -54,4 +54,4 @@ We throw around a lot of transit and technical terms. Find out what they mean:
 
 ## OTP is too slow.  Can I make it faster?
 
-[Yes](GraphBuilder#Performance)
+Please see [[GraphBuilder#Performance]] and [[JVMPerformance]]
