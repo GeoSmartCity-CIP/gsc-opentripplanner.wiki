@@ -8,57 +8,91 @@
 
 The software currently:
 
- * Plans true multi-modal trips combining walking, biking and transit
+ * Plans multi-modal walking, biking and transit trips
 
- * Plans wheelchair accessible trips
+ * Takes road type, bike lane, and elevation data into account
 
- * Plans depart by/arrive by trips
+ * Shows elevation maps for bike trips
 
- * Takes road type, bike lane, and elevation data into account when planning bike trips
-
- * Show elevation maps for bike trips
-
- * Imports data from GTFS, shapefiles, OpenStreetMap, and the National Elevation Dataset
+ * Imports data from GTFS, shapefiles, OpenStreetMap and the National Elevation Dataset
 
  * Plans trips in about 100ms in a moderate sized city
 
- * Exposes a [RESTful API](http://www.opentripplanner.org/apidoc) (XML and JSON), which other apps or front-ends can build on
+ * Exposes a RESTful API (XML and JSON), which other apps or front-ends can build on
 
 
 
 See the [Status](https://github.com/openplans/OpenTripPlanner/wiki/Status) page for more information and the [Roadmap](http://www.opentripplanner.org/roadmap) for what's next.  
 
-## Looking for information on OpenTripPlanner for your agency?
-
-Visit [OpenTripPlanner.com](http://opentripplanner.com/).
-
-## Welcome
-
-[OpenTripPlanner](https://github.com/openplans/OpenTripPlanner/wiki/About) is an **open source multi-modal trip planner** released under the [LGPL](http://www.gnu.org/licenses/lgpl-3.0.txt). The project is a collaborative effort among [TriMet](http://trimet.org), [OpenPlans](http://openplans.org), and the developers of [FivePoints](http://fpdev.org/), [OneBusAway](http://onebusaway.org/), [Graphserver](http://bmander.github.com/graphserver/), and [byCycle](http://project.bycycle.org/).
 
 
+<h1 style="font-size: 160%; font-variant: small-caps; letter-spacing: 0.13em; font-family: 'Lucida Grande', Verdana, Geneva, Lucida, Helvetica, sans-serif;">OpenTripPlanner (OTP)</h1>
 
- * **[Learn more](https://github.com/openplans/OpenTripPlanner/wiki/About)** about the project
+An open source multi-modal trip planner, which runs on both Linux and Windows operating systems.  (Looking for information on OpenTripPlanner for your agency?  Then visit [OpenTripPlanner.com](http://opentripplanner.com/)).
 
- * Get involved by participating as a [developer](https://github.com/openplans/OpenTripPlanner/wiki/DevelopersGuide)
+## Contact Info
 
- * Join our [mailing list](http://groups.google.com/group/opentripplanner-users) or [developer list](http://groups.google.com/group/opentripplanner-dev)
+Send questions and comments to the [user mailing list](http://groups.google.com/group/opentripplanner-users).  
 
- * Explore [live demos](https://github.com/openplans/OpenTripPlanner/wiki/Demos) of the software and [provide feedback](mailto:feedback@opentripplanner.org)
+<br>
 
-## What's a trip planner?
+Chat with us via IRC on Freenode channel `#opentripplanner` or [chat through the web](http://webchat.freenode.net/?channels=opentripplanner) 
 
-A trip planner helps you figure out how best to get where you want to go. A multi-modal trip planner lets you plan routes using multiple "modes," for example, on foot, bike, train, bus, or some combination thereof. A good multi-modal trip planner allows you to easily tailor your trip to your preferences, for example by eliminating transfers, walking a more scenic path, or only riding buses with bike storage. [Learn more](https://github.com/openplans/OpenTripPlanner/wiki/FrequentlyAskedQuestions)
+## Demos
 
+See the OTP [NYC demo](http://demo.opentripplanner.org), plus other [working instances](https://github.com/openplans/OpenTripPlanner/wiki/Demos) of OTP. 
 
+## Download
 
 ![image](https://github.com/openplans/OpenTripPlanner/wiki/Demos/screenshot.png)
 
-## For developers
+
+
+http://maps5.trimet.org/otp-dev/otp.zip  (90 megs)
+
+<br>
+
+<br>
+
+Please see the following tutorials:
+
+ * [2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes)
+
+ * [5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes)
+
+## Code Repository
+
+$ svn co https://svn.opentripplanner.org/trunk opentripplanner
+
+
+
+Please see the GraphBuilder tutorial.
+
+<br>
+
+
+
+<p>&nbsp;</p>
+
+## About
+
+[OpenTripPlanner](https://github.com/openplans/OpenTripPlanner/wiki/About) is released under the [LGPL](http://www.gnu.org/licenses/lgpl-3.0.txt), the project is a collaborative effort among [TriMet](http://trimet.org), [OpenPlans](http://openplans.org), and the developers of [FivePoints](http://fpdev.org/), [OneBusAway](http://onebusaway.org/) and [Graphserver](http://bmander.github.com/graphserver/).
+
+
+
+As of May 2011, the code is under active development, with a variety of [working instances](https://github.com/openplans/OpenTripPlanner/wiki/Demos) from around the world.
+
+
+
+<p>&nbsp;</p>
+
+## Developer Information
 
  * [Installation instructions](https://github.com/openplans/OpenTripPlanner/wiki/Install) (how to get a development environment set up)
 
  * [Developers Guide](https://github.com/openplans/OpenTripPlanner/wiki/DevelopersGuide) (code conventions, how to submit patches, etc)
+
+ * [RESTful API Documentation](http://www.opentripplanner.org/apidoc)
 
  * [[Tutorials]] (complete list of development tutorials)
 
@@ -76,11 +110,13 @@ A trip planner helps you figure out how best to get where you want to go. A mult
 
  * You can connect using your favorite IRC client or [chat through the web](http://webchat.freenode.net/?channels=opentripplanner) (just enter a username and click *Connect*)
 
- * Join our [weekly conference calls](https://github.com/openplans/OpenTripPlanner/wiki/meetings) (Friday afternoons)
-
  * Check out and contribute to [future ideas for the software](http://opentripplanner.org/wiki/Ideas)
 
-## For stakeholders and users
+
+
+<p>&nbsp;</p>
+
+## Stakeholders and User Information
 
  * [OpenTripplanner.com](http://opentripplanner.com/) has information for agencies, live demos, and details on commercial support for OTP.
 
@@ -91,3 +127,8 @@ A trip planner helps you figure out how best to get where you want to go. A mult
  * [Phase One project plan](https://github.com/openplans/OpenTripPlanner/wiki/ProjectPlan)
 
  * [Kick-off workshop](https://github.com/openplans/OpenTripPlanner/wiki/kick-off-workshop) (notes from the workshop that launched this project)
+
+
+
+<p>&nbsp;</p>
+
