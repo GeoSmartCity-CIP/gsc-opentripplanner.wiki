@@ -1,3 +1,13 @@
+**Cloud Made Geo Coder Service** <br>
+
+http://developers.cloudmade.com/projects/geocoding-http-api/featured-apps <br>
+
+(like http://maps.cloudmade.com, a very cool service)
+
+
+
+
+
 **OSM Gazetteer** <br>
 
 http://gazetteer.openstreetmap.org/namefinder/  OSM <br>
