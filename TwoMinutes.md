@@ -4,20 +4,20 @@ Intent is to get OTP running on your system with pre-built data (for Portland, O
 
 
 
- 1. Download http://svn.opentripplanner.org/releases/current.zip (~90 megs).
+ 1. Download http://maps5.trimet.org/otp-dev/current.zip (~90 megs).
 
  1. Unzip the contents to the / directory (or C:\ for Windows users).
 
- 1. Download a pre-built Graph file from http://maps5.trimet.org/otp-data/Graph.obj (~90 megs)
+ 1. Download a pre-built Graph.org file from http://maps5.trimet.org/otp-dev/Graph.obj (~90 megs)
 
  1. Move Graph.obj to /otp/Graph.obj
 
  1. cd to /otp/
 
- 1. bin/startup.sh
+ 1. bin/startup.sh (or bin/startup.bat for Windows users)
 
- 1. Visit: http://localhost:8080/opentripplanner-webapp
+ 1. Open http://localhost:8080/opentripplanner-webapp in a web browser.
 
 
 
-See the 5 miniute deep dive into OTP for instructions on how to build 
+See the FiveMinute deep dive into OTP for instructions on how to build your own Graph.obj
