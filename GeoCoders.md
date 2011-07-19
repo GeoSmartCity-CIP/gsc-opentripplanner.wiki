@@ -26,6 +26,12 @@ http://www.gisgraphy.com/ <br>
 
 
 
+"Simple OSM Geocoder" <br>
+
+http://github.com/brianw/osmgeocode <br>
+
+<br>
+
 
 
 **J Spatial **<br>
