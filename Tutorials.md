@@ -26,6 +26,6 @@ A list of all tutorials for developing and using OpenTripPlanner
 
 
 
- * List of Trip Planners Projects
+ * List of TripPlanners 
 
- * List of GeoCoding Projects
+ * List of GeoCoders
