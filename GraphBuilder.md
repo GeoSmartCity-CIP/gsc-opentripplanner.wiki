@@ -593,3 +593,96 @@ The following shows an advanced example that builds a graph from a transit GTFS 
 
 
 </beans>
+
+## Elevation data
+
+OTP can download data from the National Elevation Dataset, and use it to help create bike routes with fewer hills.
+
+You could also manually download the data, or use some other source of elevation data.
+
+
+
+=NED Example=
+
+
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+
+    xmlns:context="http://www.springframework.org/schema/context"
+
+    xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.5.xsd
+
+           http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-2.5.xsd">
+
+
+
+    <bean id="graphBundle" class="org.opentripplanner.model.GraphBundle">
+
+        <property name="path" value="/Users/bdferris/oba/data/otp/graph-bundle" />
+
+    </bean>
+
+
+
+    <bean id="nedBuilder" class="org.opentripplanner.graph_builder.impl.ned.NEDGraphBuilderImpl">
+
+      <property name="gridCoverageFactory">
+
+	<bean class="org.opentripplanner.graph_builder.impl.ned.NEDGridCoverageFactoryImpl">
+
+	  <property name="cacheDirectory" value="/Users/bdferris/oba/data/otp/ned" />
+
+	</bean>
+
+      </property>
+
+    </bean>
+
+
+
+    <bean id="osmBuilder" class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
+
+        <property name="provider">
+
+            <bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
+
+                <property name="regionsSource">
+
+                    <bean class="org.opentripplanner.graph_builder.impl.TransitStopsRegionsSourceImpl" />
+
+                </property>
+
+                <property name="cacheDirectory" value="/tmp/osm" />
+
+            </bean>
+
+        </property>
+
+    </bean>
+
+
+
+    <bean id="graphBuilderTask" class="org.opentripplanner.graph_builder.GraphBuilderTask">
+
+        <property name="graphBundle" ref="graphBundle" />
+
+        <property name="graphBuilders">
+
+            <list>
+
+                <ref bean="osmBuilder" />
+
+                <ref bean="nedBuilder" />
+
+            </list>
+
+        </property>
+
+    </bean>
+
+
+
+</beans>
+
