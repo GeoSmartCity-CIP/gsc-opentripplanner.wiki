@@ -4,6 +4,10 @@ An issue-tracker and wiki for the open source multi-modal trip planner to be dev
 
 
 
+To join the project's mailing list, send a message with the subject `subscribe` to `TripPlanner@lists.topplabs.org`. 
+
+
+
 [TriMet interactive map](http://ride.trimet.org/)
 
 ### [FivePoints](http://fpdev.org/)
