@@ -90,7 +90,7 @@ CONTRACTION
 
  1. bin/build-graph.sh
 
- 1. NOTE: contraction hierarchies really help to speed up long-distance walk and bike routing (sometimes by many order of magnitude).
+ 1. NOTE: contraction hierarchies really help to speed up long-distance walk and bike routing (sometimes by many orders of magnitude).
 
  1. etc...  see instructions above for running your new graph though otp ...
 
