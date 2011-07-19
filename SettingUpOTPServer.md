@@ -170,6 +170,14 @@ mvn -e integration-test -DskipTests
 
 
 
+Alternatively, you can use the maven package goal if you just need the war files.
+
+
+
+mvn -e package -DskipTests
+
+
+
 For details on this step see [GettingStartedMaven tutorial](http://opentripplanner.org/wiki/GettingStartedMaven)....
 
 ## 6. Copy WAR files created by the integration test into Apache Tomcat working directory:
