@@ -1,10 +1,10 @@
 # Five Minute Deep-Dive into OTP
 
-If you haven't already, please see the [2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes) first to grab a pre-built version of OTP, and get it running (with Portland/TriMet data).
+If you haven't already, please see the [2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes) to running OTP (with Portland/TriMet data).
 
 
 
-Intent of this 5 minute lesson is to build your own Graph.obj, first using the TriMet data...then using a transit agency GTFS file or your choosing.
+The intent of this 5 minute lesson is to build your own Graph.obj, first using the TriMet data...then using a transit agency GTFS file or your choosing.  Going past our 5 minutes, we'll dive into adding elevation data to your graph, and performance tuning via contraction hierarchies (see below).
 
 
 
@@ -118,3 +118,6 @@ CONTRACTION
 
 
 
+
+
+Good luck...
