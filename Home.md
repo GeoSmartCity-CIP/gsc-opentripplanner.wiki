@@ -12,15 +12,11 @@ Most details about this project will be recorded here:
 
 ## Project Communication
 
-Stay in touch with this project using the following mailing lists:
+Stay in touch with this project using the following mailing list:
 
 
 
-[Developer discussion list](http://lists.topplabs.org/tripplanner-dev).  This list is for folks interested in a technical conversation, including lots of details.  <br>To join, send a message with the subject **`subscribe`** to **`tripplanner-dev@lists.topplabs.org`**. [Browse the archives online](http://lists.topplabs.org/tripplanner-dev).
-
-
-
-[Advisors discussion list](http://lists.topplabs.org/tripplanner-advisors). This list is for folks interested in a higher-level discussion about multi-modal trip planning and related issues.  <br>To join, send a message with the subject **`subscribe`** to **`tripplanner-advisors@lists.topplabs.org`**. [Browse the archives online](http://lists.topplabs.org/tripplanner-advisors).
+[Developer discussion list](http://lists.topplabs.org/tripplanner-dev).  This list is for folks interested in a technical conversation about multi-modal trip planning, including lots of details.  <br>To join, send a message with the subject **`subscribe`** to **`tripplanner-dev@lists.topplabs.org`**. [Browse the archives online](http://lists.topplabs.org/tripplanner-dev).
 
 ## Code
 
