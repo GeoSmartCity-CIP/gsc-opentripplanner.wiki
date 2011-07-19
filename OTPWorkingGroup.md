@@ -12,7 +12,7 @@ TriMet Holgate Facility, Conference Rooms Sellwood & Ankeny<br>
 
 
 
-Directions and Travel Information [http://opentripplanner.org/attachment/wiki/OTPWorkingGroup/OTP%20Workshop%20Travel%20Info.doc](http://opentripplanner.org/attachment/wiki/OTPWorkingGroup/OTP%20Workshop%20Travel%20Info.doc)<br>
+Directions and Travel Information [http://opentripplanner.org/raw-attachment/wiki/OTPWorkingGroup/OTP%20Workshop%20Travel%20Info.doc](http://opentripplanner.org/raw-attachment/wiki/OTPWorkingGroup/OTP%20Workshop%20Travel%20Info.doc)<br>
 
 ## **Wednesday July 13, 2011**
 
