@@ -266,9 +266,7 @@ OpenTripPlanner includes a number of useful builders by default.  In the example
 
 When you execute the GraphBuilderMain application, it should pick up your configuration and run each of the graph builder plugins in-turn and then write the resulting graph to the graph bundle output directory you specified.
 
-
-
-=Graph bundles=
+# Graph bundles
 
     <bean id="graphBundle" class="org.opentripplanner.model.GraphBundle">
 
@@ -290,17 +288,19 @@ Graph builder class: `org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGr
 
 
 
-This builder can construct a street network from OpenStreetMap data.  The plugin needs an OSM data provider.  The current source tree includes two by default:
+This builder can construct a street network from OpenStreetMap data.  The plugin needs an OSM data provider.  The current source tree includes three by default:
 
 
 
-org.opentripplanner.graph_builder.impl.osm.FileBasedOpenStreetMapProviderImpl
+ * org.opentripplanner.graph_builder.impl.osm.StreamedFileBasedOpenStreetMapProviderImpl
 
-org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl
+ * org.opentripplanner.graph_builder.impl.osm.FileBasedOpenStreetMapProviderImpl
+
+ * org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl
 
 
 
-The `FileBasedOpenStreetMapProviderImpl` has a `path` property that can be used to specify a previously downloaded `*.osm` file to provide OSM data.
+Both the `StreamedFileBasedOpenStreetMapProviderImpl` and `FileBasedOpenStreetMapProvideImpl` have a `path` property that can be used to specify a previously downloaded `*.osm`, or `*.osm.gz` file to provide OSM data.
 
 
 
@@ -312,7 +312,7 @@ An example for building the graph from an OSM file would include a provider with
 
 <!-- Use an OSM provider that reads a file-->
 
-    <bean class="org.opentripplanner.graph_builder.impl.osm.FileBasedOpenStreetMapProviderImpl">
+    <bean class="org.opentripplanner.graph_builder.impl.osm.StreamedFileBasedOpenStreetMapProviderImpl">
 
         <property name="path" value="/path/to/osm/file.osm">
 
