@@ -20,6 +20,10 @@ Stay in touch with this project using the following mailing list:
 
 [Developer discussion list](http://lists.topplabs.org/tripplanner-dev).  This list is for folks interested in a technical conversation about multi-modal trip planning, including lots of details.  <br>To join, send a message with the subject **`subscribe`** to **`tripplanner-dev@lists.topplabs.org`**. [Browse the archives online](http://lists.topplabs.org/tripplanner-dev).
 
+
+
+You can also join our IRC channel, `#tripplanner`, on Freenode. You can connect using your favorite IRC client or [chat through the web](http://webchat.freenode.net/?channels=tripplanner) (just enter a username and click *Connect*).
+
 ## Code
 
 This project will aim to collaborate with following existing open source transit/routing projects (among others):
