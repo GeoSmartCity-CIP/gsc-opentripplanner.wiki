@@ -87,3 +87,13 @@ cinema
 chatroulette
 
 fulfilled
+
+deals
+
+deal of the day
+
+daily deal
+
+cigarette
+
+E-cigarette
