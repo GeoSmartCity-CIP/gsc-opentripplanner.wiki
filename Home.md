@@ -1,6 +1,6 @@
 # OpenTripPlanner
 
-An issue-tracker and wiki for an **open source multi-modal trip planner** to be developed in collaboration among [TriMet](http://trimet.org), [The Open Planning Project](http://openplans.org), and the developers of [FivePoints](http://fpdev.org/), [OneBusAway](http://onebusaway.org/), [Graphserver](http://graphserver.sourceforge.net/), and [byCycle](http://project.bycycle.org/). **[Learn more](https://github.com/openplans/OpenTripPlanner/wiki/About)**
+An issue-tracker and wiki for OpenTripPlanner, an **open source multi-modal trip planner** released under the [LGPL](http://www.gnu.org/licenses/lgpl-3.0.txt). The project is a collaborative effort among [TriMet](http://trimet.org), [The Open Planning Project](http://openplans.org), and the developers of [FivePoints](http://fpdev.org/), [OneBusAway](http://onebusaway.org/), [Graphserver](http://graphserver.sourceforge.net/), and [byCycle](http://project.bycycle.org/). **[Learn more](https://github.com/openplans/OpenTripPlanner/wiki/About)**
 
 ## Documentation
 
