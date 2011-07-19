@@ -1,28 +1,56 @@
-Download and install the latest version of Eclipse IDE 'Galileo'
+[[PageOutline]([PageOutline)]
 
-Go to 'Help' and then 'Install New Software' and install
+## Setting Up Eclipse
 
-  --Subclipse
+To start, make sure you are using the latest version of Eclipse, available at http://eclipse.org/downloads/
 
-  --Maven
 
-Navigate to the Subversion Repository Perspective
 
-Click the button "Add SVN Repository"
+Next, you'll need to have a few Eclipse plugins installed to help with development.  Specifically, you'll need:
 
-Add "https://svn.opentripplanner.org"
 
-Open the file tree for the newly added repository. Navigate to 'trunk->jags', open the context window, and select 'Checkout'
 
-  --Select "Check out as a project in the workspace"
+ * SVN plugin - we recommend subclipse at http://subclipse.tigris.org/
 
-  --Give it a sensible local project name like 'jags-trunk'
+ * Maven plugin - use M2Eclipse at http://m2eclipse.codehaus.org/
 
-  --Click okay
+ * WST plugins - Web Standards Tools, part of Eclipse's [Web Tools Project](http://www.eclipse.org/webtools/)
 
-Navigate back to the Java Perspective
 
-Click on the jags-trunk project. Open the context menu, and select Maven -> Enable Dependency Mangement. If that option isn't available, then dependency management is already enabled.
+
+You can install plugins by using the the 'Help -> Install New Software...' menu item.  Each of the plugins above mentions an 'Install/Update Site' url that you can add to Eclipse to find the plugin.
+
+## Checking Out the Source from Subversion
+
+Switch to the "SVN Repository Exploring" perspective in Eclipse.  Add a new SVN repository with the following URL:
+
+
+
+https://svn.opentripplanner.org
+
+
+
+Browse to "trunk" within the OpenTripPlanner SVN repository entry, right click on the trunk folder, and click "Check out as Maven Project...", as in the following figure:
+
+
+
+The next dialog gives you a couple options for modifying the checkout.  The most important option is probably to make sure "Check out All projects" is selected, so all the individual Maven module projects within the OpenTripPlanner source tree will be checked out as individual projects.  See the figure below:
+
+## Importing Existing Source into Eclipse
+
+If you have already checked out the OpenTripPlanner source code using an external tool, such as the SVN command line, you can easily import the OpenTripPlanner source into Eclipse.  Under the menu option "File -> Import", browse to the "General -> Maven Projects" element:
+
+
+
+Browse to the root folder of the source tree and then select all the projects of interest:
+
+## The Result
+
+When everything works correctly, you should see each OpenTripPlanner maven module checked out as an individual Eclipse project in your workspace:
+
+
+
+Note that on initial checkout, it may take a while to initially build all the projects in your workspace.  In the background, the Maven plugin is downloading all the project dependencies (there are a quite a few).  This bulk download only happens once.
 
 
 
