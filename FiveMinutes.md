@@ -54,7 +54,7 @@ CUSTOM GRAPH
 
  1. edit 2 - get the OTP graph builder to find the correct .osm data for your region (not the or-wa.osm data).  You have two options for acquiring OSM data for your region: 
 
-    <br>  a) if you have an existing .osm file for your region, edit the path from or-wa.osm to that file on line 66.  ( BTW, here's the url I use to for generating or-wa.osm -- http://jxapi.openstreetmap.org/xapi/api/0.6/map?bbox=-123.4,44.8,-121.5,45.8 )
+    <br>  a) if you have an existing .osm file for your region, edit the path from or-wa.osm to that file on line 66.  (BTW, here's the url I use to for generating or-wa.osm -- http://jxapi.openstreetmap.org/xapi/api/0.6/map?bbox=-123.4,44.8,-121.5,45.8).
 
     <br>  b) let OTP download the .osm data for your region (based on the stop locations within your gtfs.zip file) -- to make that change, you need to un-comment the RegionBasedOpenStreetMapProviderImpl provider on line 45, and then comment out the StreamedFileBasedOpenStreetMapProviderImpl provider on line 65.  
 
