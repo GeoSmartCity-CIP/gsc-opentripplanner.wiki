@@ -90,7 +90,7 @@ Directions and Travel Information [http://opentripplanner.org/attachment/wiki/OT
 
 
 
-11:00am      Continued - Planning for year ahead public engagement/research (TRB, EC).
+11:00am      Continued - Planning for year ahead: public engagement/research (TRB papers, EC multi-modal).
 
 
 
