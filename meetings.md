@@ -4,7 +4,7 @@ We have brief technical conference call meetings Fridays at 1:30pm PST/4:30pm ES
 
 
 
-**Next meeting:** [January 15, 2010](https://github.com/openplans/OpenTripPlanner/wiki/m1-15-10)
+**Next meeting:** [January 22, 2010](https://github.com/openplans/OpenTripPlanner/wiki/m1-22-10)
 
 ### How the agenda works*
 
