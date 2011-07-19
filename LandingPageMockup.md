@@ -98,8 +98,6 @@ As of March 2011, the code is under active development, with a variety of [worki
 
 <p>&nbsp;</p>
 
-<p>&nbsp;</p>
-
 ## Stakeholders and User Information
 
  * [OpenTripplanner.com](http://opentripplanner.com/) has information for agencies, live demos, and details on commercial support for OTP.
@@ -111,4 +109,8 @@ As of March 2011, the code is under active development, with a variety of [worki
  * [Phase One project plan](https://github.com/openplans/OpenTripPlanner/wiki/ProjectPlan)
 
  * [Kick-off workshop](https://github.com/openplans/OpenTripPlanner/wiki/kick-off-workshop) (notes from the workshop that launched this project)
+
+
+
+<p>&nbsp;</p>
 
