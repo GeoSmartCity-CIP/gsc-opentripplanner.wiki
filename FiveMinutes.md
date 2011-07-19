@@ -58,7 +58,7 @@ CUSTOM GRAPH
 
  1. bin/build-graph.sh (or bin/build-graph.bat for Windows users)
 
- 1. etc...  see instructions above...
+ 1. etc...  see instructions above for running your new graph though otp ...
 
 
 
@@ -86,7 +86,9 @@ CONTRACTION
 
  1. bin/build-graph.sh
 
- 1. contraction hierarchies really help to speed up long-distance walk and bike routing (sometimes by many order of magnitude).
+ 1. NOTE: contraction hierarchies really help to speed up long-distance walk and bike routing (sometimes by many order of magnitude).
+
+ 1. etc...  see instructions above for running your new graph though otp ...
 
 
 
@@ -113,6 +115,8 @@ ELEVATION DATA
  1. bin/build-graph.sh
 
  1. NOTE: NED downloads take a real long time, and the graph building is really slow...
+
+ 1. etc...  see instructions above for running your new graph though otp ...
 
 
 
