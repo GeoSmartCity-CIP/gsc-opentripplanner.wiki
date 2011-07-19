@@ -12,7 +12,7 @@ Please see the [Roadmap](http://www.opentripplanner.org/roadmap) to see what's n
 
 
 
-We're presently applying to Google Summer Of Code 2010, and we have a list of [Ideas](Ideas) for projects.
+We're presently applying to Google Summer Of Code 2010, and we have a list of [[Ideas]] for projects.
 
 ## Documentation
 
