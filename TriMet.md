@@ -1,5 +1,5 @@
-[http://trimet.org/trimet.org](http://trimet.org/trimet.org)
+[http://trimet.org](http://trimet.org)
 
 <br/>
 
-[& Trip Planner](http://ride.trimet.org/Map)
+[http://ride.trimet.org](http://ride.trimet.org)
