@@ -8,7 +8,7 @@ The system map is an experimental module. The api and implementation are in flux
 
 That being said, here are some instructions for getting up and running with the system map. There are a number of moving parts, and there may be different ways to set up particular steps. This page lists one way to get everything set up.
 
-## Tripplanner install
+## Open Trip Planner install
 
 First, you'll need to have the open trip planner itself up and running. You can find information on how to get up and running here:
 
