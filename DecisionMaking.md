@@ -1,3 +1,5 @@
+## Project proposals and decision making
+
 Decisions are made by the OpenTripPlanner community through a proposal and informal voting process on the [project mailing list](http://groups.google.com/group/opentripplanner-dev).
 
 
