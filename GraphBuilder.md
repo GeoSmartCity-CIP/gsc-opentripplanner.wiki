@@ -44,7 +44,7 @@ The main class expects the path to an XML file that defines the recipes for buil
 
 
 
-    <!-- Configure the GraphBuilderTask --->
+    <!-- Configure the GraphBuilderTask -->
 
     <bean id="graphBuilderTask" class="org.opentripplanner.graph_builder.GraphBuilderTask">
 
