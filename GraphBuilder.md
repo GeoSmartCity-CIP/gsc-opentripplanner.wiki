@@ -796,6 +796,8 @@ The following shows an advanced example that builds a graph from a transit GTFS 
 
     <bean id="transitStreetLink" class="org.opentripplanner.graph_builder.impl.TransitToStreetNetworkGraphBuilderImpl" />
 
+    <bean id="optimizeTransit" class="org.opentripplanner.graph_builder.impl.OptimizeTransitGraphBuilderImpl" />
+
 
 
     <bean id="graphBuilderTask" class="org.opentripplanner.graph_builder.GraphBuilderTask">
@@ -813,6 +815,8 @@ The following shows an advanced example that builds a graph from a transit GTFS 
                 <ref bean="osmBuilder" />
 
                 <ref bean="transitStreetLink" />
+
+                <ref bean="optimizeTransit" />
 
             </list>
 
