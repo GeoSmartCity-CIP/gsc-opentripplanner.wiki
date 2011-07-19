@@ -1,8 +1,8 @@
-## Project ideas
+A lot of these ideas are big projects where a simple beginning would be a big help.  We highly recommend that you implement by feature.  Break down the task into very small features. Start with the first feature, adding only as much code as is necessary to accomplish it.  Complete the feature to a fully usable state before moving on to the next feature.  That's what we try to do.
 
-This page contains a list of ideas for OTP-related work that is not presently included in the roadmap. 
 
-### Geocoding
+
+ * Geocoding: 
 
 We need a high-quality way to go from an address to a latitude/longitude (or, in the case of multiple entrances, multiple latitude/longitudes).  A good base for this is [Geocoder::US](http://github.com/geocommons/geocoder), a Ruby geocoder.  The initial project would be to get Geocoder::US running on JRuby.  There are a few directions to go from there.  One useful task would be generalizing the database from just SQLite to also support PostGIS.  
 
@@ -14,25 +14,51 @@ Another would be supporting plot-level data and points of interest.  Presently, 
 
 Finally, it would be useful to provide multiple matches for addresses, especially for cases where the correct match has low certainty.
 
-### Integrating real-time AVL and system error/delay information
+
+
+ * Integrating real-time AVL and system error/delay information. 
+
+
 
 We would like to be able to plan routes that take into account the most up-to-date data about vehicle locations -- and even perhaps send push notifications with revised trip plans if planned trips become infeasible.  This is a gigantic project, but smaller bits of it are feasible for a summer project.
 
 
 
-Its probably a good idea to pick one or two cities as sources of realtime information, since there are few standards in this area.
+First, for cities that have delay information on the web, a button could be displayed next to each trip segment linking to the agency's page for that trip or route.  For cities that have realtime APIs, when trips are planned for the near future, OTP could check each trip segment (caching the results) and display delay information.  The next step would be not only displaying the information, but integrating it into trip planning.   
 
-### Integrating historical AVL or other historical on-time information
 
-Is the number 5 bus always late?  Or maybe it's only late when it rains?  Let's just work that into our planning.
 
-### Further
+ * Integrating historical AVL or other historical on-time information.  
 
- * Implementing highway networks or other high-end optimizations
+
+
+Another way to use vehicle location information would be to use historical data to better predict arrival times.  This would first entail obtaining that data -- perhaps some agencies have it available already?  
+
+
+
+One starting point would simply be to label generated routes with their likelihood of arriving on time, and a confidence interval if available.   Once routes are labeled, routing arrival times can be adjusted to reflect expected delays.
+
+
+
+ * Implementing highway networks or another optimization from the literature to make routing faster.  [Schultes's Ph.D dissertation](http://algo2.iti.kit.edu/schultes/hwy/schultes_diss.pdf) provides an excellent review of the literature, before introducing a new optimization method for making routing faster.  OTP is presently only tested on small street networks, but we hope to eventually scale to plan trips across the US or Europe.  
+
+
 
  * Accessibility for the blind.  How can we make it easier for blind and vision-impaired people to navigate transit?
 
+
+
+This is a somewhat exploratory project
+
+
+
  * Making slippy maps work on mobile browsers
+
+
+
+
+
+
 
  * A transit version of the FivePoints bike triangle with walk distance /  total trip time / wait time as the corners
 
