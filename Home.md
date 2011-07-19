@@ -10,6 +10,10 @@ OpenTripPlanner is presently at version 0.2.  It can plan trips via bicycle, wal
 
 Please see the [Roadmap](http://www.opentripplanner.org/roadmap) to see what's next.  
 
+
+
+We're presently applying to Google Summer Of Code 2010, and we have a list of [Ideas](Ideas) for projects.
+
 ## Documentation
 
 Most details about this project will be recorded here:
