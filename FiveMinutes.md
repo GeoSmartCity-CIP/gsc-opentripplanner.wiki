@@ -14,7 +14,7 @@ PORTLAND GRAPH
 
 ==============
 
- 1. Download http://maps5.trimet.org/otp-dev/current.zip (~90 megs).
+ 1. Download http://maps5.trimet.org/otp-dev/otp.zip (~90 megs).
 
  1. Unzip the contents to the / directory (or C:\ for Windows users).
 
