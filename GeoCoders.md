@@ -8,6 +8,16 @@ http://gazetteer.openstreetmap.org/namefinder/?find=834+SE+Lambert+St <br>
 
 
 
+**OSM Nominatim** <br>
+
+http://nominatim.openstreetmap.org <br>
+
+http://nominatim.openstreetmap.org/search?q=834+SE+Lambert+St <br>
+
+http://wiki.openstreetmap.org/wiki/Nominatim <br>
+
+
+
 **OSS GeoCoder using OSM & geonames data (Java/Solr/PostGIS/Mvn)** <br>
 
 http://www.gisgraphy.com/ <br>
