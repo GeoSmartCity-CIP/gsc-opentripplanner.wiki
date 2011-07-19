@@ -152,13 +152,13 @@ Graph builder class: `org.opentripplanner.graph_builder.impl.shapefile.Shapefile
 
 
 
-This builder can construct a street network from shapfile data.  The plugin needs an two pieces to function:
+This builder can construct a street network from shapfile data.  The plugin needs two pieces to function:
 
 
 
-  # A shapefile datasource
+ * A shapefile datasource
 
-  # A schema that tells us how to map shapefile-specific field values into street names and travel permissions
+ * A schema that tells us how to map shapefile-specific field values into street names and travel permissions
 
 
 
@@ -198,7 +198,7 @@ Let's jump right into an example to show you how to wire things up.  The followi
 
 
 
-In the above example, we read shapefile data from a path in our filesystem.  The schema mapping is very simple.  We specify that we read the street id and name both from the "FULL_NAME" column of the shapefile.  Since the shapefile didn't include an actual id column, we just reused the street name as an id.
+In the above example, we read shapefile data from a local path.  The schema mapping is very simple.  We specify that we read the street id and name both from the "FULL_NAME" column of the shapefile.  Since the shapefile didn't include an actual id column, we just reused the street name as an id.
 
 
 
@@ -264,15 +264,15 @@ We specify the shapefile path as in the first example.  In the second example, w
 
 
 
- * ALL,
+ * ALL
 
- * PEDESTRIAN_ONLY,
+ * PEDESTRIAN_ONLY
 
- * BICYCLE_ONLY,
+ * BICYCLE_ONLY
 
- * CROSSHATCHED, //this street exists in both Beszel and Ul Qoma; traffic direction may depend on which city you're in.
+ * CROSSHATCHED //this street exists in both Beszel and Ul Qoma; traffic direction may depend on which city you're in.
 
- * PEDESTRIAN_AND_BICYCLE_ONLY,
+ * PEDESTRIAN_AND_BICYCLE_ONLY
 
  * CAR_ONLY
 
