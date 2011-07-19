@@ -1,6 +1,6 @@
 # Web App Translations
 
-The OTP javascript webapp can be switch between different languages by changing one parameter value.
+The OTP javascript webapp can switch between different languages by changing one parameter value.
 
 
 
