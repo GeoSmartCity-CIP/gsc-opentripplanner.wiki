@@ -6,10 +6,6 @@ What does xyz mean?
 
 ## Transit and Geographic Jargon
 
-### OTP
-
-Open Trip Planner (aka, this project)
-
 ### NED
 
 National Elevation Dataset
@@ -28,6 +24,26 @@ Open Street Map
 
 <br> Project to create free, editable maps of the world
 
-<br> Data is available under Creative Commons (CC-BY-SA) 
+<br> Data is available under Creative Commons (CC-BY-SA)
+
+### OTP
+
+Open Trip Planner (aka, this project)
+
+### RTD
+
+Regional Transportation District
+
+<br> http://www.rtd-denver.com/
+
+<br> Bus and light rail authority for Denver, Boulder, and surrounding Colorado cities.
+
+### UTA
+
+Utah Transit Authority
+
+<br> http://www.rideuta.com/
+
+<br> Bus and rail authority for Salt Lake City, UT and the surrounding area.
 
 ## Technical Jargon
