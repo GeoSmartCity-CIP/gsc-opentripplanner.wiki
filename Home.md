@@ -2,7 +2,7 @@
 
 # Status
 
-[OpenTripPlanner](https://github.com/openplans/OpenTripPlanner/wiki/About) is presently at **version 0.2**.
+[OpenTripPlanner](https://github.com/openplans/OpenTripPlanner/wiki/About) is presently at **version 0.3**.
 
 
 
@@ -15,6 +15,8 @@ The software currently:
  * Plans depart by/arrive by trips
 
  * Takes road type, bike lane, and elevation data into account when planning bike trips
+
+ * Show elevation maps for bike trips
 
  * Imports data from GTFS, shapefiles, OpenStreetMap, and the National Elevation Dataset
 
