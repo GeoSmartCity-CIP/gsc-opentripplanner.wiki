@@ -250,6 +250,26 @@ The `FileBasedOpenStreetMapProviderImpl` has a `path` property that can be used 
 
 
 
+An example for building the graph from an OSM file would include a provider with the following declaration:
+
+
+
+<property name="provider">
+
+<!-- Use an OSM provider that reads a file-->
+
+    <bean class="org.opentripplanner.graph_builder.impl.osm.FileBasedOpenStreetMapProviderImpl">
+
+        <property name="path" value="/path/to/osm/file.osm">
+
+        </property>
+
+    </bean>
+
+</property>
+
+
+
 The `RegionBasedOpenStreetMapProviderImpl` expects a `regionsSource` property that will include specification of regions where OSM data will automatically be downloaded using the public OSM REST API.
 
 
