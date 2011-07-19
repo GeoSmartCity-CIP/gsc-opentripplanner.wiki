@@ -60,9 +60,9 @@ Please see the following tutorials:
 
 [5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes)
 
+ <br>
 
-
-<p>&nbsp;</p>
+ <br>
 
 ## Code Repository
 
