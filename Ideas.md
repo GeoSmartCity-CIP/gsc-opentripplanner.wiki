@@ -1,4 +1,8 @@
- * Geocoding: 
+## Project ideas
+
+This page contains a list of ideas for OTP-related work that is not presently included in the roadmap. 
+
+### Geocoding
 
 We need a high-quality way to go from an address to a latitude/longitude (or, in the case of multiple entrances, multiple latitude/longitudes).  A good base for this is [Geocoder::US](http://github.com/geocommons/geocoder), a Ruby geocoder.  The initial project would be to get Geocoder::US running on JRuby.  There are a few directions to go from there.  One useful task would be generalizing the database from just SQLite to also support PostGIS.  
 
@@ -10,11 +14,7 @@ Another would be supporting plot-level data and points of interest.  Presently, 
 
 Finally, it would be useful to provide multiple matches for addresses, especially for cases where the correct match has low certainty.
 
-
-
- * Integrating real-time AVL and system error/delay information. 
-
-
+### Integrating real-time AVL and system error/delay information
 
 We would like to be able to plan routes that take into account the most up-to-date data about vehicle locations -- and even perhaps send push notifications with revised trip plans if planned trips become infeasible.  This is a gigantic project, but smaller bits of it are feasible for a summer project.
 
@@ -22,13 +22,11 @@ We would like to be able to plan routes that take into account the most up-to-da
 
 Its probably a good idea to pick one or two cities as sources of realtime information, since there are few standards in this area.
 
+### Integrating historical AVL or other historical on-time information
 
+Is the number 5 bus always late?  Or maybe it's only late when it rains?  Let's just work that into our planning.
 
- * Integrating historical AVL or other historical on-time information.  Is the number 5 bus always late?  Or maybe it's only late when it rains?  Let's just work that into our planning.
-
-
-
-
+### Further
 
  * Implementing highway networks or other high-end optimizations
 
