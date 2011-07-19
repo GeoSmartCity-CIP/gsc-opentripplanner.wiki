@@ -2,9 +2,19 @@
 
 *Note: OpenTripPlanner is still very early in its development and is not yet ready for general use. These instructions are geared towards developers who want to check out the project.*
 
-### 0. Ready Eclipse for an OTP/Maven Development world
+## Picking Your Development Environment
 
-Read GettingStartedEclipse to help best get an eclipse development environment ready for OTP.
+The OpenTripPlanner project uses [Apache Maven](http://maven.apache.org/) to manage the project build environment.  When it comes to working with the project and the code, you have a choice:
+
+
+
+* Most OTP developers use Eclipse for project development and we recommend you do the same.  For setup instructions, see GettingStartedEclipse.
+
+* It's also possible to work with the project entirely from the Maven command line.  For more details, see GettingStartedMaven.
+
+
+
+While it's possible to work with the project entirely from the command-line (see GettingStartedMaven)
 
 ### 1. Project dependencies 
 
