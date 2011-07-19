@@ -36,7 +36,7 @@ You can install plugins by using the the 'Help -> Install New Software...' menu 
 
 ## Checking Out the Source from Subversion
 
-Switch to the "SVN Repository Exploring" perspective in Eclipse.  Add a new SVN repository with the following URL:
+Switch to the "SVN Repository Exploring" perspective in Eclipse by selecting *Window -> Open Perspective -> SVN Repositories* (if you don't see this option under *Open Perspective*, choose *Window -> Open Perspective -> Other...* and select *SVN Repository Exploring*).  Add a new SVN repository with the following URL:
 
 
 
