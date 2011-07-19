@@ -4,6 +4,12 @@ A list of all tutorials for developing and using OpenTripPlanner
 
 # Tutorials
 
+ * [2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes)
+
+ * [5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes)
+
+
+
  * GettingStartedEclipse - Working with the OTP code in Eclipse
 
  * GettingStartedMaven - Working with the OTP code using Maven
