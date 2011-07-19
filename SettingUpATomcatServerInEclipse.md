@@ -104,6 +104,10 @@ In the Server Locations tab, change to "Use a custom location" and select a more
 
 Note that to update this setting, the server must not have any projects assigned to it yet (as in the next section) and the server must be published (right click on the server entry and click "Publish").
 
+# Increase memory
+
+You may need to increase the memory available to Tomcat if you are working with large cities.  Click "Open Launch Configuration".  Enter the "Arguments" tab.  In the VM args textarea, add -Xmx2000m for 2000 megabytes (you may need a larger number, depending on the size of your city).
+
 # Add Project Modules to the Server
 
 We now want to add project modules to the server so the server can host their content.  Right click on your newly created server entry and select "Add and Remove Projects..."
