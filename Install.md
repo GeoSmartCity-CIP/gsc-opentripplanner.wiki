@@ -1,3 +1,5 @@
+## Installation
+
 *Note: OpenTripPlanner is still very early in its development and is not yet ready for general use. These instructions are geared towards developers who want to check out the project.*
 
 ### 1. Project dependencies 
