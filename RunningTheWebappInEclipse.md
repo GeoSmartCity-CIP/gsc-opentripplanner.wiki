@@ -50,7 +50,45 @@ The main thing to do here is change the `path` setting to match the directory of
 
 # Start the Server
 
-Right click on your server instance and select "Start" to start the Tomcat server.
+As described in further detail in [[SettingUpATomcatServerInEclipse]], right click on your server instance and select "Start" to start the Tomcat server.  Eventually, the server will finish its startup sequence and the server will be listed as started.  Note that startup is not immediate, as it takes a while to load and initialize the serialized trip planner graph, especially for larger graphs.  Be sure to check your console output for any exceptions thrown on server startup.
+
+
+
+= Trying out the Webapp ==
+
+
+
+If all goes well, you should be able to browse to the OpenTripPlanner webapp: http://localhost:8080/opentripplanner-webapp/
+
+
+
+The interface should looking something like:
+
+
+
+[[image(PlanYourTrip.png)]([image(PlanYourTrip.png))]
+
+
+
+You can now plan your trip like you would with any trip planner, with a couple of caveats:
+
+
+
+ * The "from" and "to" fields aren't hooked up to a geocoder yet, so you can't plan using street addresses.  You can enter lat-lon locations or optionally you can specify a OpenTripPlanner graph Vertex id as the starting or ending point.
+
+ * The various trip constraints concerning walking distance and travel mode aren't necessarily implemented yet.
+
+
+
+If your trip is successfully planned, you should see something like:
+
+
+
+[[image(TripResults.png)]([image(TripResults.png))]
+
+
+
+Note that a lot of work still clearly needs to be done on the interface in terms of narrative generation and map icons.
 
 
 
