@@ -18,7 +18,7 @@ At its core, the project is driven by transit enthusiasts.
 
 ## Why are you doing this?
 
-We want to make transit easy, convenient, and enjoyable, and we think a high-quality trip planner is an important part of achieving that goal. 
+We want to make transit easy, convenient, and enjoyable, and we think a high-quality trip planner is an important part of achieving that goal (see ticket #1). 
 
 ## How can I help?
 
