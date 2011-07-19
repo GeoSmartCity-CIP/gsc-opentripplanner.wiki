@@ -2,13 +2,15 @@
 
 ## OpenTripPlanner Workshop July 13-15, 2011
 
-Thursday Web Conference Information (No reg required, use password otp2011) <br>
+<br>
 
-[https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=666790132](https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=666790132)
 
-## Friday Web conference info
 
- Please register first on left side of this page: [https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=661984429](https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=661984429)
+
+
+**Friday Web Conference Info**<br>
+
+Please register on left side of this page: [https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=661984429](https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=661984429)
 
 
 
