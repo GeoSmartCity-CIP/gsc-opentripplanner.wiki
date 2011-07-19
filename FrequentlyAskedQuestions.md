@@ -55,3 +55,30 @@ We throw around a lot of transit and technical terms. Find out what they mean:
 ## OTP is too slow.  Can I make it faster?
 
 Please see [[GraphBuilder#Performance]] and [[JVMPerformance]]
+
+## I get LinkageError: JAXB 2.0 API is bring loaded...
+
+java.lang.LinkageError: JAXB 2.0 API is being loaded from the
+
+bootstrap classloader, but this RI (from jar:file:.../Tomcat_6.0.20/
+
+lib/jaxb-impl-2.1.12.jar!/com/sun/xml/bind/v2/model/impl/
+
+ModelBuilder.class) needs 2.1 API. Use the endorsed directory
+
+mechanism to place jaxb-api.jar in the bootstrap classloader. (See
+
+http://java.sun.com/j2se/1.5.0/docs/guide/standards/)
+
+
+
+Try upgrading to Java 6, Update 4. A user also reported that he solved 
+
+this problem replacing the JAXB Jar files in Tomcat's lib directory with
+
+jaxb-api-2.1.jar
+
+jaxb-impl-2.1.12.jar
+
+jaxws-2.1.7.jar
+
