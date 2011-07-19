@@ -56,7 +56,7 @@ We also have technical [conference calls](https://github.com/openplans/OpenTripP
 
 svn co https://svn.opentripplanner.org/trunk opentripplanner
 
-
+## Associated and contributing projects
 
 Additionally, the project aims to collaborate with the following existing open source transit/routing projects (among others):
 
