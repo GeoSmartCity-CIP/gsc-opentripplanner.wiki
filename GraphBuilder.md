@@ -22,7 +22,7 @@ To run the module in Eclipse, select the opentripplanner-graph-builder module in
 
 
 
-The last thing you'll want to do is click on the *Arguments* tab and put the full path to your XML config file under *Program arguments* and put `-Xmx2048m` under *VM arguments* (that sets the max RAM for the graph building process to 2GB; you can set this to be more or less depending on how much RAM you have and how big of a graph you're building).
+The last thing you'll want to do is click on the *Arguments* tab and put the full path to your XML config file under *Program arguments* and put `-Xmx2048m` under *VM arguments* (that sets the max RAM for the graph building process to 2GB; you can set this to be more or less depending on how much RAM you have and how big of a graph you're building). Additional VM arguments may improve performance - see !JVMPerformance for more details.
 
 ### Running GraphBuilder from the command line
 
