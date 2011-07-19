@@ -42,6 +42,16 @@ The OpenTripPlanner project is composed of a number of different modules. These 
 
 All checkins should reference a specific ticket (decided in #175). For example, `"Fixes #9999 (spaceships aren't support by routing engine)"`. If no ticket exists for the feature or bug your code implements or fixes, you should [create a new ticket](http://www.opentripplanner.org/newticket) prior to checking in.
 
+
+
+We use the [RepositoryHookSystem](http://trac-hacks.org/wiki/RepositoryHookSystemPlugin) plugin to automatically update tickets on checkin. If your commit message includes the text `"fixes #123"`, it will automatically append your message as a comment on the ticket and close it. If you include `"updates #123"`, your message will be appended to the ticket but it will remain open.
+
+
+
+Synonyms for closing tickets (append comment and close): *close, closed, closes, fix, fixed, fixes*<br>
+
+Synonyms for updating ticket (append comment and leave open): *addresses, re, references, refs, see, update, updates*
+
 ## Comments & code documentation
 
 As a matter of [policy](ticket:93), all new methods, classes, and fields should include comments explaining what they are for and any other pertinent information. For Java code, the comments should use the [JavaDoc conventions](http://java.sun.com/j2se/javadoc/writingdoccomments). When documenting fields with getters and setters, the comments should go with the getter.
