@@ -38,7 +38,7 @@ Once geoserver is installed, the gtfs data must be made available to geoserver. 
 
 
 
-When it's in the database, add a postgis store under a new workspace. Then add layers for the routes and stops. You'll need the names of the layers and the geoserver url at a later step, when the config.js in webapp is configured. If you want to take advantage of highlighting stops and routes the user interacted with, you should create 2 more layers which also point to the routes and stops data.
+When it's in the database, add a postgis store under a new workspace. Then add layers for the routes and stops. You should name the route and stop layers "routes" and "stops". Currently the api extended is hardcoded to expect its responses to contain those strings. You'll need the names of the layers and the geoserver url at a later step, when the config.js in webapp is configured. If you want to take advantage of highlighting stops and routes the user interacted with, you should create 2 more layers which also point to the routes and stops data. These can be named whatever, but I've used "routes_highlighted" and "stops_highlighted".
 
 ### Data dir modifications
 
