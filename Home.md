@@ -62,6 +62,10 @@ You can also join our IRC channel, `#opentripplanner`, on Freenode. You can conn
 
 We also have technical [conference calls](https://github.com/openplans/OpenTripPlanner/wiki/meetings) every Friday afternoon.
 
+
+
+See the DevelopersGuide for information on how to submit patches.
+
 ## Code
 
 [Browse the source](source:) or check out the code via Subversion:
