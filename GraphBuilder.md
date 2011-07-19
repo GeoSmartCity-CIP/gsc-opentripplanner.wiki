@@ -268,11 +268,11 @@ When you execute the GraphBuilderMain application, it should pick up your config
 
 # Graph bundles
 
-    <bean id="graphBundle" class="org.opentripplanner.model.GraphBundle">
+<bean id="graphBundle" class="org.opentripplanner.model.GraphBundle">
 
-        <property name="path" value="/tmp/graph-bundle" />
+    <property name="path" value="/tmp/graph-bundle" />
 
-    </bean>
+</bean>
 
 
 
@@ -310,7 +310,7 @@ An example for building the graph from an OSM file would include a provider with
 
 <property name="provider">
 
-<!-- Use an OSM provider that reads a file-->
+    <!-- Use an OSM provider that reads a file-->
 
     <bean class="org.opentripplanner.graph_builder.impl.osm.StreamedFileBasedOpenStreetMapProviderImpl">
 
@@ -336,21 +336,25 @@ To set the permissions for OpenStreetMap data, use the defaultAccessPermission. 
 
 
 
-                        <bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
+<bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
 
-                ...
+    ...
 
-    		<property name="defaultAccessPermissions">
+    <property name="defaultAccessPermissions">
 
-                    <map>
+        <map>
 
-                        <entry key="highway=motorway"        value="CAR" />
+            <entry key="highway=motorway"        value="CAR" />
 
-                        ...
+            ...
 
-                    </map>
+        </map>
 
-                </property>
+    </property>
+
+    ...
+
+</bean>
 
 
 
@@ -376,27 +380,29 @@ Bicycle safety is also controlled by tags.
 
 
 
-                        <bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
+<bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
 
-                ...
+    ...
 
-    		<property name="safetyFeatures">
+    <property name="safetyFeatures">
 
-                    <map>
+        <map>
 
+            <entry key="cycleway=lane"          value="0.3,0.3" />
 
+            <entry key="cycleway=opposite_lane" value="1.0,0.3" />
 
-                        <entry key="cycleway=lane"          value="0.3,0.3" />
+            <entry key="cycleway=opposite"      value="1.0,2.0" />
 
-                        <entry key="cycleway=opposite_lane" value="1.0,0.3" />
+            ...
 
-                        <entry key="cycleway=opposite"      value="1.0,2.0" />
+        </map>
 
-                        ...
+    </property>
 
-                    </map>
+    ...
 
-                </property>
+</bean>
 
 
 
@@ -414,21 +420,23 @@ Just add a list of tags for which slope should be ignored.  The classic case of 
 
 
 
-   <bean id="osmBuilder" class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
+<bean id="osmBuilder" class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
 
-...
+    ...
 
-        <property name="slopeOverride">
+    <property name="slopeOverride">
 
-          <list>
+        <list>
 
             <value>bridge=yes</value>
 
-          </list>
+        </list>
 
-        </property>
+    </property>
 
-    </bean>
+    ...
+
+</bean>
 
 ### OSM API server
 
@@ -440,19 +448,19 @@ To choose another server, edit your graph builder config as follows:
 
 <bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
 
-  <!-- all of the usual stuff -->
+    <!-- all of the usual stuff -->
 
+    <property name="downloader">
 
+        <bean class="org.opentripplanner.graph_builder.impl.osm.OSMDownloader">
 
-  <property name="downloader">
+            <property name="apiBaseUrl" value="http://osmxapi.hypercube.telascience.org/api/0.6/" />
 
-    <bean class="org.opentripplanner.graph_builder.impl.osm.OSMDownloader">
+        </bean>
 
-      <property name="apiBaseUrl" value="http://osmxapi.hypercube.telascience.org/api/0.6/" />
+    </property>
 
-    </bean>
-
-  </property>
+   ...
 
 </bean>
 
@@ -516,57 +524,57 @@ By default, the ShapefileStreetSchema allows travel in both directions of a stre
 
 
 
-    <bean id="shapefileStreetBuilder" class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileStreetGraphBuilderImpl">
+<bean id="shapefileStreetBuilder" class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileStreetGraphBuilderImpl">
 
-        <property name="featureSourceFactory">
+    <property name="featureSourceFactory">
 
-            <bean class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileFeatureSourceFactoryImpl">
+        <bean class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileFeatureSourceFactoryImpl">
 
-                <property name="path" value="path/to/nyc/streets/streets.shp" />
+            <property name="path" value="path/to/nyc/streets/streets.shp" />
 
-            </bean>
+        </bean>
 
-        </property>
+    </property>
 
-        <property name="schema">
+    <property name="schema">
 
-            <bean class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileStreetSchema">
+        <bean class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileStreetSchema">
 
-                <property name="idAttribute" value="StreetCode" />
+            <property name="idAttribute" value="StreetCode" />
 
-                <property name="nameAttribute" value="Street" />
+            <property name="nameAttribute" value="Street" />
 
-                <property name="permissionConverter">
+            <property name="permissionConverter">
 
-                    <bean class="org.opentripplanner.graph_builder.impl.shapefile.CaseBasedTraversalPermissionConverter">
+                <bean class="org.opentripplanner.graph_builder.impl.shapefile.CaseBasedTraversalPermissionConverter">
 
-                        <property name="attributeName" value="TrafDir" />
+                    <property name="attributeName" value="TrafDir" />
 
-                        <property name="defaultPermission" value="PEDESTRIAN_AND_BICYCLE" />
+                    <property name="defaultPermission" value="PEDESTRIAN_AND_BICYCLE" />
 
-                        <property name="permissions">
+                    <property name="permissions">
 
-                            <map>
+                        <map>
 
-                                <entry key="W" value="ALL,PEDESTRIAN" />
+                            <entry key="W" value="ALL,PEDESTRIAN" />
 
-                                <entry key="A" value="PEDESTRIAN,ALL" />
+                            <entry key="A" value="PEDESTRIAN,ALL" />
 
-                                <entry key="T" value="ALL,ALL" />
+                            <entry key="T" value="ALL,ALL" />
 
-                            </map>
+                        </map>
 
-                        </property>
+                    </property>
 
-                    </bean>
+                </bean>
 
-                </property>
+            </property>
 
-            </bean>
+        </bean>
 
-        </property>
+    </property>
 
-    </bean>
+</bean>
 
 
 
@@ -630,37 +638,37 @@ Sometimes your bike lane data will be in a separate shapefile from your streets.
 
 In this case, use the `JoinedFeatureConverter` ([Javadoc](http://opentripplanner.org/javadoc/org/opentripplanner/graph_builder/impl/shapefile/JoinedFeatureConverter.html)).  
 
-           <property name="bicycleSafetyConverter">
+<property name="bicycleSafetyConverter">
 
-                <bean class="org.opentripplanner.graph_builder.impl.shapefile.JoinedFeatureConverter">
+   <bean class="org.opentripplanner.graph_builder.impl.shapefile.JoinedFeatureConverter">
 
-                  <property name="mainKey" value="SEG_ID" />
+       <property name="mainKey" value="SEG_ID" />
 
-                  <property name="joinedKey" value="SEG_ID" />
+       <property name="joinedKey" value="SEG_ID" />
 
-                  <property name="converter">
+       <property name="converter">
 
-                    <bean class="org.opentripplanner.graph_builder.impl.shapefile.CaseBasedBicycleSafetyFeatureConverter">
+           <bean class="org.opentripplanner.graph_builder.impl.shapefile.CaseBasedBicycleSafetyFeatureConverter">
 
-                      ...
+               ...
 
-                    </bean>
+           </bean>
 
-                  </property>
+       </property>
 
-                  <property name="joinedSourceFactory">
+       <property name="joinedSourceFactory">
 
-                    <bean class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileFeatureSourceFactoryImpl">
+           <bean class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileFeatureSourceFactoryImpl">
 
-                      <property name="path" value="/home/novalis/otp/opentripplanner/philly/Philadelphia_BikeNetwork2005.shp" />
+               <property name="path" value="/home/novalis/otp/opentripplanner/philly/Philadelphia_BikeNetwork2005.shp" />
 
-                    </bean>
+           </bean>
 
-                  </property>
+       </property>
 
-                </bean>
+    </bean>
 
-              </property> 
+</property> 
 
 ## Transit Data - GTFS
 
@@ -976,38 +984,40 @@ Ordinary graph building does not benefit from multiple cores, but the performanc
 
 
 
-    <bean id="graphBuilderTask" class="org.opentripplanner.graph_builder.GraphBuilderTask">
+<bean id="graphBuilderTask" class="org.opentripplanner.graph_builder.GraphBuilderTask">
 
-        <property name="modes">
+    <property name="modes">
 
-          <list>
+        <list>
 
-          <bean class="org.opentripplanner.routing.contraction.ModeAndOptimize">
+            <bean class="org.opentripplanner.routing.contraction.ModeAndOptimize">
 
-            <constructor-arg><value>WALK</value></constructor-arg>
+                <constructor-arg><value>WALK</value></constructor-arg>
 
-            <constructor-arg><value>QUICK</value></constructor-arg>
+                <constructor-arg><value>QUICK</value></constructor-arg>
 
-          </bean>
+            </bean>
 
-          <bean class="org.opentripplanner.routing.contraction.ModeAndOptimize">
+            <bean class="org.opentripplanner.routing.contraction.ModeAndOptimize">
 
-            <constructor-arg><value>BICYCLE</value></constructor-arg>
+                <constructor-arg><value>BICYCLE</value></constructor-arg>
 
-            <constructor-arg><value>QUICK</value></constructor-arg>
+                <constructor-arg><value>QUICK</value></constructor-arg>
 
-          </bean>
+            </bean>
 
-          <bean class="org.opentripplanner.routing.contraction.ModeAndOptimize">
+            <bean class="org.opentripplanner.routing.contraction.ModeAndOptimize">
 
-            <constructor-arg><value>BICYCLE</value></constructor-arg>
+                <constructor-arg><value>BICYCLE</value></constructor-arg>
 
-            <constructor-arg><value>SAFE</value></constructor-arg>
+                <constructor-arg><value>SAFE</value></constructor-arg>
 
-          </bean>
+            </bean>
 
-          </list>
+        </list>
 
-        </property>
+    </property>
 
-        <property name="contractionFactor" value="0.992" />
+    <property name="contractionFactor" value="0.992" />
+
+</bean>
