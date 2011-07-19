@@ -1,6 +1,6 @@
 # Two Minute Introduction to OTP
 
-Intent is to get OTP running on your system with pre-built binaries and data (for Portland, Oregon), so you can see OTP running fairly quickly (hopefully in less than 10 minutes, network delays downloading things aside). 
+Intent is to get OTP running on your system with pre-built binaries and data (for Portland, Oregon), so you can see OTP running locally  quickly (goal: less than 10 minutes, network delays downloading things aside). 
 
 
 
@@ -20,4 +20,4 @@ Intent is to get OTP running on your system with pre-built binaries and data (fo
 
 
 
-See the FiveMinutes deep dive into OTP for instructions on how to build your own Graph.obj
+See the [5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes) for instructions on how to build your own OTP Graph.obj...
