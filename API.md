@@ -1,6 +1,6 @@
 ## Draft API
 
-*Below is the current draft of OpenTripPlanner's public API. Please edit, comment and improve. See also the discussion on ticket #1.*
+*Below is the current draft of OpenTripPlanner's public API. Please edit, comment and improve. See also the discussion on ticket #4.*
 
 
 
