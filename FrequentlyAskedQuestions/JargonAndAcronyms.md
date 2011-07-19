@@ -14,10 +14,10 @@ Open Trip Planner (aka, this project)
 
 National Elevation Dataset
 
-http://ned.usgs.gov/
+<br> http://ned.usgs.gov/
 
-Used to grab the elevation of GPS coordinates for the United States.
+<br> Used to grab the elevation of GPS coordinates for the United States.
 
-Necessary because consumer GPS are not good at collecting accurate elevation readings.
+<br> Necessary because consumer GPS are not good at collecting accurate elevation readings.
 
 ## Technical Jargon
