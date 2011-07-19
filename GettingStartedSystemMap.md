@@ -26,6 +26,10 @@ You can install geoserver however you'd like. You can download a .war file and s
 
 
 
+The url to serve the wms tiles and respond to wms getfeatureinfo requests will need to be exposed to the client through a url. But other urls, like the url to the admin interface, don't have to be exposed.
+
+
+
 http://geoserver.org/
 
 ### Load gtfs data
