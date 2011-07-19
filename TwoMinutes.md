@@ -14,7 +14,7 @@ Intent is to get OTP running on your system with pre-built binaries and data (fo
 
  1. cd to /otp/
 
- 1. bin/startup.sh (or bin/startup.bat for Windows users)
+ 1. bin/startup.sh (or bin\startup.bat for Windows users)
 
  1. Open http://localhost:8080/opentripplanner-webapp in a web browser.
 
