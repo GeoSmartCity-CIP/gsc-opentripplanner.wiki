@@ -10,23 +10,35 @@ Make sure you have an up-to-date copy of the source tree, ideally checked out an
 
 # Running the GraphBuilder
 
-The GraphBuilder application is contained in the `opentripplanner-graph-builder` module and is run using the following Main Class:
+The GraphBuilder application is contained in the `opentripplanner-graph-builder` module. 
+
+### Running GraphBuilder in Eclipse
+
+To run the module in Eclipse, select the opentripplanner-graph-builder module in Eclipse and then choose *Run -> Run Configurations*. You'll get the run configuration window. Select Java Application from the left pane and then click the *New launch configuration button* (the little document icon with a +). This will create a new configuration, which should have project already filled in as "opentripplanner-graph-builder" (if it doesn't, you can click browse to set it manually). Click *Search* next to the field for the main class; this should automatically find the GraphBuilderMain class for you.
 
 
 
-org.opentripplanner.graph_builder.GraphBuilderMain
+The last thing you'll want to do is click on the *Arguments* tab and put the full path to your XML config file under *Program arguments* and put `-Xmx1024m` under *VM arguments* (that sets the max RAM for the graph building process to 1GB; you can set this to be more or less depending on how much RAM you have and how big of a graph you're building).
+
+### Running GraphBuilder from the command line
+
+You can also run GraphBuilder from the command line. To do this, just run the following inside your OpenTripPlanner checkout:
 
 
 
-To run the module in Eclipse, select the opentripplanner-graph-builder module in Eclipse and then choose Run -> Run Configurations. You'll get the run configuration window. Select Java Application from the left pane and then click the "New launch configuration" button (the little document icon with a +). This will create a new configuration, which should have project already filled in as "opentripplanner-graph-builder" (if it doesn't, you can click browse to set it manually). Click "Search" next to the field for the main class; this should automatically find the GraphBuilderMain class for you.
+mvn package -DskipTests
+
+cd opentripplanner-graph-builder/target
+
+java -Xmx1024M -jar graph-builder.jar /path/to/my/graph-config.xml
 
 
 
-The last thing you'll want to do is click on the "Arguments" tab and put the full path to your XML config file under "Program arguments" and put "-Xmx1024m" under "VM arguments" (that sets the max RAM for the graph building process to 1GB; you can set this to be more or less depending on how much RAM you have and how big of a graph you're building).
+Where `/path/to/my/graph-config.xml` is the path to your config file (see below for details).
 
+### Graph configuration files
 
-
-The main class expects the path to an XML file that defines the recipes for building the graph.  Let's start with a simple example:
+GraphBuilder expects a path to an XML file that defines the recipes for building the graph.  Let's start with a simple example:
 
 
 
