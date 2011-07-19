@@ -22,52 +22,34 @@ Add the following:
 
 
 
- grant codeBase "file:${catalina.base}/webapps/opentripplanner-api-
+ grant codeBase "file:${catalina.base}/webapps/opentripplanner-api-webapp/-" {
 
- webapp/-" {
-
-         permission java.io.FilePermission
-
- "/var/lib/opentripplanner/-","read"; /* location of Graph.obj */
+         permission java.io.FilePermission "/var/lib/opentripplanner/-","read"; /* location of Graph.obj */
 
 
 
-         permission java.util.PropertyPermission
+         permission java.util.PropertyPermission "org.apache.commons.logging.LogFactory.HashtableImpl", "read";
 
- "org.apache.commons.logging.LogFactory.HashtableImpl", "read";
-
-         permission java.util.PropertyPermission
-
- "com.sun.jersey.core.util.ReaderWriter.BufferSize", "read";
+         permission java.util.PropertyPermission "com.sun.jersey.core.util.ReaderWriter.BufferSize", "read";
 
 
 
          /* there aren't fatal -> webapp still runs w/o them... */
 
-         permission java.util.PropertyPermission "org.geotools.referencing
+         permission java.util.PropertyPermission "org.geotools.referencing.epsg-datasource", "read";
 
- .epsg-datasource", "read";
+         permission java.util.PropertyPermission "org.geotools.referencing.crs-directory", "read";
 
-         permission java.util.PropertyPermission "org.geotools.referencing
-
- .crs-directory", "read";
-
-         permission java.util.PropertyPermission
-
- "org.geotools.referencing.forceXY", "read";
+         permission java.util.PropertyPermission "org.geotools.referencing.forceXY", "read";
 
 
 
-         permission java.lang.reflect.ReflectPermission
-
- "suppressAccessChecks";
+         permission java.lang.reflect.ReflectPermission "suppressAccessChecks";
 
 
 
          permission java.lang.RuntimePermission "shutdownHooks";
 
-         permission java.lang.RuntimePermission
-
- "accessClassInPackage.org.apache.tomcat.util.http";
+         permission java.lang.RuntimePermission "accessClassInPackage.org.apache.tomcat.util.http";
 
  };
