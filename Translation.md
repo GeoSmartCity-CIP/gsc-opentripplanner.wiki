@@ -19,3 +19,5 @@ NOTE:
  * If you can help translate any of the language files, or want to add a new language, contributions are warmly welcomed by the [user mailing list](http://groups.google.com/group/opentripplanner-users).
 
  * If you're looking to contribute new translations, a [discussion on getting Italian translations](http://groups.google.com/group/opentripplanner-dev/browse_thread/thread/b6a43f3afd6ec809) into OTP might be interesting reading.
+
+ * The was [talk a year ago (April 2010)](http://groups.google.com/group/opentripplanner-dev/browse_thread/thread/28b77325d9b1f789/19794be9d2619b50) of changing the translation scheme in OTP to [GNU get text Portable Object (PO) files](http://www.gnu.org/software/hello/manual/gettext/gettext.html#gettext).  A good idea, which might get revisited (as having our translation strings in .js is limiting for other UIs).
