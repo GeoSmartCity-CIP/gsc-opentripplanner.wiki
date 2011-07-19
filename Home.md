@@ -4,6 +4,10 @@ An issue-tracker and wiki for an **open source multi-modal trip planner** to be 
 
 ## Documentation
 
+Most details about this project will be recorded here:
+
+
+
  * [Kick-off workshop, July 15-17, 2009](https://github.com/openplans/OpenTripPlanner/wiki/kick-off-workshop)
 
 ## Project Communication
