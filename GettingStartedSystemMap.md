@@ -46,7 +46,7 @@ So what needs to be customized is geoserver's response back to the extended api.
 
  * In your data dir, find your workspace, and the layers in this workspace
 
- * For each layer, you'll need to add three freemarker templates:
+ * For each layer, you'll need to add three freemarker template files:
 
  * header.ftl - empty file
 
