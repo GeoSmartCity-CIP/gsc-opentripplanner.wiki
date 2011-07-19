@@ -17,3 +17,10 @@ A list of all tutorials for developing and using OpenTripPlanner
  * RunningTheWebappInEclipse - Instructions for setting up and running the `opentripplanner-webapp` using Eclipse
 
  * RunningTheWebappInTomcat - Instructions for setting up and running the `opentripplanner-webapp` using Tomcat
+
+  
+
+ * FranksStepByStep - How I went from nothing to http://maps5.trimet.org/otp in ten easy steps
+
+ * GoogleAndroid - Things we know so far about developing for Android
+
