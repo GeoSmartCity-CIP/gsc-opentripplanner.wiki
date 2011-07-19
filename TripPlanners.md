@@ -32,9 +32,9 @@ http://svn.openstreetmap.org/applications/routing/  Code for Yours (and also som
 
 http://www.cyclestreets.net/journey/113879/ <br>
 
-http://www.cyclestreets.net/blog/2010/03/10/lessons-from-the-developer-day/ <br>
+http://www.cyclestreets.net/blog/2010/03/10/lessons-from-the-developer-day/  <br>
 
-http://OpenCycleMap.org<br>
+http://OpenCycleMap.org <br>
 
 <br>
 
@@ -58,7 +58,7 @@ http://opengeodata.org/osm-routing <br>
 
 http://wiki.openstreetmap.org/wiki/Gosmore <br>
 
-http://blog.gmane.org/gmane.comp.gis.openstreetmap.routing/<br>
+http://blog.gmane.org/gmane.comp.gis.openstreetmap.routing (contains many different trip planners based on OSM data) <br>
 
 <br>
 
