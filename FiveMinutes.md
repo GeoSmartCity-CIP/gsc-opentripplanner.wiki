@@ -54,7 +54,7 @@ CUSTOM GRAPH
 
  1. edit 1 - change the GTFS url on/about line 17, from http://developer1.trimet.org/schedule/gtfs.zip to your desired gtfs.zip url path.
 
- 1. edit 2 - get the OTP graph builder to find the correct .osm data for your region (and not use the or-wa.osm data).  There are two options 
+ 1. edit 2 - get the OTP graph builder to find the correct .osm data for your region (not the or-wa.osm data).  You have two options: a) if you have an existing .osm file for your region, edit the path to that file on line 66; b) let OTP download the .osm data for your region (based on the stop locations within your gtfs.zip file) -- to make that change, you need to un-comment the RegionBasedOpenStreetMapProviderImpl provider on line 45, and then comment out the StreamedFileBasedOpenStreetMapProviderImpl provider on line 65.  
 
 
 
