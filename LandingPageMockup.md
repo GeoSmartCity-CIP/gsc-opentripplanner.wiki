@@ -32,35 +32,21 @@ See the [Status](https://github.com/openplans/OpenTripPlanner/wiki/Status) page 
 
 The open-source multi-modal trip planner.
 
- 
-
-<h2>Mailing List</h2> 
-
- 
+## Mailing List
 
 Direct technical questions and comments to the user list <a href="http://groups.google.com/group/graphserver">OpenTripPlanner Google Group</a>.
 
 User questions and comments to the <a href="http://groups.google.com/group/graphserver">OpenTripPlanner Google Group</a>.
 
-
-
-<h2>Download</h2> 
-
- 
+## Download
 
 <pre style="background-color:#F5F5F5"> $ wget  </pre> 
 
- 
-
-<h2>Install</h2>
-
-
-
-
-
-<h2>Code Repository</h2> 
-
-
+## Code Repository
 
 <a href="http://github.com/graphserver/graphserver/tree/master">http://github.com/graphserver/graphserver/tree/master</a> 
+
+
+
+![image](https://github.com/openplans/OpenTripPlanner/wiki/Demos/screenshot.png)
 
