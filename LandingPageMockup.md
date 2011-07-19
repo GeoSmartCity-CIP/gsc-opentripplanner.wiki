@@ -40,7 +40,7 @@ Direct questions and comments to the [user mailing list](http://groups.google.co
 
 ## Demos
 
-See the NYC [demo](http://demo.opentripplanner.org), and also a list of other [working installs](https://github.com/openplans/OpenTripPlanner/wiki/Demos) of OTP. 
+See the NYC [demo](http://demo.opentripplanner.org), and also a list of other [working instances](https://github.com/openplans/OpenTripPlanner/wiki/Demos) of OTP. 
 
 <br>Hint: right-click with your mouse to select start and end points.
 
@@ -62,7 +62,7 @@ Released under the [LGPL](http://www.gnu.org/licenses/lgpl-3.0.txt), the project
 
 
 
-As of March 2011, the code is under active development, with a variety of [working installs](https://github.com/openplans/OpenTripPlanner/wiki/Demos) from around the world.
+As of March 2011, the code is under active development, with a variety of [working instances](https://github.com/openplans/OpenTripPlanner/wiki/Demos) from around the world.
 
 ## Stakeholders and User Information
 
