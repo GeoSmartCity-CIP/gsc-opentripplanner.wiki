@@ -53,3 +53,8 @@ The last thing you need to do is configure and run the web app in Eclipse. See R
 ### More Details
 
 For a list of all tutorials, see [[Tutorials]].
+
+### Releases
+
+Todo - create binary releases of OTP [[Releases]]
+
