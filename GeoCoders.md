@@ -1,0 +1,31 @@
+**OSM Gazetteer** <br>
+
+http://gazetteer.openstreetmap.org/namefinder/  OSM <br>
+
+http://gazetteer.openstreetmap.org/namefinder/?find=834+SE+Lambert+St <br>
+
+<br>
+
+
+
+**OSS GeoCoder using OSM & geonames data (Java/Solr/PostGIS/Mvn)** <br>
+
+http://www.gisgraphy.com/ <br>
+
+<br>
+
+
+
+
+
+**J Spatial **<br>
+
+http://www.ibm.com/developerworks/opensource/library/j-spatial/index.html <br>
+
+
+
+**Misc**<br>
+
+http://dogg.ie/read/simple-osm-geocoder <br>
+
+http://svn.openstreetmap.org/applications/utils/export/osm2pgsql/gazetteer/ <br>
