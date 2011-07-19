@@ -58,7 +58,7 @@ The project will take some time to download to your server.
 
 - Configure path in... 
 
-<property name="path" value="/root/otp/graph-bundle" />
+<property name="path" value="path_to_your_folderXX" />
 
 ...so that it will point to the directory where your Graph.obj file (map graph) will be located ***Folder XX***
 
