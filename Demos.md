@@ -36,9 +36,13 @@
 
 
 
- * [University of South Florida's (USF) Center for Urban Transportation Research (CUTR) demo for Tampa, Florida, USA](http://opentripplanner.usf.edu/)
+ * [Tampa, Fla ... University of South Florida's (USF) Center for Urban Transportation Research (CUTR) demo](http://opentripplanner.usf.edu/)
 
  * Implemented as part of a [research project](http://www.locationaware.usf.edu/ongoing-research/open-transit-data/) under the Florida Department of Transportation and National Center for Transit Research
+
+ * [Enabling Cost-Effective Multimodal Trip Planners through Open Transit Data](http://www.nctr.usf.edu/2011/05/enabling-cost-effective-multimodal-trip-planners-through-open-transit-data-2/)
+
+
 
 
 
