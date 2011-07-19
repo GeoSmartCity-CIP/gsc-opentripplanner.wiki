@@ -35,3 +35,5 @@ A list of all tutorials for developing and using OpenTripPlanner
  * List of GeoCoders
 
  * List of RoutingAlgorithms
+
+ * List of [Jargon And Acronyms](FrequentlyAskedQuestions/JargonAndAcronyms) found in OTP
