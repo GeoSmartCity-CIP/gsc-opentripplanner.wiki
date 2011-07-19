@@ -4,15 +4,9 @@ Thursday Web Conference Information (No reg required, use password otp2011) <br>
 
 [https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=666790132](https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=666790132)
 
+## Friday Web conference info
 
-
-Friday Web conference info <br>
-
-Please register first on left side of this page:<br>
-
-
-
-[https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=661984429](https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=661984429)
+ Please register first on left side of this page: [https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=661984429](https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=661984429)
 
 
 
@@ -104,13 +98,13 @@ Directions and Travel Information [http://opentripplanner.org/raw-attachment/wik
 
                 1339 NW Flanders,  Portland, OR 97209<br>
 
-                 <br>
-
                 Stop ID 2046 on Line 17 
 
-Link to Planned Trip from Workshop Event to Dinner at Rogue<br>
+                
 
-[http://ride.trimet.org/?fromPlace=4421%20SE%2017th%20Avenue&toPlace=1339%20Northwest%20Flanders%20Street](http://ride.trimet.org/?fromPlace=4421%20SE%2017th%20Avenue&toPlace=1339%20Northwest%20Flanders%20Street)
+                Link to Planned Trip from Workshop Event to Dinner at Rogue<br>
+
+                [http://ride.trimet.org/?fromPlace=4421%20SE%2017th%20Avenue&toPlace=1339%20Northwest%20Flanders%20Street](http://ride.trimet.org/?fromPlace=4421%20SE%2017th%20Avenue&toPlace=1339%20Northwest%20Flanders%20Street)
 
  
 
@@ -152,7 +146,27 @@ Link to Planned Trip from Workshop Event to Dinner at Rogue<br>
 
 
 
-6pm          Happy Hour/Dinner TBD
+6pm          Saucebox Cafe & Bar 
+
+             214 Southwest Broadway, Portland, OR 
+
+             503-241-3393  ‎ 
+
+             Stop ID 2046 on Line 17 
+
+
+
+**7:00         Dinner at Typhoon**              410 Southwest Broadway, Portland, OR 
+
+             503-224-8285 
+
+             Stop ID 2046 on Line 17 
+
+
+
+             Link to Planned Trip from Workshop Event to Saucebox <br>
+
+             [SE 17th Avenue&toPlace=214 sw broadway](http://ride.trimet.org/?fromPlace=4421)
 
 ## Friday July 15, 2011
 
