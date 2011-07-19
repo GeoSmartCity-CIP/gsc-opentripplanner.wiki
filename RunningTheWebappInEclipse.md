@@ -52,11 +52,7 @@ The main thing to do here is change the `path` setting to match the directory of
 
 As described in further detail in [[SettingUpATomcatServerInEclipse]], right click on your server instance and select "Start" to start the Tomcat server.  Eventually, the server will finish its startup sequence and the server will be listed as started.  Note that startup is not immediate, as it takes a while to load and initialize the serialized trip planner graph, especially for larger graphs.  Be sure to check your console output for any exceptions thrown on server startup.
 
-
-
-= Trying out the Webapp ==
-
-
+# Trying out the Webapp
 
 If all goes well, you should be able to browse to the OpenTripPlanner webapp: http://localhost:8080/opentripplanner-webapp/
 
