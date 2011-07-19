@@ -20,7 +20,7 @@ PORTLAND GRAPH
 
  1. Download OSM street data for Portland http://maps5.trimet.org/otp-dev/or-wa.osm (~300 megs)
 
- 1. Move or-wa.osm to /otp/cache/osm/ directory
+ 1. Move or-wa.osm to the /otp/cache/osm/ directory
 
  1. cd to /otp
 
@@ -30,9 +30,7 @@ PORTLAND GRAPH
 
  1. from here, you can run graph-vis.sh (or graph-viz.bat) to view your Graph.obj ... or ...
 
- 1. bin/startup.sh (or bin/startup.bat for Windows users)
-
- 1. Open  http://localhost:8080/opentripplanner-webapp in a web browser. 
+ 1. bin/startup.sh (or bin/startup.bat for Windows users), then open  http://localhost:8080/opentripplanner-webapp in a web browser to see OTP route around the Portland area...
 
 
 
