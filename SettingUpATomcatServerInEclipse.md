@@ -12,9 +12,7 @@ http://tomcat.apache.org/download-55.cgi
 
 Uncompress the software package somewhere permanent.
 
-
-
-=== Ubuntu Users (as of Lucid Lynx)===
+### Ubuntu Users (as of Lucid Lynx)
 
 Alternatively, you can install tomcat from the Ubuntu repositories and tweak slightly to make Eclipse happy.
 
@@ -66,9 +64,7 @@ Once selected, you need to specify the path to your download of Tomcat:
 
 ![image](https://github.com/openplans/OpenTripPlanner/wiki/SettingUpATomcatServerInEclipse/ServerRuntimePath.png)
 
-
-
-=== Ubuntu Users (as of Lucid Lynx)===
+### Ubuntu Users (as of Lucid Lynx)
 
 If you installed from the repositories with the above instructions, your installation directory is /usr/share/tomcat6
 
