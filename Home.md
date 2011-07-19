@@ -30,7 +30,7 @@ See the [Status](https://github.com/openplans/OpenTripPlanner/wiki/Status) page 
 
 ## Welcome
 
-[OpenTripPlanner](https://github.com/openplans/OpenTripPlanner/wiki/About) is an **open source multi-modal trip planner** released under the [LGPL](http://www.gnu.org/licenses/lgpl-3.0.txt). The project is a collaborative effort among [TriMet](http://trimet.org), [OpenPlans](http://openplans.org), and the developers of [FivePoints](http://fpdev.org/), [OneBusAway](http://onebusaway.org/), [Graphserver](http://graphserver.sourceforge.net/), and [byCycle](http://project.bycycle.org/).
+[OpenTripPlanner](https://github.com/openplans/OpenTripPlanner/wiki/About) is an **open source multi-modal trip planner** released under the [LGPL](http://www.gnu.org/licenses/lgpl-3.0.txt). The project is a collaborative effort among [TriMet](http://trimet.org), [OpenPlans](http://openplans.org), and the developers of [FivePoints](http://fpdev.org/), [OneBusAway](http://onebusaway.org/), [Graphserver](http://bmander.github.com/graphserver/), and [byCycle](http://project.bycycle.org/).
 
 
 
