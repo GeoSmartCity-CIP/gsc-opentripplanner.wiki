@@ -4,7 +4,7 @@ An issue-tracker and wiki for the open source multi-modal trip planner to be dev
 
 
 
-To join the project's mailing list, send a message with the subject `subscribe` to `TripPlanner@lists.topplabs.org`. 
+To join the project's mailing list, send a message with the subject `subscribe` to `TripPlanner@lists.topplabs.org`. You can also [browse the archives online](http://lists.topplabs.org/tripplanner).
 
 
 
