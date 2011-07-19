@@ -112,6 +112,52 @@ The main class expects the path to an XML file that defines the recipes for buil
 
 If the configuration file looks a lot like a [Spring IoC Container configuration file](http://static.springsource.org/spring/docs/2.5.x/reference/), you're right.  We're using Spring to configure the build process, so you can do anything you'd normally do in Spring to manage your configuration.
 
+
+
+So what's going on here?  We've configured two beans. The first is a GraphBundle object that determines the directory where the graph will be written.  The second bean is where the bulk of the configuration takes place as we configure the GraphBuildTask bean.  We first pass in a reference to the GraphBundle.  Next, we specify a list of graph builders, which can be any bean that implements:
+
+
+
+org.opentripplanner.graph_builder.services.GraphBuilder
+
+
+
+OpenTripPlanner includes a number of useful builders by default.  In the example above, we've configured an OpenStreetMap graph builder.  This builder will automatically download OSM data for a configurable region and construct a street network from the resulting data.  The OSM builder has more configurable options, which are described below in the documentation for key graph builder plugins.
+
+
+
+When you execute the GraphBuilderMain application, it should pick up your configuration and run each of the graph builder plugins in-turn and then write the resulting graph to the graph bundle output directory you specified.
+
 # Available Graph Builder Plugins
 
-## Street Data - Open Street Map## Transit Data - GTFS
+A graph builder plugin is any class that implements `org.opentripplanner.graph_builder.services.GraphBuilder`.  Find documentation for some useful builders below:
+
+## Street Data - Open Street Map
+
+Graph builder class: `org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl` 
+
+
+
+This builder can construct a street network from OpenStreetMap data.  The plugin needs a OSM data provider.  The current source tree includes two by default:
+
+
+
+org.opentripplanner.graph_builder.impl.osm.FileBasedOpenStreetMapProviderImpl
+
+org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl
+
+
+
+The `FileBasedOpenStreetMapProviderImpl` has a `path` property that can be used to specify an previously downloaded `*.osm` file to provide OSM data.
+
+
+
+The `RegionBasedOpenStreetMapProviderImpl` expects a `regionsSource` property that will include specification of regions where OSM data will automatically be downloaded using the public OSM REST api.
+
+## Transit Data - GTFS
+
+Graph builder class: `org.opentripplanner.graph_builder.impl.GtfsGraphBuilderImpl`
+
+## Street + Transit Data Linkage
+
+Graph builder class: `org.opentripplanner.graph_builder.impl.TransitToStreetNetworkGraphBuilderImpl`
