@@ -2,11 +2,11 @@
 
 # Graph Builder
 
-Trip planning operates on an object called a graph, which specifies all of the locations in your region, and how to get from one to another.  The GraphBuilder is a command line tool for configuring and building the trip planner graph and any other artifacts necessary for trip planning.  The tool takes an XML configuration file that describes what features will be included in the graph and where the graph will be saved.
+Trip planning operates on an object called a graph, which specifies all of the locations in your region, and how to get from one to another.  The GraphBuilder is a command line tool for configuring and building the trip planner graph and any other artifacts necessary for trip planning.  The tool is controlled by an XML configuration file that describes what features will be included in the graph and where the graph will be saved.
 
 
 
-Make sure you have an up-to-date copy of the source tree, ideally checked out and built in Eclipse.  See GettingStartedEclipse for more details.
+Make sure that your GraphBuilder is built from an up-to-date copy of the source tree.  If you want to build in Eclipse, see GettingStartedEclipse.
 
 # Running the GraphBuilder
 
@@ -18,7 +18,7 @@ To run the module in Eclipse, select the opentripplanner-graph-builder module in
 
 
 
-The last thing you'll want to do is click on the *Arguments* tab and put the full path to your XML config file under *Program arguments* and put `-Xmx1024m` under *VM arguments* (that sets the max RAM for the graph building process to 1GB; you can set this to be more or less depending on how much RAM you have and how big of a graph you're building).
+The last thing you'll want to do is click on the *Arguments* tab and put the full path to your XML config file under *Program arguments* and put `-Xmx2048m` under *VM arguments* (that sets the max RAM for the graph building process to 2GB; you can set this to be more or less depending on how much RAM you have and how big of a graph you're building).
 
 ### Running GraphBuilder from the command line
 
@@ -30,7 +30,7 @@ mvn package -DskipTests
 
 cd opentripplanner-graph-builder/target
 
-java -Xmx1024M -jar graph-builder.jar /path/to/my/graph-config.xml
+java -Xmx2048M -jar graph-builder.jar /path/to/my/graph-config.xml
 
 
 
@@ -52,11 +52,11 @@ The trip planner uses data from many sources: transit data from GTFS, street dat
 
 ==== Streets ====
 
-For street data, whether OSM or shapefile, there are some common properties: permissions, bicycle safety, slope override.  Each importer will have its own way of handling these properties, discussed under the section on that importer.  This terminology provides a common background.
+For street data, whether OSM or shapefile, there are some common properties: permissions, bicycle safety, slope override.  Each importer will have its own way of handling these properties, discussed under the section for that importer.  This terminology provides a common background.
 
 
 
-**Street segments**: Streets are broken into segments.  A segment is a portion of a street between two consecutive intersections -- for example, Lexington avenue between 27th St and 28th St is one street segment.  This is complicated by the way that street networks are stored. For OSM, consecutive street segments that share attributes can be stored together as one "way".  For example, if 8th Ave has the same name, street type, bike lane, etc between W 12th and W 14th St, it may be stored as one way.  This is not a problem -- it's just worth knowing.  Conversely, in shapefiles, a street segment may be broken at an overpass even if there is no intersection.  This does require special handling, since we want to ensure that, even though two streets meet at the same point, they don't intersect if one passes over the other.
+**Street segments**: Streets are broken into segments.  A segment is a portion of a street between two consecutive intersections -- for example, Lexington Avenue between 27th St and 28th St is one street segment.  This is complicated by the way that street networks are stored. For OSM, consecutive street segments that share attributes can be stored together as one "way".  For example, if 8th Ave has the same name, street type, bike lane, etc between W 12th and W 14th St, it may be stored as one way.  This is not a problem -- it's just worth knowing.  Conversely, in shapefiles, a street segment may be broken at an overpass even if there is no intersection.  This does require special handling, since we want to ensure that, even though two streets meet at the same point, they don't intersect if one passes over the other.
 
 
 
