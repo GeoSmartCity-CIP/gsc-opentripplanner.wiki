@@ -29,3 +29,5 @@ http://www.ibm.com/developerworks/opensource/library/j-spatial/index.html <br>
 http://dogg.ie/read/simple-osm-geocoder <br>
 
 http://svn.openstreetmap.org/applications/utils/export/osm2pgsql/gazetteer/ <br>
+
+[GeoNames](http://www.geonames.org/) <br>
