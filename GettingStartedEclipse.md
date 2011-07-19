@@ -2,7 +2,11 @@
 
 ## Setting Up Eclipse
 
-To start, make sure you are using the latest version of Eclipse, available at http://eclipse.org/downloads/ .  If you plan on doing development work on the OpenTripPlanner web interfaces (either the REST API or the user webapp), it might be helpful to download the "Eclipse IDE for Java EE Developers" flavor of Eclipse, as it includes many of the necessary plugins for webapp development.
+To start, make sure you are using the latest version of Eclipse, available at http://eclipse.org/downloads/
+
+
+
+If you plan on doing development work on the OpenTripPlanner web interfaces (either the REST API or the user webapp), it might be helpful to download the "Eclipse IDE for Java EE Developers" flavor of Eclipse, as it includes many of the necessary plugins for webapp development.
 
 
 
@@ -22,7 +26,7 @@ Next, you'll need to have a few Eclipse plugins installed to help with developme
 
  * On Ubuntu 9.10 (using its packaged version of Eclipse 3.5), I had to add http://download.eclipse.org/releases/galileo/ as an "Available Software Site" to get the Maven plugin to install (to satisfy one of its dependencies). The site can be added by going to Window > Preferences > Install/Update > Available Software.
 
- * WST plugins - Web Standards Tools, part of Eclipse's [Web Tools Project](http://www.eclipse.org/webtools/)
+ * WST plugins (optional) - Web Standards Tools, part of Eclipse's [Web Tools Project](http://www.eclipse.org/webtools/), helpful for work on the OpenTripPlanner web interfaces
 
  * If these weren't included with your Eclipse distribution already, you can install them by selecting the "Galileo" update site and installing everything under "Web, XML, and Java EE Development"
 
