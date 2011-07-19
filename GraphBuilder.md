@@ -284,6 +284,90 @@ Note the comma separating the travel permissions in the case map.
 
 Graph builder class: `org.opentripplanner.graph_builder.impl.GtfsGraphBuilderImpl`
 
+
+
+This builder constructs a graph from a list of one or more GTFS bundles. Each bundle includes either a *path* or *url* property that specifies the location of the GTFS data. When using multiple GTFS bundles, you must also specify a *defaultAgencyId*, as shown in Example 2 below.
+
+### Example 1. Using a remote GTFS file
+
+The following configures a GTFS builder using a single remote GTFS file. 
+
+
+
+<bean id="gtfsBuilder" class="org.opentripplanner.graph_builder.impl.GtfsGraphBuilderImpl">
+
+    <property name="gtfsBundles">
+
+        <bean id="gtfsBundles" class="org.opentripplanner.graph_builder.model.GtfsBundles">
+
+            <property name="bundles">
+
+                <list>
+
+                    <bean class="org.opentripplanner.graph_builder.model.GtfsBundle">
+
+                        <property name="url" value="http://developer.trimet.org/schedule/GTFS/20100117/google_transit.zip" />
+
+                    </bean>
+
+                </list>
+
+            </property>
+
+        </bean>
+
+    </property>
+
+</bean>
+
+### Example 2. Using multiple local GTFS files
+
+If you want to build a graph for a region that is served by multiple transit agencies, you will likely need to use multiple GTFS files. The snippet below demonstrates how to build a graph using multiple local GTFS files.
+
+
+
+<bean id="gtfsBuilder" class="org.opentripplanner.graph_builder.impl.GtfsGraphBuilderImpl">
+
+    <property name="gtfsBundles">
+
+        <bean id="gtfsBundles" class="org.opentripplanner.graph_builder.model.GtfsBundles">
+
+            <property name="bundles">
+
+                <list>
+
+                    <bean class="org.opentripplanner.graph_builder.model.GtfsBundle">
+
+                        <property name="path" value="/Users/nicholasbs/dev/gtfs/MTA/nyct_subway_091213.zip" />
+
+                        <property name="defaultAgencyId" value="MTA NYCT" />
+
+                    </bean>
+
+                    <bean class="org.opentripplanner.graph_builder.model.GtfsBundle">
+
+                        <property name="path" value="/Users/nicholasbs/dev/gtfs/MTA/lirr_100113.zip" />
+
+                        <property name="defaultAgencyId" value="LI" />
+
+                    </bean>
+
+                    <!-- add additional GtfsBundles here -->
+
+                </list>
+
+            </property>
+
+        </bean>
+
+    </property>
+
+</bean>
+
+
+
+Note that when using multiple bundles it is necessary to include the *defaultAgencyId* property.
+
 ## Street + Transit Data Linkage
 
 Graph builder class: `org.opentripplanner.graph_builder.impl.TransitToStreetNetworkGraphBuilderImpl`
