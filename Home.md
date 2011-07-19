@@ -28,6 +28,8 @@ Most details about this project will be recorded here:
 
  * [[Tutorials]]
 
+ * [[Demos]]
+
 ## Project Communication
 
 Stay in touch with this project using the following mailing lists:
