@@ -78,3 +78,16 @@ Find the configuration file for the webapp: opentripplanner-webapp/src/main/weba
 
  * In the map section, you can modify the defaultExtent that gets loaded. This should be an openlayers bounds object. I suspect that you'd want to change this if using the system map to start zoomed in on a popular area. If you leave the default of "automatic" an ajax request is made to the opentripplanner-api-webapp module which will return the extent of your graph's data.
 
+## Troubleshooting
+
+If you've made it this far, the system should be working. If it is, congratulations! If not, try checking the logs for what looks like is wrong. Here are some typical errors and usually what's causing them:
+
+
+
+ * Nothing loads in the map - Your base layers are probably wrong in the config.js file.
+
+ * No system map is loaded - make sure enabled is set to true in the config.js file. If that doesn't help, check for javascript errors.
+
+ * The base layer is loaded but there are broken tiles on top - Is geoserver running? If so, check the geoserver wms urls in config.js. If they look fine, try accessing geoserver's layer preview directly through the geoserver interface. If that works, does that url (minus the params) match the urls in the config.js file? If none of these help, have a look at geoserver's log file for any clues.
+
+ * Hovering/Clicking on stops doesn't generate a popup - Is the opentripplanner-api-extended module running? Is geoserver running? Is the controlStopsUrl set correctly in config.js? Check firebug to see what the response is to the ajax request, which might have a clue. You can try that url manually in a browser to see what happens. If nothing, try checking geoserver manually. In the layer preview, clicking on a stop should return a string like "stops.R01" where R01 is the gtfs stop id. If you get an html response, the freemarkertemplate customizations haven't been applied.
