@@ -1,6 +1,4 @@
-==Status==
-
-
+## Status
 
 This document is from the kickoff meeting of the project.  It does not necessarily reflect the current architecture.
 
