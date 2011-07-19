@@ -8,9 +8,9 @@ The OpenTripPlanner project uses [Apache Maven](http://maven.apache.org/) to man
 
 
 
-* Most OTP developers use Eclipse for project development and we recommend you do the same.  For setup instructions, see GettingStartedEclipse.
+ * Most OTP developers use Eclipse for project development and we recommend you do the same.  For setup instructions, see GettingStartedEclipse.
 
-* It's also possible to work with the project entirely from the Maven command line.  For more details, see GettingStartedMaven.
+ * It's also possible to work with the project entirely from the Maven command line.  For more details, see GettingStartedMaven.
 
 
 
