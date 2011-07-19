@@ -30,7 +30,7 @@ See the [Status](https://github.com/openplans/OpenTripPlanner/wiki/Status) page 
 
 ## Looking for information on OpenTripPlanner for your agency?
 
-Visit [OpenTripPlanner.com](http://opentripplanner.com).
+Visit [OpenTripPlanner.com](http://opentripplanner.com/).
 
 ## Welcome
 
@@ -81,6 +81,8 @@ A trip planner helps you figure out how best to get where you want to go. A mult
  * Check out and contribute to [future ideas for the software](http://opentripplanner.org/wiki/Ideas)
 
 ## For stakeholders and users
+
+ * [OpenTripplanner.com](http://opentripplanner.com/) has information for agencies, live demos, and details on commercial support for OTP.
 
  * [OpenTripPlanner mailing list](http://groups.google.com/group/opentripplanner-users) (for getting help with and discussing the software)
 
