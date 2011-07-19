@@ -1,5 +1,5 @@
 [http://trimet.org](http://trimet.org)
 
-<br/>
+<br>
 
 [http://ride.trimet.org](http://ride.trimet.org)
