@@ -26,3 +26,5 @@
 
  * [http://groups.google.com/group/transit-developers](http://groups.google.com/group/transit-developers) - Transit developers google group
 
+ * [http://ridethecity.com](http://ridethecity.com) - Ride the City: Bike routing app in NYC
+
