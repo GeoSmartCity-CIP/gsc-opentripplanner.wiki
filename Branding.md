@@ -1,8 +1,6 @@
 *Note: This page is a stub. It is presently used just to store prior branding work for posterity. When in the future we revisit project branding, we can update this space.*
 
-
-
-Logo ideas:
+## Logo ideas
 
  * Frank: OTP reminds me of STP (motor oil), thus providing for a good logo pun.
 
