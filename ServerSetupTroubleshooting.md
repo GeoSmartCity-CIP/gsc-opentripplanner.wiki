@@ -28,6 +28,10 @@ In case that you went through all the steps above without errors and you can't s
 
 iptables -A INPUT -p tcp -m tcp --dport 8080 -j ACCEPT
 
+
+
+Alternatively, on production sites you can use a proxy so only port 80 is open.
+
 ## Tomcat reports that Graph.obj can not be read - Wrong permissions on data file
 
 If during server startup the server reports that it can not access Graph.obj file, it probably means that you have wrong permissions set on the file or one of the folders in which it is located. 
