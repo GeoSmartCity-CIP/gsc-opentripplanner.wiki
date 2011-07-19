@@ -50,27 +50,25 @@ We're presently applying to Google Summer Of Code 2010, and we have a list of [[
 
 
 
-Stay in touch with this project using the following mailing lists:
+**For developers:**
 
+ * Mailing lists
 
+ * [Developer discussion list](http://groups.google.com/group/opentripplanner-dev)
 
- * [Developer discussion list](http://groups.google.com/group/opentripplanner-dev).  The development mailing list (though general project questions/inquiries are also welcome).
+ * [SVN commit list](http://groups.google.com/group/opentripplanner-commits) (get emailed when code is checked in)
 
- * [SVN commit list](http://groups.google.com/group/opentripplanner-commits). So you can get an email every time code is checked into the repository, if you're into that kind of thing.
+ * [Build status list](http://groups.google.com/group/opentripplanner-buildbot) (get emailed when [the build](http://hb.opentripplanner.org) fails)
 
- * [Build status list](http://groups.google.com/group/opentripplanner-buildbot). So you can get an email every time [the build](http://hb.opentripplanner.org) fails.
+ * IRC channel
 
+ * `#opentripplanner` on Freenode
 
+ * You can connect using your favorite IRC client or [chat through the web](http://webchat.freenode.net/?channels=opentripplanner) (just enter a username and click *Connect*)
 
-You can also join our IRC channel, `#opentripplanner`, on Freenode. You can connect using your favorite IRC client or [chat through the web](http://webchat.freenode.net/?channels=opentripplanner) (just enter a username and click *Connect*).
+ * Join our [weekly conference calls](https://github.com/openplans/OpenTripPlanner/wiki/meetings) (Friday afternoons)
 
-
-
-We also have technical [conference calls](https://github.com/openplans/OpenTripPlanner/wiki/meetings) every Friday afternoon.
-
-
-
-See the DevelopersGuide for information on how to submit patches.
+ * [Developers Guide](https://github.com/openplans/OpenTripPlanner/wiki/DevelopersGuide) (code conventions, how to submit patches, etc)
 
 ## Documentation
 
