@@ -44,11 +44,17 @@ See the [Status](https://github.com/openplans/OpenTripPlanner/wiki/Status) page 
 
 We're presently applying to Google Summer Of Code 2010, and we have a list of [[Ideas]] for projects.
 
+## What's a trip planner?
+
+A trip planner helps you figure out how best to get where you want to go. A multi-modal trip planner lets you plan routes using multiple "modes," for example, on foot, bike, train, bus, or some combination thereof. A good multi-modal trip planner allows you to easily tailor your trip to your preferences, for example by eliminating transfers, walking a more scenic path, or only riding buses with bike storage. [Learn more](https://github.com/openplans/OpenTripPlanner/wiki/FrequentlyAskedQuestions)
+
+
+
+![image](https://github.com/openplans/OpenTripPlanner/wiki/Demos/screenshot.png)
+
 ## For developers
 
  * [Installation instructions](https://github.com/openplans/OpenTripPlanner/wiki/Install) (how to get a development environment set up)
-
-![image](https://github.com/openplans/OpenTripPlanner/wiki/Demos/screenshot.png)
 
  * [Developers Guide](https://github.com/openplans/OpenTripPlanner/wiki/DevelopersGuide) (code conventions, how to submit patches, etc)
 
