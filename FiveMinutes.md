@@ -1,10 +1,10 @@
 # Five Minute Deep-Dive into OTP
 
-If you haven't already, please see the TwoMinutes first to grab a pre-built version of OTP, and get it running (with Portland/TriMet data)
+If you haven't already, please see the TwoMinutes introduction first to grab a pre-built version of OTP, and get it running (with Portland/TriMet data)
 
 
 
-Intent is to build your own Graph.obj, first using the TriMet data...then using a transit agency GTFS file or your choosing.
+Intent of this 5 minute lesson is to build your own Graph.obj, first using the TriMet data...then using a transit agency GTFS file or your choosing.
 
 
 
@@ -50,9 +50,11 @@ CUSTOM GRAPH
 
  1. cd /otp
 
- 1. open graph-build.xml in a text editor
+ 1. open graph-build.xml in a text editor -- we're going to make two edits
 
- 1. 
+ 1. edit #1 - 
+
+ 1. edit #2 -
 
 
 
