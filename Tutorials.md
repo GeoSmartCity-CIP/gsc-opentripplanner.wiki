@@ -12,5 +12,5 @@ A list of all tutorials for developing and using OpenTripPlanner
 
 
 
- * RunningTheWebapp - Instructions for setting up and running the `opentripplanner-webapp`
+ * RunningTheWebappInEclipse - Instructions for setting up and running the `opentripplanner-webapp`
 
