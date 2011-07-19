@@ -296,7 +296,7 @@ Let's jump right into an example to show you how to wire things up.  The followi
 
         <bean class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileStreetSchema">
 
-            <property name="idAttribute" value="FULL_NAME" />
+            <property name="idAttribute" value="LOCALID" />
 
             <property name="nameAttribute" value="FULL_NAME" />
 
@@ -308,7 +308,7 @@ Let's jump right into an example to show you how to wire things up.  The followi
 
 
 
-In the above example, we read shapefile data from a local path.  The schema mapping is very simple.  We specify that we read the street id and name both from the "FULL_NAME" column of the shapefile.  Since the shapefile didn't include an actual id column, we just reused the street name as an id.
+In the above example, we read shapefile data from a local path.  The schema mapping is very simple.  We specify that we read the street id and name from the "LOCALID" and "FULL_NAME" columns of the shapefile.
 
 
 
