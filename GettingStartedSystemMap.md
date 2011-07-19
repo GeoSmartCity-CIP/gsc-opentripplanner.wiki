@@ -58,3 +58,19 @@ So what needs to be customized is geoserver's response back to the extended api.
 
 Find the configuration file for the extended api: opentripplanner-api-extended/src/main/resources/org/opentripplanner/api/extended . Edit the path to the gtfs file, and specify the base wms url for geoserver. This is the url that the extended api will use when forwarding the wms requests to geoserver, so it should represent how the machine running the api-extended will access the machine running geoserver (it can be an internal ip address).
 
+## Configuring the opentripplanner-webapp
+
+Find the configuration file for the webapp: opentripplanner-webapp/src/main/webapp/js/otp/config.js . There are a few changes that will need to be made here:
+
+ * In the system map section:
+
+ * enabled: true
+
+ * layerUrlRoutes/layerUrlStops/layerUrlRoutesHighlighted/layerUrlStopsHighlighted: these should be set to the public externally facing urls to the wms server. Openlayers will use these urls to fetch the tiles for the system map routes and stops. Note that they can all point to the same url. There are different options set to support having each layer be served from a separate location. Perhaps this was premature optimization.
+
+ * layerNamesRoute/layerNamesStop/layerNamesRouteHighlighted/layerNamesStopHighlighted: these need to match the layer names in geoserver. They can be prefixed with the workspace. So if your route layer is called "routes" and your workspace in geoserver is called "gtfsdb", your layerNamesRoute would be set to "gtfsdb:routes".
+
+ * controlStopsUrl: This should be set to the url that the api extended will respond to. If no url paths are changed (either in web.xml or in a webserver) the default "/opentripplanner-api-extended/wms" should work just fine.
+
+ * In the map section, you can modify the defaultExtent that gets loaded. This should be an openlayers bounds object. I suspect that you'd want to change this if using the system map to start zoomed in on a popular area. If you leave the default of "automatic" an ajax request is made to the opentripplanner-api-webapp module which will return the extent of your graph's data.
+
