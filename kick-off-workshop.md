@@ -4,6 +4,8 @@
 
  * Group exercise: [Problems with current trip planners](https://github.com/openplans/OpenTripPlanner/wiki/problems-with-current-trip-planners)
 
+ * [Technical and architectural notes](https://github.com/openplans/OpenTripPlanner/wiki/architectural-notes) from developer workshop session
+
 ## Links to sites/tools mentioned
 
  * [http://goroo.com](http://goroo.com) - Goroo, Chicago RTA's mmtp
