@@ -38,8 +38,6 @@ Direct questions and comments to the [user mailing list](http://groups.google.co
 
 See the NYC [demo](http://demo.opentripplanner.org), and also a list of other [live demos](https://github.com/openplans/OpenTripPlanner/wiki/Demos) of OTP. 
 
-
-
 Hint: right-click with your mouse to select start and end points.
 
 ## Download
