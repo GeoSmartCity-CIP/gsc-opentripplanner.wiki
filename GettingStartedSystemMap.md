@@ -91,3 +91,16 @@ If you've made it this far, the system should be working. If it is, congratulati
  * The base layer is loaded but there are broken tiles on top - Is geoserver running? If so, check the geoserver wms urls in config.js. If they look fine, try accessing geoserver's layer preview directly through the geoserver interface. If that works, does that url (minus the params) match the urls in the config.js file? If none of these help, have a look at geoserver's log file for any clues.
 
  * Hovering/Clicking on stops doesn't generate a popup - Is the opentripplanner-api-extended module running? Is geoserver running? Is the controlStopsUrl set correctly in config.js? Check firebug to see what the response is to the ajax request, which might have a clue. You can try that url manually in a browser to see what happens. If nothing, try checking geoserver manually. In the layer preview, clicking on a stop should return a string like "stops.R01" where R01 is the gtfs stop id. If you get an html response, the freemarkertemplate customizations haven't been applied.
+
+## Next steps
+
+Everything should be working at this point, but there are a number of things that can be changed to make things look nicer.
+
+
+
+ * Line/stop styling. Since geoserver is serving the geometry data, the styles can be customized to a very large degree. You'll want to look at [sld](http://geoserver.org/display/GEOSDOC/OGC+SLD+Explanations+and+Samples)
+
+ * Logo - In config.js, set the logo parameter to the url to a custom logo
+
+ * Custom route icons - set the useCustomIconsForAgencies parameter in the config.js file. This should be set to a list of gtfs agency ids, and are customizable at the agency level. The filesystem structure needs to look like: custom/<agency id>/<mode>/<route>(-<big>|-<marker>).png . These need to be case sensitive. If things aren't working, check to see what url the client is trying to fetch for the image, and name the image appropriately.
+
