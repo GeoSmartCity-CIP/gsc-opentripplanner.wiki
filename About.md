@@ -1,6 +1,6 @@
 # About
 
-OpenTripPlanner is an open source, multi-modal trip planner released under the [LGPL](http://www.gnu.org/licenses/lgpl-3.0.txt). It's collaboratively developed by a team of developers from across the world and coordinated by The Open Planning Project and TriMet. It's free software, written in Java, and anyone is welcome to use and improve it.
+OpenTripPlanner is an open source, multi-modal trip planner released under the [LGPL](http://www.gnu.org/licenses/lgpl-3.0.txt). It's collaboratively developed by a team of developers from across the world and coordinated by OpenPlans and TriMet. It's free software, written in Java, and anyone is welcome to use and improve it.
 
 
 
