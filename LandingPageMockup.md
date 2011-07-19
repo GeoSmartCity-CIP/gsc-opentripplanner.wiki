@@ -10,13 +10,11 @@ The software currently:
 
  * Plans multi-modal walking, biking and transit trips
 
- * Plans wheelchair accessible trips
-
  * Takes road type, bike lane, and elevation data into account
 
  * Shows elevation maps for bike trips
 
- * Imports data from GTFS, shapefiles, OpenStreetMap, and the National Elevation Dataset
+ * Imports data from GTFS, shapefiles, OpenStreetMap and the National Elevation Dataset
 
  * Plans trips in about 100ms in a moderate sized city
 
