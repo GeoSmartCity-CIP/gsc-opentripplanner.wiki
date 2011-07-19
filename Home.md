@@ -70,6 +70,14 @@ We're presently applying to Google Summer Of Code 2010, and we have a list of [[
 
  * [Developers Guide](https://github.com/openplans/OpenTripPlanner/wiki/DevelopersGuide) (code conventions, how to submit patches, etc)
 
+
+
+**For stakeholders and users:**
+
+ * [OpenTripPlanner mailing list](http://groups.google.com/group/opentripplanner-users) (for getting help with and discussing the software)
+
+ * [Frequently asked questions (FAQ)](https://github.com/openplans/OpenTripPlanner/wiki/FrequentlyAskedQuestions)
+
 ## Documentation
 
 Most details about this project will be recorded here:
