@@ -138,7 +138,7 @@ Graph builder class: `org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGr
 
 
 
-This builder can construct a street network from OpenStreetMap data.  The plugin needs a OSM data provider.  The current source tree includes two by default:
+This builder can construct a street network from OpenStreetMap data.  The plugin needs an OSM data provider.  The current source tree includes two by default:
 
 
 
@@ -148,11 +148,11 @@ org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl
 
 
 
-The `FileBasedOpenStreetMapProviderImpl` has a `path` property that can be used to specify an previously downloaded `*.osm` file to provide OSM data.
+The `FileBasedOpenStreetMapProviderImpl` has a `path` property that can be used to specify a previously downloaded `*.osm` file to provide OSM data.
 
 
 
-The `RegionBasedOpenStreetMapProviderImpl` expects a `regionsSource` property that will include specification of regions where OSM data will automatically be downloaded using the public OSM REST api.
+The `RegionBasedOpenStreetMapProviderImpl` expects a `regionsSource` property that will include specification of regions where OSM data will automatically be downloaded using the public OSM REST API.
 
 ## Transit Data - GTFS
 
