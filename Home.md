@@ -32,6 +32,10 @@ Stay in touch with this project using the following mailing list:
 
 You can also join our IRC channel, `#opentripplanner`, on Freenode. You can connect using your favorite IRC client or [chat through the web](http://webchat.freenode.net/?channels=opentripplanner) (just enter a username and click *Connect*).
 
+
+
+We also have technical [conference calls](https://github.com/openplans/OpenTripPlanner/wiki/meetings) every Friday afternoon.
+
 ## Code
 
 [Browse the source](source:) or check out the code via Subversion:
