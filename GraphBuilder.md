@@ -396,6 +396,46 @@ We specify the shapefile path as in the first example.  In the second example, w
 
 Note the comma separating the travel permissions in the case map.
 
+### Joined shapefiles
+
+Sometimes your bike lane data will be in a separate shapefile from your streets.  In this case, you want to *join* the files.  Each street segment will have some key, which will appear in both files (perhaps under different names).  
+
+
+
+In this case, use the JoinedFeatureConverter.  
+
+           <property name="bicycleSafetyConverter">
+
+                <bean class="org.opentripplanner.graph_builder.services.shapefile.JoinedFeatureConverter">
+
+                  <property name="mainKey" value="SEG_ID" />
+
+                  <property name="joinedKey" value="SEG_ID" />
+
+                  <property name="converter">
+
+                    <bean class="org.opentripplanner.graph_builder.impl.shapefile.CaseBasedBicycleSafetyFeatureConverter">
+
+                      ...
+
+                    </bean>
+
+                  </property>
+
+                  <property name="joinedSourceFactory">
+
+                    <bean class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileFeatureSourceFactoryImpl">
+
+                      <property name="path" value="/home/novalis/otp/opentripplanner/philly/Philadelphia_BikeNetwork2005.shp" />
+
+                    </bean>
+
+                  </property>
+
+                </bean>
+
+              </property> 
+
 ## Transit Data - GTFS
 
 Graph builder class: `org.opentripplanner.graph_builder.impl.GtfsGraphBuilderImpl`
