@@ -34,7 +34,5 @@ To join the project's mailing list, send a message with the subject `subscribe` 
 
 ## Documentation
 
-### Kick-off workshop, July 15-17, 2009:
-
- * [Problems with current trip planners](https://github.com/openplans/OpenTripPlanner/wiki/problems-with-current-trip-planners)
+ * [Kick-off workshop, July 15-17, 2009](https://github.com/openplans/OpenTripPlanner/wiki/kick-off-workshop)
 
