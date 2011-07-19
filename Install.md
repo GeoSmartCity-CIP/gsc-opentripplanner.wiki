@@ -44,7 +44,7 @@ Check out the OTP source and change into the routing engine's directory:
 
 
 
-svn co http://svn.opentripplanner.org/trunk opentripplanner
+svn co https://svn.opentripplanner.org/trunk opentripplanner
 
 cd opentripplanner/jags
 
