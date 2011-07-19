@@ -56,6 +56,8 @@ Directions and Travel Information [http://opentripplanner.org/attachment/wiki/OT
 
  * David Emory's demo of vector-based transit mapping software.
 
+ * Analytical uses of OTP/routing tools 
+
 
 
 3:30pm       Break
@@ -88,7 +90,7 @@ Directions and Travel Information [http://opentripplanner.org/attachment/wiki/OT
 
 
 
-11:00am      Continued - Planning for year ahead and OTP feature roadmap.
+11:00am      Continued - Planning for year ahead public engagement/research (TRB, EC).
 
 
 
