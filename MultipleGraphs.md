@@ -32,6 +32,18 @@ Modify data-sources.xml as below:
 
 
 
+Remove from `org/opentripplanner/api/application-context.xml` the following bean:
+
+
+
+	<bean id="pathServiceFactory" class="org.opentripplanner.routing.impl.SingletonPathServiceFactoryImpl">
+
+		<property name="pathService" ref="pathService" />
+
+	</bean>
+
+
+
 You **have to** remove the line `<import resource="classpath:org/opentripplanner/api/application-context.xml" />` (see section How it works? to see why).
 
 
@@ -96,10 +108,18 @@ If the data has been modified since it was loaded the last time, the new data wi
 
 This will ensure that 1) the blocking request which will reload the data will not be a user one; 2) you minimize the number of context present at the same time in RAM.
 
+## Context evinction
+
+For now there is no option to evict from memory a previously loaded graph. The only solution is to force a webapp reload. It has been planned to add an admin webservice to do that.
+
 ## How it works?
 
 Note: this section is only of interest if you want to know how this works "under the hood".
 
 
 
-TODO
+OTP uses **Spring** to automatically generate the appropriate application context for the router to work with. By default, in "singleton" mode, `web.xml` includes `data-sources.xml`, which itself includes `application-context.xml`. They both provides appropriate context configuration for the single router instance. The location of the source file is given as a static configuration in the graphBundle bean.
+
+
+
+In multi-graph mode, `data-sources.xml` does not automatically loads `application-context.xml` anymore. The application context is now given as a parameter to the pathServiceFactory bean (subApplicationContextList parameter). At startup, only `data-sources.xml` is loaded. It creates a single `pathServiceFactory` instance. When a new router context is requested, the factory will dynamically instantiate through Spring a new context, injecting dynamically a graphBundle bean with the appropriate graph data location. When the context is not needed anymore, it is dynamically destroyed, again through Spring, to liberate resources.
