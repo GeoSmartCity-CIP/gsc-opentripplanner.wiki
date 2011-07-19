@@ -46,5 +46,9 @@ Reserve the following keys:
 
  * UA-11476476-2 == trip planner demo code (demo.opentripplanner.org).
 
+## What does xyz mean?
 
+We throw around a lot of transit and technical terms. Find out what they mean:
+
+<br> [Jargon and Acronyms](FrequentlyAskedQuestions/JargonAndAcronyms)
 
