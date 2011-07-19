@@ -68,32 +68,6 @@ CUSTOM GRAPH
 
 <br>
 
-ELEVATION DATA
-
-<br>
-
-==============
-
- 1. If you want to add elevation data (for the U.S. only, I believe...not totally sure about that) to your graph, we'll again edit graph-builder.xml
-
- 1. open graph-builder.xml in a text editor
-
- 1. uncomment the 'nedBuilder' ref on line 118.
-
- 1. cd to /otp
-
- 1. bin/build-graph.sh
-
- 1. NED downloads take a real long time, and the graph building is really slow...
-
-
-
-
-
-<br>
-
-<br>
-
 CONTRACTION
 
 <br>
@@ -113,6 +87,32 @@ CONTRACTION
  1. bin/build-graph.sh
 
  1. contraction hierarchies really help to speed up long-distance walk and bike routing (sometimes by many order of magnitude).
+
+
+
+
+
+<br>
+
+<br>
+
+ELEVATION DATA
+
+<br>
+
+==============
+
+ 1. If you want to add elevation data (for the U.S. only, I believe...not totally sure about that) to your graph, we'll again edit graph-builder.xml
+
+ 1. open graph-builder.xml in a text editor
+
+ 1. uncomment the 'nedBuilder' ref on line 118.
+
+ 1. cd to /otp
+
+ 1. bin/build-graph.sh
+
+ 1. NOTE: NED downloads take a real long time, and the graph building is really slow...
 
 
 
