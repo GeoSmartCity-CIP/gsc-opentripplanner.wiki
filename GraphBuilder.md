@@ -488,7 +488,7 @@ Note that when using multiple bundles it is necessary to include the *defaultAge
 
 Graph builder class: `org.opentripplanner.graph_builder.impl.TransitToStreetNetworkGraphBuilderImpl`
 
-# Advanced Example
+### Advanced Example
 
 The following shows an advanced example that builds a graph from a transit GTFS feed and uses the set of transit stops in that feed to automatically download OSM data to provide street coverage for ~ 1 mile around each transit stop.
 
@@ -600,11 +600,7 @@ OTP can download data from the National Elevation Dataset, and use it to help cr
 
 You could also manually download the data, or use some other source of elevation data.
 
-
-
-=NED Example=
-
-
+### NED Example
 
 <?xml version="1.0" encoding="UTF-8"?>
 
