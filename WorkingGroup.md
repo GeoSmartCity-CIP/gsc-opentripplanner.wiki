@@ -22,6 +22,8 @@ Below are the members of the OpenTripPlanner working group.
 
 ||Dave Whipple||Coordinator Marketing Communication ||TriMet||WhippleD@trimet.org||
 
+||Jonathan Hendryx||Graphic Designer (lots of great tripplanner app work & icons)||TriMet||HendryxJ@trimet.org||
+
 ||Brandon Martin-Anderson||Developer ||Graphserver||badhill@gmail.com ||
 
 ||David Emory||Developer ||Five Points||david.emory@gmail.com ||
