@@ -10,7 +10,7 @@
 
 **Friday Web Conference Info**<br>
 
-Please register on left side of this page: [https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=661984429](https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=661984429)
+Please register on left side of this page to join live conference: [https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=661984429](https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=661984429)
 
 
 
