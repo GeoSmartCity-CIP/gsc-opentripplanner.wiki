@@ -32,7 +32,7 @@ An open source multi-modal trip planner, which runs on both Linux and Windows op
 
 ## Contact Info
 
-Direct questions and comments to the [user mailing list](http://groups.google.com/group/opentripplanner-users).  Chat with us via IRC `#opentripplanner` on Freenode or [chat through the web](http://webchat.freenode.net/?channels=opentripplanner) 
+Send questions and comments to the [user mailing list](http://groups.google.com/group/opentripplanner-users).  Chat with us via IRC on Freenode channel `#opentripplanner` or [chat through the web](http://webchat.freenode.net/?channels=opentripplanner) 
 
 ## Demos
 
