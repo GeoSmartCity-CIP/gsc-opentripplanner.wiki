@@ -1,5 +1,12 @@
-[http://trimet.org](http://trimet.org)
+[http://ride.trimet.org](http://ride.trimet.org)  -- Existing TriMet map trip planner.
 
-<br>
 
-[http://ride.trimet.org](http://ride.trimet.org)
+
+[http://maps5.trimet.org/otp](http://maps5.trimet.org/otp)  -- OTP beta system
+
+
+
+[http://trimet.org](http://trimet.org) 
+
+
+
