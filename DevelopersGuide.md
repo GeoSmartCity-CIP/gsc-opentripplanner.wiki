@@ -42,6 +42,12 @@ The OpenTripPlanner project is composed of a number of different modules. These 
 
  * *opentripplanner-api-extended* Exposes a RESTful API used by the optional system map view in the webapp. **Note:** This module is *experimental*, and both its implementation and the interface it exposes are subject to change substantially.
 
+## Developer Docs
+
+[Javadoc](http://opentripplanner.org/javadoc/)
+
+[API docs](http://opentripplanner.org/apidoc/)
+
 ## Tickets and checkins
 
 All checkins should reference a specific ticket (decided in #175). For example, `"Fixes #9999 (spaceships aren't support by routing engine)"`. If no ticket exists for the feature or bug your code implements or fixes, you should [create a new ticket](http://www.opentripplanner.org/newticket) prior to checking in.
