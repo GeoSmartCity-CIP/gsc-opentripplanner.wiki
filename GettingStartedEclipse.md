@@ -36,11 +36,19 @@ You can install plugins by using the the 'Help -> Install New Software...' menu 
 
 ## Checking Out the Source from Subversion
 
-Switch to the "SVN Repository Exploring" perspective in Eclipse by selecting *Window -> Open Perspective -> SVN Repositories* (if you don't see this option under *Open Perspective*, choose *Window -> Open Perspective -> Other...* and select *SVN Repository Exploring*).  Add a new SVN repository with the following URL:
+Switch to the "SVN Repository Exploring" perspective in Eclipse by selecting *Window -> Open Perspective -> SVN Repositories* (if you don't see this option under *Open Perspective*, choose *Window -> Open Perspective -> Other...* and select *SVN Repository Exploring*).  Click on the add repository button as shown below:
 
 
 
-https://svn.opentripplanner.org
+![image](https://github.com/openplans/OpenTripPlanner/wiki/GettingStartedEclipse/NewRepository.png)
+
+
+
+Enter `https://svn.opentripplanner.org` for the URL and click *Finish*.
+
+
+
+![image](https://github.com/openplans/OpenTripPlanner/wiki/GettingStartedEclipse/NewRepositoryURL.png)
 
 
 
