@@ -249,7 +249,7 @@ collected a good default set in
 
 ### Permissions and bicycle safety
 
-The default way property source specifies permissions and safety, but you can also specify your own permissions to replace them.  To set the permissions for OpenStreetMap data, you can use the `defaultAccessPermission` property.  Here's an example:
+The default way property source specifies permissions and safety, but you can also specify your own permissions to replace them.  To set the permissions for OpenStreetMap data, you can use the `wayProperties` property.  Here's an example:
 
     <property name="wayPropertySet">
         <bean class="org.opentripplanner.graph_builder.impl.osm.WayPropertySet">
@@ -273,6 +273,18 @@ The default way property source specifies permissions and safety, but you can al
                             </bean>
                         </property>
                     </bean>
+
+
+                    <bean class="org.opentripplanner.graph_builder.impl.osm.WayPropertyPicker">
+                        <property name="specifier" value="surface=gravel" />
+                        <property name="properties">
+                            <bean class="org.opentripplanner.graph_builder.impl.osm.WayProperties">
+                                <property name="safetyFeatures" value="2.0,2.0" />
+                                <property name="safetyMixin" value="true" />
+                            </bean>
+                        </property>
+                    </bean>
+
                     ...
                 </list>
             </property>
@@ -281,6 +293,13 @@ The default way property source specifies permissions and safety, but you can al
     </property>
 
 In this example, ways with the tag highway=motorway (and no cycleway tags) can only be traversed by car.  In this example, ways with the tags highway=motorway  can only be traversed by car.  Ways with the tags highway=motorway and cycleway=lane are traversable by bicycles and cars, but are considered to be less safe (in both directions) per unit distance.
+
+The third WayPropertyPicker specifies a safety mixin.  Safety mixins
+are selected independently of other WayPropertyPickers; any whose tags
+apply are used.  Their safetyFeatures values are multiplied by
+whichever set of WayProperties are selected by the first-appearing most-specific
+rule.  For example, a way with tags highway=motorway, cycleway=lane
+and surface=gravel would have bike safety 1.5 * 2.0 = 3.0.
 
 By default, only ways with the highway tag, or railway=platform, are traversable at all.
 
