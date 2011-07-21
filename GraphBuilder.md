@@ -1,5 +1,3 @@
-[[PageOutline]([PageOutline)]
-
 # Graph Builder
 
 Trip planning operates on an object called a graph, which specifies all of the locations in your region, and how to get from one to another.  The GraphBuilder is a command line tool for configuring and building the trip planner graph and any other artifacts necessary for trip planning.  The tool is controlled by an XML configuration file that describes what features will be included in the graph and where the graph will be saved.
@@ -10,7 +8,7 @@ Make sure that your GraphBuilder is built from an up-to-date copy of the source 
 
 
 
-If you're having performance problems, please read the [#Performance](#Performance) section.
+If you're having performance problems, please read the [Performance](#Performance) section.
 
 
 
@@ -50,7 +48,7 @@ The graph builder configuration file describes what data and settings are used t
 
 
 
-==== Data sources ====
+<h4> Data sources </h4>
 
 
 
@@ -58,7 +56,7 @@ The trip planner uses data from many sources: transit data from GTFS, street dat
 
 
 
-==== Streets ====
+<h4> Streets </h4>
 
 For street data, whether OSM or shapefile, there are some common properties: permissions, bicycle safety, slope override.  Each importer will have its own way of handling these properties, discussed under the section for that importer.  This terminology provides a common background.
 
@@ -102,90 +100,49 @@ GraphBuilder expects a path to an XML file that defines the recipes for building
 
 
 
-<?xml version="1.0" encoding="UTF-8"?>
-
-<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-
-       xmlns:context="http://www.springframework.org/schema/context"
-
-       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.5.xsd
-
-                           http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-2.5.xsd">
+    <?xml version="1.0" encoding="UTF-8"?>
+    <beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xmlns:context="http://www.springframework.org/schema/context"
+           xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.5.xsd
+                               http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-2.5.xsd">
 
 
+        <!-- The path where the graph bundle will be written -->
+        <bean id="graphBundle" class="org.opentripplanner.model.GraphBundle">
+            <property name="path" value="/tmp/graph-bundle" />
+        </bean>
 
-    <!-- The path where the graph bundle will be written -->
-
-    <bean id="graphBundle" class="org.opentripplanner.model.GraphBundle">
-
-        <property name="path" value="/tmp/graph-bundle" />
-
-    </bean>
-
-
-
-    <!-- Configure the GraphBuilderTask -->
-
-    <bean id="graphBuilderTask" class="org.opentripplanner.graph_builder.GraphBuilderTask">
-
-        <property name="graphBundle" ref="graphBundle" />
-
-        <property name="graphBuilders">
-
-            <list>
-
-                <!-- Include an OpenStreetMap graph builder plugin -->
-
-                <bean class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
-
-                    <property name="provider">
-
-                        <!-- Use an OSM provider that will automatically download OSM data in a specified region -->
-
-                        <bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
-
-                            <property name="regionsSource">
-
-                                <!-- The region to collect OSM data -->
-
-                                <bean class="org.opentripplanner.graph_builder.impl.FixedRegionSourceImpl">
-
-                                    <property name="latFrom" value="47.64231867751335" />
-
-                                    <property name="lonFrom" value="-122.32950210571289" />
-
-                                    <property name="latTo" value="47.66839305008159" />
-
-                                    <property name="lonTo" value="-122.29001998901367" />
-
-                                </bean>
-
-                            </property>
-
-                            <!-- Specify where downloaded OSM data will be cached -->
-
-                            <property name="cacheDirectory" value="/tmp/osm-cache" />
-
-                        </bean>
-
-                    </property>
-
-                    <property name="defaultAccessPermissionsSource">
-
-                        <bean class="org.opentripplanner.graph_builder.impl.osm.DefaultOSMStreetTraversalPermissionsSource" />
-
-                    </property>
-
-                </bean>
-
-            </list>
-
-        </property>
-
-    </bean>
-
-</beans>
-
+        <!-- Configure the GraphBuilderTask -->
+        <bean id="graphBuilderTask" class="org.opentripplanner.graph_builder.GraphBuilderTask">
+            <property name="graphBundle" ref="graphBundle" />
+            <property name="graphBuilders">
+                <list>
+                    <!-- Include an OpenStreetMap graph builder plugin -->
+                    <bean class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
+                        <property name="provider">
+                            <!-- Use an OSM provider that will automatically download OSM data in a specified region -->
+                            <bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
+                                <property name="regionsSource">
+                                    <!-- The region to collect OSM data -->
+                                    <bean class="org.opentripplanner.graph_builder.impl.FixedRegionSourceImpl">
+                                        <property name="latFrom" value="47.64231867751335" />
+                                        <property name="lonFrom" value="-122.32950210571289" />
+                                        <property name="latTo" value="47.66839305008159" />
+                                        <property name="lonTo" value="-122.29001998901367" />
+                                    </bean>
+                                </property>
+                                <!-- Specify where downloaded OSM data will be cached -->
+                                <property name="cacheDirectory" value="/tmp/osm-cache" />
+                            </bean>
+                        </property>
+                        <property name="defaultAccessPermissionsSource">
+                            <bean class="org.opentripplanner.graph_builder.impl.osm.DefaultOSMStreetTraversalPermissionsSource" />
+                        </property>
+                    </bean>
+                </list>
+            </property>
+        </bean>
+    </beans>
 
 
 If the configuration file looks a lot like a [Spring IoC Container configuration file](http://static.springsource.org/spring/docs/2.5.x/reference/), you're right.  We're using Spring to configure the build process, so you can do anything you'd normally do in Spring to manage your configuration.
@@ -204,13 +161,9 @@ When you execute the GraphBuilderMain application, it should pick up your config
 
 # Graph bundles
 
-<bean id="graphBundle" class="org.opentripplanner.model.GraphBundle">
-
-    <property name="path" value="/tmp/graph-bundle" />
-
-</bean>
-
-
+    <bean id="graphBundle" class="org.opentripplanner.model.GraphBundle">
+        <property name="path" value="/tmp/graph-bundle" />
+    </bean>
 
 A graph bundle is a **directory** where the graph is stored.  Right now it only contains one file, but this may change as OTP evolves.
 
@@ -242,21 +195,14 @@ Both the `StreamedFileBasedOpenStreetMapProviderImpl` and `FileBasedOpenStreetMa
 
 An example for building the graph from an OSM file would include a provider with the following declaration:
 
-
-
-<property name="provider">
-
-    <!-- Use an OSM provider that reads a file-->
-
-    <bean class="org.opentripplanner.graph_builder.impl.osm.StreamedFileBasedOpenStreetMapProviderImpl">
-
-        <property name="path" value="/path/to/osm/file.osm">
-
-        </property>
-
-    </bean>
-
-</property>
+    
+    
+    <property name="provider">
+        <!-- Use an OSM provider that reads a file-->
+        <bean class="org.opentripplanner.graph_builder.impl.osm.StreamedFileBasedOpenStreetMapProviderImpl">
+            <property name="path" value="/path/to/osm/file.osm" />
+        </bean>
+    </property>
 
 
 
@@ -276,37 +222,25 @@ You can use the "defaultAccessPermissionsSource" property to specify a `StreetTr
 
 
 
-<property name="defaultAccessPermissionsSource">
-
-    <bean class="org.opentripplanner.graph_builder.impl.osm.DefaultOSMStreetTraversalPermissionsSource" />
-
-</property>
-
+    <property name="defaultAccessPermissionsSource">
+        <bean class="org.opentripplanner.graph_builder.impl.osm.DefaultOSMStreetTraversalPermissionsSource" />
+    </property>
 
 
 You can also specify more fine-grained permissions.  To set the permissions for OpenStreetMap data, you can use the `defaultAccessPermission` property.  Here's an example:
 
 
 
-<bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
-
-    ...
-
-    <property name="defaultAccessPermissions">
-
-        <map>
-
-            <entry key="highway=motorway" value="CAR" />
-
-            ...
-
-        </map>
-
-    </property>
-
-    ...
-
-</bean>
+    <bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
+        ...
+        <property name="defaultAccessPermissions">
+            <map>
+                <entry key="highway=motorway" value="CAR" />
+                ...
+            </map>
+        </property>
+        ...
+    </bean>
 
 
 
@@ -322,7 +256,6 @@ Correct permissions vary by country. See
 
 [the OpenStreetMap wiki](http://wiki.openstreetmap.org/wiki/OSM_tags_for_routing/Access-Restrictions) for some guidance.
 
-    
 
 The values in the map are iterated over **in order* and the first matching key/value combination is used. The special tag `__default__` is used when no tag is matched. 
 
@@ -332,29 +265,18 @@ Bicycle safety is also controlled by tags.
 
 
 
-<bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
-
-    ...
-
-    <property name="safetyFeatures">
-
-        <map>
-
-            <entry key="cycleway=lane"          value="0.3,0.3" />
-
-            <entry key="cycleway=opposite_lane" value="1.0,0.3" />
-
-            <entry key="cycleway=opposite"      value="1.0,2.0" />
-
-            ...
-
-        </map>
-
-    </property>
-
-    ...
-
-</bean>
+    <bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
+        ...
+        <property name="safetyFeatures">
+            <map>
+                <entry key="cycleway=lane"          value="0.3,0.3" />
+                <entry key="cycleway=opposite_lane" value="1.0,0.3" />
+                <entry key="cycleway=opposite"      value="1.0,2.0" />
+                ...
+            </map>
+        </property>
+        ...
+    </bean>
 
 
 
@@ -371,24 +293,15 @@ The [OSM Wiki](http://wiki.openstreetmap.org/wiki/Key:cycleway) has more informa
 Just add a list of tags for which slope should be ignored.  The classic case of this is, of course, bridges, but there may be others.
 
 
-
-<bean id="osmBuilder" class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
-
-    ...
-
-    <property name="slopeOverride">
-
-        <list>
-
-            <value>bridge=yes</value>
-
-        </list>
-
-    </property>
-
-    ...
-
-</bean>
+    <bean id="osmBuilder" class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
+        ...
+        <property name="slopeOverride">
+            <list>
+                <value>bridge=yes</value>
+            </list>
+        </property>
+        ...
+    </bean>
 
 ### OSM API server
 
@@ -398,23 +311,16 @@ By default, OTP downloads the OSM data from the OSM API server.  In some very de
 
 To choose another server, edit your graph builder config as follows:
 
-<bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
-
-    <!-- all of the usual stuff -->
-
-    <property name="downloader">
-
-        <bean class="org.opentripplanner.graph_builder.impl.osm.OSMDownloader">
-
-            <property name="apiBaseUrl" value="http://osmxapi.hypercube.telascience.org/api/0.6/" />
-
-        </bean>
-
-    </property>
-
-   ...
-
-</bean>
+    <bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
+        <!-- all of the usual stuff -->
+        <property name="downloader">
+            <bean class="org.opentripplanner.graph_builder.impl.osm.OSMDownloader">
+    
+                <property name="apiBaseUrl" value="http://osmxapi.hypercube.telascience.org/api/0.6/" />
+            </bean>
+        </property>
+       ...
+    </bean>
 
 ## Street Data - Shapefile
 
@@ -440,35 +346,21 @@ Let's jump right into an example to show you how to wire things up.  The followi
 
 
 
-<bean id="shapefileStreetBuilder" class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileStreetGraphBuilderImpl">
-
-    <!-- Shapefile data source -->
-
-    <property name="featureSourceFactory">
-
-        <bean class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileFeatureSourceFactoryImpl">
-
-            <property name="path" value="path/to/your/shapes/Streets_pdx.shp" />
-
-        </bean>
-
-    </property>
-
-    <!-- Schema -->
-
-    <property name="schema">
-
-        <bean class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileStreetSchema">
-
-            <property name="idAttribute" value="LOCALID" />
-
-            <property name="nameAttribute" value="FULL_NAME" />
-
-        </bean>
-
-    </property>
-
-</bean>
+    <bean id="shapefileStreetBuilder" class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileStreetGraphBuilderImpl">
+        <!-- Shapefile data source -->
+        <property name="featureSourceFactory">
+            <bean class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileFeatureSourceFactoryImpl">
+                <property name="path" value="path/to/your/shapes/Streets_pdx.shp" />
+            </bean>
+        </property>
+        <!-- Schema -->
+        <property name="schema">
+            <bean class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileStreetSchema">
+                <property name="idAttribute" value="LOCALID" />
+                <property name="nameAttribute" value="FULL_NAME" />
+            </bean>
+        </property>
+    </bean>
 
 
 
@@ -480,92 +372,55 @@ By default, the ShapefileStreetSchema allows travel in both directions of a stre
 
 
 
-<bean id="shapefileStreetBuilder" class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileStreetGraphBuilderImpl">
-
-    <property name="featureSourceFactory">
-
-        <bean class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileFeatureSourceFactoryImpl">
-
-            <property name="path" value="path/to/nyc/streets/streets.shp" />
-
-        </bean>
-
-    </property>
-
-    <property name="schema">
-
-        <bean class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileStreetSchema">
-
-            <property name="idAttribute" value="StreetCode" />
-
-            <property name="nameAttribute" value="Street" />
-
-            <property name="permissionConverter">
-
-                <bean class="org.opentripplanner.graph_builder.impl.shapefile.CaseBasedTraversalPermissionConverter">
-
-                    <property name="attributeName" value="TrafDir" />
-
-                    <property name="defaultPermission" value="PEDESTRIAN_AND_BICYCLE" />
-
-                    <property name="permissions">
-
-                        <map>
-
-                            <entry key="W" value="ALL,PEDESTRIAN" />
-
-                            <entry key="A" value="PEDESTRIAN,ALL" />
-
-                            <entry key="T" value="ALL,ALL" />
-
-                        </map>
-
-                    </property>
-
-                </bean>
-
-            </property>
-
-        </bean>
-
-    </property>
-
-</bean>
-
+    <bean id="shapefileStreetBuilder" class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileStreetGraphBuilderImpl">
+        <property name="featureSourceFactory">
+            <bean class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileFeatureSourceFactoryImpl">
+                <property name="path" value="path/to/nyc/streets/streets.shp" />
+            </bean>
+        </property>
+        <property name="schema">
+            <bean class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileStreetSchema">
+                <property name="idAttribute" value="StreetCode" />
+                <property name="nameAttribute" value="Street" />
+                <property name="permissionConverter">
+                    <bean class="org.opentripplanner.graph_builder.impl.shapefile.CaseBasedTraversalPermissionConverter">
+                        <property name="attributeName" value="TrafDir" />
+                        <property name="defaultPermission" value="PEDESTRIAN_AND_BICYCLE" />
+                        <property name="permissions">
+                            <map>
+                                <entry key="W" value="ALL,PEDESTRIAN" />
+                                <entry key="A" value="PEDESTRIAN,ALL" />
+                                <entry key="T" value="ALL,ALL" />
+                            </map>
+                        </property>
+                    </bean>
+                </property>
+            </bean>
+        </property>
+    </bean>
 
 
 We specify the shapefile path as in the first example.  In the second example, we specify different column names for street id and name ("StreetCode" and "Street" respectively).  The new addition is the specification of a `permissionsConverter`.  This is how street directions are handled.  Though you can plug-in your own implementation, we went with the `CaseBasedTraversalPermissionConverter`, which allows us to set traversal permissions using a simple case-based ruleset from an attribute value.  Specifically, we are using the value of the "TrafDir" column to tell us how traffic can proceed along both directions of a given street.  By default, we only allow transit by pedestrians and bicyclists.  However, based on the value of "TrafDir" we can specify both the forward and reverse permission.  So, in this example, a one-way street is one with TrafDir W or A.  The first element in the pair of permissions refers to travel along the direction of the street's geometry, the second against.  So, on a street from longitude, latitude (-74, 40) to (-74,40.1), the first element refers to travel North, and the second refers to travel South.
 
 
-
 Note the comma separating the travel permissions in the case map.
 
 
-
-==== Options available for the ShapefileStreetSchema ====
-
+<h4> Options available for the ShapefileStreetSchema </h4>
 
 
 **nameAttribute** (required): The attribute (e.g., "FULL_NAME") in the shapefile whose values should be used to name the streets (e.g., "Degraw St.").
 
 
-
 **nameConverter** (optional): A converter to use to extract the street name attribute from the shapefile. Specifying a `nameConverter` is optional, however, if you do specify one, you should *not* specify a `nameAttribute`. The most common use of a `nameConverterer` is to handle data sets that have unnamed streets for which you want to provide a default value. For example, the following configuration would name streets using the values in the FULL_NAME attribute. If FULL_NAME is missing for a street segment, it will name the segment "Unnamed street."
 
 
-
-<property name="nameConverter">
-
-    <bean class="org.opentripplanner.graph_builder.impl.shapefile.StringAttributeFeatureConverter">
-
-       <property name="attributeName" value="FULL_NAME" />
-
-       <property name="defaultValue" value="Unnamed street" />
-
-    </bean>
-
-</property>
-
+    <property name="nameConverter">
+        <bean class="org.opentripplanner.graph_builder.impl.shapefile.StringAttributeFeatureConverter">
+           <property name="attributeName" value="FULL_NAME" />
+           <property name="defaultValue" value="Unnamed street" />
+        </bean>
+    </property>
 
 
 **idAttribute** (required): The attribute (e.g., "LOCALID") in the shapefile that uniquely identifies the feature. 
@@ -594,37 +449,22 @@ Sometimes your bike lane data will be in a separate shapefile from your streets.
 
 In this case, use the `JoinedFeatureConverter` ([Javadoc](http://opentripplanner.org/javadoc/org/opentripplanner/graph_builder/impl/shapefile/JoinedFeatureConverter.html)).  
 
-<property name="bicycleSafetyConverter">
-
-   <bean class="org.opentripplanner.graph_builder.impl.shapefile.JoinedFeatureConverter">
-
-       <property name="mainKey" value="SEG_ID" />
-
-       <property name="joinedKey" value="SEG_ID" />
-
-       <property name="converter">
-
-           <bean class="org.opentripplanner.graph_builder.impl.shapefile.CaseBasedBicycleSafetyFeatureConverter">
-
-               ...
-
-           </bean>
-
-       </property>
-
-       <property name="joinedSourceFactory">
-
-           <bean class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileFeatureSourceFactoryImpl">
-
-               <property name="path" value="/home/novalis/otp/opentripplanner/philly/Philadelphia_BikeNetwork2005.shp" />
-
-           </bean>
-
-       </property>
-
-    </bean>
-
-</property> 
+    <property name="bicycleSafetyConverter">
+       <bean class="org.opentripplanner.graph_builder.impl.shapefile.JoinedFeatureConverter">
+           <property name="mainKey" value="SEG_ID" />
+           <property name="joinedKey" value="SEG_ID" />
+           <property name="converter">
+               <bean class="org.opentripplanner.graph_builder.impl.shapefile.CaseBasedBicycleSafetyFeatureConverter">
+                   ...
+               </bean>
+           </property>
+           <property name="joinedSourceFactory">
+               <bean class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileFeatureSourceFactoryImpl">
+                   <property name="path" value="/home/novalis/otp/opentripplanner/philly/Philadelphia_BikeNetwork2005.shp" />
+               </bean>
+           </property>
+        </bean>
+    </property> 
 
 ## Transit Data - GTFS
 
@@ -636,7 +476,7 @@ This builder constructs a graph from a list of one or more GTFS bundles. Each bu
 
 
 
-==== Transit bikability ====
+<h4> Transit bikability </h4>
 
 
 
@@ -644,90 +484,54 @@ By default, bikes may only be taken along on transit trips if the GTFS data allo
 
 
 
-<bean class="org.opentripplanner.graph_builder.model.GtfsBundle">
-
-    <property name="url" value="http://developer.trimet.org/schedule/GTFS/20100117/google_transit.zip" />
-
-    <property name="defaultBikesAllowed" value="true />
-
-</bean>
+    <bean class="org.opentripplanner.graph_builder.model.GtfsBundle">
+        <property name="url" value="http://developer.trimet.org/schedule/GTFS/20100117/google_transit.zip" />
+        <property name="defaultBikesAllowed" value="true />
+    </bean>
 
 ### Example 1. Using a remote GTFS file
 
 The following configures a GTFS builder using a single remote GTFS file. 
 
 
-
-<bean id="gtfsBuilder" class="org.opentripplanner.graph_builder.impl.GtfsGraphBuilderImpl">
-
-    <property name="gtfsBundles">
-
-        <bean id="gtfsBundles" class="org.opentripplanner.graph_builder.model.GtfsBundles">
-
-            <property name="bundles">
-
-                <list>
-
-                    <bean class="org.opentripplanner.graph_builder.model.GtfsBundle">
-
-                        <property name="url" value="http://developer.trimet.org/schedule/GTFS/20100117/google_transit.zip" />
-
-                    </bean>
-
-                </list>
-
-            </property>
-
-        </bean>
-
-    </property>
-
-</bean>
+    <bean id="gtfsBuilder" class="org.opentripplanner.graph_builder.impl.GtfsGraphBuilderImpl">
+        <property name="gtfsBundles">
+            <bean id="gtfsBundles" class="org.opentripplanner.graph_builder.model.GtfsBundles">
+                <property name="bundles">
+                    <list>
+                        <bean class="org.opentripplanner.graph_builder.model.GtfsBundle">
+                            <property name="url" value="http://developer.trimet.org/schedule/GTFS/20100117/google_transit.zip" />
+                        </bean>
+                    </list>
+                </property>
+            </bean>
+        </property>
+    </bean>
 
 ### Example 2. Using multiple local GTFS files
 
 If you want to build a graph for a region that is served by multiple transit agencies, you will likely need to use multiple GTFS files. The snippet below demonstrates how to build a graph using multiple local GTFS files.
 
 
-
-<bean id="gtfsBuilder" class="org.opentripplanner.graph_builder.impl.GtfsGraphBuilderImpl">
-
-    <property name="gtfsBundles">
-
-        <bean id="gtfsBundles" class="org.opentripplanner.graph_builder.model.GtfsBundles">
-
-            <property name="bundles">
-
-                <list>
-
-                    <bean class="org.opentripplanner.graph_builder.model.GtfsBundle">
-
-                        <property name="path" value="/Users/nicholasbs/dev/gtfs/MTA/nyct_subway_091213.zip" />
-
-                        <property name="defaultAgencyId" value="MTA NYCT" />
-
-                    </bean>
-
-                    <bean class="org.opentripplanner.graph_builder.model.GtfsBundle">
-
-                        <property name="path" value="/Users/nicholasbs/dev/gtfs/MTA/lirr_100113.zip" />
-
-                        <property name="defaultAgencyId" value="LI" />
-
-                    </bean>
-
-                    <!-- add additional GtfsBundles here -->
-
-                </list>
-
-            </property>
-
-        </bean>
-
-    </property>
-
-</bean>
-
+    <bean id="gtfsBuilder" class="org.opentripplanner.graph_builder.impl.GtfsGraphBuilderImpl">
+        <property name="gtfsBundles">
+            <bean id="gtfsBundles" class="org.opentripplanner.graph_builder.model.GtfsBundles">
+                <property name="bundles">
+                    <list>
+                        <bean class="org.opentripplanner.graph_builder.model.GtfsBundle">
+                            <property name="path" value="/Users/nicholasbs/dev/gtfs/MTA/nyct_subway_091213.zip" />
+                            <property name="defaultAgencyId" value="MTA NYCT" />
+                        </bean>
+                        <bean class="org.opentripplanner.graph_builder.model.GtfsBundle">
+                            <property name="path" value="/Users/nicholasbs/dev/gtfs/MTA/lirr_100113.zip" />
+                            <property name="defaultAgencyId" value="LI" />
+                        </bean>
+                        <!-- add additional GtfsBundles here -->
+                    </list>
+                </property>
+            </bean>
+        </property>
+    </bean>
 
 
 Note that when using multiple bundles it is necessary to include the *defaultAgencyId* property.
@@ -743,110 +547,58 @@ For memory and performance reasons, we recommend that you use OptimizeTransitGra
 The following shows an advanced example that builds a graph from a transit GTFS feed and uses the set of transit stops in that feed to automatically download OSM data to provide street coverage for ~ 1 mile around each transit stop.
 
 
-
-<?xml version="1.0" encoding="UTF-8"?>
-
-<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-
-    xmlns:context="http://www.springframework.org/schema/context"
-
-    xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.5.xsd
-
-           http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-2.5.xsd">
-
-
-
-    <bean id="graphBundle" class="org.opentripplanner.model.GraphBundle">
-
-        <property name="path" value="/path/to/store/graph-bundle" />
-
-    </bean>
-
-
-
-    <bean id="gtfsBuilder" class="org.opentripplanner.graph_builder.impl.GtfsGraphBuilderImpl">
-
-        <property name="gtfsBundles">
-
-            <bean id="gtfsBundles" class="org.opentripplanner.graph_builder.model.GtfsBundles">
-
-                <property name="bundles">
-
-                    <list>
-
-                        <bean class="org.opentripplanner.graph_builder.model.GtfsBundle">
-
-                            <property name="path" value="/path/to/gtfs.zip" />
-
-                        </bean>
-
-                    </list>
-
-                </property>
-
-            </bean>
-
-        </property>
-
-    </bean>
-
-
-
-    <bean id="osmBuilder" class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
-
-        <property name="provider">
-
-            <bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
-
-                <property name="regionsSource">
-
-                    <bean class="org.opentripplanner.graph_builder.impl.TransitStopsRegionsSourceImpl" />
-
-                </property>
-
-                <property name="cacheDirectory" value="/tmp/osm" />
-
-            </bean>
-
-        </property>
-
-    </bean>
-
-
-
-    <bean id="transitStreetLink" class="org.opentripplanner.graph_builder.impl.TransitToStreetNetworkGraphBuilderImpl" />
-
-    <bean id="optimizeTransit" class="org.opentripplanner.graph_builder.impl.OptimizeTransitGraphBuilderImpl" />
-
-
-
-    <bean id="graphBuilderTask" class="org.opentripplanner.graph_builder.GraphBuilderTask">
-
-        <property name="graphBundle" ref="graphBundle" />
-
-        <property name="graphBuilders">
-
-            <list>
-
-                <!-- GTFS comes before OSM, because we use the loaded set of stops to determine our OSM coverage -->
-
-                <ref bean="gtfsBuilder" />
-
-                <ref bean="osmBuilder" />
-
-                <ref bean="transitStreetLink" />
-
-                <ref bean="optimizeTransit" />
-
-            </list>
-
-        </property>
-
-    </bean>
-
-
-
-</beans>
+    <?xml version="1.0" encoding="UTF-8"?>
+    <beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xmlns:context="http://www.springframework.org/schema/context"
+        xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.5.xsd
+               http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-2.5.xsd">
+    
+        <bean id="graphBundle" class="org.opentripplanner.model.GraphBundle">
+            <property name="path" value="/path/to/store/graph-bundle" />
+        </bean>
+    
+        <bean id="gtfsBuilder" class="org.opentripplanner.graph_builder.impl.GtfsGraphBuilderImpl">
+            <property name="gtfsBundles">
+                <bean id="gtfsBundles" class="org.opentripplanner.graph_builder.model.GtfsBundles">
+                    <property name="bundles">
+                        <list>
+                            <bean class="org.opentripplanner.graph_builder.model.GtfsBundle">
+                                <property name="path" value="/path/to/gtfs.zip" />
+                            </bean>
+                        </list>
+                    </property>
+                </bean>
+            </property>
+        </bean>
+    
+        <bean id="osmBuilder" class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
+            <property name="provider">
+                <bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
+                    <property name="regionsSource">
+                        <bean class="org.opentripplanner.graph_builder.impl.TransitStopsRegionsSourceImpl" />
+                    </property>
+                    <property name="cacheDirectory" value="/tmp/osm" />
+                </bean>
+            </property>
+        </bean>
+    
+        <bean id="transitStreetLink" class="org.opentripplanner.graph_builder.impl.TransitToStreetNetworkGraphBuilderImpl" />
+        <bean id="optimizeTransit" class="org.opentripplanner.graph_builder.impl.OptimizeTransitGraphBuilderImpl" />
+    
+        <bean id="graphBuilderTask" class="org.opentripplanner.graph_builder.GraphBuilderTask">
+            <property name="graphBundle" ref="graphBundle" />
+            <property name="graphBuilders">
+                <list>
+                    <!-- GTFS comes before OSM, because we use the loaded set of stops to determine our OSM coverage -->
+                    <ref bean="gtfsBuilder" />
+                    <ref bean="osmBuilder" />
+                    <ref bean="transitStreetLink" />
+                    <ref bean="optimizeTransit" />
+                </list>
+            </property>
+        </bean>
+    
+    </beans>
 
 ## Elevation data
 
@@ -860,87 +612,49 @@ You could also manually download the data, or use some other source of elevation
 
 ### NED Example
 
-<?xml version="1.0" encoding="UTF-8"?>
-
-<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-
-    xmlns:context="http://www.springframework.org/schema/context"
-
-    xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.5.xsd
-
-           http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-2.5.xsd">
-
-
-
-    <bean id="graphBundle" class="org.opentripplanner.model.GraphBundle">
-
-        <property name="path" value="/path/to/store/graph-bundle" />
-
-    </bean>
-
-
-
-    <bean id="nedBuilder" class="org.opentripplanner.graph_builder.impl.ned.NEDGraphBuilderImpl">
-
-      <property name="gridCoverageFactory">
-
-	<bean class="org.opentripplanner.graph_builder.impl.ned.NEDGridCoverageFactoryImpl">
-
-	  <property name="cacheDirectory" value="/path/to/cache/ned" />
-
-	</bean>
-
-      </property>
-
-    </bean>
-
-
-
-    <bean id="osmBuilder" class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
-
-        <property name="provider">
-
-            <bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
-
-                <property name="regionsSource">
-
-                    <bean class="org.opentripplanner.graph_builder.impl.TransitStopsRegionsSourceImpl" />
-
-                </property>
-
-                <property name="cacheDirectory" value="/path/to/cache/osm" />
-
-            </bean>
-
-        </property>
-
-    </bean>
-
-
-
-    <bean id="graphBuilderTask" class="org.opentripplanner.graph_builder.GraphBuilderTask">
-
-        <property name="graphBundle" ref="graphBundle" />
-
-        <property name="graphBuilders">
-
-            <list>
-
-                <ref bean="osmBuilder" />
-
-                <ref bean="nedBuilder" />
-
-            </list>
-
-        </property>
-
-    </bean>
-
-
-
-</beans>
+     <?xml version="1.0" encoding="UTF-8"?>
+     <beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xmlns:context="http://www.springframework.org/schema/context"
+         xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.5.xsd
+                http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-2.5.xsd">
+     
+         <bean id="graphBundle" class="org.opentripplanner.model.GraphBundle">
+             <property name="path" value="/path/to/store/graph-bundle" />
+         </bean>
+     
+         <bean id="nedBuilder" class="org.opentripplanner.graph_builder.impl.ned.NEDGraphBuilderImpl">
+           <property name="gridCoverageFactory">
+     	<bean class="org.opentripplanner.graph_builder.impl.ned.NEDGridCoverageFactoryImpl">
+     	  <property name="cacheDirectory" value="/path/to/cache/ned" />
+     	</bean>
+           </property>
+         </bean>
+     
+         <bean id="osmBuilder" class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
+             <property name="provider">
+                 <bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
+                     <property name="regionsSource">
+                         <bean class="org.opentripplanner.graph_builder.impl.TransitStopsRegionsSourceImpl" />
+                     </property>
+                     <property name="cacheDirectory" value="/path/to/cache/osm" />
+                 </bean>
+             </property>
+         </bean>
+     
+         <bean id="graphBuilderTask" class="org.opentripplanner.graph_builder.GraphBuilderTask">
+             <property name="graphBundle" ref="graphBundle" />
+             <property name="graphBuilders">
+                 <list>
+                     <ref bean="osmBuilder" />
+                     <ref bean="nedBuilder" />
+                 </list>
+             </property>
+         </bean>
+     
+     </beans>
 
 ## Performance
+<a name="Performance" />
 
 The configurations above are intended for testing your graph.  For production use, there is an option which makes trip planning faster, at the cost of making graph building much slower.  To use it, first decide which modes (walking, biking) you wish to optimize for.  The tradeoff is between on one hand graph building speed and memory usage, and on the other hand trip number of modes.  More modes means slower and larger graphs.  Larger graphs will also take up more space on disk, but this should rarely matter, as disk space is much cheaper than RAM.
 
@@ -953,53 +667,30 @@ The only modes that can be optimized for are non-transit modes: walking, biking,
 The contraction factor offers a tradeoff of memory used and graph building time against trip planning performance.  The range is 0 to 1, with 0 meaning no speed improvement at all, and 1 meaning the maximum possible speed improvement.  The scale is not linear: 0.5 means a tiny improvement in performance for a small cost in memory usage. 0.95 is the smallest value that is reasonable to consider.  0.992 took a few hours to build the graph for Portland, but provided excellent performance.
 
 
-
 Ordinary graph building does not benefit from multiple cores, but the performance optimization phase will automatically use as many cores as you have.  
 
 
-
-<bean id="graphBuilderTask" class="org.opentripplanner.graph_builder.GraphBuilderTask">
-
-    <property name="modes">
-
-        <list>
-
-            <bean class="org.opentripplanner.routing.contraction.ModeAndOptimize">
-
-                <constructor-arg><value>WALK</value></constructor-arg>
-
-                <constructor-arg><value>QUICK</value></constructor-arg>
-
-            </bean>
-
-            <bean class="org.opentripplanner.routing.contraction.ModeAndOptimize">
-
-                <constructor-arg><value>BICYCLE</value></constructor-arg>
-
-                <constructor-arg><value>QUICK</value></constructor-arg>
-
-            </bean>
-
-            <bean class="org.opentripplanner.routing.contraction.ModeAndOptimize">
-
-                <constructor-arg><value>BICYCLE</value></constructor-arg>
-
-                <constructor-arg><value>SAFE</value></constructor-arg>
-
-            </bean>
-
-        </list>
-
-    </property>
-
-    <property name="contractionFactor" value="0.992" />
-
-</bean>
-
-
+    <bean id="graphBuilderTask" class="org.opentripplanner.graph_builder.GraphBuilderTask">
+        <property name="modes">
+            <list>
+                <bean class="org.opentripplanner.routing.contraction.ModeAndOptimize">
+                    <constructor-arg><value>WALK</value></constructor-arg>
+                    <constructor-arg><value>QUICK</value></constructor-arg>
+                </bean>
+                <bean class="org.opentripplanner.routing.contraction.ModeAndOptimize">
+                    <constructor-arg><value>BICYCLE</value></constructor-arg>
+                    <constructor-arg><value>QUICK</value></constructor-arg>
+                </bean>
+                <bean class="org.opentripplanner.routing.contraction.ModeAndOptimize">
+                    <constructor-arg><value>BICYCLE</value></constructor-arg>
+                    <constructor-arg><value>SAFE</value></constructor-arg>
+                </bean>
+            </list>
+        </property>
+        <property name="contractionFactor" value="0.992" />
+    </bean>
 
 For geeks in the audience, the technique used is core-based contraction hierarchies.
-
 
 
 See also: [[JVMPerformance]]
