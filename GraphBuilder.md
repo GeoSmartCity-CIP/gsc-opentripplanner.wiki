@@ -195,8 +195,6 @@ Both the `StreamedFileBasedOpenStreetMapProviderImpl` and `FileBasedOpenStreetMa
 
 An example for building the graph from an OSM file would include a provider with the following declaration:
 
-    
-    
     <property name="provider">
         <!-- Use an OSM provider that reads a file-->
         <bean class="org.opentripplanner.graph_builder.impl.osm.StreamedFileBasedOpenStreetMapProviderImpl">
@@ -212,93 +210,99 @@ The `RegionBasedOpenStreetMapProviderImpl` expects a `regionsSource` property th
 
 Each way in OSM (which roughly corresponds to a street segment) has certain tags associated with it.  The tags are of the form key=value.  For example, highway=footway means that a path is for pedestrians only.
 
-### Permissions
+### Specifiers
 
-To set the permissions for OpenStreetMap data, you have a couple options:
+From OSM tags, we can get permissions, slope overrides, and generated
+street names (in case the street name is not specified).  The central
+structure is an ordered list of specifiers, where each specifier
+consists of one or more tag-value pairs.  For example:
 
+1. highway=motorway
+2. highway=motorway;cycleway=*
+3. highway=motorway;oneway=true
+4. highway=motorway;cycleway=lane
 
+In #3, * means wildcard -- so, that entry will match any tag which has
+anything at all in the cycleway tag (but not ways that don't have it).
+A way is matched against this list by the first-appearing
+most-specific tag set.  Wildcard matches are used only to break ties.
+That means that if a way has only the tags highway=motorway and
+oneway=true, it will match the 3rd entry. If it has only
+highway=motorway and cycleway=route, it will match #2.  And if it has
+highway=motorway, cycleway=lane, and oneway=true, it will match #3
+because #3 appears before #4, and because #2 is only a wildcard match.
 
-You can use the "defaultAccessPermissionsSource" property to specify a `StreetTraversalPermissionsSource` that provides a set of street traversal permissions.  We've collected a good default set in `org.opentripplanner.graph_builder.impl.osm.DefaultOSMStreetTraversalPermissionsSource`:
+You can use the "defaultWayPropertySetSource" property to specify a
+`WayPropertiesSource` that provides a set of properties.  We've
+collected a good default set in
+`org.opentripplanner.graph_builder.impl.osm.DefaultWayPropertySetSource`:
 
-
-
-    <property name="defaultAccessPermissionsSource">
-        <bean class="org.opentripplanner.graph_builder.impl.osm.DefaultOSMStreetTraversalPermissionsSource" />
+    <property name="defaultWayPropertySetSource">
+        <bean class="org.opentripplanner.graph_builder.impl.osm.DefaultWayProperrtySetSource" />
     </property>
 
 
-You can also specify more fine-grained permissions.  To set the permissions for OpenStreetMap data, you can use the `defaultAccessPermission` property.  Here's an example:
+### Permissions and bicycle safety
 
+The default way property source specifies permissions and safety, but you can also specify your own permissions to replace them.  To set the permissions for OpenStreetMap data, you can use the `defaultAccessPermission` property.  Here's an example:
 
+    <property name="wayPropertySet">
+        <bean class="org.opentripplanner.graph_builder.impl.osm.WayPropertySet">
+            <property name="wayProperties">
+                <list>
+                    <bean class="org.opentripplanner.graph_builder.impl.osm.WayPropertyPicker">
+                        <property name="specifier" value="highway=motorway" />
+                        <property name="properties">
+                            <bean class="org.opentripplanner.graph_builder.impl.osm.WayProperties">
+                                <property name="permission" value="CAR" />
+                            </bean>
+                        </property>
+                    </bean>
 
-    <bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
-        ...
-        <property name="defaultAccessPermissions">
-            <map>
-                <entry key="highway=motorway" value="CAR" />
-                ...
-            </map>
-        </property>
-        ...
-    </bean>
+                    <bean class="org.opentripplanner.graph_builder.impl.osm.WayPropertyPicker">
+                        <property name="specifier" value="highway=motorway;cycleway=lane" />
+                        <property name="properties">
+                            <bean class="org.opentripplanner.graph_builder.impl.osm.WayProperties">
+                                <property name="safetyFeatures" value="1.5,1.5" />
+                                <property name="permission" value="BICYCLE_AND_CAR" />
+                            </bean>
+                        </property>
+                    </bean>
+                    ...
+                </list>
+            </property>
+            ...
+        </bean>
+    </property>
 
+In this example, ways with the tag highway=motorway (and no cycleway tags) can only be traversed by car.  In this example, ways with the tags highway=motorway  can only be traversed by car.  Ways with the tags highway=motorway and cycleway=lane are traversable by bicycles and cars, but are considered to be less safe (in both directions) per unit distance.
 
-
-In this example, ways with the tag highway=motorway can only be traversed by car.
-
-
+The permissions tag can take the following values: NONE, PEDESTRIAN, PEDESTRIAN_AND_BICYCLE, BICYCLE, BICYCLE_AND_CAR, CAR, ALL
 
 By default, only ways with the highway tag, or railway=platform, are traversable at all.
-
-
 
 Correct permissions vary by country. See
 
 [the OpenStreetMap wiki](http://wiki.openstreetmap.org/wiki/OSM_tags_for_routing/Access-Restrictions) for some guidance.
 
-
-The values in the map are iterated over **in order* and the first matching key/value combination is used. The special tag `__default__` is used when no tag is matched. 
-
-### Bicycle safety
-
-Bicycle safety is also controlled by tags.
-
-
-
-    <bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
-        ...
-        <property name="safetyFeatures">
-            <map>
-                <entry key="cycleway=lane"          value="0.3,0.3" />
-                <entry key="cycleway=opposite_lane" value="1.0,0.3" />
-                <entry key="cycleway=opposite"      value="1.0,2.0" />
-                ...
-            </map>
-        </property>
-        ...
-    </bean>
-
-
-
-In this example, a street with a bike lane has a safety of 0.3 in both directions, while a contraflow bike lane has a safety of 0.3 only in the reverse direction (the other direction will be forbidden to bikes using the permissions, so its safety value doesn't matter).
-
-A street that allows contraflow biking without a bike lane (cycleway=opposite) has a safety of 2 in the direction opposite traffic, because head-on crashes are more dangerous.  
-
-
-
-The [OSM Wiki](http://wiki.openstreetmap.org/wiki/Key:cycleway) has more information about possible values.
+The [OSM Wiki](http://wiki.openstreetmap.org/wiki/Key:cycleway) has more information about possible cycleway values.
 
 ### Slope override
 
-Just add a list of tags for which slope should be ignored.  The classic case of this is, of course, bridges, but there may be others.
-
+When computing the slopes of streets, we use the values from the National Elevation Dataset.  This sometimes reflects the value of the underlying terrain rather than the streets.  So in the case of bridges (and certain other structures), slope should be ignored.
 
     <bean id="osmBuilder" class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
-        ...
-        <property name="slopeOverride">
-            <list>
-                <value>bridge=yes</value>
-            </list>
+        <bean class="org.opentripplanner.graph_builder.impl.osm.WayPropertySet">
+             ...
+            <property name="slopeOverride">
+                <list>
+                    <property name="slopeOverrides">
+                        <bean class="org.opentripplanner.graph_builder.impl.osm.SlopeOverridePicker">
+                          <property name="specifier" value="bridge=yes" />
+                          <property name="override" value="true" />
+                        </bean>
+                    </property>
+                </list>
         </property>
         ...
     </bean>
