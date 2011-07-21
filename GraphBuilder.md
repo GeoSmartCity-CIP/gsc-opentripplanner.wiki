@@ -277,8 +277,6 @@ The default way property source specifies permissions and safety, but you can al
 
 In this example, ways with the tag highway=motorway (and no cycleway tags) can only be traversed by car.  In this example, ways with the tags highway=motorway  can only be traversed by car.  Ways with the tags highway=motorway and cycleway=lane are traversable by bicycles and cars, but are considered to be less safe (in both directions) per unit distance.
 
-The permissions tag can take the following values: NONE, PEDESTRIAN, PEDESTRIAN_AND_BICYCLE, BICYCLE, BICYCLE_AND_CAR, CAR, ALL
-
 By default, only ways with the highway tag, or railway=platform, are traversable at all.
 
 Correct permissions vary by country. See
