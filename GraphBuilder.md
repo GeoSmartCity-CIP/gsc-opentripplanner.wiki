@@ -92,7 +92,12 @@ For street data, whether OSM or shapefile, there are some common properties: per
 
 
 
-**slope override**: Slope data comes from a source that is not aware of the street network.  It reflects the slope of the ground, even if the road is a bridge above the ground, or a tunnel underneath it.  The slope override can be used to set the slope to 0 on street segments that do not follow the ground.
+**Slope Override**: Slope data comes from a source that is not aware of the street network.  It reflects the slope of the ground, even if the road is a bridge above the ground, or a tunnel underneath it.  The slope override can be used to set the slope to 0 on street segments that do not follow the ground.
+
+
+**Notes**: You can create notes on certain streets, which are shown
+  when a user's path uses those streets.  For example, for a road with
+  a mud surface, you could add the note, "Caution: muddy!"
 
 ### Graph configuration files
 
@@ -290,20 +295,75 @@ The [OSM Wiki](http://wiki.openstreetmap.org/wiki/Key:cycleway) has more informa
 When computing the slopes of streets, we use the values from the National Elevation Dataset.  This sometimes reflects the value of the underlying terrain rather than the streets.  So in the case of bridges (and certain other structures), slope should be ignored.
 
     <bean id="osmBuilder" class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
-        <bean class="org.opentripplanner.graph_builder.impl.osm.WayPropertySet">
-             ...
-            <property name="slopeOverride">
-                <list>
-                    <property name="slopeOverrides">
+        <property name="wayPropertySet">
+            <bean class="org.opentripplanner.graph_builder.impl.osm.WayPropertySet">
+                 ...
+                <property name="slopeOverrides">
+                    <list>
                         <bean class="org.opentripplanner.graph_builder.impl.osm.SlopeOverridePicker">
-                          <property name="specifier" value="bridge=yes" />
-                          <property name="override" value="true" />
-                        </bean>
-                    </property>
-                </list>
-        </property>
-        ...
+                           <property name="specifier" value="bridge=yes" />
+                           <property name="override" value="true" />
+                         </bean>
+                         ...
+                    </list>
+                </property>
+            </bean>
+	</property>
     </bean>
+
+### Names for unnamed ways
+
+Some OSM ways don't have names.  Sometimes this is because nobody has
+enteresd the official names yet, or sometimes there are no official
+names (as in the case of walking paths through parks).  The default
+name generated for these is sort of ugly: "way 11513514 from 3."  You
+can instead generate a more generic name, which will lead to prettier
+directions.
+
+
+    <bean id="osmBuilder" class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
+        <property name="wayPropertySet">
+            <bean class="org.opentripplanner.graph_builder.impl.osm.WayPropertySet">
+                <property name="creativeNamers">
+                    <list>
+                        <bean class="org.opentripplanner.graph_builder.impl.osm.CreativeNamerPicker">
+                              <property name="specifier" value="highway=cycleway" />
+                              <property name="namer" value="Bike path" />
+                         </bean>
+                        <bean class="org.opentripplanner.graph_builder.impl.osm.CreativeNamerPicker">
+                              <property name="specifier" value="highway=path" />
+                              <property name="namer" value="Path with surface {surface}" />
+                         </bean>
+                    </list>
+                    ...
+                </property>
+                ...
+            </bean>
+        </property>
+    </bean>
+
+Note the "{surface}" in the second namer.  This is replaced by the
+value of the surface tag for each way that it is applied to.
+
+
+### Notes
+
+Notes work just like creative naming.
+
+    <property name="wayPropertySet">
+        <bean class="org.opentripplanner.graph_builder.impl.osm.WayPropertySet">
+            <property name="notes">
+                <list>
+                    <bean class="org.opentripplanner.graph_builder.impl.osm.NotePicker">
+                        <property name="specifier" value="surface=yellow_brick" />
+                        <property name="notes" value="Warning: following the yellow brick road may lead to disillusionment about supreme power" />
+                     </bean>
+                     ...
+                 </list>
+	    </property>
+            ...
+        </bean>
+    </property>
 
 ### OSM API server
 
@@ -466,7 +526,18 @@ In this case, use the `JoinedFeatureConverter` ([Javadoc](http://opentripplanner
                </bean>
            </property>
         </bean>
-    </property> 
+    </property>
+
+### Notes
+
+    <property name="noteConverter">
+       <bean class="org.opentripplanner.graph_builder.impl.shapefile.AttributeFeatureConverter">
+           <property name="attributeName" value="notes" />
+        </bean>
+    </property>
+
+Unlike OSM notes, shapefile notes do not support templates.
+
 
 ## Transit Data - GTFS
 
