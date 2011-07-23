@@ -1,7 +1,7 @@
 # GraphVertex Refactor
 ## Encapsulate GraphVertex, use OverlayGraphs
 
-This is a conversation that occurred by email. I am making it into a ticket to allow for comments and objections before implementing any of this.
+This is a conversation that occurred by email. It is posted here to allow for comments and objections before implementing any of this.
 
 AMB = andrew byrd
 
