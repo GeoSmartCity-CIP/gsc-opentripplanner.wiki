@@ -243,7 +243,7 @@ collected a good default set in
 `org.opentripplanner.graph_builder.impl.osm.DefaultWayPropertySetSource`:
 
     <property name="defaultWayPropertySetSource">
-        <bean class="org.opentripplanner.graph_builder.impl.osm.DefaultWayProperrtySetSource" />
+        <bean class="org.opentripplanner.graph_builder.impl.osm.DefaultWayPropertySetSource" />
     </property>
 
 
