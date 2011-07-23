@@ -4,5 +4,5 @@ These pages cover issues that require extensive discussion or documentation, or 
 
 * [[ScheduleSlack]]
 * [[SPTEdgeRefactor]]
-* [[GraphEdgeRefactor]]
+* [[GraphVertexRefactor]]
 * [[GraphStructure]]
