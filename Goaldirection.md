@@ -1,6 +1,6 @@
 # Goal Direction
 
-## Implement a transit-specific A* heuristic
+## WeightTable Heuristic (transit-specific A* heuristic)
 
 Euclidean distance is not a very effective heuristic for guiding a transit search toward its goal.
 With a table of lower bounds on path weight between all pairs of transit stops in a graph, as well as a list of all stops within walking distance of the destination, one can much more accurately estimate remaining weights.
