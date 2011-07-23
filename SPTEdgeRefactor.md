@@ -1,3 +1,5 @@
+### SPTEdge Refactor
+
 Goal: Cleaner code, less small temporary object creation.
 **This has been fully implemented in SVN revision 1566 and this information has been left here for documentation purposes.**
 
