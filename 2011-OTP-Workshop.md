@@ -1,66 +1,31 @@
 <br>
 
-## OpenTripPlanner Workshop July 13-15, 2011
-
-<br>
-
-
-
-
+# OpenTripPlanner Workshop July 13-15, 2011
 
 **Friday Web Conference Info**<br>
 
 Please register on left side of this page to join live conference: [https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=661984429](https://trimetevents.webex.com/trimetevents/onstage/g.php?t=a&d=661984429)
 
-
-
 Problems with the webex conference contact Bibiana McHugh at mchughb @ trimet.org 
-
-
-
-
 
 **Meeting Location**
 
+_TriMet Holgate Facility, Conference Rooms Sellwood & Ankeny<br>_
+_4421 SE 17th Avenue, Portland, OR 97202<br>_
 
+_[Directions and Travel Information](http://opentripplanner.org/raw-attachment/wiki/OTPWorkingGroup/OTP%20Workshop%20Travel%20Info.doc)_
 
-TriMet Holgate Facility, Conference Rooms Sellwood & Ankeny<br>
-
-
-
-4421 SE 17th Avenue, Portland, OR 97202<br>
-
-
-
-Directions and Travel Information [http://opentripplanner.org/raw-attachment/wiki/OTPWorkingGroup/OTP%20Workshop%20Travel%20Info.doc](http://opentripplanner.org/raw-attachment/wiki/OTPWorkingGroup/OTP%20Workshop%20Travel%20Info.doc)
-
-
-
-<br>
-
-<br>
-
-## AGENDA
-
-<br>
+# AGENDA
 
 ## **Wednesday July 13, 2011**
 
 9:00am       Breakfast (hosted by Open Plans)<br>
 
-
-
 **9:30am       Group introductions and OTP project overview.**  Each participant provides a brief description of their work.
-
-
 
 10:45am      Brief Break 
 
-
-
 11:00am      Overview of recent OTP developments: a brief, semi-technical talk about routing optimization, new features and other contributions.
-
-
 
 11:30am      Document overview of "OTP 2009-2011 RTO Grant Final Report" including summaries of: 
 
@@ -72,11 +37,7 @@ Directions and Travel Information [http://opentripplanner.org/raw-attachment/wik
 
  * Scope for next two years 
 
-
-
 **12:30pm      Lunch (hosted by TriMet)** 
-
-
 
 1:30pm       Detailed reports from OTP related work:
 
@@ -88,11 +49,7 @@ Directions and Travel Information [http://opentripplanner.org/raw-attachment/wik
 
  * Analytical uses of OTP/routing tools 
 
-
-
 3:30pm       Break
-
-
 
 4:00-5:30pm  GTFS Data collection and management
 
@@ -102,23 +59,14 @@ Directions and Travel Information [http://opentripplanner.org/raw-attachment/wik
 
  * Real time schedule updates and service changes.
 
-
-
 **6:00pm          Happy Hour and Dinner**
 
-                Rogue Distillery & Public House<br>
+_Rogue Distillery & Public House<br>_
+_Reservation for OTP Group in Will's Room<br>_
+_1339 NW Flanders,  Portland, OR 97209<br>_
+_Stop ID 2046 on Line 17_
 
-                Reservation for OTP Group in Will's Room<br>
-
-                1339 NW Flanders,  Portland, OR 97209<br>
-
-                Stop ID 2046 on Line 17 
-
-                
-
-                Link to Planned Trip from Workshop Event to Dinner at Rogue<br>
-
-                [http://ride.trimet.org/?fromPlace=4421%20SE%2017th%20Avenue&toPlace=1339%20Northwest%20Flanders%20Street](http://ride.trimet.org/?fromPlace=4421%20SE%2017th%20Avenue&toPlace=1339%20Northwest%20Flanders%20Street)
+_[Link to Planned Trip from Workshop Event to Dinner at Rogue](http://ride.trimet.org/?fromPlace=4421%20SE%2017th%20Avenue&toPlace=1339%20Northwest%20Flanders%20Street)_
 
  
 
@@ -128,91 +76,48 @@ Directions and Travel Information [http://opentripplanner.org/raw-attachment/wik
 
 9:00am       Breakfast (hosted by Open Plans)
 
-
-
 **9:30am       Planning for year ahead and OTP feature roadmap.**
 
-
-
 10:45am      Brief Break 
-
-
 
 11:00am      Analytical Tools
 
 11:30am      Base maps, OpenStreetMap and geocoding: current status and next steps.
 
-
-
 **12:30pm      Lunch (hosted by Open Plans)**
-
-
 
 1:30pm       Formalizing an OTP stakeholders group to guide future development.
 
-
-
 3:30pm       Break
-
-
 
 4:00-5:30pm  Routing and optimization technical discussion. Detailed review of recent changes and future plans.
 
+**6pm        Saucebox Cafe & Bar**
 
+_214 Southwest Broadway, Portland, OR<br>_
+_503-241-3393<br>_
+_Stop ID on Line 17 is closed so bus will stop at NW Broadway between Couch & Davis_
 
-**6pm          Saucebox Cafe & Bar** <br>
+**7:00         Dinner at Typhoon** (3 blocks south of Saucebox)
 
-             214 Southwest Broadway, Portland, OR <br>
+_410 Southwest Broadway, Portland, OR<br>_
+_503-224-8285<br>_
+_Stop ID 7747 on Line 17_
 
-             503-241-3393  ‎<br>
+_[Link to Planned Trip from Workshop Event to Saucebox](http://ride.trimet.org?fromPlace=4421+SE+17th+Avenue&toPlace=214+Southwest+Broadway)_
 
-             Stop ID  on Line 17  is closed so bus will stop at NW Broadway between Couch & Davis <br>
-
-
-
-
-
-**7:00         Dinner at Typhoon** (3 blocks south of Saucebox) <br>
-
-             410 Southwest Broadway, Portland, OR <br>
-
-             503-224-8285 <br>
-
-             Stop ID 7747 on Line 17 <br>
-
-
-
-
-
-             Link to Planned Trip from Workshop Event to Saucebox <br>
-
-             [http://ride.trimet.org?fromPlace=4421+SE+17th+Avenue&toPlace=214+Southwest+Broadway](http://ride.trimet.org?fromPlace=4421+SE+17th+Avenue&toPlace=214+Southwest+Broadway)
-
-
-
-<br>
 
 ## Friday July 15, 2011
 
 **8:30am       CIO Consortium Question and Answer Session** 
 
-
-
 9:00am       Breakfast (hosted by Open Plans)
-
-
 
 **9:30am       Improving OTP development process, source code management, release process , etc.**
 
-
-
 10:45am      Brief Break 
 
-
-
 11:00am      Continued - Improving OTP development process, source code management, release process , etc.
-
-
 
 **12:30-1:30pm Lunch and Wrap-up**
 
