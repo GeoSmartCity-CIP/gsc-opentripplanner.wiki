@@ -1,0 +1,10 @@
+We have decided to restart regular weekly project check-in discussions via phone/IRC. These are informal chats to discuss current issues and priorities with the OpenTripPlanner project. Anyone with an interest in OTP is welcome to join.
+
+These will be held **every Thursday at 1:30pm New York time (13:30 GMT-4)**. In order to determine which format works best (phone or IRC), the initial plan is to alternate between the two.
+
+Upcoming calls/chats:
+
+* _Thursday July 27_ - **IRC Chat**, #opentripplanner on freenode
+* _Thursday August 4_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781
+* _Thursday August 11_ - **IRC Chat**, #opentripplanner on freenode
+* _Thursday August 18_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781
