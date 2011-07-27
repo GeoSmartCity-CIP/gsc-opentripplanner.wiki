@@ -1,5 +1,10 @@
-**For information about the OTP Workshop in Portland, OR<br>**
-**July 13-15, 2011 go to [[OTPWorkingGroup]]**
+**Latest Project Updates:**
+
+ * For project priorities during Q3 2011, see the [Three-Month Roadmap](https://docs.google.com/document/pub?id=1ZeH4VNLfh-GnDNznpR6UYj9EyEgohVCIEJh35QwjS40)
+
+ * See schedule/notes for our [[Weekly Check-In Discussions]], held Thursdays at 1:30pm EDT (13:30 GMT-4) 
+
+ * For information about the OTP Workshop held in Portland, OR on July 13-15, 2011, see [[2011 OTP Workshop]]
 
 ## OpenTripPlanner (OTP)
 
