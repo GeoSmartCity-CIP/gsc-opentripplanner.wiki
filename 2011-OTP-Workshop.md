@@ -41,7 +41,7 @@ _[Directions and Travel Information](http://opentripplanner.org/raw-attachment/w
 
 1:30pm       Detailed reports from OTP related work:
 
- * CUTR’s “Enabling Cost-Effective Multimodal Trip Planners Through Open Transit Data”
+ * [CUTR’s “Enabling Cost-Effective Multimodal Trip Planners Through Open Transit Data”](https://docs.google.com/leaf?id=0B8oU647elPShNWI2NDA4NzEtMjNmZC00MTczLTg4YTAtZWExMzMwNmU0NTU3&hl=en_US)
 
  * TriMet’s  Open Street Map Improvement Project 
 
