@@ -55,7 +55,7 @@ Please see the following tutorials:
 
 [OpenTripPlanner](https://github.com/openplans/OpenTripPlanner/wiki/About) is released under the [LGPL](http://www.gnu.org/licenses/lgpl-3.0.txt), the project is a collaborative effort among [TriMet](http://trimet.org), [OpenPlans](http://openplans.org), and the developers of [FivePoints](http://fpdev.org/), [OneBusAway](http://onebusaway.org/) and [Graphserver](http://bmander.github.com/graphserver/).
 
-As of May 2011, the code is under active development, with a variety of [working demos](https://github.com/openplans/OpenTripPlanner/wiki/Demos) from around the world.
+As of July 2011, the code is under active development, with a variety of [working demos](https://github.com/openplans/OpenTripPlanner/wiki/Demos) from around the world.
 
 ## Developer Information
 
