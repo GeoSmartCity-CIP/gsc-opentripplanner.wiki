@@ -140,8 +140,8 @@ GraphBuilder expects a path to an XML file that defines the recipes for building
                                 <property name="cacheDirectory" value="/tmp/osm-cache" />
                             </bean>
                         </property>
-                        <property name="defaultAccessPermissionsSource">
-                            <bean class="org.opentripplanner.graph_builder.impl.osm.DefaultOSMStreetTraversalPermissionsSource" />
+                        <property name="defaultWayPropertySetSource">
+                            <bean class="org.opentripplanner.graph_builder.impl.osm.DefaultWayPropertySetSource" />
                         </property>
                     </bean>
                 </list>
