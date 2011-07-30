@@ -24,3 +24,12 @@ If timed transfers are implemented as zero-second transfer table entries for cer
 If timed transfers are implemented as special edges that connect arrival and departure nodes, bypassing stops, pre-board edges (where transfer slack is added in) etc. then we can implement default schedule slack however we like, without compromising timed transfers.
 
 In order to also assure that both GraphPath reversing and optimizing work, schedule slack could then either be applied only on board edges (independent of search direction) or equally on board and alight edges, in both search directions. The advantage of the latter is that it will provide some slack in both the first and the last walk legs of the trip (only if transit is used), whether or not the resulting itinerary is optimized, and the amount of slack will be proportional to the number of vehicles involved in the boarding event (twice as much for transfers as for initial or final boards/alights).
+
+The latter is the solution that has been implemented in [this commit](https://github.com/openplans/OpenTripPlanner/commit/d516166faeea0f826938e8bdd86bf61e7d921e40). 
+
+## Time precision
+Another issue we have encountered related to back-optimization is the precision with which time is represented in states (milliseconds) and timetables (seconds). This can cause problems when a date/time is not provided in the request, and the system time is used. 
+
+The fractional part of the millisecond-precision system time propagates forward all the way to the end of the search. During reverse-optimization, that fractional part is truncated when searching for an arrival time in PatternAlight.traverse, causing the correct trip to be missed by less than one second.
+
+The State constructor now truncates fractional seconds, which should avoid these missed trips. However, this bug points out an implementation detail we are likely to encounter again in future bugs.
