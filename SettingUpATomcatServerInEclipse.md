@@ -1,18 +1,14 @@
-[[PageOutline]([PageOutline)]
+# Setting up a Tomcat server in Eclipse
 
-# Prerequisites
+## Prerequisites
 
-See GettingStartedEclipse.
+See [[GettingStartedEclipse]].
 
-# Download Tomcat
+## Download Tomcat
 
 We target everything to the Java Servlet spec v2.4.  Though you can use most any compliant container, we use the Tomcat 5.5 series by default.  Download the latest version here:
 
-
-
 http://tomcat.apache.org/download-55.cgi
-
-
 
 Uncompress the software package somewhere permanent.
 
@@ -44,7 +40,7 @@ sudo ln -s /var/log/tomcat6 log
 
 sudo chmod -R 777 /usr/share/tomcat6/conf
 
-# Installing the Server Runtime in Eclipse
+## Installing the Server Runtime in Eclipse
 
 Under the general Eclipse "Preferences..." menu item ("Window -> Preferences..." on Windows and Linux, "Eclipse -> Preferences" on Mac OS X), browse to "Server -> Runtime Environments", as shown in the following figure:
 
@@ -72,7 +68,7 @@ Once selected, you need to specify the path to your download of Tomcat:
 
 If you installed from the repositories with the above instructions, your installation directory is /usr/share/tomcat6
 
-# Creating a New Server Instance
+## Creating a New Server Instance
 
 We need to open the "Server" view so that we can add a new server instance.  In Eclipse, select the following menu item chain "Window -> Show View -> Other... -> Server -> Servers".  This should add a "Servers" tab window to your workbench.  Right click in that "Servers" window, select "New -> Server".  It should bring up the following dialog:
 
@@ -84,7 +80,7 @@ We need to open the "Server" view so that we can add a new server instance.  In 
 
 Keep the host name as "localhost", select the "Apache Tomcat v5.5 Server" as the type, name the server whatever you like ("opentripplanner" perhaps?), and make sure the Server runtime you installed is selected in the drop down list.  Click "Finish" and there should now be a server entry with the name you specified in the "Servers" window.
 
-# More Server Setup
+## More Server Setup
 
 By default, Eclipse will deploy your webapp to a folder in the following location:
 
@@ -108,23 +104,21 @@ In the Server Locations tab, change to "Use a custom location" and select a more
 
 Note that to update this setting, the server must not have any projects assigned to it yet (as in the next section) and the server must be published (right click on the server entry and click "Publish").
 
-# Increase Memory and Improve Performance
+## Increase Memory and Improve Performance
 
 You may need to increase the memory available to Tomcat if you are working with large cities.  Click "Open Launch Configuration".  Enter the "Arguments" tab.  In the VM args textarea, add -Xmx2000m for 2000 megabytes (you may need a larger number, depending on the size of your city). For more on memory and speed considerations, see [[JVMPerformance]].
 
-# Add Project Modules to the Server
+## Add Project Modules to the Server
 
 We now want to add project modules to the server so the server can host their content.  Right click on your newly created server entry and select "Add and Remove Projects..."
 
-
-
 ![image](https://github.com/openplans/OpenTripPlanner/wiki/SettingUpATomcatServerInEclipse/AddWebappModules.png)
-
-
 
 Add any or all of the OpenTripPlanner webapp projects that you wish to work with.
 
-# Starting and Stopping the Server
+If the dialog box does not present you with any webapp modules to add to your server, please make sure you have installed the Maven integration for Eclipse WTP (from the Maven Extras update site).
+
+## Starting and Stopping the Server
 
 Once you've added a few project modules to a server, it's ready to run.  Right click on your server instance and you should see methods for starting and stopping the server instance, as well as running the instance in debugging mode.
 
