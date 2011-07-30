@@ -8,7 +8,7 @@ See [[GettingStartedEclipse]].
 
 We target everything to the Java Servlet spec v2.4.  Though you can use most any compliant container, we use the Tomcat 5.5 series by default.  Download the latest version here:
 
-http://tomcat.apache.org/download-55.cgi
+`http://tomcat.apache.org/download-55.cgi`
 
 Uncompress the software package somewhere permanent.
 
@@ -16,29 +16,21 @@ Uncompress the software package somewhere permanent.
 
 Alternatively, you can install tomcat from the Ubuntu repositories and tweak slightly to make Eclipse happy.
 
-sudo aptitude install tomcat6
-
-
+`sudo aptitude install tomcat6`
 
 Stop the tomcat (you want to run it from eclipse)
 
-sudo /etc/init.d/tomcat6 stop
+`sudo /etc/init.d/tomcat6 stop`
 
+And do a few tweaks from tsaid: 
+http://stackoverflow.com/questions/447289/problem-creating-a-tomcat-6-server-in-eclipse-form-ubuntu/2077524#2077524
 
-
-And do a few tweaks from tsaid: http://stackoverflow.com/questions/447289/problem-creating-a-tomcat-6-server-in-eclipse-form-ubuntu/2077524#2077524
-
-sudo apt-get install tomcat6
-
-cd /usr/share/tomcat6
-
-sudo ln -s /var/lib/tomcat6/conf conf
-
-sudo ln -s /etc/tomcat6/policy.d/03catalina.policy conf/catalina.policy
-
-sudo ln -s /var/log/tomcat6 log
-
-sudo chmod -R 777 /usr/share/tomcat6/conf
+    sudo apt-get install tomcat6
+    cd /usr/share/tomcat6
+    sudo ln -s /var/lib/tomcat6/conf conf
+    sudo ln -s /etc/tomcat6/policy.d/03catalina.policy conf/catalina.policy
+    sudo ln -s /var/log/tomcat6 log
+    sudo chmod -R 777 /usr/share/tomcat6/conf
 
 ## Installing the Server Runtime in Eclipse
 
@@ -86,27 +78,19 @@ By default, Eclipse will deploy your webapp to a folder in the following locatio
 
 
 
-<path to Eclipse workspace directory>/.metadata/.plugins/org.eclipse.wst.server.core/tmp0
-
-
+`<path to Eclipse workspace directory>/.metadata/.plugins/org.eclipse.wst.server.core/tmp0`
 
 Since that's a little unwieldy to work with, I like to change it to something more direct.  To change the location, double click on the server entry with the name you specified that should now be listed in the "Servers" window.
 
-
-
-In the Server Locations tab, change to "Use a custom location" and select a more reasonable path (I like `<path to Eclipse workspace directory>/apache-tomcat-config/server_name` myself).  See as an example:
-
- 
+In the Server Locations tab, change to "Use a custom location" and select a more reasonable path (I like  `<path to Eclipse workspace directory>/apache-tomcat-config/server_name` myself).  See as an example:
 
 ![image](https://github.com/openplans/OpenTripPlanner/wiki/SettingUpATomcatServerInEclipse/SetServerPath.png)
-
-
 
 Note that to update this setting, the server must not have any projects assigned to it yet (as in the next section) and the server must be published (right click on the server entry and click "Publish").
 
 ## Increase Memory and Improve Performance
 
-You may need to increase the memory available to Tomcat if you are working with large cities.  Click "Open Launch Configuration".  Enter the "Arguments" tab.  In the VM args textarea, add -Xmx2000m for 2000 megabytes (you may need a larger number, depending on the size of your city). For more on memory and speed considerations, see [[JVMPerformance]].
+You may need to increase the memory available to Tomcat if you are working with large cities.  Click "Open Launch Configuration".  Enter the "Arguments" tab.  In the VM args textarea, add -Xmx2000m or -Xmx2G for 2000 megabytes (you may need a larger number, depending on the size of your city). For more on memory and speed considerations, see [[JVMPerformance]].
 
 ## Add Project Modules to the Server
 
@@ -122,28 +106,17 @@ If the dialog box does not present you with any webapp modules to add to your se
 
 Once you've added a few project modules to a server, it's ready to run.  Right click on your server instance and you should see methods for starting and stopping the server instance, as well as running the instance in debugging mode.
 
-
-
 When you run a server instance, an entry is actually created in the standard Eclipse Run Configurations, which controls the command line options, classpath, and other settings for running applications, unit tests, etc in Eclipse.  You can specify additional command line options there to, for example, increase the amount of heap memory available to the server or define other system properties.
-
-
 
 When the server is started, it will begin spitting out messages to the console about its startup progress.  When all has gone well, you'll typically get a message like:
 
 
-
-Oct 10, 2009 8:06:21 AM org.apache.catalina.startup.Catalina start
-
-INFO: Server startup in 4563 ms
-
-
+    Oct 10, 2009 8:06:21 AM org.apache.catalina.startup.Catalina start
+    
+    INFO: Server startup in 4563 ms
 
 However, go back and check for any exceptions that might have been thrown when attempting to load the project module into the container.
 
-
-
 If all has gone well, you should now be able to see your project at:
 
-
-
-http://localhost:8080/name-of-project-module-here
+`http://localhost:8080/name-of-project-module-here`
