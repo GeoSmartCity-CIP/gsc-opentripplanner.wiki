@@ -84,6 +84,7 @@ The OpenTripPlanner project is composed of a number of different modules. These 
 
  * [Graph Structure](https://github.com/openplans/OpenTripPlanner/wiki/GraphStructure)
 
+ * Discussion/details of [[complex issues|ComplexIssues]] that need more space than a single ticket.
 
 
 If you're not super familiar with transit, GIS, etc, you may want to learn some of the jargon
