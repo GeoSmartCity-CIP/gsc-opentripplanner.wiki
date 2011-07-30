@@ -27,9 +27,12 @@ In order to also assure that both GraphPath reversing and optimizing work, sched
 
 The latter is the solution that has been implemented in [this commit](https://github.com/openplans/OpenTripPlanner/commit/d516166faeea0f826938e8bdd86bf61e7d921e40). 
 
+This implementation has the following characteristics:
+There is always at least minTransferTime seconds between alighting any vehicle and boarding another, except for timed (synchronized) transfers, which are represented with edges bypassing the street network entirely. GTFS timetable.txt (via the TransferTable) can only *increase* the minTransferTime specfied in the TraverseOptions.
+
 ## Time precision
 Another issue we have encountered related to back-optimization is the precision with which time is represented in states (milliseconds) and timetables (seconds). This can cause problems when a date/time is not provided in the request, and the system time is used. 
 
-The fractional part of the millisecond-precision system time propagates forward all the way to the end of the search. During reverse-optimization, that fractional part is truncated when searching for an arrival time in PatternAlight.traverse, causing the correct trip to be missed by less than one second.
+The fractional part of the millisecond-precision system time propagates forward all the way to the end of the search. During reverse-optimization, that fractional part is rounded off when searching for an arrival time in PatternAlight.traverse, causing the correct trip to be missed by less than one second.
 
-The State constructor now truncates fractional seconds, which should avoid these missed trips. However, this bug points out an implementation detail we are likely to encounter again in future bugs.
+The State constructor now rounds fractional seconds toward zero (to the nearest second), which should avoid these missed trips. However, this bug points out an implementation detail we are likely to encounter again in future bugs.
