@@ -1,6 +1,6 @@
 ## Installation
 
-*Note: OpenTripPlanner is still very early in its development and is not yet ready for general use. These instructions are geared towards developers who want to set up a development environment using Eclipse. If you'd prefer to work exclusively from the command line, check out GettingStartedMaven.*
+*Note: OpenTripPlanner is still very early in its development and is not yet ready for general use. These instructions are geared towards developers who want to set up a development environment using Eclipse. If you'd prefer to work exclusively from the command line, check out [[GettingStartedMaven]].*
 
 ### Introduction
 
@@ -28,7 +28,7 @@ Before we start, a quick and very high-level overview of what we're going to do.
 
 ### Install Eclipse
 
-The first thing you will need to do is make sure you have Eclipse installed as well as the M2Eclipse and Subclipse plugins for Maven and Subversion support inside of Eclipse. You can do this by following the GettingStartedEclipse tutorial. *Note*: Since we'll be testing out the web components of the project, you'll want to install the optional Web Standards Tools, as described in GettingStartedEclipse.
+The first thing you will need to do is make sure you have Eclipse installed as well as the M2Eclipse and Subclipse plugins for Maven and Subversion support inside of Eclipse. You can do this by following the GettingStartedEclipse tutorial. *Note*: Since we'll be testing out the web components of the project, you'll want to install the optional Web Standards Tools, as described in [[GettingStartedEclipse]].
 
 ### Install Tomcat and setup Eclipse integration
 
@@ -39,16 +39,14 @@ The next thing you need to do is install the Tomcat servlet container and set it
 You can learn more about the `opentripplanner-graph-builder` module on the GraphBuilder page. For the purposes of this tutorial, you need to create a `graph-config.xml` file based on [this sample file](https://github.com/openplans/OpenTripPlanner/wiki/GraphBuilder#AdvancedExample), updating the path to the GTFS zip file to the be correct for the data you want to use. You will also need to update  the path to where you want to write the compiled graph. If you are on Windows, you will also need to change the `cacheDirectory` path used to store the OpenStreetMap data to something other than `/tmp/osm`.
 
 
-
 Now, select the `opentripplanner-graph-builder` project inside of Eclipse and choose *Run -> Run Configurations*. Create a new  *Java Application* configuration .
-
 
 
 Under the *Arguments* tab, put the path to the `graph-config.xml` file you just created in the text area labeld *Program arguments*. You will also likely want to increase the amount of RAM allocated for the Java VM. To do this, add the following under *VM arguments*: `-Xmx1024m` (this will allow the Java VM to consume up to 1GB before running out of space). Run this configuration and go grab a cup of coffee while OpenTripPlanner downloads the appropriate OSM data and compiles the graph.
 
 ### Configure and run the web app
 
-The last thing you need to do is configure and run the web app in Eclipse. See RunningTheWebappInEclipse or RunningTheWebappInTomcat.
+The last thing you need to do is configure and run the web app in Eclipse. See [[RunningTheWebappInEclipse]] or [[RunningTheWebappInTomcat]].
 
 ### Troubleshooting
 
