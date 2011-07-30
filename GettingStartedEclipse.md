@@ -108,7 +108,7 @@ You might look at:
 
 
 
- * GraphBuilder -- you need to build a graph from your transit data.
+ * [[GraphBuilder]] -- you need to build a graph from your transit data.
 
  * [[SettingUpATomcatServerInEclipse]] -- then you need to serve the webapps
 
