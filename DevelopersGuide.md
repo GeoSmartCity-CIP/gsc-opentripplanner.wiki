@@ -109,6 +109,12 @@ Synonyms for updating ticket (append comment and leave open): *addresses, re, re
 
 As a matter of [policy](ticket:93), all new methods, classes, and fields should include comments explaining what they are for and any other pertinent information. For Java code, the comments should use the [JavaDoc conventions](http://java.sun.com/j2se/javadoc/writingdoccomments). When documenting fields with getters and setters, the comments should go with the getter.
 
+
+## Date format
+
+Please use only ISO 8601 date format (YYYY-MM-DD) on the wiki and throughout the project. This avoids the ambiguity that can result from differing local interpretations of date formats like 02/01/12. 
+
+
 ## Code style
 
 ### Java
