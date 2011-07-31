@@ -86,10 +86,7 @@ The OpenTripPlanner project is composed of a number of different modules. These 
 
  * Discussion/details of [[complex issues|ComplexIssues]] that need more space than a single ticket.
 
-
-If you're not super familiar with transit, GIS, etc, you may want to learn some of the jargon
-
-<br> [[JargonAndAcronyms]]
+If you're not super familiar with transit, GIS, etc, you may want to learn some of the [[JargonAndAcronyms]].
 
 ## Tickets and checkins
 
@@ -144,7 +141,6 @@ If you use Eclipse, you should do the following to make sure your code is automa
 As of #206, we follow [Crockford's JavaScript code conventions](http://javascript.crockford.com/code.html). Further guidelines include:
 
 
-
  * All .js source files should contain one class only
 
  * Capitalize the class name, as well as the source file name (a la Java)
@@ -155,7 +151,7 @@ As of #206, we follow [Crockford's JavaScript code conventions](http://javascrip
 
  * Include a class comment. For example,                                                                                                      
 
-{{{
+```java
     /**
      * Configure Class
      *
@@ -165,6 +161,6 @@ As of #206, we follow [Crockford's JavaScript code conventions](http://javascrip
      *
      * @class
      */
-}}}
+```
 
 *Note: There is still a lot of code following other style conventions. We are reformatting as we write new code and refactor.*
