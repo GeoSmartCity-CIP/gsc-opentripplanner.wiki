@@ -66,8 +66,7 @@ As of July 2011, the code is under active development, with a variety of [workin
  * [FAQ](http://opentripplanner.org/wiki/FrequentlyAskedQuestions)
  * Mailing lists:
      - [Developer discussion list](http://groups.google.com/group/opentripplanner-dev)
-     - [SVN commit list](http://groups.google.com/group/opentripplanner-commits) (get emailed when code is checked in)
-     - [Build status list](http://groups.google.com/group/opentripplanner-buildbot) (get emailed when [the build](http://hb.opentripplanner.org) fails)
+     - [User discussion list](http://groups.google.com/group/opentripplanner-users)
  * IRC channel:
      - `#opentripplanner` on Freenode
      - You can connect using your favorite IRC client or [chat through the web](http://webchat.freenode.net/?channels=opentripplanner) (just enter a username and click *Connect*)
