@@ -12,8 +12,6 @@ OpenTripPlanner is an open source multi-modal trip planner. It brings together w
 
 OpenTripPlanner is an open source project and is a collaborative effort among many individuals, transit agencies, and non-profit organizations. Developers working on OpenTripPlanner hail from [TriMet](http://trimet.org/), [OpenPlans](http://openplans.org), Graphserver, FivePoints, byCycle, and OneBusAway, among others. The [working group page](WorkingGroup) has a more complete listing of people who have contributed to the project. The official kickoff for the project was a transit workshop in Portland hosted by TriMet, the regional transportation authority.
 
-
-
 At its core, the project is driven by transit enthusiasts.
 
 ## Why are you doing this?
@@ -29,25 +27,20 @@ There are lots of ways to help out. As the project is in very early stages of de
 On the back-end, the primary language is Java, with some additional tools written in Python. Front-end work is done in JavaScript.
 
 ## What license is OTP released under?
-
 OpenTripPlanner is released under [version 3 of the LGPL](http://www.gnu.org/licenses/lgpl-3.0.txt).
 
 ## Google Analytics Account
 
 I (Frank Purcell) grabbed a GA key for http://opentripplanner.org, UA-11476476
 
-
-
 Reserve the following keys: 
 
  * UA-11476476-1 == project documentation uses.
-
  * UA-11476476-2 == trip planner demo code (demo.opentripplanner.org).
 
 ## What does xyz mean?
 
 We throw around a lot of transit and technical terms. Find out what they mean:
-
 <br> [Jargon and Acronyms](FrequentlyAskedQuestions/JargonAndAcronyms)
 
 ## OTP is too slow.  Can I make it faster?
@@ -57,26 +50,16 @@ Please see [[GraphBuilder#Performance]] and [[JVMPerformance]]
 ## I get LinkageError: JAXB 2.0 API is bring loaded...
 
 java.lang.LinkageError: JAXB 2.0 API is being loaded from the
-
-bootstrap classloader, but this RI (from jar:file:.../Tomcat_6.0.20/
-
-lib/jaxb-impl-2.1.12.jar!/com/sun/xml/bind/v2/model/impl/
-
-ModelBuilder.class) needs 2.1 API. Use the endorsed directory
-
-mechanism to place jaxb-api.jar in the bootstrap classloader. (See
-
-http://java.sun.com/j2se/1.5.0/docs/guide/standards/)
-
-
+bootstrap classloader, but this RI (from jar:file:.../Tomcat_6.0.20/lib/jaxb-impl-2.1.12.jar!/com/sun/xml/bind/v2/model/impl/ModelBuilder.class) needs 2.1 API. Use the endorsed directory
+mechanism to place jaxb-api.jar in the bootstrap classloader. (See http://java.sun.com/j2se/1.5.0/docs/guide/standards/)
 
 Try upgrading to Java 6, Update 4. A user also reported that he solved 
-
 this problem replacing the JAXB Jar files in Tomcat's lib directory with
 
-jaxb-api-2.1.jar
+* jaxb-api-2.1.jar
+* jaxb-impl-2.1.12.jar
+* jaxws-2.1.7.jar
 
-jaxb-impl-2.1.12.jar
+## My planned trips are correct, but the transit paths drawn on the map are wrong
 
-jaxws-2.1.7.jar
-
+Check that your GTFS has a shapes.txt file, and that it is correct.
