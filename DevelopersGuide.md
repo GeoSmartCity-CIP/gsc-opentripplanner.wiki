@@ -8,18 +8,13 @@ This page contains developer-centric information about the OpenTripPlanner proje
 
 See the [installation instructions](https://github.com/openplans/OpenTripPlanner/wiki/Install) for details on how to check out the code and get set up with a development environment.
 
+You can also just clone the git repository:
 
-
-You can also just check the project out of svn at:
-
-
-
-https://svn.opentripplanner.org/trunk
+`$ git clone git://github.com/openplans/OpenTripPlanner.git`
 
 ## Contributing to the project
 
 OpenTripPlanner is a community based open source project, and we welcome all who wish to contribute. There are several ways to get involved:
-
 
  * Join the [developer mailing list](http://groups.google.com/group/opentripplanner-dev)
 
@@ -27,7 +22,7 @@ OpenTripPlanner is a community based open source project, and we welcome all who
 
  * [File a bug or new feature request](http://github.com/openplans/OpenTripPlanner/issues/new).
 
- * Submit patches.  If you're not yet a committer, please attach patches to the relevant Trac ticket.
+ * Submit patches.  If you're not yet a committer, please attach patches to the relevant issue.
 
  * Become a committer. If you'd like to contribute code to the project beyond the occasional patch, you can request commit rights for the project. Before doing so, you should:
 
@@ -43,31 +38,17 @@ Decisions are made by the OpenTripPlanner community through a proposal and infor
 
 The OpenTripPlanner project is composed of a number of different modules. These are:
 
-
-
  * *opentripplanner-routing*.  The core routing engine. This includes the vertex and edge classes and interfaces that compose the graph structure and the algorithms used for finding the shortest path in the graph.
-
-
 
  * *[opentripplanner-graph-builder](https://github.com/openplans/OpenTripPlanner/wiki/GraphBuilder)*. This is a command-line utility used for turning raw transit and street data into a compiled graph that can be routed on. See the GraphBuilder page for more details.
 
-
-
  * *opentripplanner-api-webapp* A web application that exposes a RESTful API for making requests to the trip planner. This module requires the opentripplanner-routing module as well as a graph object compiled by the [opentripplanner-graph-builder](https://github.com/openplans/OpenTripPlanner/wiki/GraphBuilder) module.
-
-
 
  * *opentripplanner-webapp*. A front-end web application and user interface that communicates with the opentripplanner-api-webapp. The code is based on [TriMet's existing trip planner UI](http://ride.trimet.org).  Future plans call for a (set of) MobileDevice ui(s).
 
-
-
  * *[opentripplanner-gui](https://github.com/openplans/OpenTripPlanner/wiki/VizGui)*. A graphical interface for visualizing graph data compiled by the [opentripplanner-graph-builder](https://github.com/openplans/OpenTripPlanner/wiki/GraphBuilder) module. This is mostly helpful for troubleshooting and debugging purposes, as it allows you to quickly explore a graph.
 
-
-
  * *opentripplanner-integration*. A set of integration sets useful used both for testing that the entire system works together and for getting started with the project quickly. The tests will automatically generate a compiled graph using GTFS and OSM data for Portland and run the API and trip planner web app so you can try out planning trips.
-
-
 
  * *opentripplanner-api-extended* Exposes a RESTful API used by the optional system map view in the webapp. **Note:** This module is *experimental*, and both its implementation and the interface it exposes are subject to change substantially.
 
@@ -87,27 +68,27 @@ If you're not super familiar with transit, GIS, etc, you may want to learn some 
 
 ## Tickets and checkins
 
-All checkins should reference a specific ticket (decided in #175). For example, `"Fixes #9999 (spaceships aren't supported by routing engine)"`. If no ticket exists for the feature or bug your code implements or fixes, you should [create a new ticket](http://www.opentripplanner.org/newticket) prior to checking in.
+All checkins should reference a specific ticket (decided in #175). For example, ` Fixes #9999 (spaceships aren't supported by routing engine) `. If no ticket exists for the feature or bug your code implements or fixes, you should [create a new ticket](http://github.com/openplans/OpenTripPlanner/issues/new) prior to checking in.
 
+Github will automatically update tickets on checkin. If your commit message includes the text ` fixes #123 `, it will automatically append your message as a comment on the ticket and close it. If you simply mention ` #123 ` in your message, your message will be appended to the ticket but it will remain open.
 
-
-We use the [RepositoryHookSystem](http://trac-hacks.org/wiki/RepositoryHookSystemPlugin) plugin to automatically update tickets on checkin. If your commit message includes the text `"fixes #123"`, it will automatically append your message as a comment on the ticket and close it. If you include `"updates #123"`, your message will be appended to the ticket but it will remain open.
-
-
-
-Synonyms for closing tickets (append comment and close): *close, closed, closes, fix, fixed, fixes*<br>
-
-Synonyms for updating ticket (append comment and leave open): *addresses, re, references, refs, see, update, updates*
+Synonyms for closing tickets (append comment and close): 
+```
+fixes #xxx
+fixed #xxx
+fix #xxx
+closes #xxx
+close #xxx
+closed #xxx
+```
 
 ## Comments & code documentation
 
-As a matter of [policy](ticket:93), all new methods, classes, and fields should include comments explaining what they are for and any other pertinent information. For Java code, the comments should use the [JavaDoc conventions](http://java.sun.com/j2se/javadoc/writingdoccomments). When documenting fields with getters and setters, the comments should go with the getter.
-
+As a matter of [policy](http://github.com/openplans/OpenTripPlanner/issues/93), all new methods, classes, and fields should include comments explaining what they are for and any other pertinent information. For Java code, the comments should use the [JavaDoc conventions](http://java.sun.com/j2se/javadoc/writingdoccomments). When documenting fields with getters and setters, the comments should go with the getter.
 
 ## Date format
 
 Please use only ISO 8601 date format (YYYY-MM-DD) on the wiki and throughout the project. This avoids the ambiguity that can result from differing local interpretations of date formats like 02/01/12. 
-
 
 ## Code style
 
@@ -115,11 +96,7 @@ Please use only ISO 8601 date format (YYYY-MM-DD) on the wiki and throughout the
 
 OpenTripPlanner uses the same code formatting and style as used by both the [GeoTools](http://www.geotools.org/) and [GeoServer](htp://geoserver.org) projects. It's a minor variant of the [Sun coding convention](http://java.sun.com/docs/codeconv/). Notably, **we do not use tabs** and we allow for lines up to 100 characters wide. 
 
-
-
 If you use Eclipse, you should do the following to make sure your code is automatically formatted correctly:
-
-
 
  1. Download the [Eclipse profile from GeoTools](http://svn.osgeo.org/geotools/trunk/build/eclipse/formatter.xml).
 
@@ -136,7 +113,6 @@ If you use Eclipse, you should do the following to make sure your code is automa
 ### JavaScript
 
 As of #206, we follow [Crockford's JavaScript code conventions](http://javascript.crockford.com/code.html). Further guidelines include:
-
 
  * All .js source files should contain one class only
 
