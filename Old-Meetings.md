@@ -1,5 +1,3 @@
-## OldMeetings
-
 **These are notes from past meetings, kept for archival purposes.**
 
 Current meetings are handled here: [[Weekly-Check-In-Discussions]]
