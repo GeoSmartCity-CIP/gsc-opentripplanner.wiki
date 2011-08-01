@@ -8,3 +8,8 @@ Upcoming calls/chats:
 * _Thursday August 4_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781
 * _Thursday August 11_ - **IRC Chat**, #opentripplanner on freenode
 * _Thursday August 18_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781
+
+
+---
+
+There is also an [[archival page |Old-Meetings]] for notes from past check-in meetings.
