@@ -63,3 +63,7 @@ this problem replacing the JAXB Jar files in Tomcat's lib directory with
 ## My planned trips are correct, but the transit paths drawn on the map are wrong
 
 Check that your GTFS has a shapes.txt file, and that it is correct.
+
+## I can't plan a bicycle + transit trip
+
+Set defaultBikesAllowed=true on your GtfsBundle.
