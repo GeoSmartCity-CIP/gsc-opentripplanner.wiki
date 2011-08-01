@@ -63,7 +63,7 @@ As of July 2011, the code is under active development, with a variety of [workin
  * [Developers Guide](https://github.com/openplans/OpenTripPlanner/wiki/DevelopersGuide) (code conventions, how to submit patches, etc)
  * [RESTful API Documentation](http://www.opentripplanner.org/apidoc)
  * [[Tutorials]] (complete list of development tutorials)
- * [FAQ](http://opentripplanner.org/wiki/FrequentlyAskedQuestions)
+ * [FAQ](http://github.com/openplans/OpenTripPlanner/FrequentlyAskedQuestions)
  * Mailing lists:
      - [Developer discussion list](http://groups.google.com/group/opentripplanner-dev)
      - [User discussion list](http://groups.google.com/group/opentripplanner-users)
