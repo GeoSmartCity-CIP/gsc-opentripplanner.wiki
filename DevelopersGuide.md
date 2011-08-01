@@ -21,14 +21,11 @@ https://svn.opentripplanner.org/trunk
 OpenTripPlanner is a community based open source project, and we welcome all who wish to contribute. There are several ways to get involved:
 
 
-
- * [Create a Trac account](http://www.opentripplanner.org/register). This will let you create tickets and edit the wiki.
-
- * Join the [developer mailing list](http://groups.google.com/group/opentripplanner-dev) (and the [commits list](http://groups.google.com/group/opentripplanner-commits), too, if you like). 
+ * Join the [developer mailing list](http://groups.google.com/group/opentripplanner-dev)
 
  * Fix typos and improve the documentation on the wiki.
 
- * [File a bug or new feature request](http://www.opentripplanner.org/newticket).
+ * [File a bug or new feature request](http://github.com/openplans/OpenTripPlanner/issues/new).
 
  * Submit patches.  If you're not yet a committer, please attach patches to the relevant Trac ticket.
 
