@@ -6,13 +6,9 @@ If you haven't already, please see the [2 minute introduction](https://github.co
 
 The intent of this 5 minute lesson is for you to build your own Graph.obj, first using the TriMet data...then using a transit agency GTFS file of your choosing.  Going past our 5 minutes, we'll dive into adding elevation data to your graph (which is needed for the nifty street slope chart seen with biking directions), and performance tuning via contraction hierarchies (see below).
 
+***
 
-
-PORTLAND GRAPH
-
-<br>
-
-==============
+### PORTLAND GRAPH
 
  1. Download http://maps5.trimet.org/otp-dev/otp.zip (~90 megs).
 
@@ -36,17 +32,9 @@ PORTLAND GRAPH
 
  1. See GraphStructure and GraphBuilder for more information on content and configuration of Graph.obj
 
+***
 
-
-<br>
-
-<br>
-
-CUSTOM GRAPH
-
-<br>
-
-==============
+### CUSTOM GRAPH
 
  1. First, find a URL to a GTFS feed that you're interested in (see http://www.gtfs-data-exchange.com/ for ideas).
 
@@ -74,17 +62,9 @@ CUSTOM GRAPH
 
  1. See GraphStructure and GraphBuilder for more information on content and configuration of Graph.obj
 
+***
 
-
-<br>
-
-<br>
-
-CONTRACTION
-
-<br>
-
-==============
+### CONTRACTION
 
  1. We can speed up routing by optimizing the graph.  The trade-off is slower graph building.
 
@@ -102,19 +82,10 @@ CONTRACTION
 
  1. etc...  see instructions above for running your new graph though otp ...
 
+***
 
+### ELEVATION DATA
 
-
-
-<br>
-
-<br>
-
-ELEVATION DATA
-
-<br>
-
-==============
 
  1. If you want to add elevation data (for the U.S. only -- see http://ned.usgs.gov for more) to your graph, we'll again edit graph-builder.xml
 
