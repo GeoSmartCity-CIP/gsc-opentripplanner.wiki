@@ -30,7 +30,7 @@ The intent of this 5 minute lesson is for you to build your own Graph.obj, first
 
  1. bin/startup.sh (or bin\startup.bat for Windows users), then open  http://localhost:8080/opentripplanner-webapp in a web browser to see OTP route around your new graph...
 
- 1. See GraphStructure and GraphBuilder for more information on content and configuration of Graph.obj
+ 1. See [[GraphStructure]] and [[GraphBuilder]] for more information on content and configuration of Graph.obj
 
 ***
 
@@ -60,7 +60,7 @@ The intent of this 5 minute lesson is for you to build your own Graph.obj, first
 
  1. bin/startup.sh (or bin\startup.bat for Windows users), then open  http://localhost:8080/opentripplanner-webapp in a web browser to see OTP route around your new graph...
 
- 1. See GraphStructure and GraphBuilder for more information on content and configuration of Graph.obj
+ 1. See [[GraphStructure]] and [[GraphBuilder]] for more information on content and configuration of Graph.obj
 
 ***
 
@@ -99,7 +99,7 @@ The intent of this 5 minute lesson is for you to build your own Graph.obj, first
 
  1. NOTE: NED downloads take a real long time, and the graph building is really slow...
 
- 1. NOTE: Those outside the US can also potentially use another elevation data set...see http://opentripplanner.org/wiki/GraphBuilder#Elevationdata for (not much) more information.
+ 1. NOTE: Those outside the US can also potentially use another elevation data set...see  [[GraphBuilder#Elevationdata]] for (not much) more information.
 
  1. etc...  see instructions above for running your new graph though otp ...
 
