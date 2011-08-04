@@ -28,7 +28,7 @@ OpenTripPlanner is a community based open source project, and we welcome all who
 
   1. Make yourself known to the rest of the community by introducing yourself on the [mailing list](http://groups.google.com/group/opentripplanner-dev), hanging out in the IRC channel, and/or joining one of our weekly [[phone or irc meetings|Weekly-Check-In-Discussions]].
 
-  2. Submit at least one patch to the mailing list for review. It doesn't have to be perfect, and it doesn't have be huge, but it should do something useful (e.g., fix a bug, add a new feature, make the code faster/more efficient, etc).  
+  2. Submit at least two patchs to the mailing list (or via a github pull request) for review. It doesn't have to be perfect, and it doesn't have be huge, but it should do something useful (e.g., fix a bug, add a new feature, make the code faster/more efficient, etc).  
 
 ## Project proposals and decision making
 
@@ -51,6 +51,8 @@ The OpenTripPlanner project is composed of a number of different modules. These 
  * *opentripplanner-integration*. A set of integration sets useful used both for testing that the entire system works together and for getting started with the project quickly. The tests will automatically generate a compiled graph using GTFS and OSM data for Portland and run the API and trip planner web app so you can try out planning trips.
 
  * *opentripplanner-api-extended* Exposes a RESTful API used by the optional system map view in the webapp. **Note:** This module is *experimental*, and both its implementation and the interface it exposes are subject to change substantially.
+
+ * *opentripplanner-utils* Some minor utility functions.
 
 ## Developer Docs
 
