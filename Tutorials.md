@@ -40,7 +40,7 @@ A list of all tutorials for developing and using OpenTripPlanner
 
 
 
- * [[DebuggingToolsAndTips]
+ * [[DebuggingToolsAndTips]]
 
  * [[ReleaseManagement]]
 
