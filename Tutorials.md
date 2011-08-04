@@ -10,7 +10,7 @@ A list of all tutorials for developing and using OpenTripPlanner
 
 
 
- * [[GettingStartedEclipse] - Working with the OTP code in Eclipse
+ * [[GettingStartedEclipse]] - Working with the OTP code in Eclipse
 
  * [[GettingStartedMaven]] - Working with the OTP code using Maven
 
