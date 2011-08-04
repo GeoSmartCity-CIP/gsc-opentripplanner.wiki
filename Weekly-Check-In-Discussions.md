@@ -5,7 +5,7 @@ These will be held **every Thursday at 1:30pm New York time (13:30 GMT-4)**. In 
 Upcoming calls/chats:
 
 * _Thursday July 27_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.07.28-Weekly-Check-In)
-* _Thursday August 4_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781 | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.08.03-Weekly-Check-In
+* _Thursday August 4_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781 | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.08.03-Weekly-Check-In)
 * _Thursday August 11_ - **IRC Chat**, #opentripplanner on freenode
 * _Thursday August 18_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781
 
