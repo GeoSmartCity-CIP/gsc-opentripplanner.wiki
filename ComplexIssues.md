@@ -7,4 +7,4 @@ These pages cover issues that require extensive discussion or documentation, or 
 * [[SPTEdgeRefactor]]
 * [[GraphVertexRefactor]]
 * [[GraphStructure]]
-* [[AnalyticalUses]]
+* [[AnalyticUses]]
