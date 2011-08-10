@@ -38,3 +38,8 @@ comment: by novalis
 
 I haven't really looked at timings on anything lately. Can you give a rundown on the average timings of various methods? Also, what method are you using to compute timings? Is it something I can run and play with?
 
+---
+
+Results of running David Turner's benchmark script on master branch (after route banning was changed 
+to trip banning) with the Tri-met interns' test trips, varying RemainingWeightHeuristic and max walk distances (1500m unless otherwise indicated).
+[[benchmark_tripban.png]]
