@@ -43,4 +43,4 @@ I haven't really looked at timings on anything lately. Can you give a rundown on
 Results of running David Turner's benchmark script on master branch (after route banning was changed 
 to trip banning) with the Tri-met interns' test trips, varying RemainingWeightHeuristic and max walk distances.
 
-[[GoalDirection/benchmark_pdxtripban.png]]
+[[GoalDirection/benchmark_pdx_tripban.png]]
