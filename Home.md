@@ -1,8 +1,10 @@
 <img src="https://github.com/openplans/OpenTripPlanner/wiki/Demos/screenshot_small.png" align=right />
 
-## OpenTripPlanner (OTP)
+## OpenTripPlanner
 
-An open source multi-modal trip planner, which runs on Linux, Windows, or potentially any platform with a Java virtual machine.  (Looking for information on OpenTripPlanner for your agency?  Then visit [OpenTripPlanner.com](http://opentripplanner.com/)).
+**OpenTripPlanner** (OTP) is an open source multi-modal trip planner, which runs on Linux, Windows, or potentially any platform with a Java virtual machine. OTP is released under the [LGPL](http://www.gnu.org/licenses/lgpl-3.0.txt). As of August 2011, the code is under active development, with a variety of [working demos](https://github.com/openplans/OpenTripPlanner/wiki/Demos) from around the world.
+
+_(Looking for information on OpenTripPlanner for your agency?  Then visit [OpenTripPlanner.com](http://opentripplanner.com/))._
 
 **Latest Project Updates:**
 
@@ -26,13 +28,7 @@ The software currently:
  * Plans trips in about 100ms in a moderate sized city
  * Exposes a RESTful API (XML and JSON), which other apps or front-ends can build on
 
-See the [Status](https://github.com/openplans/OpenTripPlanner/wiki/Status) page for more information and the [Roadmap](http://www.opentripplanner.org/roadmap) for what's next.  
-
-## Contact Info
-
-Send questions and comments to the [user mailing list](http://groups.google.com/group/opentripplanner-users).  
-
-Chat with us via IRC on Freenode channel `#opentripplanner` or [chat through the web](http://webchat.freenode.net/?channels=opentripplanner) 
+See the [Milestones](https://github.com/openplans/OpenTripPlanner/issues/milestones) page for more information on what's next.  
 
 ## Demos
 
@@ -52,11 +48,6 @@ Please see the following tutorials:
 
 `$ git clone git://github.com/openplans/OpenTripPlanner.git`
 
-## About
-
-[OpenTripPlanner](https://github.com/openplans/OpenTripPlanner/wiki/About) is released under the [LGPL](http://www.gnu.org/licenses/lgpl-3.0.txt), the project is a collaborative effort among [TriMet](http://trimet.org), [OpenPlans](http://openplans.org), and the developers of [FivePoints](http://fpdev.org/), [OneBusAway](http://onebusaway.org/) and [Graphserver](http://bmander.github.com/graphserver/).
-
-As of July 2011, the code is under active development, with a variety of [working demos](https://github.com/openplans/OpenTripPlanner/wiki/Demos) from around the world.
 
 ## Developer Information
 
@@ -73,6 +64,14 @@ As of July 2011, the code is under active development, with a variety of [workin
      - You can connect using your favorite IRC client or [chat through the web](http://webchat.freenode.net/?channels=opentripplanner) (just enter a username and click *Connect*)
      - Check out and contribute to [future ideas for the software](http://opentripplanner.org/wiki/Ideas)
 
+
+## Contact Info
+
+Send questions and comments to the [user mailing list](http://groups.google.com/group/opentripplanner-users).  
+
+Chat with us via IRC on Freenode channel `#opentripplanner` or [chat through the web](http://webchat.freenode.net/?channels=opentripplanner) 
+
+
 ## Stakeholders and User Information
 
  * [OpenTripplanner.com](http://opentripplanner.com/) has information for agencies, live demos, and details on commercial support for OTP.
@@ -80,3 +79,8 @@ As of July 2011, the code is under active development, with a variety of [workin
  * [Frequently asked questions (FAQ)](https://github.com/openplans/OpenTripPlanner/wiki/FrequentlyAskedQuestions) (what is a trip planner?  who's behind this?)
  * [Phase One project plan](https://github.com/openplans/OpenTripPlanner/wiki/ProjectPlan)
  * [Kick-off workshop](https://github.com/openplans/OpenTripPlanner/wiki/kick-off-workshop) (notes from the workshop that launched this project)
+
+
+## About
+
+The project began a collaborative effort among [TriMet](http://trimet.org), [OpenPlans](http://openplans.org), and the developers of [FivePoints](http://fpdev.org/), [OneBusAway](http://onebusaway.org/) and [Graphserver](http://bmander.github.com/graphserver/), and has since grown to encompass a global community of users and developers. More information on OTP's origins is available at the [Project History](https://github.com/openplans/OpenTripPlanner/wiki/Project-History) page.
