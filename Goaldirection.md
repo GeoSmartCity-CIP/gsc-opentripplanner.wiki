@@ -41,8 +41,6 @@ I haven't really looked at timings on anything lately. Can you give a rundown on
 ---
 
 Results of running David Turner's benchmark script on master branch (after route banning was changed 
-to trip banning) with the Tri-met interns' test trips, varying RemainingWeightHeuristic and max walk distances (1500m unless otherwise indicated).
+to trip banning) with the Tri-met interns' test trips, varying RemainingWeightHeuristic and max walk distances.
 
-Weight tables were built for walk speed, not bike speed. The vertical axis only goes to 3 seconds to show detail close to 0, but the 10km weight table max time is actually way off the chart at 6 seconds.
-
-[[GoalDirection/benchmark_tripban.png]]
+[[GoalDirection/benchmark_pdxtripban.png]]
