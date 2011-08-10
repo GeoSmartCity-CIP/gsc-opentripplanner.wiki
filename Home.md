@@ -1,3 +1,9 @@
+<img src="https://github.com/openplans/OpenTripPlanner/wiki/Demos/screenshot_small.png" align=right />
+
+## OpenTripPlanner (OTP)
+
+An open source multi-modal trip planner, which runs on Linux, Windows, or potentially any platform with a Java virtual machine.  (Looking for information on OpenTripPlanner for your agency?  Then visit [OpenTripPlanner.com](http://opentripplanner.com/)).
+
 **Latest Project Updates:**
 
  * For project priorities during Q3 2011, see the [Three-Month Roadmap](https://docs.google.com/document/pub?id=1ZeH4VNLfh-GnDNznpR6UYj9EyEgohVCIEJh35QwjS40)
@@ -6,11 +12,6 @@
 
  * For information about the OTP Workshop held in Portland, OR on July 13-15, 2011, see [[2011 OTP Workshop]]
 
-## OpenTripPlanner (OTP)
-
-An open source multi-modal trip planner, which runs on Linux, Windows, or potentially any platform with a Java virtual machine.  (Looking for information on OpenTripPlanner for your agency?  Then visit [OpenTripPlanner.com](http://opentripplanner.com/)).
-
-![image](https://github.com/openplans/OpenTripPlanner/wiki/Demos/screenshot.png)
 
 ## Status
 
