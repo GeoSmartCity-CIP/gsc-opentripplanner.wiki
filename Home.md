@@ -46,6 +46,10 @@ Please see the following tutorials:
 
 ## Code Repository
 
+To browse the source online visit https://github.com/openplans/OpenTripPlanner.
+
+To create a local copy of the repository, use the following command:
+
 `$ git clone git://github.com/openplans/OpenTripPlanner.git`
 
 
