@@ -46,6 +46,7 @@ If applicable, repeat these steps for the other direction of travel.
 
 The following figure shows an example computation of the topographic factor in both directions for a 500' edge, with elevation data (sampled every 100') ranging from 10' to 16'.
 
+<img src="https://github.com/openplans/OpenTripPlanner/wiki/Bike-Triangle/elev_factor.png">
 
 **Facility Type**
 
