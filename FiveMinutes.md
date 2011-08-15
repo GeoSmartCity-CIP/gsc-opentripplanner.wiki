@@ -10,7 +10,7 @@ The intent of this 5 minute lesson is for you to build your own Graph.obj, first
 
 ### PORTLAND GRAPH
 
- 1. Download http://maps5.trimet.org/otp-dev/otp.zip (~90 megs).
+ 1. Download http://maps5.trimet.org/otp-dev/otp.zip (~90 megs).  BTW, otp.zip is packaged nightly from the latest OTP source code.
 
  1. Unzip the contents to the / directory (or C:\ for Windows users).
 
