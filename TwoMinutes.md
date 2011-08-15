@@ -4,7 +4,7 @@ Intent is to get OTP running on your system with pre-built binaries and data (fo
 
 
 
- 1. Download http://maps5.trimet.org/otp-dev/otp.zip (~90 megs).
+ 1. Download http://maps5.trimet.org/otp-dev/otp.zip (~90 megs).  BTW, otp.zip is packaged nightly from the latest OTP source code.
 
  1. Unzip the contents to the / directory (or C:\ for Windows users).  This will create a /otp directory with the pre-built OTP binaries.
 
@@ -20,7 +20,8 @@ Intent is to get OTP running on your system with pre-built binaries and data (fo
 
  1. Open http://localhost:8080/opentripplanner-webapp in a web browser.
 
- 1. NOTE: you will need a http://java.com environment installed on your computer (java is usually installed on most PCs and Macs).
+ 1. You will need a http://java.com environment installed on your computer (java is usually installed on most PCs and Macs).
+
 
 
 
