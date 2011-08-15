@@ -24,7 +24,7 @@ The intent of this 5 minute lesson is for you to build your own Graph.obj, first
 
  1. bin/build-graph.sh (or bin\build-graph.bat for Windows users)
 
-  <br>NOTE: this takes awhile...but you should end up with a new Graph.obj file.
+    NOTE: this takes awhile...but you should end up with a new Graph.obj file.
 
  1. run bin/graph-vis.sh (or bin\graph-viz.bat for Windows users) to view your new Graph.obj 
 
@@ -54,7 +54,7 @@ The intent of this 5 minute lesson is for you to build your own Graph.obj, first
 
  1. bin/build-graph.sh (or bin\build-graph.bat for Windows users)
 
- <br>NOTE: this takes awhile...but you should end up with a new Graph.obj file.
+    NOTE: this takes awhile...but you should end up with a new Graph.obj file.
 
  1. run bin/graph-vis.sh (or bin\graph-viz.bat for Windows users) to view your new Graph.obj 
 
