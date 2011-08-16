@@ -1,4 +1,16 @@
 <br>
+_This page contains information regarding the 2011 OTP development workshop help July 13-15 in Portland, OR._
+
+_See [detailed notes](https://github.com/openplans/OpenTripPlanner/wiki/2011-OTP-Workshop-Notes) from the workshop._
+
+_The following presentations are available for download:_
+
+ * _[Preliminary Evaluation of Bicycle and Bike-to-Transit Trip Planning](https://github.com/openplans/OpenTripPlanner/wiki/2011-OTP-Workshop/EvaluationStudy.pdf)_
+ * _[TriMet OSM Improvement Project](https://github.com/openplans/OpenTripPlanner/wiki/2011-OTP-Workshop/OSM Improvement Project Presentation.pdf)_
+ * _[OTP 2009-2011 RTO Grant Final Report](https://github.com/openplans/OpenTripPlanner/wiki/2011-OTP-Workshop/OTP 2009-2011 RTO Grant Final Report.pdf)_
+
+_The original workshop agenda follows below._
+
 
 # OpenTripPlanner Workshop July 13-15, 2011
 
