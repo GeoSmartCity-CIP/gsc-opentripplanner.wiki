@@ -5,9 +5,9 @@ _See [detailed notes](https://github.com/openplans/OpenTripPlanner/wiki/2011-OTP
 
 _The following presentations are available for download:_
 
+ * _[OTP 2009-2011 RTO Grant Final Report](https://github.com/openplans/OpenTripPlanner/wiki/2011-OTP-Workshop/OTP 2009-2011 RTO Grant Final Report.pdf)_
  * _[Preliminary Evaluation of Bicycle and Bike-to-Transit Trip Planning](https://github.com/openplans/OpenTripPlanner/wiki/2011-OTP-Workshop/EvaluationStudy.pdf)_
  * _[TriMet OSM Improvement Project](https://github.com/openplans/OpenTripPlanner/wiki/2011-OTP-Workshop/OSM Improvement Project Presentation.pdf)_
- * _[OTP 2009-2011 RTO Grant Final Report](https://github.com/openplans/OpenTripPlanner/wiki/2011-OTP-Workshop/OTP 2009-2011 RTO Grant Final Report.pdf)_
 
 _Read the [OTP three-month roadmap](https://docs.google.com/document/pub?id=1ZeH4VNLfh-GnDNznpR6UYj9EyEgohVCIEJh35QwjS40&pli=1), developed based on discussions at the workshop._
 
