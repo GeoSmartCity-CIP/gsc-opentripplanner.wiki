@@ -45,7 +45,7 @@ Below are notes from the two-year OTP development workshop held in Portland in J
 
 ## Thursday, July 14
 
-### Planning for year ahead and OTP feature roadmap.
+### Planning for Year Ahead and OTP Feature Roadmap
 
 #### Anyaltical Applications for OTP
 
@@ -64,43 +64,55 @@ Below are notes from the two-year OTP development workshop held in Portland in J
  * Utah bubble maps developed using fare collection, APC: possible to combine with query/trip planner sources?
  * Privacy issues: search logging /how to ensure anonymity? 
 
-#### Other Feature Possibilities:
- 
- * Multi-destination routing
- * Missed buses or fragility of service, mapping where service might not function too well
+#### General OTP Wants / Feature Possibilities
+
+ * Multiple-destination routing
  * Real-time service visibility (active/historical information), similar to flight tracking services (e.g. Flight Aware)
- * Measure carbon footprint (metro - links survey of current implementation practices) 
- * parking information (its smart parking information, particularly relevant to park and ride users). problems of encouraging people to park in inappropriate areas
+ * Measure carbon footprint
+ * Parking information (ITS / smart parking information, particularly relevant to park and ride users)
+ * Evaluation demos for agencies
+    * Allow agencies to provide GTFS data and see opt implementation for short test period
+    * Potential for multi-agency data loading * OTP evaluation opportunities - A – multi-agency implementation important OS
+ * OSM Page with info, docs, etc.
+ * Geocoding options
+ * Success stories at various agency scales. 
  * Integration of van-pool, ride-share into trip-planner
- * Long-term: integrated trip planner allow intra-regional planning
+ * Long-term: integrated, inter-regional planning
     * Service discovery to expose data for multi-jurisdiction planning
     * SFMTA is an example, but many metro regions don't have 
     * Federated search: bounding box, multi-jurisdiction
     * Gap analysis for multi-provider trips
     * National-level: who maintains service discovery meta-data, 
- * How does system map fit into OTP interface?
- * Automated demos for agencies / "out of the box" experience
-    * Some agencies can't set up on own
-    * Quick five-day? demo that consumes existing GTFS
-    * Potential for multi-agency data loading
+ * Better integration of system map with OTP interface
+ * Executive summary of benefits and requirements. Include benefits/flexibility of cloud computing, potential for new customers.
+ * Hosted service to minimize what agencies need to change in terms of server space, lower cost of initial testing, particularly for smaller agencies
+ * Incorporate real-time information in trip planning results, compare to maintenance of legacy real-time systems
+ * Messaging on API for private development, common to all instances of OTP
+ * Within hosted solution, how much control does agency have over data? Release management, quality control, improving communication between developers and agencies
+ * System for testing GTFS, ensuring changes produce valid results. Better to edit GTFS on hosted service? Ensure on-the-fly transfers work. How does the data feed factor in? Automating scripts to streamline QC and agency personnel can quickly identify errors in street data/transit data/software. 
+ * Managing updates from OSM, ensuring quality of street network, mollifying agency concerns regarding crowd-sourced data.
+ * Changelog to show where the changes in GTFS/OSM data. Tool to allow rapid inspection of changes in data.
+ * How to cope with disruptions in routes/schedules? How can that workflow be streamlined with OTP from dispatch to operations and trip planning? 
+ * Provide agency tools to have control and consistency in messaging to public across all trip planning access points (including external apps) when service disruptions happen. Aggregating many small disruptions into one public message. Which areas are on-time? Which areas have long wait times?
+ * Ability for a regional service to choose among contributing localized GTFS feeds when informing public of disruptions/trip options. Supplying appropriate links to other agencies/connecting services. 
+ * Non-trip planning uses of OTP (removing ATIS dependencies). Ex: school field trips. Enable OTP to track ‘reservations’ of buses for large parties to avoid over-crowding
+ * Real-time rerouting (e.g. adverse weather / emergencies)
+    * How to include re-route path plan vs actual based on vehicle tracking? How to notify customers which routes are affected and where to go in emergency situations? Do these re-routes get expressed in trip planning option or as note? Dynamic messaging to improve customer experience. Coping with policy vs. practice. Real time info most needed in bad weather, particularly for mobile.
+    * Ability to attach notes to routes to reflect service disruptions, reservations, etc to administrators can manage these parameters
+    * Use SIRI/real-time inference on re-routes
+    * Use inference algorithm to help manage re-route analysis
+ * Allow private shuttles to access relevant portions of GTFS data in shuttle trip planning. Or allow only private shuttle users to see integration of private shuttle within agency’s GTFS? 
+ * Bicycle rack and wheelchair space availability in real time. How to ensure correct information? How to communicate that information to riders? Notes?
+ * Directing ADA to correct station access pathway (locations of ramps and elevators). 
+ * Tracking capacity in real time. 
+ * Agencies that have buses without bike racks need to indicate non-bike routes within GTFS 
  * Call center / CRM integration issues
     * Paratransit / demand response
     * Fixed service: info about the customer, call routing, information about service provided, performance reporting
     * IVR provides service info for scheduled and real-time 
     * Customer complaints
     * Determination of driver responsibilities
- * Provide success stories for different agency sizes
  * System health communication (e.g., poor service today on ___)
- * Handle group / field trips requiring reservations
- * Incorporate private shuttles into trip planners (e.g. Msft) 
- * Capacity-based real-time information to inform trip planning -- e.g. bike rack, wheelchair space availability
- * Real-time rerouting
-    * Adverse weather / emergency re-route path, preemptive communication of alt-routes
-    * How to communicate re-route information as service changes are madw?
-    * Improvisation on re-routes
-    * Use SIRI/real-time inference on re-routes
-    * Use inference algorithm to help manage re-route analysis
-  * Allow 311 service requests for transit infrastructure
 
 #### Must haves for Portland beta:
   * More detailed information available to customer service mode
@@ -164,7 +176,3 @@ Below are notes from the two-year OTP development workshop held in Portland in J
  * Git migration (David T)
  * Resume weekly developer sync-up (David E)
 
-
-### OTP Suggestions from the TriMet team:
-
- * See summary spreadshhet
