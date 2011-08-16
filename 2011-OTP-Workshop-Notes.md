@@ -1,4 +1,4 @@
-Below are notes from the two-year OTP development workshop held in Portland in July 2011. See agenda for full schedule.
+Below are notes from the two-year OTP development workshop held in Portland in July 2011. See [agenda](https://github.com/openplans/OpenTripPlanner/wiki/2011-OTP-Workshop) for full schedule.
 
 ## Wednesday, July 13
 
