@@ -1,4 +1,3 @@
-
 1. **David Daily**, C-Tran
 1. **Sean Barbeau**, CUTR/USF
 1. **Brendon Hemily**, ITS America
@@ -28,4 +27,6 @@
 1. **Gerry Tumbali**, RTA Chicago _(via webcast)_
 1. **Lisa Fliam**, RTD Denver _(via webcast)_
 1. **Trent Ratcliff**, RTD Denver _(via webcast)_
-1. **Karel Novotny**,  _(via webcast)_
+1. **Yaron Evron**, Yaron Evron Engineering _(via webcast)_
+1. **Roy Bick** _(via webcast)_
+1. **Karel Novotny** _(via webcast)_
