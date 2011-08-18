@@ -12,6 +12,8 @@ _The following presentations are available for download:_
 
 _Read the [OTP three-month roadmap](https://docs.google.com/document/pub?id=1ZeH4VNLfh-GnDNznpR6UYj9EyEgohVCIEJh35QwjS40&pli=1), developed based on discussions at the workshop._
 
+_View the [list of workshop attendees](https://github.com/openplans/OpenTripPlanner/wiki/2011-OTP-Workshop-Attendees)._
+
 _The original workshop agenda follows below._
 
 
