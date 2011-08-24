@@ -763,21 +763,21 @@ Ordinary graph building does not benefit from multiple cores, but the performanc
 
 
     <bean id="graphBuilderTask" class="org.opentripplanner.graph_builder.GraphBuilderTask">
-        <property name="modes">
-            <list>
-                <bean class="org.opentripplanner.routing.contraction.ModeAndOptimize">
-                    <constructor-arg><value>WALK</value></constructor-arg>
-                    <constructor-arg><value>QUICK</value></constructor-arg>
-                </bean>
-                <bean class="org.opentripplanner.routing.contraction.ModeAndOptimize">
-                    <constructor-arg><value>BICYCLE</value></constructor-arg>
-                    <constructor-arg><value>QUICK</value></constructor-arg>
-                </bean>
-                <bean class="org.opentripplanner.routing.contraction.ModeAndOptimize">
-                    <constructor-arg><value>BICYCLE</value></constructor-arg>
-                    <constructor-arg><value>SAFE</value></constructor-arg>
-                </bean>
-            </list>
+	<property name="modes">
+	  <list>
+	    <bean class="org.opentripplanner.routing.core.TraverseOptions">
+	      <property name="mode" value="BICYCLE" />
+	      <property name="optimize" value="QUICK" />
+	    </bean>
+	    <bean class="org.opentripplanner.routing.core.TraverseOptions">
+	      <property name="mode" value="BICYCLE" />
+	      <property name="optimize" value="SAFE" />
+	    </bean>
+	    <bean class="org.opentripplanner.routing.core.TraverseOptions">
+	      <property name="mode" value="WALK" />
+	      <property name="optimize" value="QUICK" />
+	    </bean>
+          </list>
         </property>
         <property name="contractionFactor" value="0.992" />
     </bean>
