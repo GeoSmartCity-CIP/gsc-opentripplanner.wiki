@@ -22,8 +22,8 @@ _(Looking for information on OpenTripPlanner for your agency?  Then visit [OpenT
 The software currently:
 
  * Plans multi-modal walking, biking and transit trips
- * Takes road type, bike lane, and elevation data into account
- * Shows elevation maps for bike trips
+ * Takes travel time, road type/safety, and elevation data into account when planning bike trips, and provides an interface for customizing the weighting of these three factors
+ * Shows graphical elevation profiles for bike trips
  * Imports data from GTFS, shapefiles, OpenStreetMap and the National Elevation Dataset
  * Plans trips in about 100ms in a moderate sized city
  * Exposes a RESTful API (XML and JSON), which other apps or front-ends can build on
