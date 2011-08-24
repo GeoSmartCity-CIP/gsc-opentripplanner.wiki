@@ -748,19 +748,13 @@ You could also manually download the data, or use some other source of elevation
 ## Performance
 <a name="Performance" />
 
-The configurations above are intended for testing your graph.  For production use, there is an option which makes trip planning faster, at the cost of making graph building much slower.  To use it, first decide which modes (walking, biking) you wish to optimize for.  The tradeoff is between on one hand graph building speed and memory usage, and on the other hand trip number of modes.  More modes means slower and larger graphs.  Larger graphs will also take up more space on disk, but this should rarely matter, as disk space is much cheaper than RAM.
-
-
+The configurations above are intended for small or medium geographic areas.  For walking and biking trips on larger areas, there is an option which makes trip planning faster, at the cost of making graph building much slower.  To use it, first decide which modes (walking, biking) you wish to optimize for.  The tradeoff is between on one hand graph building speed and memory usage, and on the other hand trip number of modes.  More modes means slower and larger graphs.  Larger graphs will also take up more space on disk, but this should rarely matter, as disk space is much cheaper than RAM.
 
 The only modes that can be optimized for are non-transit modes: walking, biking, and car.  For multimodal trips including transit, the non-transit portions of the trip will be automatically optimized if the mode of that portion has been optimized.  For example, in a walking plus transit trip, with the configuration below, the walking portion of the trip will be optimized.
 
-
-
-The contraction factor offers a tradeoff of memory used and graph building time against trip planning performance.  The range is 0 to 1, with 0 meaning no speed improvement at all, and 1 meaning the maximum possible speed improvement.  The scale is not linear: 0.5 means a tiny improvement in performance for a small cost in memory usage. 0.95 is the smallest value that is reasonable to consider.  0.992 took a few hours to build the graph for Portland, but provided excellent performance.
-
+The contraction factor offers a tradeoff of memory used and graph building time against trip planning performance.  The range is 0 to 1, with 0 meaning no speed improvement at all, and 1 meaning the maximum possible speed improvement.  The scale is not linear: 0.5 means a tiny improvement in performance for a small cost in memory usage. 0.95 is the smallest value that is reasonable to consider.  0.992 took a few hours to build the graph for the state of Oregon, but provided excellent performance.
 
 Ordinary graph building does not benefit from multiple cores, but the performance optimization phase will automatically use as many cores as you have.  
-
 
     <bean id="graphBuilderTask" class="org.opentripplanner.graph_builder.GraphBuilderTask">
 	<property name="modes">
