@@ -10,5 +10,6 @@ Recent & upcoming calls/chats:
 * _Thursday August 18_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781 | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.08.18-Weekly-Check-In)
 * _Thursday August 25_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.08.25-Weekly-Check-in)
 * _Thursday September 1_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781 |  [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.09.01-Weekly-Check-In)
+* _Thursday September 8_ - **IRC Chat**, #opentripplanner on freenode
 
 There is also an [[archival page |Old-Meetings]] for notes from past check-in meetings.
