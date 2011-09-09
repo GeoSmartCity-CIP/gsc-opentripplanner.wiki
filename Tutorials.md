@@ -32,7 +32,7 @@ A list of all tutorials for developing and using OpenTripPlanner
 
  * [[FranksStepByStep]] - How I went from nothing to http://maps5.trimet.org/otp in ten easy steps
 
- * [[GoogleAndroid]] - Things we know so far about developing for Android
+ * [[Mobile Devices]] - Existing projects and resources for OpenTripPlanner on mobile devices, including native OTP Android client
 
 
 
