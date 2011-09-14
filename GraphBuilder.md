@@ -578,7 +578,7 @@ By default, bikes may only be taken along on transit trips if the GTFS data allo
 
     <bean class="org.opentripplanner.graph_builder.model.GtfsBundle">
         <property name="url" value="http://developer.trimet.org/schedule/GTFS/20100117/google_transit.zip" />
-        <property name="defaultBikesAllowed" value="true />
+        <property name="defaultBikesAllowed" value="true" />
     </bean>
 
 ### Example 1. Using a remote GTFS file
