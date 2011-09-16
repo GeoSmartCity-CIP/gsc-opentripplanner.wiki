@@ -294,6 +294,10 @@ The default way property source specifies permissions and safety, but you can al
 
 In this example, ways with the tag highway=motorway (and no cycleway tags) can only be traversed by car.  In this example, ways with the tags highway=motorway  can only be traversed by car.  Ways with the tags highway=motorway and cycleway=lane are traversable by bicycles and cars, but are considered to be less safe (in both directions) per unit distance.
 
+One way streets are handled automatically.  Also handled automatically
+are cases where a street has different bicycle safety features on each
+side as specified by cycleway:left and cycleway:right.
+
 The third WayPropertyPicker specifies a safety mixin.  Safety mixins
 are selected independently of other WayPropertyPickers; any whose tags
 apply are used.  Their safetyFeatures values are multiplied by
@@ -364,7 +368,6 @@ directions.
 Note the "{surface}" in the second namer.  This is replaced by the
 value of the surface tag for each way that it is applied to.
 
-
 ### Notes
 
 Notes work just like creative naming.
@@ -383,6 +386,22 @@ Notes work just like creative naming.
             ...
         </bean>
     </property>
+
+### Custom naming
+
+In general, choosing street names from simple OSM tags will be good
+enough.  But in some cases, you need more advanced naming.
+OpenStreetMapGraphBuilderImpl includes a customNamer property.  In
+Portland, we have used this to rename sidewalks which have the same
+name as their corresponding street, as well as cases where streets
+suddenly become paths (for instance NW 29th Ave at Wilson St).  
+
+    <bean id="osmBuilder" class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
+        ...
+        <property name="customNamer">
+          <bean class="org.opentripplanner.graph_builder.impl.osm.PortlandCustomNamer" />
+        </property>
+    </bean>
 
 ### OSM API server
 
