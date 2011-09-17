@@ -44,7 +44,7 @@ The OpenTripPlanner project is composed of a number of different modules. These 
 
  * *opentripplanner-api-webapp* A web application that exposes a RESTful API for making requests to the trip planner. This module requires the opentripplanner-routing module as well as a graph object compiled by the [opentripplanner-graph-builder](https://github.com/openplans/OpenTripPlanner/wiki/GraphBuilder) module.
 
- * *opentripplanner-webapp*. A front-end web application and user interface that communicates with the opentripplanner-api-webapp. The code is based on [TriMet's existing trip planner UI](http://ride.trimet.org).  Future plans call for a (set of) MobileDevice ui(s).
+ * *[opentripplanner-webapp](https://github.com/openplans/OpenTripPlanner/wiki/Web%20App)*. A front-end web application and user interface that communicates with the opentripplanner-api-webapp. The code is based on [TriMet's existing trip planner UI](http://ride.trimet.org).  Future plans call for a (set of) MobileDevice ui(s).
 
  * *[opentripplanner-gui](https://github.com/openplans/OpenTripPlanner/wiki/VizGui)*. A graphical interface for visualizing graph data compiled by the [opentripplanner-graph-builder](https://github.com/openplans/OpenTripPlanner/wiki/GraphBuilder) module. This is mostly helpful for troubleshooting and debugging purposes, as it allows you to quickly explore a graph.
 
