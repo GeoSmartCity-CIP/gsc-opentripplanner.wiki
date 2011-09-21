@@ -5,7 +5,9 @@ Some counterexamples to the correctness of our routing method:
 
 ### Transfer Limit
 Example:
+
 [[ VariableEdgeWeights/board-fail.jpg ]]
+
 Assume that any reasonable path from origin to destination uses the train and bus B. Walking from origin to the nearest train stop takes a long time, so the routing engine takes bus A and transfers to the train. This is both faster and easier than walking to the train station.
 
 The search continues down the train line, through the streets, and eventually reaches a stop on bus line B. You have set max transfers to 1. Therefore, bus B is not boarded by this path.
@@ -17,7 +19,9 @@ When the fastest and easiest way to get from A to B involves more than two trans
 
 ### Walk Limit
 Example:
+
 [[ VariableEdgeWeights/walk-fail.jpg ]]
+
 There are two transit lines that will take you from the origin to the destination. The slow local bus leaves from stop A (the origin point) in 20 minutes, and arrives at stop B 30 minutes later. The fast express bus will take you from stop C to stop D in only 15 minutes, and is leaving 15 minutes from now, but it's a 10-minute walk away from the local line. 
 
 Assume a walk speed of 1 m/sec, walkReluctance and waitReluctance of 2, and a maxWalk of 1500m.
