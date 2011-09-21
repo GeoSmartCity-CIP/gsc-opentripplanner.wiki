@@ -1,7 +1,8 @@
 # Variable Edge Weights
 
-## Null traverse results as infinite edge weights
-Some counterexamples to the correctness of our routing method:
+## Limiting walking and transfers
+
+While trying to work out #474 I noticed some potentially serious problems with the way transfers and walking are limited. Below are some counterexamples to the correctness of our routing method, where null traverse results (i.e. variable edge weights evaluating to infinity) are used to prune paths that exceed the limits.
 
 ### Transfer Limit
 Example:
@@ -29,3 +30,9 @@ Assume a walk speed of 1 m/sec, walkReluctance and waitReluctance of 2, and a ma
 Let the search progress up to stop B. The express bus path with more walking takes 15+15+10=40 minutes, and its weight is 15*2+15+10*2=65. The local bus path takes 20+30=50 minutes, and its weight is 20*2+30=70. The express bus branch is dominant in the vicinty of stop B and continues to expand. 300 meters into the final walk leg to the destination, it runs into the 1.5km walk limit and is abandoned, but by this time it has left dominant states at all the on-street nodes in the area, which prevent the local bus branch from reaching the destination. 
 
 Discovery of the optimal path respecting the walk limit is prevented by the existence of a lower-cost, faster path that exceeds the weight limit. This might be acceptable if the weight limit would just be raised and the optimal path found. However, it is likely that there are many other completely non-optimal paths that happen to respect the walk limit and happen to arrive at the destination from another direction. These are returned without ever raising the walk limit, and the optimal path is never found.
+
+## Resource-constrained shortest path problem
+
+It turns out that limiting transfers and walking means that we are trying to solve the "resource-constrained shortest path problem", which is NP-hard. To do so correctly you must track the consumption of each constrained resource as a separate criterion. Intuitively, this is because the optimal path may use more of the resource budget toward its beginning or end, and you don't know where until you find the path. For details see: 
+
+Ziegelmann, Mark. "Constrained Shortest Paths and Related Problems".
