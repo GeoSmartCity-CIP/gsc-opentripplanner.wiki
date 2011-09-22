@@ -12,6 +12,12 @@ Recent & upcoming calls/chats:
 * _Thursday September 1_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781 |  [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.09.01-Weekly-Check-In)
 * _Thursday September 8_ - **IRC Chat**, #opentripplanner on freenode |  [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.09.08-Weekly-Check-In)
 * _Thursday September 15_ - **NO CALL** due to GIS & Transit and FOSS4G conferences
-* _Thursday September 22_ - **IRC Chat**, #opentripplanner on freenode
+
+Note: all check-ins will be by phone in the month leading up to the TriMet beta launch:
+
+* _Thursday September 22_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781
+* _Thursday September 29_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781
+* _Thursday October 6_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781
+* _Thursday October 13_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781
 
 There is also an [[archival page |Old-Meetings]] for notes from past check-in meetings.
