@@ -2,7 +2,7 @@
 
 ## Limiting walking and transfers
 
-While trying to work out #474 I noticed some potentially serious problems with the way transfers and walking are limited. Below are some counterexamples to the correctness of our routing method, where null traverse results (i.e. variable edge weights evaluating to infinity) are used to prune paths that exceed the limits.
+While trying to work out #474 I noticed some potentially serious problems with the way transfers and walking are limited. Below are some counterexamples to the correctness of our method, where null traverse results are used to prune paths that exceed the limits.
 
 ### Transfer Limit
 Example:
@@ -16,7 +16,7 @@ The search continues down the train line, through the streets, and eventually re
 All vertices on the train's trip pattern (as well as bus B's stop vertices and the streets leading to them) have already been visited. An alternate path exists where you walk from origin to the train, and can still make it to destination with only one transfer, but this alternate path is dominated everywhere by states on the original, pruned path that will never reach the destination.
 
 Generally:
-When the fastest and easiest way to get from A to B involves more than two transfers, limiting the search to two transfers can make the destination unreachable, even though a solution with two transfers exists. 
+When the fastest and easiest way to get from A to B involves more than two transfers, limiting the search to two transfers can make the destination unreachable, even though a solution with two transfers exists. If the destination is not unreachable, some non-optimal solution that just happens to have two or less transfers will be reported.
 
 ### Walk Limit
 Example:
