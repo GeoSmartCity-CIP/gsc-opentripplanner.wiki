@@ -15,7 +15,7 @@ Recent & upcoming calls/chats:
 
 Note: all check-ins will be by phone in the month leading up to the TriMet beta launch:
 
-* _Thursday September 22_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781
+* _Thursday September 22_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781 | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.09.22-Weekly-Check-In)
 * _Thursday September 29_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781
 * _Thursday October 6_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781
 * _Thursday October 13_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781
