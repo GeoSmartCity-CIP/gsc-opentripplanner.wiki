@@ -1,14 +1,15 @@
-## Demos
+## In Production (up for general public use as a trip planning tool)
+ * [Valencia, Span](http://beta.emtvalencia.es/geoportal/?lang=en_otp)
 
- * [Pune (India) Bus Guide](http://punebusguide.org/guide/)
+## Demos
 
  * [New York City subway and system map demo](http://demo.opentripplanner.org)
  * [Portland TriMet demo](http://maps5.trimet.org/otp/)
  * [Ottawa Green Trip Planner](http://athabasca.uwaterloo.ca/greentripplanner/)
+ * [Pune (India) Bus Guide](http://punebusguide.org/guide/)
 
  * [Poznan trip planner application](http://iplaner.pl/iPlaner2/)
      - [Video demo of Poznan's trip planner (with custom user interface)](http://goeuropa.eu/iplaner2)
- * [Valencia, Span](http://beta.emtvalencia.es/geoportal/?lang=en_otp)
  * [Spain's Ingartek](http://www.ingartek.com/opentripplanner-webapp/)
  * [Granada, Spain](http://www.ingartek.com/otp-granada)
      - [Video: Consorcio de Transporte Metropolitano del Área de Granada](http://www.ctagr.com) (CTAGR)
