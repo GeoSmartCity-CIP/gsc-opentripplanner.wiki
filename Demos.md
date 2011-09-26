@@ -3,6 +3,7 @@
  * [Valencia, Span](http://beta.emtvalencia.es/geoportal/?lang=en_otp)
 
 ## Demos
+#### (preview sites using OTP with caveats regarding use trip planning tool)
 
  * [New York City subway and system map demo](http://demo.opentripplanner.org)
  * [Portland TriMet demo](http://maps5.trimet.org/otp/)
