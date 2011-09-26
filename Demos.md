@@ -6,14 +6,13 @@
  * [Portland TriMet demo](http://maps5.trimet.org/otp/)
  * [Ottawa Green Trip Planner](http://athabasca.uwaterloo.ca/greentripplanner/)
 
+ * [Poznan trip planner application](http://iplaner.pl/iPlaner2/)
+     - [Video demo of Poznan's trip planner (with custom user interface)](http://goeuropa.eu/iplaner2)
  * [Valencia, Span](http://beta.emtvalencia.es/geoportal/?lang=en_otp)
  * [Spain's Ingartek](http://www.ingartek.com/opentripplanner-webapp/)
  * [Granada, Spain](http://www.ingartek.com/otp-granada)
      - [Video: Consorcio de Transporte Metropolitano del Área de Granada](http://www.ctagr.com) (CTAGR)
  * [GipuzkoaTransit is an Android app](http://mugipuzkoa.com/gipuzkoatransit-en) that uses the OTP routing engine for Public Transit in [Gipuzkoa, Spain](http://en.wikipedia.org/wiki/Gipuzkoa)
-
- * [Poznan trip planner application](http://iplaner.pl/iPlaner2/)
-     - [Video demo of Poznan's trip planner (with custom user interface)](http://goeuropa.eu/iplaner2)
  * [Smartrip Transport for Dublin journey planner](http://www.smartrip.ie)
  * [Budapest, Hungary](http://otp.flaktack.net)
 
