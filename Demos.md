@@ -1,9 +1,9 @@
 ## In Production 
-#### (up for general public use as a trip planning tool)
+#### public use as a trip planning tool
  * [Valencia, Span](http://beta.emtvalencia.es/geoportal/?lang=en_otp)
 
 ## Demos
-#### (preview sites using OTP with caveats regarding use as a trip planning resource)
+#### caveats regarding use as a trip planning resource
 
  * [New York City subway and system map demo](http://demo.opentripplanner.org)
  * [Portland TriMet demo](http://maps5.trimet.org/otp/)
