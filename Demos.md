@@ -2,7 +2,7 @@
 #### public use as a trip planning tool
  * [Valencia, Span](http://beta.emtvalencia.es/geoportal/?lang=en_otp)
 
-## Demos
+## Technical Preview
 #### caveats regarding use as a trip planning resource
 
  * [New York City subway and system map demo](http://demo.opentripplanner.org)
