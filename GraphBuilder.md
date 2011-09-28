@@ -200,11 +200,15 @@ Both the `StreamedFileBasedOpenStreetMapProviderImpl` and `FileBasedOpenStreetMa
 
 An example for building the graph from an OSM file would include a provider with the following declaration:
 
-    <property name="provider">
-        <!-- Use an OSM provider that reads a file-->
-        <bean class="org.opentripplanner.graph_builder.impl.osm.StreamedFileBasedOpenStreetMapProviderImpl">
-            <property name="path" value="/path/to/osm/file.osm" />
-        </bean>
+    <property name="providers">
+        <list>
+          <!-- Use an OSM provider that reads a file-->
+          <bean class="org.opentripplanner.graph_builder.impl.osm.StreamedFileBasedOpenStreetMapProviderImpl">
+              <property name="path" value="/path/to/osm/file.osm" />
+          </bean>
+          <!-- you could have more than one of these beans,
+          if you have multiple OSM files -->
+        </list>
     </property>
 
 
