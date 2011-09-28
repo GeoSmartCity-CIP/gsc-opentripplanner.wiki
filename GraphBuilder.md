@@ -589,6 +589,11 @@ Graph builder class: `org.opentripplanner.graph_builder.impl.GtfsGraphBuilderImp
 
 This builder constructs a graph from a list of one or more GTFS bundles. Each bundle includes either a *path* or *url* property that specifies the location of the GTFS data. When using multiple GTFS bundles, you must also specify a *defaultAgencyId*, as shown in Example 2 below.
 
+### Optimizing transit data
+
+To reduce memory usage (and perhaps increase speed), it is possible
+optimize the GTFS using [OneBusAway's GTFS
+Transformer](http://developer.onebusaway.org/modules/onebusaway-gtfs-modules/current-SNAPSHOT/onebusaway-gtfs-transformer-cli.html#Merge_Trips_and_Refactor_Calendar_Entries).
 
 
 <h4> Transit bikability </h4>
