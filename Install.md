@@ -28,7 +28,7 @@ Before we start, a quick and very high-level overview of what we're going to do.
 
 ### Install Eclipse
 
-The first thing you will need to do is make sure you have Eclipse installed as well as the M2Eclipse and Subclipse plugins for Maven and Subversion support inside of Eclipse. You can do this by following the GettingStartedEclipse tutorial. *Note*: Since we'll be testing out the web components of the project, you'll want to install the optional Web Standards Tools, as described in [[GettingStartedEclipse]].
+The first thing you will need to do is make sure you have Eclipse installed as well as the M2Eclipse and Git plugins for Maven and Git support inside of Eclipse. You can do this by following the GettingStartedEclipse tutorial. *Note*: Since we'll be testing out the web components of the project, you'll want to install the optional Web Standards Tools, as described in [[GettingStartedEclipse]].
 
 ### Install Tomcat and setup Eclipse integration
 
