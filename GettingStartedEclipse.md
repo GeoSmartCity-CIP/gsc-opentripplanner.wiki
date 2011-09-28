@@ -4,7 +4,7 @@ To start, make sure you are using the latest version of Eclipse, available at [h
 
 If you plan on doing development work on the OpenTripPlanner web interfaces (either the REST API or the user webapp), it might be helpful to download the "Eclipse IDE for Java EE Developers" flavor of Eclipse, as it includes many of the necessary plugins for webapp development.
 
-
+NOTE: --THE BELOW INSTRUCTIONS NEED TO BE UPDATED - OTP IS NOW USING GIT INSTEAD OF SUBVERSION--
 
 Next, you'll need to have a few Eclipse plugins installed to help with development.  Specifically, you'll need:
 
