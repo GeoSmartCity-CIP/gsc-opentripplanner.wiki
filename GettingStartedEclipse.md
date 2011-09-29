@@ -52,6 +52,8 @@ Enter `git://github.com/openplans/OpenTripPlanner.git` for the URI, select "HTTP
 
 
 TODO - Need to update image to Git instead of SVN
+
+
 ![image](https://github.com/openplans/OpenTripPlanner/wiki/GettingStartedEclipse/NewRepositoryURL.png)
 
 ## Importing Existing Source into Eclipse
