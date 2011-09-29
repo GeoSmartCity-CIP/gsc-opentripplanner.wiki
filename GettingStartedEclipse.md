@@ -44,12 +44,14 @@ Switch to the "Git Repository Exploring" perspective in Eclipse by selecting *Wi
 
 
 
-Enter `git://github.com/openplans/OpenTripPlanner.git` for the URI, select "HTTPS" for the protocol.  If you want to contribute edits back, you'll need to enter your GitHub username and password here too.  Click Next, then select all branches (although the main branch is probably what you're interested in).  Click Next, then select the directory where you want the code to be checked out to.  Then click *Finish*.  Be patient, it will take Eclipse a minute or two to download the source to your computer, and then the OpenTripPlanner repository should appear in the "Git Respositories" panel.
+Enter `git://github.com/openplans/OpenTripPlanner.git` for the URI, select "HTTPS" for the protocol.  If you want to contribute edits back, you'll need to enter your GitHub username and password here too, as shown below:  
 
 
 
 
 ![image](https://github.com/openplans/OpenTripPlanner/wiki/GettingStartedEclipse/NewGitRepositoryURL.png)
+
+Click Next, then select all branches (although the main branch is probably what you're interested in).  Click Next, then select the directory where you want the code to be checked out to.  Then click *Finish*.  Be patient, it will take Eclipse a minute or two to download the source to your computer, and then the OpenTripPlanner repository should appear in the "Git Respositories" panel.
 
 ## Importing Existing Source into Eclipse
 
