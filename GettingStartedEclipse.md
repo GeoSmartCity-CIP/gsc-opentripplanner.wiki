@@ -42,7 +42,7 @@ You can install plugins by using the the 'Help -> Install New Software...' menu 
 
 Switch to the "Git Repository Exploring" perspective in Eclipse by selecting *Window -> Open Perspective -> Git Repositories* (if you don't see this option under *Open Perspective*, choose *Window -> Open Perspective -> Other...* and select *Git Repository Exploring*).  Click on the "Clone a Git Repository and add clone to this view" button as shown below:
 
-
+TODO - Need to update image to Git instead of SVN
 
 ![image](https://github.com/openplans/OpenTripPlanner/wiki/GettingStartedEclipse/NewRepository.png)
 
