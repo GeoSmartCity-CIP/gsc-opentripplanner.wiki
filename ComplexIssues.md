@@ -8,3 +8,4 @@ These pages cover issues that require extensive discussion or documentation, or 
 * [[GraphVertexRefactor]]
 * [[GraphStructure]]
 * [[AnalyticUses]]
+* [[VariableEdgeWeights]] (currently only addresses maxtransfers/maxwalk search pruning)
