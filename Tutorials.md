@@ -20,6 +20,8 @@ A list of all tutorials for developing and using OpenTripPlanner
 
  * [[GraphBuilder]] - Instructions for building a trip planner graph
 
+ * [[ConfiguringTheWebapp]] - Instructions for configuring the `opentripplanner-api-webapp` 
+
  * [[RunningTheWebappInEclipse]] - Instructions for setting up and running the `opentripplanner-webapp` using Eclipse
 
  * [[RunningTheWebappInTomcat]] - Instructions for setting up and running the `opentripplanner-webapp` using Tomcat
