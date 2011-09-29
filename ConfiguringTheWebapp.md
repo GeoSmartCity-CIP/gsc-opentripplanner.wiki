@@ -1,6 +1,6 @@
 # Configuring the opentripplanner-api-webapp
 
-There are a couple of files that are used to configure the `opentripplanner-api-webapp` before you run it. Though default/example configuration files provided in `src/defaults/resources/` will be copied into 'src/main/resources/' during the build process, at least `data-sources.xml` will need to be modified before you start the api-webapp.
+There are a couple of files that are used to configure the `opentripplanner-api-webapp` before you run it. Though default/example configuration files provided in `src/defaults/resources/` will be copied into `src/main/resources/` during the build process, at least `data-sources.xml` will need to be modified before you start the api-webapp.
 
 
 ## data-sources.xml
@@ -13,7 +13,7 @@ Add the following file to your source tree, or modify the example file that was 
 The contents of the file should look like:
 
 
-
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 
 <beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -27,7 +27,7 @@ The contents of the file should look like:
     </bean>
 
 </beans>
-
+```
 
 
 The main thing to do here is change the `path` setting to match the directory of your serialized graph bundle that you produced with GraphBuilder.
@@ -42,7 +42,7 @@ You can create or edit the application-context configuration file at:
 It should look something like the following:
 
 
-
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:context="http://www.springframework.org/schema/context" xmlns:aop="http://www.springframework.org/schema/aop"
@@ -78,8 +78,7 @@ It should look something like the following:
 	</bean>
 	
 </beans>
-
-
+```
 
 
 
@@ -91,7 +90,7 @@ By changing properties of the ContractionPathServiceImpl, you can set timeouts t
 
 The available timeout properties are:
 
-* timeout : Specifies a simple timeout. Searching is aborted after this many seconds and any paths found are returned. This setting should have the same effect as the 'maxComputationTime' property, which it replaces. Internally, it just sets firstPathTimeout and multiPathTimeout to the same value -- you should only specify this if you do not specify a first/multi timeout pair, and vice versa.
+* timeout : Specifies a simple timeout. Searching is aborted after this many seconds and any paths found are returned. Internally, it just sets firstPathTimeout and multiPathTimeout to the same value -- you should only specify this if you do not specify a first/multi timeout pair, and vice versa.
 
 * firstPathTimeout : Give up on searching for the first itinerary after this many seconds have elapsed. A negative or zero value means search forever.
 
@@ -100,4 +99,4 @@ The available timeout properties are:
 
 ### Advanced configuration: Heuristic factory
 
-Currently, the contractionPathService usually falls back on the A* routing algorithm, which in turn makes use of a remainingWeightHeuristic, a class that can provide a (conservative) estimate of remaining 'weight' or 'cost' to reach the destination (see [http://en.wikipedia.org/wiki/A*_search_algorithm]). The best heuristic for a particular search depends on the transportation modes as well as other user-specified options, and a RemainingWeightHeuristicFactory implementation carries out that choice. The DefaultRemainingWeightHeuristicImplementation simply always uses Euclidean distance, but others are available, such as the LBGRemainingWeightHeuristicImpl, which (when appropriate) will build a transit-specific heuristic by working backwards from the destination. 
+Currently, the contractionPathService usually falls back on the A* routing algorithm, which in turn makes use of a remainingWeightHeuristic, a class that can provide a (conservative) estimate of remaining 'weight' or 'cost' to reach the destination (see [this explanation](http://en.wikipedia.org/wiki/A*_search_algorithm )). The best heuristic for a particular search depends on the transportation modes as well as other user-specified options, and a RemainingWeightHeuristicFactory implementation carries out that choice. The DefaultRemainingWeightHeuristicImplementation simply always uses Euclidean distance, but others are available, such as the LBGRemainingWeightHeuristicImpl, which (when appropriate) will build a transit-specific heuristic by working backwards from the destination. 
