@@ -44,7 +44,7 @@ TODO - Need to update image to Git instead of SVN
 
 
 
-Enter `git://github.com/openplans/OpenTripPlanner.git` for the URI, select "HTTPS" for the protocol.  If you want to contribute edits back, you'll need to enter your GitHub username and password here too.  Click Next, then select all branches (although the main branch is what you're likely interested in).  Click Next, then select the directory where you want the code to be checked out to.  Then click *Finish*.  It will take Eclipse a minute or two to download the source to your computer.
+Enter `git://github.com/openplans/OpenTripPlanner.git` for the URI, select "HTTPS" for the protocol.  If you want to contribute edits back, you'll need to enter your GitHub username and password here too.  Click Next, then select all branches (although the main branch is what you're likely interested in).  Click Next, then select the directory where you want the code to be checked out to.  Then click *Finish*.  Be patient, it will take Eclipse a minute or two to download the source to your computer, and then the OpenTripPlanner repository should appear in the "Git Respositories" panel.
 
 
 TODO - Need to update image to Git instead of SVN
@@ -91,6 +91,9 @@ You might look at:
  * [[SettingUpATomcatServerInEclipse]] -- then you need to serve the webapps
 
 
+## Having problems?
+
+ * Check out our [[Troubleshooting]] page
 
 
 
