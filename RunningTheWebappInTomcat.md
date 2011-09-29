@@ -1,8 +1,9 @@
-Install Tomcat 6 in whatever way you prefer.  Apt-get works great on Debian-based systems.
 
-Edit `opentripplanner-api-webapp/src/main/resources/data-sources.xml` to point to where your graph will live once you build it with the GraphBuilder.
+First, you will need to configure the `opentripplanner-api-webapp` with information about the location of your graph file, as well as some routing settings. See [[ConfiguringTheWebapp]] for more details.
 
-Build everything with `mvn package -DskipTests`.  
+Next, install Tomcat 6 in whatever way you prefer if it is not already present on your system. Apt-get works great on Debian-based systems.
+
+Build OTP (including the webapp) using `mvn package -DskipTests`.  
 
 Use the Tomcat manager webapp to upload the `opentripplanner-webapp.war` and `opentripplanner-api-webapp.war` files.
 
