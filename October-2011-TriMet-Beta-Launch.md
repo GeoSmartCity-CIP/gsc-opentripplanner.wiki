@@ -1,8 +1,7 @@
 **OpenTripPlanner** (OTP) is an open source, multi-modal trip planner funded by the Metro 2009-2011 and 2011-2013 Regional Travel Options (RTO) Grants. On October 15, 2011, [TriMet](http://www.trimet.org) will formally launch their beta implementation of OTP, the first official deployment of a fully open source / open data trip planner by a major U.S. transit agency. OTP will replace TriMet’s existing proprietary transit-only trip planner (PTTP).
-
 ### New Features Introduced
 
-(add image)
+<img src="https://github.com/openplans/OpenTripPlanner/wiki/October-2011-TriMet-Beta-Launch/features.png">
 
 ### OTP Benefits
 
