@@ -3,26 +3,17 @@ First, make sure you are using the latest version of Eclipse, available at [http
 Many things have changed in the Indigo release, including Maven integration and the "marketplace" system for installing connectors. OTP has been updated accordingly, and you may run into incompatibilities when using older versions of Eclipse.
 
 Eclipse 3.7 (Indigo) includes:
+
 * eGit - an "Eclipse team provider" (i.e. version control system plugin) for Git
 * m2eclipse - adds Maven support to Eclipse, for editing project models and (automatically) run builds
 
 OTP is versioned using Git, and its build process and dependencies are managed by Maven, so these built-in components will be useful. There are a few other Eclipse components that you may need:
 
-If you want to work on the web interfaces or run OTP on a Tomcat server from within Eclipse, you will also need to install "Maven Integration for Eclipse WTP". Using the "Eclipse Marketplace" (available from Eclipse's Help menu) search all markets/all categories for "WTP", and the Maven Integration should be among the first items in the list. 
+If you want to work on the web interfaces or run OTP on a Tomcat server from within Eclipse, you will also need to install Eclipse [Web Tools Platform](http://www.eclipse.org/webtools/) (WTP) and "Maven Integration for Eclipse WTP". Using the "Eclipse Marketplace" (available from Eclipse's Help menu) search all markets/all categories for "WTP", and the Maven Integration should be among the first items in the list. 
 
-(image: ss_marketplace_maven_wtp.png)
+(TODO image: ss_marketplace_maven_wtp.png)
 
-The Eclipse [Web Tools Platform](http://www.eclipse.org/webtools/) (WTP) and Web Standards Tools subproject (WST) should also be installed as dependencies.
-
-m2eclipse needs SCM connectors:
-
-* m2e-egit
-* m2e-wtp
-
-Once you have Eclipse configured, the following steps will get you ready to work on OTP:
-* Clone the OTP source repository from Github
-* Import the OTP Maven projects into Eclipse
-* Optionally enable revision control within Eclipse
+WTP and Web Standards Tools subproject (WST) should also be installed as dependencies.
 
 
 ## Checking Out the Source from Git
