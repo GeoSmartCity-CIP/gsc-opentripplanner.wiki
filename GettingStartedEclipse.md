@@ -26,7 +26,7 @@ Switch to the "Git Repository Exploring" perspective in Eclipse by selecting *Wi
 
 
 
-Enter `git://github.com/openplans/OpenTripPlanner.git` for the URI, select "HTTPS" for the protocol.  If you want to contribute edits back, you'll need to enter your GitHub username and password here too, as shown below:  
+Enter `https://github.com/openplans/OpenTripPlanner.git` for the URI, select "HTTPS" for the protocol.  If you want to contribute edits back, you'll need to enter your GitHub username and password here too, as shown below:  
 
 
 
