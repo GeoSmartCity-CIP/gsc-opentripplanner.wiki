@@ -11,7 +11,7 @@ OTP is versioned using Git, and its build process and dependencies are managed b
 
 If you want to work on the web interfaces or run OTP on a Tomcat server from within Eclipse, you will also need to install Eclipse [Web Tools Platform](http://www.eclipse.org/webtools/) (WTP) and "Maven Integration for Eclipse WTP". Using the "Eclipse Marketplace" (available from Eclipse's Help menu) search all markets/all categories for "WTP", and the Maven Integration should be among the first items in the list. 
 
-(TODO image: ss_marketplace_maven_wtp.png)
+[[GettingStartedEclipse/marketplace_maven_wtp.png]]
 
 WTP and Web Standards Tools subproject (WST) should also be installed as dependencies.
 
