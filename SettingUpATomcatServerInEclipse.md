@@ -124,3 +124,7 @@ However, go back and check for any exceptions that might have been thrown when a
 If all has gone well, you should now be able to see your project at:
 
 `http://localhost:8080/name-of-project-module-here`
+
+For example, your OpenTripPlanner project should be visible at the URL:
+
+http://localhost:8080/opentripplanner-webapp/
