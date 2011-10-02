@@ -90,7 +90,11 @@ Note that to update this setting, the server must not have any projects assigned
 
 ## Increase Memory and Improve Performance
 
-You may need to increase the memory available to Tomcat if you are working with large cities.  Click "Open Launch Configuration".  Enter the "Arguments" tab.  In the VM args textarea, add -Xmx2000m or -Xmx2G for 2000 megabytes (you may need a larger number, depending on the size of your city). For more on memory and speed considerations, see [[JVMPerformance]].
+You may need to increase the memory available to Tomcat if you are working with large cities.  Click "Open Launch Configuration".  Enter the "Arguments" tab.  In the VM args textarea, add -Xmx2000m or -Xmx2G for 2000 megabytes (you may need a larger number, depending on the size of your city).  
+
+You may also need to allow Tomcat more time to startup before it times out, since it takes a while to load large graphs (if you don't, you might get an error from Tomcat that it couldn't start in the allocated amount of time).  You can do this under the "Timeouts" section of main server overview page, and increase the default "Startup" value from 45 seconds to something like 70 seconds.
+
+For more on memory and speed considerations, see [[JVMPerformance]].
 
 ## Add Project Modules to the Server
 
