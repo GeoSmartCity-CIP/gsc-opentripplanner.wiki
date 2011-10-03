@@ -50,7 +50,7 @@ Enter `https://github.com/openplans/OpenTripPlanner.git` for the URI, select "HT
 [[GettingStartedEclipse/NewGitRepositoryURL.png]]
 
 
-Click Next, then select all branches (although the 'master' branch is probably what you're interested in).  Click Next, then select the directory where you want the code to be checked out to.  Then click *Finish*.  Be patient, it will take Eclipse a minute or two to download the source to your computer, and then the OpenTripPlanner repository should appear in the "Git Respositories" panel. You still need to import the OTP Maven projects from the local clone of the repository into Eclipse (see below).
+Click Next, then select all branches (although the 'master' branch is probably what you're interested in).  Click Next, then select the directory where you want the code to be checked out to.  Then click *Finish*.  Be patient, it will take Eclipse a minute or two to download the source to your computer, and then the OpenTripPlanner repository should appear in the "Git Respositories" panel. You still need to import the OTP Maven projects from the local clone of the repository into Eclipse (see "Importing existing OTP Maven projects into Eclipse" below).
 
 
 ### Option 2: Cloning the OTP repository with command-line Git
@@ -70,7 +70,7 @@ Resolving deltas: 100% (12216/12216), done.
 user@host:~/git$ 
 ```
 
-That's all for cloning the repository, but you still need to import the OTP Maven projects from the new local repository into Eclipse (see below).
+That's all for cloning the repository, but you still need to import the OTP Maven projects from the new local repository into Eclipse (see "Importing existing OTP Maven projects into Eclipse" below).
 
 
 ### Option 3: Clone the OTP repository and import Maven projects all at once
@@ -124,7 +124,7 @@ You might look at:
 
  * [[SettingUpATomcatServerInEclipse]] -- then you need to serve the webapps
 
-If you expect to submit patches to OTP, please download the [GeoTools code formatter](link) and apply it to the OTP projects in Eclipse. This will keep code formatting consistent, and improves readabiility by avoiding a mixture of tabs and spaces in the code.
+If you expect to submit patches to OTP, please download the GeoTools code formatter and apply it to the OTP projects in Eclipse. See the "Code Style" section of the [OTP Developer's Guide](DevelopersGuide) for instructions on how to do this. This will keep code formatting consistent, and improves readabiility by avoiding a mixture of tabs and spaces in the code.
 
 
 ## Having Problems?
