@@ -6,12 +6,12 @@ First, make sure you are using the latest version of Eclipse, available at [http
 
 OTP is versioned using Git and its build process and dependencies are managed by Maven, so certain additional Eclipse components will be needed to tie everything together:
 
-* EGit - an "Eclipse team provider" (i.e. version control system plugin) for Git
-* m2eclipse - adds Maven support to Eclipse, for editing project models and (automatically) running builds
+* [EGit](http://www.eclipse.org/egit/) - an "Eclipse team provider" (i.e. version control system plugin) for Git
+* [m2eclipse](http://www.eclipse.org/m2e/) - adds Maven support to Eclipse, for editing project models and (automatically) running builds
 
 You will also need the Eclipse [Web Tools Platform](http://www.eclipse.org/webtools/) (WTP) if you want to work on the web interfaces or run OTP on a Tomcat server from within Eclipse. WTP in turn requires the "Maven Integration for Eclipse WTP" component to cooperate with m2eclipse.
 
-EGit, WTP, and m2eclipse (as of version 1.0) are hosted by the Eclipse foundation, and they are bundled with some packages of Eclipse 3.7 (Indigo). See this [comparison of eclipse packages](http://www.eclipse.org/downloads/packages/compare-packages) when deciding which package to select from the download page. If you plan on doing development work on the OpenTripPlanner web interfaces (either the REST API or the user webapp), it might be helpful to download the "Eclipse IDE for Java EE Developers" flavor of Eclipse, as it includes many of the necessary plugins for webapp development. On the other hand, the "Eclipse IDE for Java Developers" includes m2eclipse. Both are lacking EGit. It should be relatively easy to add any components missing from your particular package using the "Eclipse marketplace" component discovery service available under Eclipse's help menu.
+EGit, WTP, and m2eclipse (as of version 1.0) are hosted by the [Eclipse foundation](http://www.eclipse.org/org/), and they are bundled with some packages of Eclipse 3.7 (Indigo). See this [comparison of eclipse packages](http://www.eclipse.org/downloads/packages/compare-packages) when deciding which package to select from the download page. If you plan on doing development work on the OpenTripPlanner web interfaces (either the REST API or the user webapp), it might be helpful to download the "Eclipse IDE for Java EE Developers" flavor of Eclipse, as it includes many of the necessary plugins for webapp development. On the other hand, the "Eclipse IDE for Java Developers" includes m2eclipse. Both are lacking EGit. It should be relatively easy to add any components missing from your particular package using the "Eclipse marketplace" component discovery service available under Eclipse's help menu.
 
 
 ## Configure Eclipse with Additional Components
