@@ -128,3 +128,18 @@ If all has gone well, you should now be able to see your project at:
 For example, your OpenTripPlanner project should be visible at the URL:
 
 http://localhost:8080/opentripplanner-webapp/
+
+
+## Setting Up Hot Code Replacement
+
+Loading the graph can take quite a while, and waiting for the server to restart repeatedly when testing new code can get frustrating. Fortunately it is possible to swap new code into a running server without restarting it. This is called Hot Code Replacement (HCR).
+
+In order to do so you need to /turn off/ web module auto-reloading, which gets in the way of HCR. Go to the Servers view (menu *Window -> Show View -> Servers* if it is not visible) and double-click your server to open the server configuration tab. There, switch from the *Overview* tab to the *Modules* tab (these tabs are on the bottom of the window). Edit each module in the list, un-checking "Auto reloading enabled” which is checked by default.
+
+[[]]
+
+One last thing: When starting you Tomcat server, you must choose "Start in debug" rather than "Start". Hot Code Replacement only works in debug mode.
+
+Many thanks to the author of [this blog post](http://blog.redfin.com/devblog/2009/09/how_to_set_up_hot_code_replacement_with_tomcat_and_eclipse.html) for an excellent explanation of this feature.
+
+
