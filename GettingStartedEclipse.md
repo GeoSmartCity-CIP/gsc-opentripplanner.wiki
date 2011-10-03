@@ -9,7 +9,7 @@ OTP is versioned using Git and its build process and dependencies are managed by
 * [EGit](http://www.eclipse.org/egit/) - an "Eclipse team provider" (i.e. version control system plugin) for Git
 * [m2eclipse](http://www.eclipse.org/m2e/) - adds Maven support to Eclipse, for editing project models and (automatically) running builds
 
-You will also need the Eclipse [Web Tools Platform](http://www.eclipse.org/webtools/) (WTP) if you want to work on the web interfaces, and the JST server adapters and UI to run OTP on a Tomcat server from within Eclipse. WTP in turn requires the "Maven Integration for Eclipse WTP" component to cooperate with m2eclipse.
+You will also need the Eclipse [Web Tools Platform](http://www.eclipse.org/webtools/) (WTP) if you want to work on the web interfaces, and the JST server adapters to run OTP on a Tomcat server from within Eclipse. WTP in turn requires the "Maven Integration for Eclipse WTP" component to cooperate with m2eclipse.
 
 EGit, WTP, and m2eclipse (as of version 1.0) are hosted by the [Eclipse foundation](http://www.eclipse.org/org/), and they are bundled with some packages of Eclipse 3.7 (Indigo). See this [comparison of eclipse packages](http://www.eclipse.org/downloads/packages/compare-packages) when deciding which package to select from the download page. It is recommended that you download the "Eclipse IDE for Java EE Developers" package (rather than the package "for Java developers"), as it includes many of the necessary plugins for webapp and API development. Eclipse is intended to be modular, and you should be able to add all the components you need using the "Add new software" dialog and the "Eclipse marketplace" component discovery service available under Eclipse's help menu, but in practice it can be difficult to locate and add all the components that are missing from your particular package.
 
@@ -22,9 +22,9 @@ As an example, say you need to install m2eclipse. Using the "Eclipse Marketplace
 
 [[GettingStartedEclipse/marketplace_maven_wtp.png]]
 
-In this case, the WTP and Web Standards Tools subproject (WST) will also be installed as dependencies if they are not already present.
+In this case, some WTP components will also be installed as dependencies if they are not already present.
 
-If you do happen to find yourself without the WTP or JST components (a typical symptom is being unable to add a Tomcat server in Eclipse) try *Help -> Install new software...* instead of *Marketplace*. In the "Work with:" dialog box, select the "Indigo" server at `http://download.eclipse.org/releases/indigo`. Check the "Web, XML, Java EE, and OSGi Enterprise Development" category and you should get everything you need. I am currently unable to find any way to add these components from the Eclipse Marketplace. EGit can also be easily installed here (in the "Collaboration" category) as well as m2eclipse (in the "General Purpose Tools").
+If you do happen to find yourself without the JST server adapters (a typical symptom is being unable to add a Tomcat server in Eclipse) try *Help -> Install new software...* instead of *Marketplace* as I am currently unable to find any way to add these components from the Eclipse Marketplace. In the "Work with:" dialog box, select the Indigo server at `http://download.eclipse.org/releases/indigo`. Check the "Web, XML, Java EE, and OSGi Enterprise Development" category, which should include everything you need. EGit can also be easily installed from this server (in the "Collaboration" category) as well as m2eclipse (in the "General Purpose Tools").
 
 
 ## Clone and Import the OTP Source
