@@ -8,7 +8,7 @@ _(Looking for information on OpenTripPlanner for your agency?  Then visit [OpenT
 
 **Latest Project Updates:**
 
- * View TriMet's 2009-2011 [OTP Final Report](https://github.com/openplans/OpenTripPlanner/wiki/Reports/OTP%20Final%20Report%20-%20Metro%202009-2011%20RTO%20Grant.pdf)
+ * View TriMet's 2009-2011 [OTP Final Report](https://github.com/openplans/OpenTripPlanner/wiki/Reports/OTP%20Final%20Report%20-%20Metro%202009-2011%20RTO%20Grant.pdf) and information on their forthcoming [OTP Beta Launch](https://github.com/openplans/OpenTripPlanner/wiki/October-2011-TriMet-Beta-Launch), planned for October 15
 
  * For project priorities during Q3 2011, see the [Three-Month Roadmap](https://docs.google.com/document/pub?id=1ZeH4VNLfh-GnDNznpR6UYj9EyEgohVCIEJh35QwjS40)
 
