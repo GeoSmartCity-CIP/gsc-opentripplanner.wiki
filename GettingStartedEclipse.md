@@ -13,6 +13,7 @@ You will also need the Eclipse [Web Tools Platform](http://www.eclipse.org/webto
 
 eGit, WTP, and m2eclipse (as of version 1.0) are hosted by the Eclipse foundation, and they are bundled with some packages of Eclipse 3.7 (Indigo). See this [comparison of eclipse packages](http://www.eclipse.org/downloads/packages/compare-packages) when deciding which package to select from the download page. If you plan on doing development work on the OpenTripPlanner web interfaces (either the REST API or the user webapp), it might be helpful to download the "Eclipse IDE for Java EE Developers" flavor of Eclipse, as it includes many of the necessary plugins for webapp development. On the other hand, the "Eclipse IDE for Java Developers" includes m2eclipse. Both are lacking eGit. It should be relatively easy to add any components missing from your particular package using the "Eclipse marketplace" component discovery service available under Eclipse's help menu.
 
+
 ## Configure Eclipse with Additional Components
 
 Depending on the Eclipse package you chose, you will need to install one or more of the Eclipse components mentioned above. As an example, say you want to install "Maven Integration for Eclipse WTP". Using the "Eclipse Marketplace" (available from Eclipse's Help menu) search all markets/all categories for "WTP", and the Maven Integration should be among the first items in the list. 
@@ -40,23 +41,23 @@ According to the [eGit user guide](http://wiki.eclipse.org/EGit/User_Guide#The_l
 Switch to the "Git Repository Exploring" perspective in Eclipse by selecting *Window -> Open Perspective -> Git Repositories* (if you don't see this option under *Open Perspective*, choose *Window -> Open Perspective -> Other...* and select *Git Repository Exploring*). The Repository Exploring perspective is preconfigured to contain the Git Repositories view. Alternatively, you can add the Git Repositories view to your main Java perspective. In the Git Repositories view, click on the "Clone a Git Repository and add clone to this view" button as shown below:
 
 
-![image](https://github.com/openplans/OpenTripPlanner/wiki/GettingStartedEclipse/NewGitRepository.png)
+[[GettingStartedEclipse/NewGitRepository.png]]
 
 
 Enter `https://github.com/openplans/OpenTripPlanner.git` for the URI, select "HTTPS" for the protocol.  If you want to contribute edits back, you'll need to enter your GitHub username and password here too, as shown below:  
 
 
-![image](https://github.com/openplans/OpenTripPlanner/wiki/GettingStartedEclipse/NewGitRepositoryURL.png)
+[[GettingStartedEclipse/NewGitRepositoryURL.png]]
 
 
-Click Next, then select all branches (although the 'master' branch is probably what you're interested in).  Click Next, then select the directory where you want the code to be checked out to.  Then click *Finish*.  Be patient, it will take Eclipse a minute or two to download the source to your computer, and then the OpenTripPlanner repository should appear in the "Git Respositories" panel.
+Click Next, then select all branches (although the 'master' branch is probably what you're interested in).  Click Next, then select the directory where you want the code to be checked out to.  Then click *Finish*.  Be patient, it will take Eclipse a minute or two to download the source to your computer, and then the OpenTripPlanner repository should appear in the "Git Respositories" panel. You still need to import the OTP Maven projects from the local clone of the repository into Eclipse (see below).
 
 
 ### Option 2: Cloning the OTP repository with command-line Git
 
 Create a directory to hold your cloned git repositories, e.g. ~/git/ and change to that directory. You [should not](http://wiki.eclipse.org/EGit/User_Guide#The_longer_story) clone a repository directly into your Eclipse workspace. Then issue the Git clone command with the URL for OTP's Github repository:
 
-```
+```bash
 user@host:~$ mkdir git
 user@host:~$ cd git
 user@host:~/git$ git clone https://github.com/openplans/OpenTripPlanner.git
@@ -69,71 +70,58 @@ Resolving deltas: 100% (12216/12216), done.
 user@host:~/git$ 
 ```
 
-That's all!
+That's all for cloning the repository, but you still need to import the OTP Maven projects from the new local repository into Eclipse (see below).
 
 
 ### Option 3: Clone the OTP repository and import Maven projects all at once
 
 In Eclipse, choose *File -> Import...* then choose *Maven/From SCM* in the dialog box, then click *Next*, as shown below:
 
-[[GettingStartedEclipse/abcd.png]]
+[[GettingStartedEclipse/checkout_maven_from_scm.png]]
 
 First, you must indicate that you are using the 'git' version control sytstem using the dropdown box just in front of the URL. NOTE: The first time you use this option, this 'git' option will probably not be available because an m2e/git connector must be installed. Use the blue "m2e marketplace" link in the lower right corner of this dialog box to find and install the m2e eGit SCM connector, and the 'git' option should become available in the drop-down box.
 
 Then, specify the "target location" URL (i.e. the remote repository that you want to clone locally), as shown below. This URL should be `https://github.com/openplans/OpenTripPlanner.git` (or `ssh://git@github.com/openplans/OpenTripPlanner.git` if you have a personal public key registered at Github).
 
-[[GettingStartedEclipse/abcd.png]]
+[[GettingStartedEclipse/checkout_maven_connector.png]]
 
-Click *next*, then uncheck "Use default workspace location" and specify a directory outside your Eclipse workspace (e.g. `~/git` or `~/eclipse_git`). Your cloned copy of the repository will be placed in a subdirectory of the specified directory, with a rather uninformative name like ~/git/maven.0123456789012.
+Click *next*, then uncheck "Use default workspace location" and specify a directory outside your Eclipse workspace (e.g. `~/git`). Your cloned copy of the repository will be placed in a subdirectory of the specified directory, with a rather uninformative name like ~/git/maven.0123456789012.
 
 Click *Finish*, and m2eclipse should both clone the repository and import the Maven projects into your workspace. The opentripplanner top-level maven module, as well as all the sub-modules, should then appear in your project explorer view. There should be small blue 'M' overlays on the project folders to indicate that they have the "Maven nature". Eclipse should begin pulling in Maven dependencies and building OpenTripPlanner, during which time the project folders may also have red 'X' overlays indicating build errors. These should eventually disappear when all dependencies are pulled in and the compilation completes. 
-
 
 
 ### Importing existing OTP Maven projects into Eclipse
 
 If you did not use option 3 above, you have cloned the OTP repository but the OTP Maven projects are not yet visible in Eclipse. Choose the menu option "File -> Import", then browse to the "Maven -> Existing Maven Projects" element:
 
-
-[[GettingStartedEclipse/EclipseImport.png]]
-
+[[GettingStartedEclipse/eclipse_maven_import.png]]
 
 Browse to the local directory where you cloned the OTP Git repository, and then select all the projects of interest:
 
-
-![image](https://github.com/openplans/OpenTripPlanner/wiki/GettingStartedEclipse/ImportMavenProjects.png)
+[[GettingStartedEclipse/eclipse_import_maven_projects.png]]
 
 
 ## The Result
 
 When everything works correctly, you should see each OpenTripPlanner maven module checked out as an individual Eclipse project in your workspace:
 
-
-![image](https://github.com/openplans/OpenTripPlanner/wiki/GettingStartedEclipse/ResultingProjectsInEclipse.png)
-
+[[GettingStartedEclipse/ResultingProjectsInEclipse.png]]
 
 Note that on initial checkout, it may take a while to initially build all the projects in your workspace.  In the background, the Maven plugin is downloading all the project dependencies (there are a quite a few).  This bulk download only happens once.
-
 
 
 ## What Next?
 
 You might look at:
 
-
-
  * [[GraphBuilder]] -- you need to build a graph from your transit data.
 
  * [[SettingUpATomcatServerInEclipse]] -- then you need to serve the webapps
+
+If you expect to submit patches to OTP, please download the [GeoTools code formatter](link) and apply it to the OTP projects in Eclipse. This will keep code formatting consistent, and improves readabiility by avoiding a mixture of tabs and spaces in the code.
 
 
 ## Having Problems?
 
  * Check out our [[Troubleshooting]] page
-
-
-
-
-
-
 
