@@ -341,7 +341,7 @@ When computing the slopes of streets, we use the values from the National Elevat
 ### Names for unnamed ways
 
 Some OSM ways don't have names.  Sometimes this is because nobody has
-enteresd the official names yet, or sometimes there are no official
+entered the official names yet, or sometimes there are no official
 names (as in the case of walking paths through parks).  The default
 name generated for these is sort of ugly: "way 11513514 from 3."  You
 can instead generate a more generic name, which will lead to prettier
