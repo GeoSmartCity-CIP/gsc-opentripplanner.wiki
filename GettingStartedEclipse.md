@@ -100,7 +100,7 @@ Browse to the local directory where you cloned the OTP Git repository, and then 
 
 [[GettingStartedEclipse/eclipse_import_maven_projects.png]]
 
-Click *Finish*, and if everything works correctly you should eventually see each OpenTripPlanner maven module checked out as an individual Eclipse project in your workspace:
+Click *Finish*, and if everything works correctly you should eventually see each 	OpenTripPlanner maven module checked out as an individual Eclipse project in your workspace:
 
 [[GettingStartedEclipse/ResultingProjectsInEclipse.png]]
 
@@ -111,20 +111,23 @@ Note that on initial checkout, it may take a while to initially build all the pr
 
 Unless you cloned the OTP repository using the EGit Repositories View (option 1 above), operations on the local Git repository will not automatically be possible from within Eclipse because EGit will not be aware of the Git metadata in your new local repository. 
 
-You can choose to do all Git operations on the command line, or make EGit aware of the repository as follows: Right-click the top-level OpenTripPlanner project in the Project Explorer view and choose *Team -> Share Project*, then specify Git as the repository type and check "Use or create repository in parent folder of project" on the next page. The .git metadata directory should be found and indicated in the dialog box, at which point you can hit the *Finish* button. An orange cylinder should appear superimposed on the OpenTripPlanner folder icon in the Package Explorer, indicating that it is under version control.
+You can choose to do all Git operations on the command line, or make EGit aware of the repository as follows: Right-click the top-level OpenTripPlanner project in the Project Explorer view and choose *Team -> Share Project*, then specify Git as the repository type and check *Use or create repository in parent folder of project* on the next page. The .git metadata directory should be found and indicated in the dialog box, at which point you can hit the *Finish* button. An orange cylinder should appear superimposed on the OpenTripPlanner folder icon in the Package Explorer, indicating that it is under version control.
 
 At this point you should be able to open the Git repositories view (*Window -> Show View -> Other -> Git Repositories*) and do push, pull, and commit operations from within Eclipse. One advantage of this over using only the command line is EGit's graphical diff window that allows you to review changes and select files to commit.
+
+
+## Configure Code Style in Eclipse
+
+If you expect to submit patches to OTP, please download the GeoTools format specification and apply it to the OTP projects in Eclipse. See the "Code Style" section of the [OTP Developer's Guide](DevelopersGuide) for instructions on how to do this. This will keep code formatting consistent, and improves readabiility by avoiding a mixture of tabs and spaces in the code.
 
 
 ## What Next?
 
 You might look at:
 
- * [[GraphBuilder]] -- you need to build a graph from your transit data.
+ * [[GraphBuilder]] -- you need to build a graph from your transit data
 
  * [[SettingUpATomcatServerInEclipse]] -- then you need to serve the webapps
-
-If you expect to submit patches to OTP, please download the GeoTools code formatter and apply it to the OTP projects in Eclipse. See the "Code Style" section of the [OTP Developer's Guide](DevelopersGuide) for instructions on how to do this. This will keep code formatting consistent, and improves readabiility by avoiding a mixture of tabs and spaces in the code.
 
 
 ## Having Problems?
