@@ -6,12 +6,12 @@ First, make sure you are using the latest version of Eclipse, available at [http
 
 OTP is versioned using Git and its build process and dependencies are managed by Maven, so certain additional Eclipse components will be needed to tie everything together:
 
-* eGit - an "Eclipse team provider" (i.e. version control system plugin) for Git
+* EGit - an "Eclipse team provider" (i.e. version control system plugin) for Git
 * m2eclipse - adds Maven support to Eclipse, for editing project models and (automatically) running builds
 
 You will also need the Eclipse [Web Tools Platform](http://www.eclipse.org/webtools/) (WTP) if you want to work on the web interfaces or run OTP on a Tomcat server from within Eclipse. WTP in turn requires the "Maven Integration for Eclipse WTP" component to cooperate with m2eclipse.
 
-eGit, WTP, and m2eclipse (as of version 1.0) are hosted by the Eclipse foundation, and they are bundled with some packages of Eclipse 3.7 (Indigo). See this [comparison of eclipse packages](http://www.eclipse.org/downloads/packages/compare-packages) when deciding which package to select from the download page. If you plan on doing development work on the OpenTripPlanner web interfaces (either the REST API or the user webapp), it might be helpful to download the "Eclipse IDE for Java EE Developers" flavor of Eclipse, as it includes many of the necessary plugins for webapp development. On the other hand, the "Eclipse IDE for Java Developers" includes m2eclipse. Both are lacking eGit. It should be relatively easy to add any components missing from your particular package using the "Eclipse marketplace" component discovery service available under Eclipse's help menu.
+EGit, WTP, and m2eclipse (as of version 1.0) are hosted by the Eclipse foundation, and they are bundled with some packages of Eclipse 3.7 (Indigo). See this [comparison of eclipse packages](http://www.eclipse.org/downloads/packages/compare-packages) when deciding which package to select from the download page. If you plan on doing development work on the OpenTripPlanner web interfaces (either the REST API or the user webapp), it might be helpful to download the "Eclipse IDE for Java EE Developers" flavor of Eclipse, as it includes many of the necessary plugins for webapp development. On the other hand, the "Eclipse IDE for Java Developers" includes m2eclipse. Both are lacking EGit. It should be relatively easy to add any components missing from your particular package using the "Eclipse marketplace" component discovery service available under Eclipse's help menu.
 
 
 ## Configure Eclipse with Additional Components
@@ -29,14 +29,14 @@ Next, you will need to:
 
 * Clone the OTP Github repository locally (get a copy of the OTP source code)
 * Import the Maven projects from your local clone of the repository into your Eclipse workspace
-* Optionally make Eclipse and eGit aware that the projects are under Git version control
+* Optionally make Eclipse and EGit aware that the projects are under Git version control
 
-There are several ways to accomplish these steps. Repository cloning can be done (1) using the eGit Repositories View from within Eclipse, or (2) using command-line Git tools. Once they are cloned into the local filesystem, the Maven projects in the OTP Git repository can then be imported into Eclipse. Alternatively, (3) the clone and import operations can be done together using *File -> Import -> Maven -> Import Maven projects from SCM* in Eclipse. If the initial clone operation is not done using the clone button in the eGit Repositories View (i.e. if it is done with command-line Git or *Import Maven projects from SCM*), you will need to inform Eclipse that your project is under Git version control if you want to do pull / push / commit operations from within Eclipse. In any case you can just perform these operations using command-line Git tools.
+There are several ways to accomplish these steps. Repository cloning can be done (1) using the EGit Repositories View from within Eclipse, or (2) using command-line Git tools. Once they are cloned into the local filesystem, the Maven projects in the OTP Git repository can then be imported into Eclipse. Alternatively, (3) the clone and import operations can be done together using *File -> Import -> Maven -> Import Maven projects from SCM* in Eclipse. If the initial clone operation is not done using the clone button in the EGit Repositories View (i.e. if it is done with command-line Git or *Import Maven projects from SCM*), you will need to inform Eclipse that your project is under Git version control if you want to do pull / push / commit operations from within Eclipse. In any case you can just perform these operations using command-line Git tools.
 
-According to the [eGit user guide](http://wiki.eclipse.org/EGit/User_Guide#The_longer_story), repositories should be cloned somewhere outside your Eclipse workspace. This prevents any misinterpretation/misuse of Git metadata by Eclipse and vice-versa. Note that by importing the Git-versioned Maven projects into Eclipse, you will be not be making an additional copy of those files into your workspace. You will continue to work with the checked-out files in the Git working directory.
+According to the [EGit user guide](http://wiki.eclipse.org/EGit/User_Guide#The_longer_story), repositories should be cloned somewhere outside your Eclipse workspace. This prevents any misinterpretation/misuse of Git metadata by Eclipse and vice-versa. Note that by importing the Git-versioned Maven projects into Eclipse, you will be not be making an additional copy of those files into your workspace. You will continue to work with the checked-out files in the Git working directory.
 
 
-### Option 1: Cloning the OTP repository with the eGit Repositories View
+### Option 1: Cloning the OTP repository with the EGit Repositories View
 
 Switch to the "Git Repository Exploring" perspective in Eclipse by selecting *Window -> Open Perspective -> Git Repositories* (if you don't see this option under *Open Perspective*, choose *Window -> Open Perspective -> Other...* and select *Git Repository Exploring*). The Repository Exploring perspective is preconfigured to contain the Git Repositories view. Alternatively, you can add the Git Repositories view to your main Java perspective (*Window -> Show View -> Other -> Git Repositories*). In the Git Repositories view, click on the "Clone a Git Repository and add clone to this view" button as shown below:
 
@@ -79,7 +79,7 @@ In Eclipse, choose *File -> Import...* then choose *Maven / Check out Maven proj
 
 [[GettingStartedEclipse/checkout_maven_from_scm.png]]
 
-Click *Next*, and then indicate that you are using the Git version control sytstem using the dropdown box next to the label "SCM URL". NOTE: The first time you use this option, this "git" option will probably not be available because an m2e/git connector must be installed. Use the blue "m2e marketplace" link in the lower right corner of this dialog box to find and install the m2e eGit SCM connector, and the 'git' option should become available in the drop-down box.
+Click *Next*, and then indicate that you are using the Git version control sytstem using the dropdown box next to the label "SCM URL". NOTE: The first time you use this option, this "git" option will probably not be available because an m2e/git connector must be installed. Use the blue "m2e marketplace" link in the lower right corner of this dialog box to find and install the m2e EGit SCM connector, and the 'git' option should become available in the drop-down box.
 
 [[GettingStartedEclipse/checkout_maven_connector.png]]
 
@@ -109,11 +109,11 @@ Note that on initial checkout, it may take a while to initially build all the pr
 
 ## Making Eclipse aware of your local OTP Git repository
 
-Unless you cloned the OTP repository using the eGit Repositories View (option 1 above), operations on the local Git repository will not automatically be possible from within Eclipse because eGit will not be aware of the Git metadata in your new local repository. 
+Unless you cloned the OTP repository using the EGit Repositories View (option 1 above), operations on the local Git repository will not automatically be possible from within Eclipse because EGit will not be aware of the Git metadata in your new local repository. 
 
-You can choose to do all Git operations on the command line, or make eGit aware of the repository as follows: Right-click the top-level OpenTripPlanner project in the Project Explorer view and choose *Team -> Share Project*, then specify Git as the repository type and check "Use or create repository in parent folder of project" on the next page. The .git metadata directory should be found and indicated in the dialog box, at which point you can hit the *Finish* button. An orange cylinder should appear superimposed on the OpenTripPlanner folder icon in the Package Explorer, indicating that it is under version control.
+You can choose to do all Git operations on the command line, or make EGit aware of the repository as follows: Right-click the top-level OpenTripPlanner project in the Project Explorer view and choose *Team -> Share Project*, then specify Git as the repository type and check "Use or create repository in parent folder of project" on the next page. The .git metadata directory should be found and indicated in the dialog box, at which point you can hit the *Finish* button. An orange cylinder should appear superimposed on the OpenTripPlanner folder icon in the Package Explorer, indicating that it is under version control.
 
-At this point you should be able to open the Git repositories view (*Window -> Show View -> Other -> Git Repositories*) and do push, pull, and commit operations from within Eclipse. One advantage of this over using only the command line is eGit's graphical diff window that allows you to review changes and select files to commit.
+At this point you should be able to open the Git repositories view (*Window -> Show View -> Other -> Git Repositories*) and do push, pull, and commit operations from within Eclipse. One advantage of this over using only the command line is EGit's graphical diff window that allows you to review changes and select files to commit.
 
 
 ## What Next?
