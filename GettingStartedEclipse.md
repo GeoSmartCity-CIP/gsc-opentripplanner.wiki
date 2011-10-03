@@ -24,7 +24,9 @@ As an example, say you need to install m2eclipse. Using the "Eclipse Marketplace
 
 In this case, some WTP components will also be installed as dependencies if they are not already present.
 
-If you do happen to find yourself without the JST server adapters (a typical symptom is being unable to add a Tomcat server in Eclipse) try *Help -> Install new software...* instead of *Marketplace* as I am currently unable to find any way to add these components from the Eclipse Marketplace. In the "Work with:" dialog box, select the Indigo server at `http://download.eclipse.org/releases/indigo`. Check the "Web, XML, Java EE, and OSGi Enterprise Development" category, which should include everything you need. EGit can also be easily installed from this server (in the "Collaboration" category) as well as m2eclipse (in the "General Purpose Tools").
+If you do happen to find yourself missing some web development components or the JST server adapters (a typical symptom is being unable to add a Tomcat server in Eclipse) try *Help->Install new software...* instead of *Marketplace*. In the "Work with:" dialog box, select the Indigo server at `http://download.eclipse.org/releases/indigo`. Check the "Web, XML, Java EE, and OSGi Enterprise Development" category, which should include everything you need. EGit can also be easily installed from this server (in the "Collaboration" category) as well as m2eclipse (in the "General Purpose Tools").
+
+The Web Tools / JST server adapter components can in fact be installed via the Eclipse Marketplace system, and are available on the server at `http://marketplace.eclipse.org/repo/` but they will not be found in a search unless you switch to the "EclipseSource Yoxos Marketplace" instead of the "Eclipse marketplace". This is accomplished by clicking on the Orange circle icon next to the purple Eclipse icon at the bottom of the Marketplace dialog box. This appears to be a separate, possibly better-cataloged repository.
 
 
 ## Clone and Import the OTP Source
