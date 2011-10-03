@@ -2,7 +2,7 @@
 
 ## Download Eclipse
 
-First, make sure you are using the latest version of Eclipse, available at [http://eclipse.org/downloads/](http://eclipse.org/downloads/). Many things have changed in the Indigo release, including Maven integration and the "marketplace" system for installing additional components. OTP has been updated accordingly, and you may run into incompatibilities or mismatched plugin versions when using older versions of Eclipse.
+First, make sure you are using the latest version of Eclipse, available at [http://eclipse.org/downloads/](http://eclipse.org/downloads/). Many things have changed in the Indigo release, including Maven integration and the "marketplace" system for discovering and installing additional components. OTP has been updated accordingly, and you may run into incompatibilities or mismatched plugin versions when using older versions of Eclipse.
 
 OTP is versioned using Git and its build process and dependencies are managed by Maven, so certain additional Eclipse components will be needed to tie everything together:
 
@@ -23,15 +23,15 @@ Depending on the Eclipse package you chose, you will need to install one or more
 In this case, the WTP and Web Standards Tools subproject (WST) will also be installed as dependencies if they are not already present.
 
 
-## Clone the and Import the OTP Source
+## Clone and Import the OTP Source
 
 Next, you will need to:
 
 * Clone the OTP Github repository locally (get a copy of the OTP source code)
 * Import the Maven projects from your local clone of the repository into your Eclipse workspace
-* Optionally make Eclipse aware that the projects are under Git version control
+* Optionally make Eclipse and eGit aware that the projects are under Git version control
 
-There are several ways to accomplish these steps. Repository cloning can be done (1) using the eGit Repositories View from within Eclipse, or (2) using command-line Git tools. Once they are cloned into the local filesystem, the Maven projects in the OTP Git repository can then be imported into Eclipse. Alternatively, (3) the clone and import operations can be done together by choosing *File -> Import -> Maven -> From SCM* in Eclipse. If the initial clone operation is not done by adding the remote repository to the eGit Repositories View (if it is done with command-line Git or *Import Maven from SCM*), you will need to inform Eclipse that your project is under Git version control if you want to do pull / push / commit operations from within Eclipse. In any case you can just perform these operations using command-line Git tools.
+There are several ways to accomplish these steps. Repository cloning can be done (1) using the eGit Repositories View from within Eclipse, or (2) using command-line Git tools. Once they are cloned into the local filesystem, the Maven projects in the OTP Git repository can then be imported into Eclipse. Alternatively, (3) the clone and import operations can be done together using *File -> Import -> Maven -> Import Maven projects from SCM* in Eclipse. If the initial clone operation is not done using the clone button in the eGit Repositories View (i.e. if it is done with command-line Git or *Import Maven projects from SCM*), you will need to inform Eclipse that your project is under Git version control if you want to do pull / push / commit operations from within Eclipse. In any case you can just perform these operations using command-line Git tools.
 
 According to the [eGit user guide](http://wiki.eclipse.org/EGit/User_Guide#The_longer_story), repositories should be cloned somewhere outside your Eclipse workspace. This prevents any misinterpretation/misuse of Git metadata by Eclipse and vice-versa. Note that by importing the Git-versioned Maven projects into Eclipse, you will be not be making an additional copy of those files into your workspace. You will continue to work with the checked-out files in the Git working directory.
 
@@ -55,7 +55,7 @@ Click Next, then select all branches (although the 'master' branch is probably w
 
 ### Option 2: Cloning the OTP repository with command-line Git
 
-Create a directory to hold your cloned git repositories, e.g. ~/git/ and change to that directory. You [should not](http://wiki.eclipse.org/EGit/User_Guide#The_longer_story) clone a repository directly into your Eclipse workspace. Then issue the Git clone command with the URL for OTP's Github repository:
+Create a directory to hold your cloned git repositories, e.g. `~/git/` and change to that directory. You [should not](http://wiki.eclipse.org/EGit/User_Guide#The_longer_story) clone a repository directly into your Eclipse workspace. Then issue the Git clone command with the URL for OTP's Github repository:
 
 ```bash
 user@host:~$ mkdir git
@@ -75,11 +75,11 @@ That's all for cloning the repository, but you still need to import the OTP Mave
 
 ### Option 3: Clone the OTP repository and import Maven projects all at once
 
-In Eclipse, choose *File -> Import...* then choose *Maven / Check put Maven projects from SCM* in the dialog box, as shown below:
+In Eclipse, choose *File -> Import...* then choose *Maven / Check out Maven projects from SCM* in the dialog box, as shown below:
 
 [[GettingStartedEclipse/checkout_maven_from_scm.png]]
 
-Click *Next*, and then indicate that you are using the 'git' version control sytstem using the dropdown box next to the label "SCM URL". NOTE: The first time you use this option, this 'git' option will probably not be available because an m2e/git connector must be installed. Use the blue "m2e marketplace" link in the lower right corner of this dialog box to find and install the m2e eGit SCM connector, and the 'git' option should become available in the drop-down box.
+Click *Next*, and then indicate that you are using the Git version control sytstem using the dropdown box next to the label "SCM URL". NOTE: The first time you use this option, this "git" option will probably not be available because an m2e/git connector must be installed. Use the blue "m2e marketplace" link in the lower right corner of this dialog box to find and install the m2e eGit SCM connector, and the 'git' option should become available in the drop-down box.
 
 [[GettingStartedEclipse/checkout_maven_connector.png]]
 
@@ -100,10 +100,7 @@ Browse to the local directory where you cloned the OTP Git repository, and then 
 
 [[GettingStartedEclipse/eclipse_import_maven_projects.png]]
 
-
-## The Result
-
-When everything works correctly, you should see each OpenTripPlanner maven module checked out as an individual Eclipse project in your workspace:
+Click *Finish*, and if everything works correctly you should eventually see each OpenTripPlanner maven module checked out as an individual Eclipse project in your workspace:
 
 [[GettingStartedEclipse/ResultingProjectsInEclipse.png]]
 
