@@ -38,7 +38,7 @@ According to the [eGit user guide](http://wiki.eclipse.org/EGit/User_Guide#The_l
 
 ### Option 1: Cloning the OTP repository with the eGit Repositories View
 
-Switch to the "Git Repository Exploring" perspective in Eclipse by selecting *Window -> Open Perspective -> Git Repositories* (if you don't see this option under *Open Perspective*, choose *Window -> Open Perspective -> Other...* and select *Git Repository Exploring*). The Repository Exploring perspective is preconfigured to contain the Git Repositories view. Alternatively, you can add the Git Repositories view to your main Java perspective. In the Git Repositories view, click on the "Clone a Git Repository and add clone to this view" button as shown below:
+Switch to the "Git Repository Exploring" perspective in Eclipse by selecting *Window -> Open Perspective -> Git Repositories* (if you don't see this option under *Open Perspective*, choose *Window -> Open Perspective -> Other...* and select *Git Repository Exploring*). The Repository Exploring perspective is preconfigured to contain the Git Repositories view. Alternatively, you can add the Git Repositories view to your main Java perspective (*Window -> Show View -> Other -> Git Repositories*). In the Git Repositories view, click on the "Clone a Git Repository and add clone to this view" button as shown below:
 
 
 [[GettingStartedEclipse/NewGitRepository.png]]
@@ -75,17 +75,17 @@ That's all for cloning the repository, but you still need to import the OTP Mave
 
 ### Option 3: Clone the OTP repository and import Maven projects all at once
 
-In Eclipse, choose *File -> Import...* then choose *Maven/From SCM* in the dialog box, then click *Next*, as shown below:
+In Eclipse, choose *File -> Import...* then choose *Maven / Check put Maven projects from SCM* in the dialog box, as shown below:
 
 [[GettingStartedEclipse/checkout_maven_from_scm.png]]
 
-First, you must indicate that you are using the 'git' version control sytstem using the dropdown box just in front of the URL. NOTE: The first time you use this option, this 'git' option will probably not be available because an m2e/git connector must be installed. Use the blue "m2e marketplace" link in the lower right corner of this dialog box to find and install the m2e eGit SCM connector, and the 'git' option should become available in the drop-down box.
-
-Then, specify the "target location" URL (i.e. the remote repository that you want to clone locally), as shown below. This URL should be `https://github.com/openplans/OpenTripPlanner.git` (or `ssh://git@github.com/openplans/OpenTripPlanner.git` if you have a personal public key registered at Github).
+Click *Next*, and then indicate that you are using the 'git' version control sytstem using the dropdown box next to the label "SCM URL". NOTE: The first time you use this option, this 'git' option will probably not be available because an m2e/git connector must be installed. Use the blue "m2e marketplace" link in the lower right corner of this dialog box to find and install the m2e eGit SCM connector, and the 'git' option should become available in the drop-down box.
 
 [[GettingStartedEclipse/checkout_maven_connector.png]]
 
-Click *next*, then uncheck "Use default workspace location" and specify a directory outside your Eclipse workspace (e.g. `~/git`). Your cloned copy of the repository will be placed in a subdirectory of the specified directory, with a rather uninformative name like ~/git/maven.0123456789012.
+Then, specify the "Target Location" (in this case, the URL of the remote Github repository that you want to clone locally), as shown above. This URL should be `https://github.com/openplans/OpenTripPlanner.git` (or `ssh://git@github.com/openplans/OpenTripPlanner.git` if you have a personal public key registered at Github).
+
+Click *Next*, then uncheck "Use default workspace location" and specify a directory outside your Eclipse workspace (e.g. `~/git`). Your cloned copy of the repository will be placed in a subdirectory of the specified directory, with a rather uninformative name like ~/git/maven.0123456789012.
 
 Click *Finish*, and m2eclipse should both clone the repository and import the Maven projects into your workspace. The opentripplanner top-level maven module, as well as all the sub-modules, should then appear in your project explorer view. There should be small blue 'M' overlays on the project folders to indicate that they have the "Maven nature". Eclipse should begin pulling in Maven dependencies and building OpenTripPlanner, during which time the project folders may also have red 'X' overlays indicating build errors. These should eventually disappear when all dependencies are pulled in and the compilation completes. 
 
@@ -108,6 +108,15 @@ When everything works correctly, you should see each OpenTripPlanner maven modul
 [[GettingStartedEclipse/ResultingProjectsInEclipse.png]]
 
 Note that on initial checkout, it may take a while to initially build all the projects in your workspace.  In the background, the Maven plugin is downloading all the project dependencies (there are a quite a few).  This bulk download only happens once.
+
+
+## Making Eclipse aware of your local OTP Git repository
+
+Unless you cloned the OTP repository using the eGit Repositories View (option 1 above), operations on the local Git repository will not automatically be possible from within Eclipse because eGit will not be aware of the Git metadata in your new local repository. 
+
+You can choose to do all Git operations on the command line, or make eGit aware of the repository as follows: Right-click the top-level OpenTripPlanner project in the Project Explorer view and choose *Team -> Share Project*, then specify Git as the repository type and check "Use or create repository in parent folder of project" on the next page. The .git metadata directory should be found and indicated in the dialog box, at which point you can hit the *Finish* button. An orange cylinder should appear superimposed on the OpenTripPlanner folder icon in the Package Explorer, indicating that it is under version control.
+
+At this point you should be able to open the Git repositories view (*Window -> Show View -> Other -> Git Repositories*) and do push, pull, and commit operations from within Eclipse. One advantage of this over using only the command line is eGit's graphical diff window that allows you to review changes and select files to commit.
 
 
 ## What Next?
