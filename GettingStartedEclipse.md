@@ -57,7 +57,7 @@ Click Next, then select all branches (although the 'master' branch is probably w
 
 Create a directory to hold your cloned git repositories, e.g. `~/git/` and change to that directory. You [should not](http://wiki.eclipse.org/EGit/User_Guide#The_longer_story) clone a repository directly into your Eclipse workspace. Then issue the Git clone command with the URL for OTP's Github repository:
 
-```bash
+```shell
 user@host:~$ mkdir git
 user@host:~$ cd git
 user@host:~/git$ git clone https://github.com/openplans/OpenTripPlanner.git
@@ -85,14 +85,14 @@ Click *Next*, and then indicate that you are using the Git version control sytst
 
 Then, specify the "Target Location" (in this case, the URL of the remote Github repository that you want to clone locally), as shown above. This URL should be `https://github.com/openplans/OpenTripPlanner.git` (or `ssh://git@github.com/openplans/OpenTripPlanner.git` if you have a personal public key registered at Github).
 
-Click *Next*, then uncheck "Use default workspace location" and specify a directory outside your Eclipse workspace (e.g. `~/git`). Your cloned copy of the repository will be placed in a subdirectory of the specified directory, with a rather uninformative name like ~/git/maven.0123456789012.
+Click *Next*, then uncheck "Use default workspace location" and specify a directory outside your Eclipse workspace (e.g. `~/git`). Your cloned copy of the repository will be placed in a subdirectory of the specified directory, with a rather uninformative name like `~/git/maven.0123456789012`.
 
 Click *Finish*, and m2eclipse should both clone the repository and import the Maven projects into your workspace. The opentripplanner top-level maven module, as well as all the sub-modules, should then appear in your project explorer view. There should be small blue 'M' overlays on the project folders to indicate that they have the "Maven nature". Eclipse should begin pulling in Maven dependencies and building OpenTripPlanner, during which time the project folders may also have red 'X' overlays indicating build errors. These should eventually disappear when all dependencies are pulled in and the compilation completes. 
 
 
 ### Importing existing OTP Maven projects into Eclipse
 
-If you did not use option 3 above, you have cloned the OTP repository but the OTP Maven projects are not yet visible in Eclipse. Choose the menu option "File -> Import", then browse to the "Maven -> Existing Maven Projects" element:
+If you used option 1 or 2 above rather than option 3, you have cloned the OTP repository but the OTP Maven projects are not yet visible in Eclipse. Choose the menu option *File -> Import*, then browse to the *Maven / Existing Maven Projects* element:
 
 [[GettingStartedEclipse/eclipse_maven_import.png]]
 
