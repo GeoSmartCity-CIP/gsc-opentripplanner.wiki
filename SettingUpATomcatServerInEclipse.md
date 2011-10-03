@@ -136,7 +136,7 @@ Loading the graph can take quite a while, and waiting for the server to restart 
 
 In order to do so you need to /turn off/ web module auto-reloading, which gets in the way of HCR. Go to the Servers view (menu *Window -> Show View -> Servers* if it is not visible) and double-click your server to open the server configuration tab. There, switch from the *Overview* tab to the *Modules* tab (these tabs are on the bottom of the window). Edit each module in the list, un-checking "Auto reloading enabled” which is checked by default.
 
-[[]]
+[[SettingUpATomcatServerInEclipse/hot_code_replace.png]]
 
 One last thing: When starting you Tomcat server, you must choose "Start in debug" rather than "Start". Hot Code Replacement only works in debug mode.
 
