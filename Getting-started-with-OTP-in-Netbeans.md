@@ -102,7 +102,7 @@ Next, you need to get a graph together to give OTP data to route on.
 
 ## Building a graph
 
-You'll need to build a graph to be used in OpenTripPlanner so it has multimodal data to route on.  Go to the [[GraphBuilder]] page to put a graph together, and then come back here once you have a Graph.obj file to work with.
+You'll need to build a graph to be used in OpenTripPlanner so it has multimodal data to route on.  Go to the [[GraphBuilder]] page to put a graph together, since this is pretty much the same for Netbeans and Eclipse, and then come back here once you have a Graph.obj file to work with.
 
 ## Configuring the opentripplanner-api-webapp
 
@@ -116,7 +116,11 @@ We'll start up Glassfish by going to the *Services* tab in the left main Netbean
 
 TODO - add image of Glassfish startup
 
-Next, we need to make sure there is enough memory to load the OTP Graph file (Graph.obj), which can be a pretty huge file.  We'll access the Glassfish web admin console by going to the *Services* tab in the left main Netbeans pane, and right click on *Servers->Glassfish* node and select “View Domain Admin Console”.  Click on “Configurations->server-config->JVM arguments” node in left column.  Under “VM Options” tab, find line that has “-Xmx512m” and change to“-Xmx2048m”.  Save the setting with the Save button in upper right hand corner, then click on the “Restart Required” link in the upper left corner of page, then “Restart” button to restart the server with the new memory settings.
+Next, we need to make sure there is enough memory to load the OTP Graph file (Graph.obj), which can be a pretty huge file.  We'll access the Glassfish web admin console by going to the *Services* tab in the left main Netbeans pane, and right click on *Servers->Glassfish* node and select “View Domain Admin Console”.  Click on “Configurations->server-config->JVM arguments” node in left column.  Under “VM Options” tab, find line that has “-Xmx512m” and change to“-Xmx2048m”.  
+
+TODO - insert image of Glassfish admin console
+
+Save the setting with the Save button in upper right hand corner, then click on the “Restart Required” link in the upper left corner of page, then “Restart” button to restart the server with the new memory settings.
 
 ## Deploying to the Web Server - Glassfish
 
