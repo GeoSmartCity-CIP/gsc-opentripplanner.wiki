@@ -61,10 +61,12 @@ We need to change a few things in the code to make OTP compile without problems 
 First, we need to edit *opentripplanner-api-webapp->enunciate.xml*.  To do this, switch to the *Files* tab that is next to the *Projects* tab where you see your OTP projects.  The *Files* tab let's you see files that don't show up in the *Projects* tab.  Drill down in the *opentripplanner-api-webapp* project structure until you find *enunciate.xml*.  Double-click to open the file.
 
 Change:
+
 `<docs title="OpenTripPlanner API"
       	base="${basedir}/src/main/resources/docs-theme"/>`
 
 To:
+
 `<docs title="OpenTripPlanner API"
       	base="/src/main/resources/docs-theme"/>`
 
@@ -79,14 +81,16 @@ Drill down into the opentripplanner-api-webapp project under *Web Pages->WEB-INF
 TODO - insert image of web.xml file
 
 Then, switch order of the below elements in web.xml so they match the order below:
-`<init-param>
-   		 <param-name>com.sun.jersey.config.property.packages</param-name>
-   		 <param-value>org.opentripplanner</param-value>
-   	 </init-param>
-            	<init-param>
-   		 <param-name>com.sun.jersey.config.property.packages</param-name>
-   		 <param-value>com.sun.jersey.samples.jsonfromjaxb</param-value>
-   	 </init-param>`
+
+ `<init-param>                 
+ <param-name>com.sun.jersey.config.property.packages</param-name>
+ <param-value>org.opentripplanner</param-value>
+ </init-param>`
+ 
+ `<init-param>
+ <param-name>com.sun.jersey.config.property.packages</param-name>
+ <param-value>com.sun.jersey.samples.jsonfromjaxb</param-value>
+ </init-param>`
 
 Next, we need to make sure that opentripplanner-api-webapp will be deploying to the correct server and the correct context path.
 
