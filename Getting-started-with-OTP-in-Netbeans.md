@@ -8,7 +8,7 @@ We recommend that you download and install [JDK 6 (i.e., Java 1.6 development ki
 
 ## Download Netbeans 7.1 beta
 
-Native Git support is new in Netbeans 7.1 beta, so you'll need to grab version 7.1 beta (NOT 7.0.x) from the [Netbeans download site](http://netbeans.org/community/releases/71/). We have confirmed that OTP works in the complete Netbeans download package (right-most download option that includes all features), but it should work in the Java EE version as well.
+Native Git support is new in Netbeans 7.1 beta, so you'll need to grab version 7.1 beta (NOT 7.0.x) from the [Netbeans download site](http://netbeans.org/community/releases/71/). We have confirmed that OTP works in the complete Netbeans download package (right-most download option that includes all features), but it should work in the Java EE version as well.  Apache Tomcat and Glassfish application servers are both bundled with Netbeans, so you don't need to download these separately.
 
 ## Installing Netbeans 7.1 beta
 
@@ -26,19 +26,19 @@ To clone the Git repository, click on "Team->Git->Clone..." in Netbeans as is sh
 
 TODO - insert clone menu item
 
-Then, enter the URL 'https://github.com/openplans/OpenTripPlanner.git' (or 'ssh://git@github.com/openplans/OpenTripPlanner.git' if you have a personal public key registered at Github).  You'll also need to enter your GitHub username and password here if you want to contribute code back to the project, or just leave them blank for anonymous access.  
+Then, enter the URL `https://github.com/openplans/OpenTripPlanner.git` (or `ssh://git@github.com/openplans/OpenTripPlanner.git` if you have a personal public key registered at Github).  You'll also need to enter your GitHub username and password here if you want to contribute code back to the project, or just leave them blank for anonymous access.  
 
 TODO - insert entering URL
 
 Click "Next", then check the "master" branch, and click "Next" again.
 
-Here you will need to select a path to store the cloned repository on your hard drive.  IMPORTANT:  you should choose a folder with as short a path as possible, and WITHOUT any spaces in the folder name.  Otherwise, you'll have problems later when you try to build the project (Netbeans will say it can't find certain files).  The folder we use in the sample below is 'C:\OTPfiles'.  
+Here you will need to select a path to store the cloned repository on your hard drive.  IMPORTANT:  you should choose a folder with as short a path as possible, and WITHOUT any spaces in the folder name.  Otherwise, you'll have problems later when you try to build the project (Netbeans will say it can't find certain files).  The folder we use in the sample below is 'C:\OTPfiles'.  This will create a cloned repository in 'C:\OTPfiles\OpenTripPlanner'.  Now, click "Finish", and wait a while for the code to be downloaded from the Github repository.
 
+After the download is complete, Netbeans will ask you if you want to opened the downloaded projects, and click "Ok".
 
+## Configure Code Style in Netbeans
 
-
-## Configure Code Style in Eclipse
-
+TODO for Netbeans - below are instructions for Eclipse:
 If you expect to submit patches to OTP, please download the GeoTools format specification and apply it to the OTP projects in Eclipse. See the "Code Style" section of the [OTP Developer's Guide](DevelopersGuide) for instructions on how to do this. This will keep code formatting consistent, and improves readabiility by avoiding a mixture of tabs and spaces in the code.
 
 
@@ -46,6 +46,7 @@ If you expect to submit patches to OTP, please download the GeoTools format spec
 
 You might look at:
 
+TODO - do these next steps for Netbeans
  * [[GraphBuilder]] -- you need to build a graph from your transit data
 
  * [[SettingUpATomcatServerInEclipse]] -- then you need to serve the webapps
