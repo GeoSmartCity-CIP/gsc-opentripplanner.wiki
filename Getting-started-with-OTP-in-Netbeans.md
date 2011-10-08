@@ -8,7 +8,7 @@ We recommend that you download and install [JDK 6 (i.e., Java 1.6 development ki
 
 ## Download Netbeans 7.1 beta
 
-Native Git support is new in Netbeans 7.1 beta, so you'll need to grab version 7.1 beta (NOT 7.0.x) from the [Netbeans download site](http://netbeans.org/community/releases/71/). We have confirmed that OTP works in the complete Netbeans download package (right-most download option that includes all features), but it should work in the Java EE version as well.  Apache Tomcat and Glassfish application servers are both bundled with Netbeans, so you don't need to download these separately.
+Native Git support is new in Netbeans 7.1 beta, so you'll need to grab version 7.1 beta (NOT 7.0.x) from the [Netbeans 7.1 beta download site](http://netbeans.org/community/releases/71/). We have confirmed that OTP works in the complete Netbeans download package (right-most download option that includes all features), but it should work in the Java EE version as well.  Apache Tomcat and Glassfish application servers are both bundled with Netbeans, so you don't need to download these separately.
 
 ## Installing Netbeans 7.1 beta
 
