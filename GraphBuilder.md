@@ -26,6 +26,15 @@ To run the module in Eclipse, select the opentripplanner-graph-builder module in
 
 The last thing you'll want to do is click on the *Arguments* tab and put the full path to your XML config file under *Program arguments* and put `-Xmx2048m` under *VM arguments* (that sets the max RAM for the graph building process to 2GB; you can set this to be more or less depending on how much RAM you have and how big of a graph you're building). Additional VM arguments may improve performance - see [[JVMPerformance]] for more details.
 
+### Running GraphBuilder in Netbeans
+
+To run the module in Netbeans, select the opentripplanner-graph-builder module in Netbeans, right-click and then choose *Properties*. Under the *Run* node you'll see various run options used when the project is executed. 
+
+Click *Browse* next to the *Main Class:* field, and it should automatically select the `org.opentripplanner.graph_builder.GraphBuilderMain` class.   Click *Select main class*.
+
+The last thing you'll want to do is put the full path to your XML config file in the *Arguments* field and put `-Xmx2048m` in the *VM Options* field (that sets the max RAM for the graph building process to 2GB; you can set this to be more or less depending on how much RAM you have and how big of a graph you're building). Additional VM arguments may improve performance - see [[JVMPerformance]] for more details.
+
+
 ### Running GraphBuilder from the command line
 
 You can also run GraphBuilder from the command line. To do this, just run the following inside your OpenTripPlanner checkout:
