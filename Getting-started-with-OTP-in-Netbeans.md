@@ -1,6 +1,6 @@
 # Getting Started with OTP in Netbeans
 
-IMPORTANT CAVEAT: 
+*IMPORTANT CAVEAT:* 
 
 Netbeans 7.1 beta is the first version of Netbeans to have native Git support, and we have *not* yet confirmed the ability to commit, pull, push, or fetch updates to/from Git repos without issues.  
 
