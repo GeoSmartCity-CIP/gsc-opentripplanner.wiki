@@ -42,17 +42,67 @@ Once you clone the OTP repository and choose to open downloaded projects, you sh
 
 TODO - image of OTP Maven projects opened up 
 
-Rght-click on the "opentripplanner-api-webapp" project, and select "Open Project".  Do the same for "opentripplanner-webapp", and, if you want to build your own graphs, the "opentripplanner-graphbuilder" project as well.
+Rght-click on the "opentripplanner-api-webapp" project, and select "Open Project".  Do the same for "opentripplanner-webapp", and, if you want to build your own graphs, the "opentripplanner-graphbuilder" project as well.  
 
-## Building a graph
-
-You'll need to build a graph to be used in OpenTripPlanner so it has multimodal data to route on.  Go to the [[GraphBuilder]] page to put a graph together, and then come back here once you have a Graph.obj file to work with.
-
+Don't build the projects yet, since we need to change a few things next, as discussed in the next section, before things will compile correctly.
 
 ## Modifying a few things for Netbeans
 
 We need to change a few things in the code to make OTP compile without problems in Netbeans.
 
+First, we need to edit *opentripplanner-api-webapp->enunciate.xml*.  To do this, switch to the *Files* tab that is next to the *Projects* tab where you see your OTP projects.  The *Files* tab let's you see files that don't show up in the *Projects* tab.  Drill down in the *opentripplanner-api-webapp* project structure until you find *enunciate.xml*.  Double-click to open the file.
+
+Change:
+`<docs title="OpenTripPlanner API"
+      	base="${basedir}/src/main/resources/docs-theme"/>`
+
+To:
+`<docs title="OpenTripPlanner API"
+      	base="/src/main/resources/docs-theme"/>`
+
+TODO - insert image of changing enunciate.xml
+
+Then, switch back to the main *Projects* tab.
+
+Next, we need to edit the web.xml for opentripplanner-api-webapp to make the project deploy correctly to Apache 7 and Glassfish.
+
+Drill down into the opentripplanner-api-webapp project under *Web Pages->WEB-INF* to find web.xml, and double-click to open the file.  
+
+TODO - insert image of web.xml file
+
+Then, switch order of the below elements in web.xml so they match the order below:
+`<init-param>
+   		 <param-name>com.sun.jersey.config.property.packages</param-name>
+   		 <param-value>org.opentripplanner</param-value>
+   	 </init-param>
+            	<init-param>
+   		 <param-name>com.sun.jersey.config.property.packages</param-name>
+   		 <param-value>com.sun.jersey.samples.jsonfromjaxb</param-value>
+   	 </init-param>`
+
+Next, we need to make sure that opentripplanner-api-webapp will be deploying to the correct server and the correct context path.
+
+For opentripplanner-api-webapp, under Properties->Run->Context Path, paste name of web project (opentripplanner-api-webapp). You will need to do this for opentripplanner-webapp as well, with opentripplanner-webapp as the Context Path. (otherwise both may deploy to root).  (NOTE:  When you get to the step of actually launching the web projects, Netbeans may automatically launch a browser to show you the link, but it may launch to the incorrect URL.  The correct URL is: http://localhost:8080/opentripplanner-webapp/)
+
+For opentripplanner-api-webapp, under *Properties->Run* uncheck "Display Browser on Run*.
+
+## Building a graph
+
+You'll need to build a graph to be used in OpenTripPlanner so it has multimodal data to route on.  Go to the [[GraphBuilder]] page to put a graph together, and then come back here once you have a Graph.obj file to work with.
+
+## Starting up and Configuring the Web Server - Glassfish
+
+TODO - starting Glassfish
+
+Next, we need to make sure there is enough memory to load the OTP Graph (Graph.obj), which can be a pretty huge file.  We'll Access Glassfish web admin console (“Services” tab and right click on Servers->Glassfish node and select “View Domain Admin Console”.  Click on “Configurations->server-config->JVM arguments” node in left column.  Under “VM Options” tab, find line that has “-Xmx512m” and change to“-Xmx2048m”.  Save the setting with the Save button in upper right hand corner, then click on the “Restart Required” link in the upper left corner of page, then “Restart” button to restart the server with the new memory settings.
+
+## Deploying to the Web Server - Glassfish
+
+Right-click on the opentripplanner-api-webapp project, and click *Run*.  It might take some time for the app to deploy, since it needs to load up the graph.  
+
+After the opentripplanner-api-webapp project deploys successfully, then deploy opentripplanner-webapp.  If all goes well, your OTP instance should be available at http://localhost:8080/opentripplanner-webapp/.
+
+NOTE:  After the projects are deployed, Netbeans may automatically launch a browser to show you the link, but it may launch to the incorrect URL.  The correct URL is: http://localhost:8080/opentripplanner-webapp/)
 
 ## Configure Code Style in Netbeans
 
