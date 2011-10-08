@@ -16,7 +16,7 @@ Double-click on the file you just downloaded, and you'll kick off the install wi
 
 Choose to use JDK 6 (default install location of something like "C:\Program Files\Java\jdk1.6.0_22") for Netbeans.  If you accidentally choose JDK 7, don't panic, since you can edit the Netbeans config file after it installed and change the default JDK by opening the file C:\Program Files\NetBeans 7.1 Beta\etc\netbeans.conf, and change to install location of JDK 1.6.
 
-The important thing is that you have Netbeans set up to use JDK 6 by default before cloning the OTP repository in the next steps.
+The important thing is that you set up Netbeans to use JDK 6 by default before cloning the OTP repository in the next steps.
 
 ## Clone and Import the OTP Source
 
