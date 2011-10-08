@@ -36,27 +36,29 @@ Here you will need to select a path to store the cloned repository on your hard 
 
 After the download is complete, Netbeans will ask you if you want to opened the downloaded projects, and click "Ok".
 
-## Modifying a few things for OTP in Netbeans
+## Opening up the OTP sub-projects - Web Apps and GraphBuilder
 
 Once you clone the OTP repository and choose to open downloaded projects, you should see the main OpenTripPlanner maven project in the left pane in Netbeans.  Expand this project node, and "Modules" in the next set of nodes, and you should see the entire set of OTP projects.
 
 TODO - image of OTP Maven projects opened up 
 
-We need to change a few things in the code to make OTP compile without problems in Netbeans.  You'll need to right-click on the "opentripplanner-api-webapp" project, and select "Open Project".  Do the same for "opentripplanner-webapp", and, if you want to build your own graphs, the "opentripplanner-graphbuilder" project as well.
+Rght-click on the "opentripplanner-api-webapp" project, and select "Open Project".  Do the same for "opentripplanner-webapp", and, if you want to build your own graphs, the "opentripplanner-graphbuilder" project as well.
+
+## Building a graph
+
+You'll need to build a graph to be used in OpenTripPlanner so it has routing information.  Go to the [[GraphBuilder]] page to put a graph together, and then come back here once you have a Graph.obj file to work with.
+
+
+## Modifying a few things for Netbeans
+
+We need to change a few things in the code to make OTP compile without problems in Netbeans.
 
 
 ## Configure Code Style in Netbeans
 
 TODO - need to add code style instructions for Netbeans - below are instructions for Eclipse:
 
-If you expect to submit patches to OTP, please download the GeoTools format specification and apply it to the OTP projects in Eclipse. See the "Code Style" section of the [OTP Developer's Guide](DevelopersGuide) for instructions on how to do this. This will keep code formatting consistent, and improves readabiility by avoiding a mixture of tabs and spaces in the code.
-
-
-## What Next?
-
-You might look at:
-
- * [[GraphBuilder]] -- you need to build a graph from your transit data
+If you expect to submit patches to OTP, please download the GeoTools format specification and apply it to the OTP projects in Eclipse. See the "Code Style" section of the [OTP Developer's Guide](DevelopersGuide) for instructions on how to do this. This will keep code formatting consistent, and improves readability by avoiding a mixture of tabs and spaces in the code.
 
 ## Having Problems?
 
