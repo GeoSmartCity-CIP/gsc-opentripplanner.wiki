@@ -2,7 +2,7 @@
 
 *IMPORTANT CAVEAT:* 
 
-Netbeans 7.1 beta is the first version of Netbeans to have native Git support, and we have *not* yet confirmed the ability to commit, pull, push, or fetch updates to/from Git repos without issues.  
+Netbeans 7.1 beta, released in late Sept. 2011, is the first version of Netbeans to have native Git support, and we have *not* yet confirmed the ability to commit, pull, push, or fetch updates to/from Git repos without issues.  
 
 However, we *have* confirmed the ability to check out the OTP code in Netbeans and deploy it to Apache Tomcat or Glassfish.  
 
