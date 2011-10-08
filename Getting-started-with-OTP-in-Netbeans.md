@@ -104,7 +104,7 @@ The first time you build everything try to do it on a high-speed internet connec
 
 Go back to the main OpenTripPlanner Maven project at the top of the upper left *Projects* pane, right-click on the main project, and select *Clean & Build*.  This triggers Maven to download all the dependencies for the project, so the first time you run this it will take a while for this step (go grab a snack).  After all Maven dependencies have downloaded, Netbeans will run all the tests to verify everything is set up properly, which also takes a little while.
 
-If all goes well, you'll have a compiled version of OTP when the build completes successfully!  If the build fails, check to be sure you've completed all the above tweaks, including having **no** spaces in the folder name containing OTP on the hard drive, and make sure you're compiling the projects using JDK 1.6 (check via *Properties->Build->Compile*).
+If all goes well, you'll have a compiled version of OTP when the build completes successfully!  If the build fails, check to be sure you've completed all the above tweaks, including having **no** spaces in the folder name containing OTP on the hard drive, and make sure you're compiling the projects using JDK 1.6 (check via *Properties->Build->Compile*).  If you're still having problems, check out our [[Troubleshooting]] page.
 
 Next, you need to get a graph together to give OTP data to route on.
 
@@ -112,7 +112,7 @@ Next, you need to get a graph together to give OTP data to route on.
 
 You'll need to build a graph to be used in OpenTripPlanner so it has multimodal data for a transportation network.  Go to the [[GraphBuilder]] page to put a graph together, since this is pretty much the same for Netbeans and Eclipse, and then come back here once you have a Graph.obj file to work with.
 
-## Configuring the opentripplanner-api-webapp
+## Configuring the opentripplanner-api-webapp project
 
 Once you have a Graph.obj for OTP to use for routing, you'll need to tell the opentripplanner-api-webapp where it can find this file on your hard drive.  This configuration is the same for both Netbeans and Eclipse, so follow the directions on the [Configuring the opentripplanner-api-webapp](https://github.com/openplans/OpenTripPlanner/wiki/ConfiguringTheWebapp) page, then come back here to get the web server started in Netbeans.
 
@@ -132,7 +132,9 @@ Save the setting with the Save button in upper right hand corner, then click on 
 
 ## Deploying to the Web Server - Glassfish
 
-Right-click on the opentripplanner-api-webapp project, and click *Run*.  It might take some time for the app to deploy, since it needs to load up the graph.  
+Before deploying the web projects to Glassfish, you need to tell Netbeans that Glassfish should be the target for running opentripplanner-api-webapp and opentripplanner-webapp.  To do this, for each project right-click and go to *Run* and select *Glassfish* in the *Server* combo box.
+
+To deploy the web API project to Glassfish, right-click on the opentripplanner-api-webapp project, and click *Run*.  It might take some time for the app to deploy, since it needs to load up the graph.  
 
 After the opentripplanner-api-webapp project deploys successfully, then deploy opentripplanner-webapp.  If all goes well, your OTP instance should be available at http://localhost:8080/opentripplanner-webapp/.
 
@@ -142,7 +144,7 @@ TODO - insert image of running OTP
 
 Congrats, you're done!
 
-## Configure Code Style in Netbeans
+### Configure Code Style in Netbeans
 
 TODO - need to add code style instructions for Netbeans - below are instructions for Eclipse:
 
