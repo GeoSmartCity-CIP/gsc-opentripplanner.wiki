@@ -88,7 +88,7 @@ Then, switch order of the below elements in web.xml so they match the order belo
 
 Next, we need to make sure that opentripplanner-api-webapp will be deploying to the correct server and the correct context path.
 
-For opentripplanner-api-webapp, under Properties->Run->Context Path, paste name of web project (opentripplanner-api-webapp). You will need to do this for opentripplanner-webapp as well, with opentripplanner-webapp as the Context Path. (otherwise both may deploy to root context path).  _(NOTE:  When you get to the step of actually launching the web projects, Netbeans may automatically launch a browser to show you the link, but it may launch to the incorrect URL.  The correct URL is: http://localhost:8080/opentripplanner-webapp/)_
+For opentripplanner-api-webapp, under Properties->Run->Context Path, paste name of web project (opentripplanner-api-webapp). You will need to do this for opentripplanner-webapp as well, with opentripplanner-webapp as the Context Path. (otherwise both may deploy to root context path). _(NOTE:  When you get to the step of actually launching the web projects, Netbeans may automatically launch a browser to show you the link, but it may launch to the incorrect URL.  The correct URL is: http://localhost:8080/opentripplanner-webapp/)_
 
 Next, we need to tell Netbeans not to launch the browser for the web API project, since there isn't a page to launch.  To do this, go to the opentripplanner-api-webapp, right-click, and under *Properties->Run* uncheck *Display Browser on Run*.
 
@@ -104,7 +104,11 @@ Next, you need to get a graph together to give OTP data to route on.
 
 You'll need to build a graph to be used in OpenTripPlanner so it has multimodal data to route on.  Go to the [[GraphBuilder]] page to put a graph together, and then come back here once you have a Graph.obj file to work with.
 
-## Starting up and Configuring the Web Server - Glassfish
+## Configuring the opentripplanner-api-webapp
+
+Once you have a Graph.obj for OTP to use for routing, you'll need to tell the opentripplanner-api-webapp where it can find this file on your hard drive.  This configuration is the same for both Netbeans and Eclipse, so follow the directions on the [Configuring the opentripplanner-api-webapp](https://github.com/openplans/OpenTripPlanner/wiki/ConfiguringTheWebapp) page, then come back here to get the web server started.
+
+## Starting up and Configuring the Web Server for Hosting OTP - Glassfish
 
 OTP should be easily deployable to either Apache Tomcat 7 or Glassfish once you get to this point.  In the following instructions we focus on step-by-step instructions for Glassfish, since the Eclipse instructions focus on Tomcat.  Glassfish also has enterprise features for high availability and scalability, a web management console, and other features that Tomcat does not, which may be of interest.
 
