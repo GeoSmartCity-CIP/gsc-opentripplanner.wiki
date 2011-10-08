@@ -34,11 +34,13 @@ TODO - insert clone menu item
 
 Then, enter the URL `https://github.com/openplans/OpenTripPlanner.git` (or `ssh://git@github.com/openplans/OpenTripPlanner.git` if you have a personal public key registered at Github).  You'll also need to enter your GitHub username and password here if you want to contribute code back to the project, or just leave them blank for anonymous access.  
 
-TODO - insert entering URL
+TODO - insert image entering URL
 
 Click "Next", then check the "master" branch, and click "Next" again.
 
-Here you will need to select a path to store the cloned repository on your hard drive.  IMPORTANT:  you should choose a folder with as short a path as possible, and WITHOUT any spaces in the folder name.  Otherwise, you'll have problems later when you try to build the project (Netbeans will say it can't find certain files).  The folder we use in the sample below is 'C:\OTPfiles'.  This will create a cloned repository in 'C:\OTPfiles\OpenTripPlanner'.  Now, click "Finish", and wait a while for the code to be downloaded from the Github repository.
+Here you will need to select a path to store the cloned repository on your hard drive.  IMPORTANT:  you should choose a folder with as **short** a path (i.e., closest to the root) as possible, and **WITHOUT** any spaces in the folder name.  Otherwise, you'll have problems later when you try to build the project (Netbeans will say it can't find certain files).  The folder we use in the sample below is 'C:\OTPfiles'.  This will create a cloned repository in 'C:\OTPfiles\OpenTripPlanner'.  Now, click "Finish", and wait a while for the code to be downloaded from the Github repository.
+
+TODO - add image choosing path
 
 After the download is complete, Netbeans will ask you if you want to opened the downloaded projects, and click "Ok".
 
@@ -92,23 +94,29 @@ For opentripplanner-api-webapp, under Properties->Run->Context Path, paste name 
 
 Next, we need to tell Netbeans not to launch the browser for the web API project, since there isn't a page to launch.  To do this, go to the opentripplanner-api-webapp, right-click, and under *Properties->Run* uncheck *Display Browser on Run*.
 
-Now, its finally time to build your projects!  The first time you build everything try to do it on a high-speed internet connection, since Maven will download all the dependencies, which could take a very long time on a low-speed connection.
+You're ready to build your projects, so proceed to the next section.
+
+## Building the source code for the first time
+
+Now, its finally time to build your projects!  
+
+The first time you build everything try to do it on a high-speed internet connection, since Maven will download all the dependencies, which could take a very long time on a low-speed connection.
 
 Go back to the main OpenTripPlanner Maven project at the top of the upper left *Projects* pane, right-click on the main project, and select *Clean & Build*.  This triggers Maven to download all the dependencies for the project, so the first time you run this it will take a while for this step (go grab a snack).  After all Maven dependencies have downloaded, Netbeans will run all the tests to verify everything is set up properly, which also takes a little while.
 
-If all goes well, you'll have a compiled version of OTP when the build completes!
+If all goes well, you'll have a compiled version of OTP when the build completes successfully!  If the build fails, check to be sure you've completed all the above tweaks, including having **no** spaces in the folder name containing OTP on the hard drive, and make sure you're compiling the projects using JDK 1.6 (check via *Properties->Build->Compile*).
 
 Next, you need to get a graph together to give OTP data to route on.
 
 ## Building a graph
 
-You'll need to build a graph to be used in OpenTripPlanner so it has multimodal data to route on.  Go to the [[GraphBuilder]] page to put a graph together, since this is pretty much the same for Netbeans and Eclipse, and then come back here once you have a Graph.obj file to work with.
+You'll need to build a graph to be used in OpenTripPlanner so it has multimodal data for a transportation network.  Go to the [[GraphBuilder]] page to put a graph together, since this is pretty much the same for Netbeans and Eclipse, and then come back here once you have a Graph.obj file to work with.
 
 ## Configuring the opentripplanner-api-webapp
 
-Once you have a Graph.obj for OTP to use for routing, you'll need to tell the opentripplanner-api-webapp where it can find this file on your hard drive.  This configuration is the same for both Netbeans and Eclipse, so follow the directions on the [Configuring the opentripplanner-api-webapp](https://github.com/openplans/OpenTripPlanner/wiki/ConfiguringTheWebapp) page, then come back here to get the web server started.
+Once you have a Graph.obj for OTP to use for routing, you'll need to tell the opentripplanner-api-webapp where it can find this file on your hard drive.  This configuration is the same for both Netbeans and Eclipse, so follow the directions on the [Configuring the opentripplanner-api-webapp](https://github.com/openplans/OpenTripPlanner/wiki/ConfiguringTheWebapp) page, then come back here to get the web server started in Netbeans.
 
-## Starting up and Configuring the Web Server for Hosting OTP - Glassfish
+## Starting up and Configuring the Web Server - Glassfish
 
 OTP should be easily deployable to either Apache Tomcat 7 or Glassfish once you get to this point.  In the following instructions we focus on step-by-step instructions for Glassfish, since the Eclipse instructions focus on Tomcat.  Glassfish also has enterprise features for high availability and scalability, a web management console, and other features that Tomcat does not, which may be of interest.
 
