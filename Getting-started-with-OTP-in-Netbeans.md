@@ -56,12 +56,9 @@ If you expect to submit patches to OTP, please download the GeoTools format spec
 
 You might look at:
 
-TODO - do these next steps for Netbeans
+TODO - modify these next steps for Netbeans
 
  * [[GraphBuilder]] -- you need to build a graph from your transit data
-
- * [[SettingUpATomcatServerInEclipse]] -- then you need to serve the webapps
-
 
 ## Having Problems?
 
