@@ -39,6 +39,7 @@ After the download is complete, Netbeans will ask you if you want to opened the 
 ## Configure Code Style in Netbeans
 
 TODO for Netbeans - below are instructions for Eclipse:
+
 If you expect to submit patches to OTP, please download the GeoTools format specification and apply it to the OTP projects in Eclipse. See the "Code Style" section of the [OTP Developer's Guide](DevelopersGuide) for instructions on how to do this. This will keep code formatting consistent, and improves readabiility by avoiding a mixture of tabs and spaces in the code.
 
 
@@ -47,6 +48,7 @@ If you expect to submit patches to OTP, please download the GeoTools format spec
 You might look at:
 
 TODO - do these next steps for Netbeans
+
  * [[GraphBuilder]] -- you need to build a graph from your transit data
 
  * [[SettingUpATomcatServerInEclipse]] -- then you need to serve the webapps
