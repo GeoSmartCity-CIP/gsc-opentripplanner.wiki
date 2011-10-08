@@ -8,11 +8,11 @@ We recommend that you download and install [JDK 6 (i.e., Java 1.6 development ki
 
 ## Download Netbeans 7.1 beta
 
-Native Git support is new in Netbeans 7.1 beta, so you'll need to grab version 7.1 beta (NOT 7.0.x) from the [Netbeans 7.1 beta download site](http://netbeans.org/community/releases/71/). We have confirmed that OTP works in the complete Netbeans download package (right-most download option that includes all features), but it should work in the Java EE version as well.  Apache Tomcat and Glassfish application servers are both bundled with Netbeans, so you don't need to download these separately.
+Netbeans 7.1 beta is the first version of Netbeans to have native Git support, so you'll need to grab version 7.1 beta (NOT 7.0.x) from the [Netbeans 7.1 beta download site](http://netbeans.org/community/releases/71/). We have confirmed that OTP works in the complete Netbeans download package (right-most download option that includes all features), but it should work in the Java EE version as well.  Apache Tomcat and Glassfish application servers are both bundled with Netbeans, so you don't need to download these separately.
 
 ## Installing Netbeans 7.1 beta
 
-You'll need to choose the "Custom" installation option if you want to install Apache Tomcat 7 along with Netbeans.  By default, only the Glassfish Java Application Server 3.1 will be installed with Netbeans.  OTP can run in both Glassfish and Tomcat 7.
+Double-click on the file you just downloaded, and you'll kick off the install wizard.  You'll need to choose the "Custom" installation option if you want to install Apache Tomcat 7 along with Netbeans.  By default, only the Glassfish Java Application Server 3.1 will be installed with Netbeans.  OTP can run in both Glassfish and Tomcat 7.
 
 Choose to use JDK 6 (default install location of something like "C:\Program Files\Java\jdk1.6.0_22") for Netbeans.  If you accidentally choose JDK 7, don't panic, since you can edit the Netbeans config file after it installed and change the default JDK by opening the file C:\Program Files\NetBeans 7.1 Beta\etc\netbeans.conf, and change to install location of JDK 1.6.
 
@@ -35,6 +35,15 @@ Click "Next", then check the "master" branch, and click "Next" again.
 Here you will need to select a path to store the cloned repository on your hard drive.  IMPORTANT:  you should choose a folder with as short a path as possible, and WITHOUT any spaces in the folder name.  Otherwise, you'll have problems later when you try to build the project (Netbeans will say it can't find certain files).  The folder we use in the sample below is 'C:\OTPfiles'.  This will create a cloned repository in 'C:\OTPfiles\OpenTripPlanner'.  Now, click "Finish", and wait a while for the code to be downloaded from the Github repository.
 
 After the download is complete, Netbeans will ask you if you want to opened the downloaded projects, and click "Ok".
+
+## Modifying a few things for OTP in Netbeans
+
+Once you clone the OTP repository and choose to open downloaded projects, you should see the main OpenTripPlanner maven project in the left pane in Netbeans.  Expand this project node, and "Modules" in the next set of nodes, and you should see the entire set of OTP projects.
+
+TODO - image of OTP Maven projects opened up 
+
+We need to change a few things in the code to make OTP compile without problems in Netbeans.  You'll need to right-click on the "opentripplanner-api-webapp" project, and select "Open Project".  Do the same for "opentripplanner-webapp", and, if you want to build your own graphs, the "opentripplanner-graphbuilder" project as well.
+
 
 ## Configure Code Style in Netbeans
 
