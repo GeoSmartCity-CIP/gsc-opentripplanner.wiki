@@ -90,7 +90,11 @@ Then, switch order of the below elements in web.xml so they match the order belo
 
 Next, we need to make sure that opentripplanner-api-webapp will be deploying to the correct server and the correct context path.
 
-For opentripplanner-api-webapp, under Properties->Run->Context Path, paste name of web project (opentripplanner-api-webapp). You will need to do this for opentripplanner-webapp as well, with opentripplanner-webapp as the Context Path. (otherwise both may deploy to root context path). _(NOTE:  When you get to the step of actually launching the web projects, Netbeans may automatically launch a browser to show you the link, but it may launch to the incorrect URL.  The correct URL is: http://localhost:8080/opentripplanner-webapp/)_
+For opentripplanner-api-webapp, under *Properties->Run->Context Path*, paste name of web project (opentripplanner-api-webapp). You will need to do this for opentripplanner-webapp as well, with *opentripplanner-webapp* as the Context Path (otherwise both may deploy to root context path). The screenshot below shows this.
+
+TODO - image of changing context path
+
+_(NOTE:  When you get to the step of actually launching the web projects, Netbeans may automatically launch a browser to show you the link, but it may launch to the incorrect URL.  The correct URL is: http://localhost:8080/opentripplanner-webapp/)_
 
 Next, we need to tell Netbeans not to launch the browser for the web API project, since there isn't a page to launch.  To do this, go to the opentripplanner-api-webapp, right-click, and under *Properties->Run* uncheck *Display Browser on Run*.
 
