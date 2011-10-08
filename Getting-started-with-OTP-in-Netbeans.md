@@ -46,7 +46,7 @@ Rght-click on the "opentripplanner-api-webapp" project, and select "Open Project
 
 ## Building a graph
 
-You'll need to build a graph to be used in OpenTripPlanner so it has routing information.  Go to the [[GraphBuilder]] page to put a graph together, and then come back here once you have a Graph.obj file to work with.
+You'll need to build a graph to be used in OpenTripPlanner so it has multimodal data to route on.  Go to the [[GraphBuilder]] page to put a graph together, and then come back here once you have a Graph.obj file to work with.
 
 
 ## Modifying a few things for Netbeans
