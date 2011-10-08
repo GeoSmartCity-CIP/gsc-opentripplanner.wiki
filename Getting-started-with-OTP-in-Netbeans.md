@@ -12,15 +12,28 @@ Native Git support is new in Netbeans 7.1 beta, so you'll need to grab version 7
 
 ## Installing Netbeans 7.1 beta
 
-You'll need to choose the "Custom" installation option if you want to install Apache Tomcat 7 along with Netbeans.  By default, Glassfish Java Application Server 3.1 will be installed.
+You'll need to choose the "Custom" installation option if you want to install Apache Tomcat 7 along with Netbeans.  By default, only the Glassfish Java Application Server 3.1 will be installed with Netbeans.  OTP can run in both Glassfish and Tomcat 7.
 
-Choose to use JDK 6 (default install location of something like "C:\Program Files\Java\jdk1.6.0_22") for Netbeans.  If you accidentally choose JDK 7, don't panic, since you can edit the Netbeans config file after it installed and change the default JDK by opening the file C:\Program Files\NetBeans 7.1 Beta\etc\netbeans.conf, and change to path of JDK 1.6.
+Choose to use JDK 6 (default install location of something like "C:\Program Files\Java\jdk1.6.0_22") for Netbeans.  If you accidentally choose JDK 7, don't panic, since you can edit the Netbeans config file after it installed and change the default JDK by opening the file C:\Program Files\NetBeans 7.1 Beta\etc\netbeans.conf, and change to install location of JDK 1.6.
 
-The important thing is that you have Netbeans set up to use JDK 6 before cloning the OTP repository in the next steps.
+The important thing is that you have Netbeans set up to use JDK 6 by default before cloning the OTP repository in the next steps.
 
 ## Clone and Import the OTP Source
 
-OTP is versioned using Git and its build process and dependencies are managed by Maven, but both Git and Maven support is native in Netbeans, so you don't need to install any plugins and we can get straight to grabbing the source code by cloning the OTP Git repository (i.e., copying the OTP repository to your PC).
+OTP is versioned using Git and its build process and dependencies are managed by Maven, but both Git and Maven support is native in Netbeans, so you don't need to install any plugins.  So, we can get straight to grabbing the source code by cloning the OTP Git repository (i.e., copying the OTP repository to your PC).
+
+To clone the Git repository, click on "Team->Git->Clone..." in Netbeans as is shown below.
+
+TODO - insert clone menu item
+
+Then, enter the URL 'https://github.com/openplans/OpenTripPlanner.git' (or 'ssh://git@github.com/openplans/OpenTripPlanner.git' if you have a personal public key registered at Github).  You'll also need to enter your GitHub username and password here if you want to contribute code back to the project, or just leave them blank for anonymous access.  
+
+TODO - insert entering URL
+
+Click "Next", then check the "master" branch, and click "Next" again.
+
+Here you will need to select a path to store the cloned repository on your hard drive.  IMPORTANT:  you should choose a folder with as short a path as possible, and WITHOUT any spaces in the folder name.  Otherwise, you'll have problems later when you try to build the project (Netbeans will say it can't find certain files).  The folder we use in the sample below is 'C:\OTPfiles'.  
+
 
 
 
