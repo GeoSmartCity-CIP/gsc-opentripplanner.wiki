@@ -1,6 +1,12 @@
 # Getting Started with OTP in Netbeans
 
-IMPORTANT CAVEAT: Netbeans 7.1 beta is the first version of Netbeans to have native Git support, and we have *not* yet confirmed the ability to commit, pull, push, or fetch updates to/from Git repos without issues.  However, we *have * confirmed the ability to check out the OTP code in Netbeans and deploy it to Apache Tomcat or Glassfish.  So, if you just want to get an OTP instance up and running quickly, the below instructions should work for you.
+IMPORTANT CAVEAT: 
+
+Netbeans 7.1 beta is the first version of Netbeans to have native Git support, and we have *not* yet confirmed the ability to commit, pull, push, or fetch updates to/from Git repos without issues.  
+
+However, we *have* confirmed the ability to check out the OTP code in Netbeans and deploy it to Apache Tomcat or Glassfish.  
+
+So, if you just want to get an OTP instance up and running quickly, the below instructions should work for you.
 
 ## Prerequisites
 
@@ -82,9 +88,17 @@ Then, switch order of the below elements in web.xml so they match the order belo
 
 Next, we need to make sure that opentripplanner-api-webapp will be deploying to the correct server and the correct context path.
 
-For opentripplanner-api-webapp, under Properties->Run->Context Path, paste name of web project (opentripplanner-api-webapp). You will need to do this for opentripplanner-webapp as well, with opentripplanner-webapp as the Context Path. (otherwise both may deploy to root).  (NOTE:  When you get to the step of actually launching the web projects, Netbeans may automatically launch a browser to show you the link, but it may launch to the incorrect URL.  The correct URL is: http://localhost:8080/opentripplanner-webapp/)
+For opentripplanner-api-webapp, under Properties->Run->Context Path, paste name of web project (opentripplanner-api-webapp). You will need to do this for opentripplanner-webapp as well, with opentripplanner-webapp as the Context Path. (otherwise both may deploy to root context path).  _(NOTE:  When you get to the step of actually launching the web projects, Netbeans may automatically launch a browser to show you the link, but it may launch to the incorrect URL.  The correct URL is: http://localhost:8080/opentripplanner-webapp/)_
 
-For opentripplanner-api-webapp, under *Properties->Run* uncheck "Display Browser on Run*.
+Next, we need to tell Netbeans not to launch the browser for the web API project, since there isn't a page to launch.  To do this, go to the opentripplanner-api-webapp, right-click, and under *Properties->Run* uncheck *Display Browser on Run*.
+
+Now, its finally time to build your projects!  The first time you build everything try to do it on a high-speed internet connection, since Maven will download all the dependencies, which could take a very long time on a low-speed connection.
+
+Go back to the main OpenTripPlanner Maven project at the top of the upper left *Projects* pane, right-click on the main project, and select *Clean & Build*.  This triggers Maven to download all the dependencies for the project, so the first time you run this it will take a while for this step (go grab a snack).  After all Maven dependencies have downloaded, Netbeans will run all the tests to verify everything is set up properly, which also takes a little while.
+
+If all goes well, you'll have a compiled version of OTP when the build completes!
+
+Next, you need to get a graph together to give OTP data to route on.
 
 ## Building a graph
 
@@ -92,9 +106,13 @@ You'll need to build a graph to be used in OpenTripPlanner so it has multimodal 
 
 ## Starting up and Configuring the Web Server - Glassfish
 
-TODO - starting Glassfish
+OTP should be easily deployable to either Apache Tomcat 7 or Glassfish once you get to this point.  In the following instructions we focus on step-by-step instructions for Glassfish, since the Eclipse instructions focus on Tomcat.  Glassfish also has enterprise features for high availability and scalability, a web management console, and other features that Tomcat does not, which may be of interest.
 
-Next, we need to make sure there is enough memory to load the OTP Graph (Graph.obj), which can be a pretty huge file.  We'll Access Glassfish web admin console (“Services” tab and right click on Servers->Glassfish node and select “View Domain Admin Console”.  Click on “Configurations->server-config->JVM arguments” node in left column.  Under “VM Options” tab, find line that has “-Xmx512m” and change to“-Xmx2048m”.  Save the setting with the Save button in upper right hand corner, then click on the “Restart Required” link in the upper left corner of page, then “Restart” button to restart the server with the new memory settings.
+We'll start up Glassfish by going to the *Services* tab in the left main Netbeans pane, and right click on *Servers->Glassfish* node, and click *Start*.  The *Output* pane in the lower-right corner should open up a *Glassfish* tab, and you'll start seeing the server output
+
+TODO - add image of Glassfish startup
+
+Next, we need to make sure there is enough memory to load the OTP Graph file (Graph.obj), which can be a pretty huge file.  We'll access the Glassfish web admin console by going to the *Services* tab in the left main Netbeans pane, and right click on *Servers->Glassfish* node and select “View Domain Admin Console”.  Click on “Configurations->server-config->JVM arguments” node in left column.  Under “VM Options” tab, find line that has “-Xmx512m” and change to“-Xmx2048m”.  Save the setting with the Save button in upper right hand corner, then click on the “Restart Required” link in the upper left corner of page, then “Restart” button to restart the server with the new memory settings.
 
 ## Deploying to the Web Server - Glassfish
 
@@ -103,6 +121,10 @@ Right-click on the opentripplanner-api-webapp project, and click *Run*.  It migh
 After the opentripplanner-api-webapp project deploys successfully, then deploy opentripplanner-webapp.  If all goes well, your OTP instance should be available at http://localhost:8080/opentripplanner-webapp/.
 
 NOTE:  After the projects are deployed, Netbeans may automatically launch a browser to show you the link, but it may launch to the incorrect URL.  The correct URL is: http://localhost:8080/opentripplanner-webapp/)
+
+TODO - insert image of running OTP
+
+Congrats, you're done!
 
 ## Configure Code Style in Netbeans
 
