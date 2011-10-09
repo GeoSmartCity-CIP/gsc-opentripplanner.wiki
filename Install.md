@@ -1,12 +1,17 @@
 ## Installation
 
-*Note: OpenTripPlanner is still very early in its development and is not yet ready for general use. These instructions are geared towards developers who want to set up a development environment using Eclipse. If you'd prefer to work exclusively from the command line, check out [[GettingStartedMaven]].*
+*Note: OpenTripPlanner is still very early in its development and is not yet ready for general use. These instructions are geared towards developers who want to set up a development environment using Eclipse or Netbeans. If you'd prefer to work exclusively from the command line, check out [[GettingStartedMaven]].*
 
 ### Introduction
 
 This set of tutorials is designed to guide you through the process of getting started with OpenTripPlanner. After you have followed these instructions, you will have a development environment for OpenTripPlanner set up and will also be able to do rudimentary multi-modal trip planning using the web UI.
 
+ We currently have two main options for development environments:
 
+*  Eclipse
+*  Netbeans
+
+The majority of developers contributing to the OTP project are using Eclipse, and instructions for Netbeans have only recently been added (early October 2011).  So, if you have a strong preference for Netbeans you can check out what we know so far about OTP and Netbeans in the [Getting Started in Netbeans](https://github.com/openplans/OpenTripPlanner/wiki/Getting-started-with-OTP-in-Netbeans) page.  Otherwise, continue below to use Eclipse.
 
 Most of these instructions are dedicated to getting the various development tools installed and configured properly. If you're an Eclipse wizard or already have some of these tools installed, you'll be able to skip some of these steps. However, unless you have a significant amount of experience developing Java web applications using Eclipse, Maven, and Tomcat, it's recommended that you follow these instructions all the way through to make sure you get set up properly.
 
