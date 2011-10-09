@@ -40,7 +40,7 @@ Click "Next", then check the "master" branch, and click "Next" again.
 
 Here you will need to select a path to store the cloned repository on your hard drive.  IMPORTANT:  you should choose a folder with as **short** a path (i.e., closest to the root) as possible, and **WITHOUT** any spaces in the folder name.  Otherwise, you'll have problems later when you try to build the project (Netbeans will say it can't find certain files).  The folder we use in the sample below is 'C:\OTPfiles'.  This will create a cloned repository in 'C:\OTPfiles\OpenTripPlanner'.  Now, click "Finish", and wait a while for the code to be downloaded from the Github repository.
 
-TODO - add image choosing path
+[[GettingStartedNetbeans/netbeans_cloning_git_repo3.png]]
 
 After the download is complete, Netbeans will ask you if you want to opened the downloaded projects, and click "Ok".
 
@@ -48,7 +48,7 @@ After the download is complete, Netbeans will ask you if you want to opened the 
 
 Once you clone the OTP repository and choose to open downloaded projects, you should see the main OpenTripPlanner maven project in the left pane in Netbeans.  Expand this project node, and "Modules" in the next set of nodes, and you should see the entire set of OTP projects.
 
-TODO - image of OTP Maven projects opened up 
+[[GettingStartedNetbeans/netbeans_main_maven_project.png]]
 
 Rght-click on the "opentripplanner-api-webapp" project, and select "Open Project".  Do the same for "opentripplanner-webapp", and, if you want to build your own graphs, the "opentripplanner-graphbuilder" project as well.  
 
