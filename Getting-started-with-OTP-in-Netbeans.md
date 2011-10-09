@@ -30,11 +30,11 @@ OTP is versioned using Git and its build process and dependencies are managed by
 
 To clone the Git repository, click on "Team->Git->Clone..." in Netbeans as is shown below.
 
-TODO - insert clone menu item
+[[GettingStartedNetbeans/netbeans_cloning_git_repo1.png]]
 
 Then, enter the URL `https://github.com/openplans/OpenTripPlanner.git` (or `ssh://git@github.com/openplans/OpenTripPlanner.git` if you have a personal public key registered at Github).  You'll also need to enter your GitHub username and password here if you want to contribute code back to the project, or just leave them blank for anonymous access.  
 
-TODO - insert image entering URL
+[[GettingStartedNetbeans/netbeans_cloning_git_repo2.png]]
 
 Click "Next", then check the "master" branch, and click "Next" again.
 
