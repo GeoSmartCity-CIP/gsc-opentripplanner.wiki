@@ -32,15 +32,18 @@ To clone the Git repository, click on "Team->Git->Clone..." in Netbeans as is sh
 
 [[GettingStartedNetbeans/netbeans_cloning_git_repo1.png]]
 
+
 Then, enter the URL `https://github.com/openplans/OpenTripPlanner.git` (or `ssh://git@github.com/openplans/OpenTripPlanner.git` if you have a personal public key registered at Github).  You'll also need to enter your GitHub username and password here if you want to contribute code back to the project, or just leave them blank for anonymous access.  
 
 [[GettingStartedNetbeans/netbeans_cloning_git_repo2.png]]
+
 
 Click "Next", then check the "master" branch, and click "Next" again.
 
 Here you will need to select a path to store the cloned repository on your hard drive.  IMPORTANT:  you should choose a folder with as **short** a path (i.e., closest to the root) as possible, and **WITHOUT** any spaces in the folder name.  Otherwise, you'll have problems later when you try to build the project (Netbeans will say it can't find certain files).  The folder we use in the sample below is 'C:\OTPfiles'.  This will create a cloned repository in 'C:\OTPfiles\OpenTripPlanner'.  Now, click "Finish", and wait a while for the code to be downloaded from the Github repository.
 
 [[GettingStartedNetbeans/netbeans_cloning_git_repo3.png]]
+
 
 After the download is complete, Netbeans will ask you if you want to opened the downloaded projects, and click "Ok".
 
@@ -60,6 +63,8 @@ We need to change a few things in the code to make OTP compile without problems 
 
 First, we need to edit *opentripplanner-api-webapp->enunciate.xml*.  To do this, switch to the *Files* tab that is next to the *Projects* tab where you see your OTP projects.  The *Files* tab let's you see files that don't show up in the *Projects* tab.  Drill down in the *opentripplanner-api-webapp* project structure until you find *enunciate.xml*.  Double-click to open the file.
 
+[[GettingStartedNetbeans/netbeans_modify_enunciate.png]]
+
 Change:
 
 `<docs title="OpenTripPlanner API"
@@ -70,15 +75,14 @@ To:
 `<docs title="OpenTripPlanner API"
       	base="/src/main/resources/docs-theme"/>`
 
-TODO - insert image of changing enunciate.xml
-
 Then, switch back to the main *Projects* tab.
 
 Next, we need to edit the web.xml for opentripplanner-api-webapp to make the project deploy correctly to Apache 7 and Glassfish.
 
 Drill down into the opentripplanner-api-webapp project under *Web Pages->WEB-INF* to find web.xml, and double-click to open the file.  
 
-TODO - insert image of web.xml file
+[[GettingStartedNetbeans/netbeans_modify_webxml.png]]
+
 
 Then, switch order of the below elements in web.xml so they match the order below:
 
