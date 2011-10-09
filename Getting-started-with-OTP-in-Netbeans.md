@@ -84,7 +84,7 @@ Drill down into the opentripplanner-api-webapp project under *Web Pages->WEB-INF
 [[GettingStartedNetbeans/netbeans_modify_webxml.png]]
 
 
-Then, switch order of the below elements in web.xml so they match the order below:
+Then, switch order of the below elements in web.xml so they match the order below (same order as in above screenshot):
 
  `<init-param>                 
  <param-name>com.sun.jersey.config.property.packages</param-name>
