@@ -158,7 +158,7 @@ To deploy the web API project to Glassfish, right-click on the opentripplanner-a
 
 After the opentripplanner-api-webapp project deploys successfully, then deploy opentripplanner-webapp.  If all goes well, your OTP instance should be available at http://localhost:8080/opentripplanner-webapp/.
 
-NOTE:  After the projects are deployed, Netbeans may automatically launch a browser to show you the link, but it may launch to the incorrect URL.  The correct URL is: http://localhost:8080/opentripplanner-webapp/)
+_NOTE:  After the projects are deployed, Netbeans may automatically launch a browser to show you the link, but it may launch to the incorrect URL.  The correct URL is: http://localhost:8080/opentripplanner-webapp/)_
 
 TODO - insert image of running OTP
 
