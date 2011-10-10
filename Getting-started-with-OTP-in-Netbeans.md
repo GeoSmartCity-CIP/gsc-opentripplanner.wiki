@@ -61,7 +61,9 @@ Don't build the projects yet, since we need to change a few things next, as disc
 
 We need to change a few things in the code to make OTP compile without problems in Netbeans.
 
-First, we need to edit *opentripplanner-api-webapp->enunciate.xml*.  To do this, switch to the *Files* tab that is next to the *Projects* tab where you see your OTP projects.  The *Files* tab let's you see files that don't show up in the *Projects* tab.  Drill down in the *opentripplanner-api-webapp* project structure until you find *enunciate.xml*.  Double-click to open the file.
+First, we need to edit *opentripplanner-api-webapp->enunciate.xml*.  
+
+To do this, switch to the *Files* tab that is next to the *Projects* tab where you see your OTP projects.  The *Files* tab let's you see files that don't show up in the *Projects* tab.  Drill down in the *opentripplanner-api-webapp* project structure until you find *enunciate.xml*.  Double-click to open the file.
 
 [[GettingStartedNetbeans/netbeans_modify_enunciate.png]]
 
