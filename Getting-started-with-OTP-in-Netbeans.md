@@ -96,7 +96,7 @@ Then, switch order of the below elements in web.xml so they match the order belo
  <param-value>com.sun.jersey.samples.jsonfromjaxb</param-value>
  </init-param>`
 
-Next, we need to make sure that opentripplanner-api-webapp will be deploying to the correct server and the correct context path.
+Next, we need to make sure that opentripplanner-api-webapp will be deploying to the correct context path.
 
 For opentripplanner-api-webapp, under *Properties->Run->Context Path*, paste name of web project (opentripplanner-api-webapp). You will need to do this for opentripplanner-webapp as well, with *opentripplanner-webapp* as the Context Path (otherwise both may deploy to root context path). The screenshot below shows this.
 
@@ -114,7 +114,11 @@ Now, its finally time to build your projects!
 
 The first time you build everything try to do it on a high-speed internet connection, since Maven will download all the dependencies, which could take a very long time on a low-speed connection.
 
-Go back to the main OpenTripPlanner Maven project at the top of the upper left *Projects* pane, right-click on the main project, and select *Clean & Build*.  This triggers Maven to download all the dependencies for the project, so the first time you run this it will take a while for this step (go grab a snack).  After all Maven dependencies have downloaded, Netbeans will run all the tests to verify everything is set up properly, which also takes a little while.
+Go back to the main OpenTripPlanner Maven project at the top of the upper left *Projects* pane, right-click on the main project, and select *Clean & Build*.  
+
+TODO - insert image of clean & build for main OTP maven project
+
+This triggers Maven to download all the dependencies for the project, so the first time you run this it will take a while for this step (go grab a snack).  After all Maven dependencies have downloaded, Netbeans will run all the tests to verify everything is set up properly, which also takes a little while.
 
 If all goes well, you'll have a compiled version of OTP when the build completes successfully!  If the build fails, check to be sure you've completed all the above tweaks, including having **no** spaces in the folder name containing OTP on the hard drive, and make sure you're compiling the projects using JDK 1.6 (check via *Properties->Build->Compile*).  If you're still having problems, check out our [[Troubleshooting]] page.
 
@@ -130,7 +134,9 @@ Once you have a Graph.obj for OTP to use for routing, you'll need to tell the op
 
 ## Starting up and Configuring the Web Server - Glassfish
 
-OTP should be easily deployable to either Apache Tomcat 7 or Glassfish once you get to this point.  In the following instructions we focus on step-by-step instructions for Glassfish, since the Eclipse instructions focus on Tomcat.  Glassfish also has enterprise features for high availability and scalability, a web management console, and other features that Tomcat does not, which may be of interest.
+OTP should be easily deployable to either Apache Tomcat 7 or Glassfish once you get to this point.  Before starting the server, you may want to re-build the projects again (click main OpenTripPlanner maven project at top of left panel, right-click, *Clean and Rebuild*) before starting the server to make sure all your above changes have been included in the current build.
+
+In the following instructions we focus on step-by-step instructions for Glassfish, since the Eclipse instructions focus on Tomcat.  Glassfish also has enterprise features for high availability and scalability, a web management console, and other features that Tomcat does not, which may be of interest.
 
 We'll start up Glassfish by going to the *Services* tab in the left main Netbeans pane, and right click on *Servers->Glassfish* node, and click *Start*.  The *Output* pane in the lower-right corner should open up a *Glassfish* tab, and you'll start seeing the server output
 
