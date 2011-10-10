@@ -102,9 +102,7 @@ For opentripplanner-api-webapp, under *Properties->Run->Context Path*, paste nam
 
 TODO - image of changing context path
 
-_(NOTE:  When you get to the step of actually launching the web projects, Netbeans may automatically launch a browser to show you the link, but it may launch to the incorrect URL.  The correct URL is: http://localhost:8080/opentripplanner-webapp/)_
-
-Next, we need to tell Netbeans not to launch the browser for the web API project, since there isn't a page to launch.  To do this, go to the opentripplanner-api-webapp, right-click, and under *Properties->Run* uncheck *Display Browser on Run*.
+Next, we need to tell Netbeans not to launch the browser for the pentripplanner-api-webapp project, since there isn't a page to launch.  To do this, go to the opentripplanner-api-webapp, right-click, and under *Properties->Run* uncheck *Display Browser on Run*.
 
 You're ready to build your projects, so proceed to the next section.
 
@@ -142,7 +140,9 @@ We'll start up Glassfish by going to the *Services* tab in the left main Netbean
 
 TODO - add image of Glassfish startup
 
-Next, we need to make sure there is enough memory to load the OTP Graph file (Graph.obj), which can be a pretty huge file.  We'll access the Glassfish web admin console by going to the *Services* tab in the left main Netbeans pane, and right click on *Servers->Glassfish* node and select “View Domain Admin Console”.  Click on “Configurations->server-config->JVM arguments” node in left column.  Under “VM Options” tab, find line that has “-Xmx512m” and change to“-Xmx2048m”.  
+Next, we need to make sure there is enough memory to load the OTP Graph file (Graph.obj), which can be a pretty huge file.  We'll access the Glassfish web admin console by going to the *Services* tab in the left main Netbeans pane, and right click on *Servers->Glassfish* node and select “View Domain Admin Console”.  This will launch your browser to the web admin page.
+
+In the Glassfish Domain Admin Console in your browser, click on “Configurations->server-config->JVM arguments” node in left column.  Under “VM Options” tab, find line that has “-Xmx512m” and change to“-Xmx2048m”.  
 
 TODO - insert image of Glassfish admin console
 
