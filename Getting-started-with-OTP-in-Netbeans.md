@@ -164,9 +164,11 @@ Congrats, you're done!
 
 ### Configure Code Style in Netbeans
 
-TODO - need to add code style instructions for Netbeans - below are instructions for Eclipse:
+If you expect to submit patches to OTP, please download the GeoTools format specification and apply it to the OTP projects in Netbeans.
 
-If you expect to submit patches to OTP, please download the GeoTools format specification and apply it to the OTP projects in Eclipse. See the "Code Style" section of the [OTP Developer's Guide](DevelopersGuide) for instructions on how to do this. This will keep code formatting consistent, and improves readability by avoiding a mixture of tabs and spaces in the code.
+TODO - need to add code style instructions for Netbeans
+
+This will keep code formatting consistent, and improves readability by avoiding a mixture of tabs and spaces in the code.
 
 ## Having Problems?
 
