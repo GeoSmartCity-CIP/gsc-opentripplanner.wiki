@@ -100,11 +100,13 @@ Then, switch order of the below elements in web.xml so they match the order belo
 
 Next, we need to make sure that opentripplanner-api-webapp will be deploying to the correct context path.
 
-For opentripplanner-api-webapp, under *Properties->Run->Context Path*, paste name of web project (opentripplanner-api-webapp). You will need to do this for opentripplanner-webapp as well, with *opentripplanner-webapp* as the Context Path (otherwise both may deploy to root context path). The screenshot below shows this.
+For opentripplanner-api-webapp, under *Properties->Run->Context Path*, paste */opentripplanner-api-webapp*. The screenshot below shows this.
 
-TODO - image of changing context path
+[[GettingStartedNetbeans/netbeans_modify_context_path.png]]
 
-Next, we need to tell Netbeans not to launch the browser for the pentripplanner-api-webapp project, since there isn't a page to launch.  To do this, go to the opentripplanner-api-webapp, right-click, and under *Properties->Run* uncheck *Display Browser on Run*.
+You will need to change the context path for *opentripplanner-webapp* as well (*Properties->Run->Context Path* in that project), with */opentripplanner-webapp* as the Context Path (otherwise both may deploy to root context path). 
+
+Next, we need to tell Netbeans not to launch the browser for the *opentripplanner-api-webapp project*, since there isn't a page to launch.  To do this, go to the opentripplanner-api-webapp, right-click, and under *Properties->Run* uncheck *Display Browser on Run*.
 
 You're ready to build your projects, so proceed to the next section.
 
@@ -116,7 +118,7 @@ The first time you build everything try to do it on a high-speed internet connec
 
 Go back to the main OpenTripPlanner Maven project at the top of the upper left *Projects* pane, right-click on the main project, and select *Clean & Build*.  
 
-TODO - insert image of clean & build for main OTP maven project
+[[GettingStartedNetbeans/netbeans_clean_and_build.png]]
 
 This triggers Maven to download all the dependencies for the project, so the first time you run this it will take a while for this step (go grab a snack).  After all Maven dependencies have downloaded, Netbeans will run all the tests to verify everything is set up properly, which also takes a little while.
 
@@ -138,11 +140,11 @@ OTP should be easily deployable to either Apache Tomcat 7 or Glassfish once you 
 
 In the following instructions we focus on step-by-step instructions for Glassfish, since the Eclipse instructions focus on Tomcat.  Glassfish also has enterprise features for high availability and scalability, a web management console, and other features that Tomcat does not, which may be of interest.
 
-We'll start up Glassfish by going to the *Services* tab in the left main Netbeans pane, and right click on *Servers->Glassfish* node, and click *Start*.  The *Output* pane in the lower-right corner should open up a *Glassfish* tab, and you'll start seeing the server output
+We'll start up Glassfish by going to the *Services* tab in the left main Netbeans pane, and right click on *Servers->Glassfish* node, and click *Start*.  The *Output* pane in the lower-right corner should open up a *Glassfish* tab, and you'll start seeing the server output, as shown below.
 
-TODO - add image of Glassfish startup
+[[GettingStartedNetbeans/netbeans_starting_glassfish.png]]
 
-Next, we need to make sure there is enough memory to load the OTP Graph file (Graph.obj), which can be a pretty huge file.  We'll access the Glassfish web admin console by going to the *Services* tab in the left main Netbeans pane, and right click on *Servers->Glassfish* node and select “View Domain Admin Console”.  This will launch your browser to the web admin page.
+Next, we need to make sure there is enough memory to load the OTP Graph file (Graph.obj), which can be a pretty huge file.  We'll access the Glassfish web admin console by going to the *Services* tab in the left main Netbeans pane, and right click on *Servers->Glassfish* node and select *View Domain Admin Console*.  This will launch your browser to the web admin page.
 
 In the Glassfish Domain Admin Console in your browser, click on “Configurations->server-config->JVM arguments” node in left column.  Under “VM Options” tab, find line that has “-Xmx512m” and change to“-Xmx2048m”.  
 
