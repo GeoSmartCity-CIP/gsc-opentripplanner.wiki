@@ -166,7 +166,7 @@ After the opentripplanner-api-webapp project deploys successfully, then deploy o
 
 _NOTE:  After the projects are deployed, Netbeans may automatically launch a browser to show you the link, but it may launch to the incorrect URL.  The correct URL is: http://localhost:8080/opentripplanner-webapp/)_
 
-TODO - insert image of running OTP
+[[GettingStartedNetbeans/netbeans_otp_running.png]]
 
 Congrats, you're done!
 
