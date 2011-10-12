@@ -144,21 +144,25 @@ We'll start up Glassfish by going to the *Services* tab in the left main Netbean
 
 [[GettingStartedNetbeans/netbeans_starting_glassfish.png]]
 
-Next, we need to make sure there is enough memory to load the OTP Graph file (Graph.obj), which can be a pretty huge file.  We'll access the Glassfish web admin console by going to the *Services* tab in the left main Netbeans pane, and right click on *Servers->Glassfish* node and select *View Domain Admin Console*.  This will launch your browser to the web admin page.
+Note that the web applications will deploy to port 8080 by default, and the Glassfish web admin console (which you'll access in the next step) is available at port 4848 by default.
 
-In the Glassfish Domain Admin Console in your browser, click on “Configurations->server-config->JVM arguments” node in left column.  Under “VM Options” tab, find line that has “-Xmx512m” and change to“-Xmx2048m”.  
+Next, we need to make sure there is enough memory to load the OTP Graph file (Graph.obj), which can be a pretty huge file.  We'll access the Glassfish web admin console by going to the *Services* tab in the left main Netbeans pane, and right click on *Servers->Glassfish* node and select *View Domain Admin Console*.  This will launch your browser to the web admin page, which will take a few moments to load.
 
-TODO - insert image of Glassfish admin console
+In the Glassfish Domain Admin Console in your browser, click on “Configurations->server-config->JVM arguments” node in left column.  Under “VM Options” tab, find line that has “-Xmx512m” and change to“-Xmx2048m”, as shown below.
 
-Save the setting with the Save button in upper right hand corner, then click on the “Restart Required” link in the upper left corner of page, then “Restart” button to restart the server with the new memory settings.
+[[GettingStartedNetbeans/netbeans_changing_glassfish_vm_memory.png]]
+
+Save the setting with the *Save* button in upper right hand corner of the same panel, then click on the “Restart Required” link in the upper left corner of page, then “Restart” button to restart the server with the new memory settings.  Be patient while it takes a minute to restart.
+
+Now, we're ready to deploy the OTP web apps to Glassfish, which we'll do in the next steps.
 
 ## Deploying to the Web Server - Glassfish
 
-Before deploying the web projects to Glassfish, you need to tell Netbeans that Glassfish should be the target for running opentripplanner-api-webapp and opentripplanner-webapp.  To do this, for each project right-click and go to *Run* and select *Glassfish* in the *Server* combo box.
+To deploy the OTP web app projects to Glassfish, you need to tell Netbeans that Glassfish should be the target for running opentripplanner-api-webapp and opentripplanner-webapp.  To do this, for each project right-click and go to *Run* and select *Glassfish* in the *Server* combo box.
 
 To deploy the web API project to Glassfish, right-click on the opentripplanner-api-webapp project, and click *Run*.  It might take some time for the app to deploy, since it needs to load up the graph.  
 
-After the opentripplanner-api-webapp project deploys successfully, then deploy opentripplanner-webapp.  If all goes well, your OTP instance should be available at http://localhost:8080/opentripplanner-webapp/.
+After the opentripplanner-api-webapp project deploys successfully, then deploy opentripplanner-webapp.  If all goes well, your OTP instance should be available at _http://localhost:8080/opentripplanner-webapp/_.
 
 _NOTE:  After the projects are deployed, Netbeans may automatically launch a browser to show you the link, but it may launch to the incorrect URL.  The correct URL is: http://localhost:8080/opentripplanner-webapp/)_
 
