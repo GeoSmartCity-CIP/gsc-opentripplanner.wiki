@@ -28,6 +28,8 @@ Speed-Up Techniques for Dijkstra’s Algorithm. (2008)
 
 - Delling, Daniel. Time-Dependent SHARC-Routing. (2008)
 
+- Goldberg, Kaplan, and Werneck. Reach for A∗: Efficient Point-to-Point Shortest Path Algorithms
+http://avglab.com/andrew/pub/msr-tr-2005-132.pdf
 
 ## Multi-objective Pareto Shortest Paths
 
