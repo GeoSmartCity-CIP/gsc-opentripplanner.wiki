@@ -2,7 +2,7 @@
 
 This is a list of articles, dissertations, and books that have inspired and informed both the existing OTP routing engine and some ongoing experiments. 
 
-Currently, OTP uses a single time-dependent (as opposed to time-expanded) graph that contains both street and transit networks. Walk-only and bicycle-only trips are generally planned using the A* algorithm with a Euclidean heuristic or contraction hierarchies. Walk+Transit or Bike+Transit trips are planned using a variant of the NAMOA* algorithm with the Tung-Chew (aggregate weight lower bound graph) heuristic for queue ordering. The alternate "weight table" heuristic is equivalent to a partially precomputed Tung-Chew heuristic with a table of shortcuts through the transit network. Core contraction hierarchies are also an option if edge weights are non-variable, but the recent addition of user-specified (bike) routing options interferes with contraction.
+Currently, OTP uses a single time-dependent (as opposed to time-expanded) graph that contains both street and transit networks. Walk-only and bicycle-only trips are generally planned using the A* algorithm with a Euclidean heuristic or contraction hierarchies. Walk+Transit or Bike+Transit trips are planned using a variant of the MOA* algorithm with epsilon-dominance for path pruning and the Tung-Chew heuristic (a graph providing a lower bound on aggregate weight) for queue ordering. The alternate "weight table" heuristic is equivalent to a partially precomputed Tung-Chew heuristic with a table of shortcuts through the transit network. Core contraction hierarchies are also an option if edge weights are non-variable, but the recent addition of user-specified (bike) routing options interferes with contraction.
 
 Please feel free to add references or summaries!
 
@@ -44,6 +44,9 @@ Speed-Up Techniques for Dijkstra’s Algorithm. (2008)
 
 - Machuca, Mandow and Pérez de la Cruz. Evaluation of Heuristic Functions for Bicriterion Shortest Path Problems. (2009)
 <BR>Evaluates heuristics from Tung & Chew (1992) versus lexicographical ordering of priority queue.
+
+- Perny and Spanjaard. Near Admissible Algorithms for Multiobjective Search. (2009)
+<BR>Discusses relaxed Pareto dominance (Epsilon-dominance) and its use in Multi-objective A*. This a scheme for approximating the entire pareto-optimal solution set that allows time and space complexity polynomial in the number of nodes.
 
 - Tung and Chew. A multicriteria Pareto-optimal path algorithm. (1992)
 
