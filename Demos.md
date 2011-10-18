@@ -1,6 +1,7 @@
 ## In Production 
 #### public use as a trip planning tool
  * [Valencia, Span](http://beta.emtvalencia.es/geoportal/?lang=en_otp)
+ * [Portland, OR -- TriMet Regional Trip Planner (RTP)](http://rtp.trimet.org)
 
 ## Technical Preview
 #### caveats regarding use as a trip planning resource
