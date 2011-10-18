@@ -30,6 +30,8 @@ The intent of this 5 minute lesson is for you to build your own Graph.obj, first
 
  1. bin/startup.sh (or bin\startup.bat for Windows users), then open  http://localhost:8080/opentripplanner-webapp in a web browser to see OTP route around your new graph...
 
+    NOTE: if you're running on Tomcat 7.0.x you'll need to edit the web.xml. See: https://github.com/openplans/OpenTripPlanner/issues/403
+
  1. See [[GraphStructure]] and [[GraphBuilder]] for more information on content and configuration of Graph.obj
 
 ***
