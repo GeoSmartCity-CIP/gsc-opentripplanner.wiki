@@ -65,7 +65,7 @@ First, we need to edit *opentripplanner-api-webapp->enunciate.xml*.
 
 To do this, switch to the *Files* tab that is next to the *Projects* tab where you see your OTP projects.  The *Files* tab let's you see files that don't show up in the *Projects* tab.  Drill down in the *opentripplanner-api-webapp* project structure until you find *enunciate.xml*.  Double-click to open the file.
 
-[[GettingStartedNetbeans/netbeans_modify_enunciate.png]]
+[[GettingStartedNetbeans/netbeans_modify_enunciate_relative.png]]
 
 Change:
 
