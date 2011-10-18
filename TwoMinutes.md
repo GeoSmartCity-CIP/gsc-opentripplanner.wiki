@@ -18,6 +18,8 @@ Intent is to get OTP running on your system with pre-built binaries and data (fo
 
  1. bin/start-server.sh (or bin\start-server.bat for Windows users)
 
+    NOTE: if you're running on Tomcat 7.0.x you'll need to edit the web.xml. See: <https://github.com/openplans/OpenTripPlanner/issues/403>
+
  1. Open http://localhost:8080/opentripplanner-webapp in a web browser.
 
  1. You will need a http://java.com environment installed on your computer (java is usually installed on most PCs and Macs).
