@@ -75,7 +75,7 @@ Change:
 To:
 
 `<docs title="OpenTripPlanner API"
-      	base="/src/main/resources/docs-theme"/>`
+      	base="src/main/resources/docs-theme"/>`
 
 Then, switch back to the main *Projects* tab.
 
