@@ -75,7 +75,7 @@ Change:
 To:
 
 `<docs title="OpenTripPlanner API"
-      	base="/src/main/resources/docs-theme"/>`
+      	base="src/main/resources/docs-theme"/>`
 
 Then, switch back to the main *Projects* tab.
 
@@ -158,15 +158,15 @@ Now, we're ready to deploy the OTP web apps to Glassfish, which we'll do in the 
 
 ## Deploying to the Web Server - Glassfish
 
-To deploy the OTP web app projects to Glassfish, you need to tell Netbeans that Glassfish should be the target for running opentripplanner-api-webapp and opentripplanner-webapp.  To do this, for each project right-click and go to *Run* and select *Glassfish* in the *Server* combo box.
+To deploy the OTP web app projects to Glassfish, you need to tell Netbeans that Glassfish should be the target for running opentripplanner-api-webapp and opentripplanner-webapp.  To do this, for each project right-click and go to *Properties*, then the *Run* node and select *Glassfish* in the *Server* combo box.
 
 To deploy the web API project to Glassfish, right-click on the opentripplanner-api-webapp project, and click *Run*.  It might take some time for the app to deploy, since it needs to load up the graph.  
 
-After the opentripplanner-api-webapp project deploys successfully, then deploy opentripplanner-webapp.  If all goes well, your OTP instance should be available at _http://localhost:8080/opentripplanner-webapp/_.
+After the opentripplanner-api-webapp project deploys successfully, then deploy opentripplanner-webapp using the same process.  If all goes well, your OTP instance should be available at _http://localhost:8080/opentripplanner-webapp/_.
 
 _NOTE:  After the projects are deployed, Netbeans may automatically launch a browser to show you the link, but it may launch to the incorrect URL.  The correct URL is: http://localhost:8080/opentripplanner-webapp/)_
 
-TODO - insert image of running OTP
+[[GettingStartedNetbeans/netbeans_otp_running.png]]
 
 Congrats, you're done!
 

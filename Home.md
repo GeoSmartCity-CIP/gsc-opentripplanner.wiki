@@ -69,7 +69,8 @@ To create a local copy of the repository, use the following command:
      - `#opentripplanner` on Freenode
      - You can connect using your favorite IRC client or [chat through the web](http://webchat.freenode.net/?channels=opentripplanner) (just enter a username and click *Connect*)
      - Check out and contribute to [future ideas for the software](http://opentripplanner.org/wiki/Ideas)
-
+ * [[RoutingBibliography]] articles that have informed development of the OTP routing engine.
+ * [[AnalyticsBibliography]] articles on non-passenger-facing applications of multi-modal routing engines (including OTP) in urban planning, public policy, and the social sciences. 
 
 ## Contact Info
 
