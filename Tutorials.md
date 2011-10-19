@@ -14,6 +14,8 @@ A list of all tutorials for developing and using OpenTripPlanner
 
  * [[GettingStartedMaven]] - Working with the OTP code using Maven
 
+ * [[Getting-started-with-OTP-in-Netbeans]] - Working with the OTP code using Netbeans
+
  * [[SettingUpATomcatServerInEclipse]] - Directions for setting up a Tomcat server within Eclipse
 
 
