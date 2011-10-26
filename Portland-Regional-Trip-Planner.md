@@ -2,7 +2,7 @@ On October 15, 2011, [TriMet](http://www.trimet.org) formally launched the Portl
 
 ### New Features Introduced
 
-<img src="https://github.com/openplans/OpenTripPlanner/wiki/October-2011-TriMet-Beta-Launch/features.png">
+<img src="https://github.com/openplans/OpenTripPlanner/wiki/Portland-Regional-Trip-Planner/features.png">
 
 ### OTP Benefits
 
