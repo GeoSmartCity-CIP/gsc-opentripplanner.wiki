@@ -7,7 +7,7 @@ Following are known deployments of OTP in an agency-sponsored production capacit
 
 ## Technical Preview / Demo
 
-Following are known deployments of OTP in a demonstration capacity. These applications should not be assumed to be suitable for actual trip planning use.
+Following are known deployments of OTP in a demonstration capacity. Caveats/disclaimers my apply regarding their use for actual on-the-ground trip planning; consult individual sites for details.
 
  * [**New York City, USA**: subway and system map demo](http://demo.opentripplanner.org)
  * [**Ottawa, Canada**: Green Trip Planner](http://athabasca.uwaterloo.ca/greentripplanner/)
@@ -17,7 +17,7 @@ Following are known deployments of OTP in a demonstration capacity. These applic
  * [**Bilboa, Spain**: Ingartek](http://www.ingartek.com/opentripplanner-webapp/)
  * [**Granada, Spain**](http://www.ingartek.com/otp-granada)
      - [Video: Consorcio de Transporte Metropolitano del Área de Granada](http://www.ctagr.com) (CTAGR)
- * [**Gipuzkoa, Spain** (Android app using OTP routing engine](http://mugipuzkoa.com/gipuzkoatransit-en)
+ * [**Gipuzkoa, Spain** (Android app using OTP routing engine)](http://mugipuzkoa.com/gipuzkoatransit-en)
  * [**Dublin, Ireland**: Smartrip](http://www.smartrip.ie)
  * [**Budapest, Hungary**](http://otp.flaktack.net)
  * [**Tampa, Florida, USA**: University of South Florida's (USF) Center for Urban Transportation Research (CUTR) demo](http://opentripplanner.usf.edu/)
