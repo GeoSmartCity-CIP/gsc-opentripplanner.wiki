@@ -4,6 +4,8 @@ Following are known deployments of OTP in an agency-sponsored production capacit
 
  * [**Portland, Oregon, USA** -- TriMet Regional Trip Planner (RTP)](http://rtp.trimet.org)
  * [**Valencia, Spain**](http://beta.emtvalencia.es/geoportal/?lang=en_otp)
+ * [**Poznan, Poland** -- Urban Transport Authority in Poznan (ZTM Poznan)](http://ztm.poznan.pl/planer)
+ * [**Lublin, Poland** -- Urban Transport Authority in Poznan (ZTM Lublin)](http://lublin.iplaner.pl)
 
 ## Technical Preview / Demo
 
@@ -12,7 +14,7 @@ Following are known deployments of OTP in a demonstration capacity. Caveats/disc
  * [**New York City, USA**: subway and system map demo](http://demo.opentripplanner.org)
  * [**Ottawa, Canada**: Green Trip Planner](http://athabasca.uwaterloo.ca/greentripplanner/)
  * [**Pune, India**: Bus Guide](http://punebusguide.org/guide/)
- * [**Poznan, Poland**](http://iplaner.pl/iPlaner2/)
+ * [**Poznan, Poland**](http://poznan.iplaner.pl)
      - [Video demo of Poznan's trip planner (with custom user interface)](http://goeuropa.eu/iplaner2)
  * [**Bilboa, Spain**: Ingartek](http://www.ingartek.com/opentripplanner-webapp/)
  * [**Granada, Spain**](http://www.ingartek.com/otp-granada)
