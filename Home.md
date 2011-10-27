@@ -10,8 +10,6 @@ _(Looking for information on OpenTripPlanner for your agency?  Then visit [OpenT
 
  * The [Portland Regional Trip Planner](http://rtp.trimet.org) launched October 15! Read [more about the project](https://github.com/openplans/OpenTripPlanner/wiki/Portland-Regional-Trip-Planner), and see also TriMet's 2009-2011 [OTP Final Report](https://github.com/openplans/OpenTripPlanner/wiki/Reports/OTP%20Final%20Report%20-%20Metro%202009-2011%20RTO%20Grant.pdf).
 
- * Please join us for a [Follow-Up Webinar](https://github.com/openplans/OpenTripPlanner/wiki/October-26-2011-Webinar) on October 26 to discuss the Portland RTP launch, progress since the July workshop, and future project directions.
- 
  * For project priorities during Q3 2011, see the [Three-Month Roadmap](https://docs.google.com/document/pub?id=1ZeH4VNLfh-GnDNznpR6UYj9EyEgohVCIEJh35QwjS40)
 
  * See schedule/notes for our [[Weekly Check-In Discussions]], held Thursdays at 1:30pm EDT (13:30 GMT-4) 
