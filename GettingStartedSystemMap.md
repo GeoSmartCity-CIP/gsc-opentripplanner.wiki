@@ -106,4 +106,4 @@ Beyond that, there are many more features that could be added. Accessibility inf
 
 
 
-Further development of system map would be helped by some kind of in-browser vector graphic rendering: [DisplayingVectorGraphics]
+Further development of system map would be helped by some kind of in-browser vector graphic rendering: [DisplayingVectorGraphics](https://github.com/openplans/OpenTripPlanner/wiki/DisplayingVectorGraphics)
