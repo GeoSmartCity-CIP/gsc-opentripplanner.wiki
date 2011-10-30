@@ -1,6 +1,6 @@
 ### Graph Structure
 
-Street and transport networks are represented in OTP using [graphs](http://en.wikipedia.org/wiki/Graph_(mathematics)). The purpose of this page is to explain how vertices (aka nodes) and edges are arranged to allow finding optimal paths through a complex transportation system.
+Street and transport networks are represented in OTP using [graphs](http://en.wikipedia.org/wiki/Graph_%28mathematics%29). The purpose of this page is to explain how vertices (aka nodes) and edges are arranged to allow finding optimal paths through a complex transportation system.
 
 ![image](https://github.com/openplans/OpenTripPlanner/wiki/GraphStructure/transit_graph.png)
 
