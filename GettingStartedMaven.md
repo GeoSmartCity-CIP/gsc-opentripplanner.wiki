@@ -8,9 +8,7 @@ Maven is a command-line tool for building Java projects.  Start by making sure y
 
 If you'd like to build, deploy, and try out the trip planner locally without using Eclipse or reading lots of documentation, run the following:
 
-
-
-svn co https://svn.opentripplanner.org/trunk opentripplanner
+git clone git://github.com/openplans/OpenTripPlanner.git
 
 cd opentripplanner
 
