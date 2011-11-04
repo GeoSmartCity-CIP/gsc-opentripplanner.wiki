@@ -9,7 +9,7 @@ Following are known deployments of OTP in an agency-sponsored production capacit
 
 ## Technical Preview / Demo
 
-Following are known deployments of OTP in a demonstration capacity. Caveats/disclaimers my apply regarding their use for actual on-the-ground trip planning; consult individual sites for details.
+Following are known deployments of OTP in a demonstration capacity. Caveats/disclaimers may apply regarding their use for actual on-the-ground trip planning; consult individual sites for details.
 
  * [**New York City, USA**: subway and system map demo](http://demo.opentripplanner.org)
  * [**Ottawa, Canada**: Green Trip Planner](http://athabasca.uwaterloo.ca/greentripplanner/)
