@@ -17,14 +17,14 @@ Note: all check-ins were by phone in the month leading up to the 10/15 TriMet be
 
 * _Thursday September 22_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781 | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.09.22-Weekly-Check-In)
 * _Thursday September 29_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781 | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.09.29-Weekly-Check-In)
-* _Thursday October 6_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781
-* _Thursday October 13_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781
+* _Thursday October 6_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781 | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.10.06-Weekly-Check-In)
+* _Thursday October 13_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781 (notes unavailable)
 
 We resumed alternating chats/calls after Oct. 15:
 
-* _Thursday October 20_ - **IRC Chat**, #opentripplanner on freenode
-* _Thursday October 27_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781
-* _Thursday November 3_ - **IRC Chat**, #opentripplanner on freenode
+* _Thursday October 20_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.10.20-Weekly-Check-In)
+* _Thursday October 27_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781 | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.10.27-Weekly-Check-In)
+* _Thursday November 3_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.11.03-Weekly-Check-In)
 * _Thursday November 10_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781
 
 There is also an [[archival page |Old-Meetings]] for notes from past check-in meetings.
