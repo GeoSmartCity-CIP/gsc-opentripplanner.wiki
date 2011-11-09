@@ -1,6 +1,4 @@
-# Variable Edge Weights
-
-## Limiting walking and transfers
+# Limiting walking and transfers
 
 While trying to work out #474 I noticed some potentially serious problems with the way transfers and walking are limited. Below are some counterexamples to the correctness of our method, where null traverse results are used to prune paths that exceed the limits.
 
