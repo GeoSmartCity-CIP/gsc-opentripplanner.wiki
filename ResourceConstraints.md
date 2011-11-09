@@ -34,3 +34,19 @@ Discovery of the optimal path respecting the walk limit is prevented by the exis
 It turns out that limiting transfers and walking means that we are trying to solve the "resource-constrained shortest path problem", which is NP-hard. To do so correctly you must track the consumption of each constrained resource as a separate criterion. Intuitively, this is because the optimal path may use more of the resource budget toward its beginning or end, and you don't know where until you find the path. For details see: 
 
 Ziegelmann, Mark. "Constrained Shortest Paths and Related Problems".
+
+
+## True multi-objective search with goal direction
+
+Fortunately, we are not trying to find all pareto-optimal paths, just the N paths with the lowest generalized cost.
+
+An article by Machuca et al. (2009) looks at "extensions of the A* algorithm to the multiobjective case", and evaluates the performance of Tung & Chew's (1992) scalar heuristic, which is similar to OTP's bidirectional remaining weight heuristic.
+
+As demonstrated in their Fig. 4, a multi-objective search without goal-direction will take quite a while to reach the target, and tend to find the entire Pareto-optimal solution set toward the end of the search. Multi-objective search with goal direction takes much longer to find the entire set of optimal solutions, but begins finding results much earlier, and will find the first few results in a small fraction of the time needed to find the entire set. Because these solutions are discovered in an order determined by the heuristic, and the heuristic can be designed to express passenger preferences, we are only interested in the first few solutions found.
+
+This approach requires a high quality goal-direction heuristic to minimize branching. Heuristic values can be calculated by running a secondary single-criterion search backward from the destination, as suggested by Tung and Chew. Machuca et al. state that "the time needed to calculate the heuristic values is not significant compared to total execution time (less than 5% on average, and less than 1% in the largest problems). This is due to the fact that the single objective search runs, used to precompute the heuristic values, have much smaller time requirements than bicriterion search." In our experience with OTP, this single-objective backward search takes the majority of the time, and the first few (lowest generalized cost) paths are found quickly thereafter.
+
+Reference:
+
+Machuca, Mandow, and Pérez de la Cruz. "An Evaluation of Heuristic Functions for Bicriterion Shortest Path Problems", 2009.
+
