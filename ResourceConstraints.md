@@ -5,7 +5,7 @@ While trying to work out #474 I noticed some potentially serious problems with t
 ### Transfer Limit
 Example:
 
-[[ VariableEdgeWeights/board-fail.jpg ]]
+[[ ResourceConstraints/board-fail.jpg ]]
 
 Assume that any reasonable path from origin to destination uses the train and bus B. Walking from origin to the nearest train stop takes a long time, so the routing engine takes bus A and transfers to the train. This is both faster and easier than walking to the train station.
 
@@ -19,7 +19,7 @@ When the fastest and easiest way to get from A to B involves more than two trans
 ### Walk Limit
 Example:
 
-[[ VariableEdgeWeights/walk-fail.jpg ]]
+[[ ResourceConstraints/walk-fail.jpg ]]
 
 There are two transit lines that will take you from the origin to the destination. The slow local bus leaves from stop A (the origin point) in 20 minutes, and arrives at stop B 30 minutes later. The fast express bus will take you from stop C to stop D in only 15 minutes, and is leaving 15 minutes from now, but it's a 10-minute walk away from the local line. 
 

@@ -1,3 +1,3 @@
 # Elevation
 
-[[ ResourceConstraints/parking_pit.jpg ]]
+[[ Elevation/parking_pit.jpg ]]
