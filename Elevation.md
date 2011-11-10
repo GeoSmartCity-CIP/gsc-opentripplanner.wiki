@@ -1,3 +1,3 @@
 # Elevation
 
-[[ Elevation/parking_pit.jpg ]]
+[[ Elevation/parking_hole.jpg ]]
