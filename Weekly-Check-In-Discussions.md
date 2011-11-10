@@ -1,6 +1,6 @@
 We have decided to restart regular weekly project check-in discussions via phone/IRC. These are informal chats to discuss current issues and priorities with the OpenTripPlanner project. Anyone with an interest in OTP is welcome to join.
 
-These will be held **every Thursday at 1:30pm New York time (13:30 GMT-4)**. In order to determine which format works best (phone or IRC), the initial plan is to alternate between the two.
+These will be held **every Thursday at 1:30pm New York time (17:30 UTC)**. In order to determine which format works best (phone or IRC), the initial plan is to alternate between the two.
 
 Recent & upcoming calls/chats:
 
