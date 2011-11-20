@@ -194,16 +194,13 @@ Graph builder class: `org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGr
 This builder can construct a street network from OpenStreetMap data.  The plugin needs an OSM data provider.  The current source tree includes three by default:
 
 
-
- * org.opentripplanner.graph_builder.impl.osm.StreamedFileBasedOpenStreetMapProviderImpl
-
- * org.opentripplanner.graph_builder.impl.osm.FileBasedOpenStreetMapProviderImpl
+ * org.opentripplanner.graph_builder.impl.osm.AnyFileBasedOpenStreetMapProviderImpl
 
  * org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl
 
 
 
-Both the `StreamedFileBasedOpenStreetMapProviderImpl` and `FileBasedOpenStreetMapProvideImpl` have a `path` property that can be used to specify a previously downloaded `*.osm`, or `*.osm.gz` file to provide OSM data.
+`AnyFileBasedOpenStreetMapProviderImpl` has a `path` property that can be used to specify a previously downloaded `*.osm`, `*.osm.bz2`, `*.osm.gz`, or `*.oms.pbf` file to provide OSM data.
 
 
 
@@ -212,7 +209,7 @@ An example for building the graph from an OSM file would include a provider with
     <property name="providers">
         <list>
           <!-- Use an OSM provider that reads a file-->
-          <bean class="org.opentripplanner.graph_builder.impl.osm.StreamedFileBasedOpenStreetMapProviderImpl">
+          <bean class="org.opentripplanner.graph_builder.impl.osm.AnyFileBasedOpenStreetMapProviderImpl">
               <property name="path" value="/path/to/osm/file.osm" />
           </bean>
           <!-- you could have more than one of these beans,
