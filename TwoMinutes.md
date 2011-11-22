@@ -14,7 +14,7 @@ Intent is to get OTP running on your system with pre-built binaries and data (fo
 
  1. Move Graph.obj to /otp/Graph.obj
 
- 1. open a command shell (cmd.exe on Windows);  From here on, we'll be typing things into the shell, including starting  OTP with the start-server script.
+ 1. Open a command shell (cmd.exe on Windows);  From here on, we'll be typing things into the shell, including starting  OTP with the start-server script.
 
  1. Type: java -version into the command prompt.  You should see something like 'java version "1.6.0_1"'.  If you lack a version of java (or if you're running a version lower than 1.6) you will need to download a java environment from http://java.sun.com.  Latest java 1.6 JRE or JDK is recommended (no experience with java 1.7 yet, although it should work fine).  Again, java 1.6 is usually installed on most PCs (look in c:\Program Files) and Macs.
 
