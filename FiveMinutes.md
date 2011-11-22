@@ -10,13 +10,13 @@ The intent of this 5 minute lesson is for you to build your own Graph.obj, first
 
 ### PORTLAND GRAPH
 
- 1. Download http://maps5.trimet.org/otp-dev/otp.zip (~90 megs ... so do a mouse right-click, then Save link as...).  BTW, otp.zip is packaged nightly from the latest OTP source code.
+ 1. Download http://maps5.trimet.org/otp-dev/otp.zip (~90 megs ... so do a mouse right-click, then 'Save link as...').  BTW, otp.zip is packaged nightly from the latest OTP source code.
 
  1. Unzip the contents to the / directory (or C:\ for Windows users).
 
     NOTE: it's very important to have the pre-built web app run from /otp (or C:\otp).  If you want to run from another location, you'll need to edit the file WEB-INF/classes/data-sources.xml within /otp/webapps/opentripplanner-api-webapp.war.
 
- 1. Download OSM street data for Portland http://maps5.trimet.org/otp-dev/or-wa.osm (~300 megs ... so do a mouse right-click, then Save link as...)  
+ 1. Download OSM street data for Portland http://maps5.trimet.org/otp-dev/or-wa.osm (~300 megs ... so do a mouse right-click, then 'Save link as...')  
 
  1. Move or-wa.osm to the /otp/cache/osm/ directory
 
