@@ -20,6 +20,8 @@ The intent of this 5 minute lesson is for you to build your own Graph.obj, first
 
  1. Move or-wa.osm to the /otp/cache/osm/ directory
 
+ 1. open a command prompt (cmd.exe on Windows)
+
  1. cd to /otp
 
  1. bin/build-graph.sh (or bin\build-graph.bat for Windows users)
