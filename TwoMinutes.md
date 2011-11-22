@@ -14,19 +14,18 @@ Intent is to get OTP running on your system with pre-built binaries and data (fo
 
  1. Move Graph.obj to /otp/Graph.obj
 
- 1. open a command prompt (cmd.exe on Windows)
+ 1. open a command shell (cmd.exe on Windows);  From here on, we'll be typing things into the shell, including starting  OTP with the start-server script.
+
+ 1. Type: java -version into the command prompt.  You should see something like 'java version "1.6.0_1"'.   will need a http://java.com environment installed on your computer (java is usually installed on most PCs and Macs).
 
  1. cd to /otp/
 
- 1. bin/start-server.sh (or bin\start-server.bat for Windows users)
+ 1. bin/start-server.sh (or bin\start-server.bat for Windows users).  
 
     NOTE: if you're running on Tomcat 7.0.x you'll need to edit the web.xml. See: <https://github.com/openplans/OpenTripPlanner/issues/403>
 
  1. Open http://localhost:8080/opentripplanner-webapp in a web browser.
 
- 1. You will need a http://java.com environment installed on your computer (java is usually installed on most PCs and Macs).
-
-
-
+ 1. To kill OTP, you can either hit 'control-C' or close the command shell.
 
 See the [5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes) for instructions on how to build your own OTP Graph.obj...
