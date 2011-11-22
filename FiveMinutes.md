@@ -10,7 +10,7 @@ The intent of this 5 minute lesson is for you to build your own Graph.obj, first
 
 ### PORTLAND GRAPH
 
- 1. Download http://maps5.trimet.org/otp-dev/otp.zip (~90 megs ... so do a mouse right-click, then 'Save link as...').  BTW, otp.zip is packaged nightly from the latest OTP source code.
+ 1. (A bit of a repeat from the [2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes)) Download http://maps5.trimet.org/otp-dev/otp.zip (~90 megs ... so do a mouse right-click, then 'Save link as...').  BTW, otp.zip is packaged nightly from the latest OTP source code.
 
  1. Unzip the contents to the / directory (or C:\ for Windows users).
 
@@ -31,8 +31,6 @@ The intent of this 5 minute lesson is for you to build your own Graph.obj, first
  1. run bin/graph-vis.sh (or bin\graph-viz.bat for Windows users) to view your new Graph.obj 
 
  1. bin/startup.sh (or bin\startup.bat for Windows users), then open  http://localhost:8080/opentripplanner-webapp in a web browser to see OTP route around your new graph...
-
-    NOTE: if you're running on Tomcat 7.0.x you'll need to edit the web.xml. See: https://github.com/openplans/OpenTripPlanner/issues/403
 
  1. See [[GraphStructure]] and [[GraphBuilder]] for more information on content and configuration of Graph.obj
 
