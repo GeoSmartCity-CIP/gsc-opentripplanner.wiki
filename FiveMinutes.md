@@ -48,7 +48,7 @@ The intent of this 5 minute lesson is for you to build your own Graph.obj, first
 
  1. edit !#2 - specify the OSM data for your region (not the or-wa.osm data).  You have two options for acquiring OSM data for your region: 
 
-    a) if you have an existing .osm file for your region, edit the path from or-wa.osm to that file on line 66 of graph-builder.xml.  (BTW, here's the url I use for or-wa.osm -- http://jxapi.openstreetmap.org/xapi/api/0.6/map?bbox=-123.4,44.8,-121.5,45.8).
+    a) if you have an existing .osm file for your region, edit the path from or-wa.osm to that file on line 66 of graph-builder.xml.  (BTW, here's the url I use for or-wa.osm -- http://open.mapquestapi.com/xapi/api/0.6/map?bbox=-123.4,44.8,-121.5,45.8).
 
     b) let OTP download the .osm data for your region (based on the stop locations within your gtfs.zip file) -- to make that change, you need to un-comment the RegionBasedOpenStreetMapProviderImpl provider on line 45 of graph-builder.xml, and then comment out the StreamedFileBasedOpenStreetMapProviderImpl provider on line 65 of graph-builder.xml.  
 
