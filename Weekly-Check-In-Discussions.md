@@ -25,6 +25,9 @@ We resumed alternating chats/calls after Oct. 15:
 * _Thursday October 20_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.10.20-Weekly-Check-In)
 * _Thursday October 27_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781 | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.10.27-Weekly-Check-In)
 * _Thursday November 3_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.11.03-Weekly-Check-In)
-* _Thursday November 10_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781
+* _Thursday November 10_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781 | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.11.10-Weekly-Check-In)
+* _Thursday November 17_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.11.17-Weekly-Check-In)
+* _Thursday November 24_ - **NO CALL** due to Thanksgiving Holiday in USA
+* _Thursday December 1_ - **IRC Chat**, #opentripplanner on freenode
 
 There is also an [[archival page |Old-Meetings]] for notes from past check-in meetings.
