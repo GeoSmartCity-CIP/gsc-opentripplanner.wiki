@@ -58,7 +58,7 @@ The intent of this 5 minute lesson is for you to build your own Graph.obj, first
 
     NOTE: this takes awhile...but you should end up with a new Graph.obj file.
 
- 1. run bin/graph-vis.sh (or bin\graph-viz.bat for Windows users) to view your new Graph.obj 
+ 1. run bin/graph-viz.sh (or bin\graph-viz.bat for Windows users) to view your new Graph.obj 
 
  1. bin/startup.sh (or bin\startup.bat for Windows users), then open  http://localhost:8080/opentripplanner-webapp in a web browser to see OTP route around your new graph...
 
