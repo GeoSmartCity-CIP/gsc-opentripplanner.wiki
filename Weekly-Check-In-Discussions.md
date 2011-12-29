@@ -1,6 +1,5 @@
-We have decided to restart regular weekly project check-in discussions via phone/IRC. These are informal chats to discuss current issues and priorities with the OpenTripPlanner project. Anyone with an interest in OTP is welcome to join.
+We hold weekly project check-in discussions via IRC (#opentripplanner on FreeNode) **every Thursday at 1:30pm New York time (17:30 UTC)**. These are informal chats to discuss current issues and priorities with the OpenTripPlanner project. Anyone with an interest in OTP is welcome to join. The weekly chat is occasionally replaced by a phone conference as needed; check this page for updates.
 
-These will be held **every Thursday at 1:30pm New York time (17:30 UTC)**. In order to determine which format works best (phone or IRC), the initial plan is to alternate between the two.
 
 Recent & upcoming calls/chats:
 
@@ -28,6 +27,14 @@ We resumed alternating chats/calls after Oct. 15:
 * _Thursday November 10_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781 | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.11.10-Weekly-Check-In)
 * _Thursday November 17_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.11.17-Weekly-Check-In)
 * _Thursday November 24_ - **NO CALL** due to Thanksgiving Holiday in USA
-* _Thursday December 1_ - **IRC Chat**, #opentripplanner on freenode
+* _Thursday December 1_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.12.01-Weekly-Check-In)
+* _Thursday December 8_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781 (notes unavailable)
+
+Beginning December 15, 2011 we are holding all check-ins on IRC unless otherwise noted:
+
+* _Thursday December 15_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.12.15-Weekly-Check-In)
+* _Thursday December 22_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.12.22-Weekly-Check-In)
+* _Thursday December 29_ - **IRC Chat**, #opentripplanner on freenode
+
 
 There is also an [[archival page |Old-Meetings]] for notes from past check-in meetings.
