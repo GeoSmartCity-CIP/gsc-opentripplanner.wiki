@@ -50,13 +50,18 @@ Additionally, label strings take up space and don't really need to be stored in 
 I am also wary of the Graph.getVertex method that returns a reference to either a newly created vertex or an existing one in the graph, based solely on the label. Again, this makes a lot of sense in the context of minimalist, C-language Graphserver, but not so much in OTP. Uniqueness of vertices could be maintained by properly defining hashcodes and equality methods for vertices, but it's not even clear that enforcing uniqueness of vertices is a concern. The only time this is used is in graph building, during which we can maintain maps from Stop and OSM IDs to vertices. If we need to look up vertices by stopid, storing the stopID->vertex map in the graph is no problem.
 
 In combination with proposal 1, the idiom: 
+
+```
 IntersectionVertex tlIn = 
     (IntersectionVertex) graph.addVertex(
     new IntersectionVertex("tl in", -74.1, 40.1));
+```
 
 becomes:
-IntersectionVertex tlIn = new IntersectionVertex(graph, -74.1, 40.1);
 
+```
+IntersectionVertex tlIn = new IntersectionVertex(graph, -74.1, 40.1);
+```
 I have been able to refactor graphbuilders to function without using any labels at all. Vertices can be recalled by name in tests by simply using clear Java identifiers or potentially a Map<String, Vertex>. Vertices would of course still have toString and getName methods. Together with unique integer ids these should be fine for debugging:
 
 <Vertex id=12002345 (-122.1234, 45.3210) TransitStop agency=Trimet stopid=1234>       
