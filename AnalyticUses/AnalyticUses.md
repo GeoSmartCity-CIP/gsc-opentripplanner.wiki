@@ -16,7 +16,7 @@ Below is a visualization of a travel time raster for Portland built using this t
 
 [[inferred_travel_time.png]]
 
-Consider the grid cells along and around Marine Drive, along the river "behind" the airport. The shortest path search gives comparable travel times to both ends of the road. Inferred travel time values increase from both ends toward the center of the segment, *and* moving out perpendicular to the road. Note the rounded shape of the transition from yellow to red. We have set the velocity of travel "in a vacuum" to 1.33 meters/sec, and transit is not being used here so the search front is propagating at the same speed on the road as off it.
+Consider the grid cells near Marine Drive, along the river "behind" the airport. The shortest path search gives comparable travel times to both ends of the road. Inferred travel time values increase from both ends toward the center of the segment, *and* moving out perpendicular to the road (note the angled shape of the transition from yellow to red). Off-road travel occurs at a velocity of 1.33 meters/sec, and is limited to 200 meters. Transit is not being used here so travel occurs at the same speed on the road as off it.
 
 ## Accessibility Indicators
 
