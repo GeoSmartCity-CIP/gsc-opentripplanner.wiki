@@ -2,21 +2,17 @@
 
 *IMPORTANT CAVEAT:* 
 
-Netbeans 7.1 beta, released in late Sept. 2011, is the first version of Netbeans to have native Git support, and we have *not* yet confirmed the ability to commit, pull, push, or fetch updates to/from Git repos without issues.  
-
-However, we *have* confirmed the ability to check out the OTP code in Netbeans and deploy it to Apache Tomcat or Glassfish.  
-
-So, if you just want to get an OTP instance up and running quickly, the below instructions should work for you.
+Netbeans 7.1, the first version of Netbeans to have native Git support, recently emerged from beta status (Jan. 2012).  While Git functionality seems to work fine, there are always risks to being an early adopter of technology.  If you have problems with Git in Netbeans, check out their [issues page](http://netbeans.org/community/issues.html) to see if the problem is a known issue.
 
 ## Prerequisites
 
 We recommend that you download and install [JDK 6 (i.e., Java 1.6 development kit)](http://www.oracle.com/technetwork/java/javase/downloads/index.html) prior to installing Netbeans.  OTP won't compile properly in JDK 7 (i.e., Java 1.7), so its best if you configure Netbeans to use JDK 6 when you're installing Netbeans.
 
-## Download Netbeans 7.1 beta
+## Download Netbeans 7.1
 
-Netbeans 7.1 beta is the first version of Netbeans to have native Git support, so you'll need to grab version *7.1 beta* (*NOT 7.0.x*) from the [Netbeans 7.1 beta download site](http://netbeans.org/community/releases/71/). We have confirmed that OTP works in the complete Netbeans download package (right-most download option that includes all features), but it should work in the Java EE version as well.  Apache Tomcat and Glassfish application servers are both bundled with Netbeans, so you don't need to download these separately.
+Netbeans 7.1 is the first version of Netbeans to have native Git support, so you'll need to grab the latest version of Netbeans from the [Netbeans home page](http://netbeans.org/). We have confirmed that OTP works in the complete Netbeans download package (right-most download option that includes all features), but it should work in the Java EE version as well.  Apache Tomcat and Glassfish application servers are both bundled with Netbeans, so you don't need to download these separately.
 
-## Installing Netbeans 7.1 beta
+## Installing Netbeans 7.1
 
 Double-click on the file you just downloaded, and you'll kick off the install wizard.  You'll need to choose the "Custom" installation option if you want to install Apache Tomcat 7 along with Netbeans.  By default, only the Glassfish Java Application Server 3.1 will be installed with Netbeans.  OTP can run in both Glassfish and Tomcat 7.
 
