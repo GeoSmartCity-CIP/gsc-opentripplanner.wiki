@@ -26,3 +26,4 @@ Following are known deployments of OTP in a demonstration capacity. Caveats/disc
      - Implemented as part of a [research project](http://www.locationaware.usf.edu/ongoing-research/open-transit-data/) under the Florida Department of Transportation and National Center for Transit Research
      - [Enabling Cost-Effective Multimodal Trip Planners through Open Transit Data](http://www.nctr.usf.edu/2011/05/enabling-cost-effective-multimodal-trip-planners-through-open-transit-data-2/)
  * [**Tel Aviv, Israel**: BusInfo](http://www.businfo.co.il/)
+ * [**Athens, Greece**: Athens Public Transport Planner](http://zee.gr/bus/) ([Description](http://entropy.disconnect.me.uk/2012/01/athens-public-transport-planner.html))
