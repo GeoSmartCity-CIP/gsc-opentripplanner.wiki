@@ -22,6 +22,8 @@ According to the java manual page, the -Xmx argument "Specifies  the  maximum  s
 
 If you are using a 64-bit data model (see following section) the amount of memory you let Java use is practically unlimited; however it is unwise to go over the amount of free physical memory on your machine. If you use a 32-bit data model on OS X, Linux, and non-SPARC Solaris the maximum allocation pool size is around 2000m minus some overhead. Some platforms may allow closer to the full 4GiB of memory theoretically addressable with 32 bits. If you need more space than this, you will need to switch to a 64 bit data model. This has the unfortunate side effect of increasing memory usage itself.
 
+NOTE: Newer 64-bit JVMs have CompressedOops (compressed object pointers) turned on by default, as long as the heap is less than 32GB in size. On these JVMs the difference in memory consumption will be much less apparent. See: https://wikis.oracle.com/display/HotSpotInternals/CompressedOops
+
 # Data Model
 
 Without getting into the details (better covered elsewhere on the web), a 32-bit model will consume less memory than a 64-bit model for the same task, but is incapable of making use of more than 4GiB of memory. In practice, this limit is often much lower, around 1.6GiB (see above). If your graph builder run, server, etc. does not fit in about 1.5GiB of memory, you will probably need to use a 64-bit model.
