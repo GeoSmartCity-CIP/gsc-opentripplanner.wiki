@@ -52,6 +52,8 @@ The intent of this 5 minute lesson is for you to build your own Graph.obj, first
 
     b) let OTP download the .osm data for your region (based on the stop locations within your gtfs.zip file) -- to make that change, you need to un-comment the RegionBasedOpenStreetMapProviderImpl provider on line 45 of graph-builder.xml, and then comment out the StreamedFileBasedOpenStreetMapProviderImpl provider on line 65 of graph-builder.xml.  
 
+    <p>XapiCourtesy of <a href="http://www.mapquest.com/" target="_blank">MapQuest</a> <img src="http://developer.mapquest.com/content/osm/mq_logo.png"></p>
+
  1. cd to /otp
 
  1. bin/build-graph.sh (or bin\build-graph.bat for Windows users)
