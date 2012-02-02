@@ -1,29 +1,9 @@
 ### Stand-alone Releases
 
-There is a stand-alone release of OTP, including example config files (set to downtown Portland, Oregon ... but with a few edits to graph-builder.xml, things can point anywhere), available here: 
-
-    https://svn.opentripplanner.org/releases/current
+There is no stand-alone release of OTP being maintained outside of the tutorial release.
 
 
-
-Easiest way to build a graph and get the web ui up and running is the following:
-
-
-
-
-
- 1. *Download* https://svn.opentripplanner.org/releases/current.zip (large 90M file) 
-
-    extract current.zip to c:\
-
-
-
-    -- ALTERNATIVELY, for those with a Tortise SVN or some other Subversion code repository client --
-
-
-
-    svn co https://svn.opentripplanner.org/releases/current otp
-
+ 1. See [2 Minute] for more...
 
 
 
