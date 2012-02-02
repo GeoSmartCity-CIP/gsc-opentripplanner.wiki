@@ -44,7 +44,7 @@ The intent of this 5 minute lesson is for you to build your own Graph.obj, first
 
  1. open graph-builder.xml in a text editor -- we're going to make two edits
 
- 1. edit !#1 - change the GTFS url on/about line 17, from http://developer1.trimet.org/schedule/gtfs.zip to your desired gtfs.zip url path.
+ 1. edit !#1 - change the GTFS url on/about line 17, from http://developer1.trimet.org/schedule/gtfs.zip to your desired gtfs.zip url path.  Further, either edit 'TriMet' as the defaultAgencyId, or simply remove this element.
 
  1. edit !#2 - specify the OSM data for your region (not the or-wa.osm data).  You have two options for acquiring OSM data for your region: 
 
