@@ -3,7 +3,7 @@
 There is no stand-alone release of OTP being maintained outside of the tutorial release.
 
 
- 1. See [2 minute introduction] for more...
+ 1. See the [2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes) for more...
 
 
 
