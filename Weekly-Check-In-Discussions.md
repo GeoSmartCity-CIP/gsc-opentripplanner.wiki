@@ -1,6 +1,6 @@
 We hold weekly project check-in discussions via IRC (#opentripplanner on FreeNode) **every Thursday at 1:30pm New York time (17:30 UTC)**. These are informal chats to discuss current issues and priorities with the OpenTripPlanner project. Anyone with an interest in OTP is welcome to join. The weekly chat is occasionally replaced by a phone conference as needed; check this page for updates.
 
-**2011 chats/calls:**
+**2012 chats/calls:**
 
 * _Thursday January 5_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2012.01.05-Weekly-Check-In)
 * _Thursday January 12_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2012.01.12-Weekly-Check-In)
@@ -10,7 +10,7 @@ We hold weekly project check-in discussions via IRC (#opentripplanner on FreeNod
 * _Thursday February 9_ - **IRC Chat**, #opentripplanner on freenode
 
 
-**2012 chats/calls:**
+**2011 chats/calls:**
 
 * _Thursday July 27_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.07.28-Weekly-Check-In)
 * _Thursday August 4_ - **Conference Call**, (917) 388-9050, Room 7999, PIN: 6781 | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2011.08.04-Weekly-Check-In)
