@@ -7,7 +7,7 @@ We hold weekly project check-in discussions via IRC (#opentripplanner on FreeNod
 * _Thursday January 19_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2012.01.19-Weekly-Check-In)
 * _Thursday January 26_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2012.01.26-Weekly-Check-In)
 * _Thursday February 2_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2012.02.02-Weekly-Check-In)
-* _Thursday February 9_ - **IRC Chat**, #opentripplanner on freenode
+* _Thursday February 9_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2012.02.09-Weekly-Check-In)
 
 
 **2011 chats/calls:**
