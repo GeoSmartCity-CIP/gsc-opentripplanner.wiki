@@ -6,7 +6,7 @@ A trip planner helps you figure out how best to get where you want to go. A mult
 
 ## What is OpenTripPlanner?
 
-OpenTripPlanner is an open source multi-modal trip planner. It brings together work from a number of existing open source projects, including [Graphserver](http://graphserver.sourceforge.net/), [OneBusAway](http://code.google.com/p/onebusaway), and [FivePoints](http://fpdev.org/), and aims to be easy-to-use, flexible, reliable, and fast.
+OpenTripPlanner is an open source multi-modal trip planner. It brings together work from a number of existing open source projects, including [Graphserver](http://graphserver.sourceforge.net/), [OneBusAway](https://github.com/OneBusAway/onebusaway/wiki), and [FivePoints](http://fpdev.org/), and aims to be easy-to-use, flexible, reliable, and fast.
 
 ## Who's behind this?
 
