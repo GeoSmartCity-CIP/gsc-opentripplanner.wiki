@@ -200,7 +200,7 @@ This builder can construct a street network from OpenStreetMap data.  The plugin
 
 
 
-`AnyFileBasedOpenStreetMapProviderImpl` has a `path` property that can be used to specify a previously downloaded `*.osm`, `*.osm.bz2`, `*.osm.gz`, or `*.oms.pbf` file to provide OSM data.
+`AnyFileBasedOpenStreetMapProviderImpl` has a `path` property that can be used to specify a previously downloaded `*.osm`, `*.osm.bz2`, `*.osm.gz`, or `*.osm.pbf` file to provide OSM data.
 
 
 
