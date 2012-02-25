@@ -11,3 +11,4 @@ and Open Data. (2010)
 <BR> An approach for calculating accessibility via both transit and automobiles is presented. OTP is used for the transit portion.
 <BR>[http://amonline.trb.org/12jj6e/12jj6e/1]
 
+- Lei, T. L. and R. L. Church. “Mapping transit-based access: integrating GIS, routes and schedules.” International Journal of Geographical Information Science 24.2 (2010): 283–304.<BR>http://www.tandfonline.com/doi/pdf/10.1080/13658810902835404.
