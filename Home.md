@@ -60,7 +60,7 @@ To create a local copy of the repository, use the following command:
  * [Developers Guide](https://github.com/openplans/OpenTripPlanner/wiki/DevelopersGuide) (code conventions, how to submit patches, etc)
  * [RESTful API Documentation](http://www.opentripplanner.org/apidoc)
  * [[Tutorials]] (complete list of development tutorials)
- * [FAQ](http://github.com/openplans/OpenTripPlanner/FrequentlyAskedQuestions)
+ * [FAQ](https://github.com/openplans/OpenTripPlanner/wiki/FrequentlyAskedQuestions)
  * Mailing lists:
      - [Developer discussion list](http://groups.google.com/group/opentripplanner-dev)
      - [User discussion list](http://groups.google.com/group/opentripplanner-users)
@@ -82,7 +82,7 @@ Chat with us via IRC on Freenode channel `#opentripplanner` or [chat through the
 
 ## Stakeholders and User Information
 
- * [OpenTripplanner.com](http://opentripplanner.com/) has information for agencies, live demos, and details on commercial support for OTP.
+ * [OpenTripPlanner.com](http://opentripplanner.com/) has information for agencies, live demos, and details on commercial support for OTP.
  * [OpenTripPlanner mailing list](http://groups.google.com/group/opentripplanner-users) (for getting help with and discussing the software)
  * [Frequently asked questions (FAQ)](https://github.com/openplans/OpenTripPlanner/wiki/FrequentlyAskedQuestions) (what is a trip planner?  who's behind this?)
  * [Phase One project plan](https://github.com/openplans/OpenTripPlanner/wiki/ProjectPlan)
