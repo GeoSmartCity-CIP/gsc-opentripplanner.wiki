@@ -17,7 +17,7 @@ _(Looking for information on OpenTripPlanner for your agency?  Then visit [OpenT
 
 ## Status
 
-[OpenTripPlanner](https://github.com/openplans/OpenTripPlanner/wiki/About) is presently at **version 0.4.4**.
+[OpenTripPlanner](https://github.com/openplans/OpenTripPlanner/wiki/About) is presently at **version 0.5.0**.
 
 The software currently:
 
