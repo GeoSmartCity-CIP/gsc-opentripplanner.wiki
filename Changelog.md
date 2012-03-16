@@ -1,3 +1,11 @@
+### Version 0.5.1 (bugfix, 16 March 2012)
+- more transit index features
+- default agencyIDs now determined on a per-feed basis
+- fixed fare overflow problem
+- fixed bug in loop road turn conversion 
+- additional graphbuilder warnings and annotations
+- fixed a batch of bugs found by fixbugs  
+
 ### Version 0.5.0 (09 March 2012)
 - stop codes, zones, and agency names in planner responses
 - encapsulation of edge list modifications
