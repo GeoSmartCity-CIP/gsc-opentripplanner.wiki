@@ -41,7 +41,7 @@ Reserve the following keys:
 ## What does xyz mean?
 
 We throw around a lot of transit and technical terms. Find out what they mean:
-<br> [Jargon and Acronyms](FrequentlyAskedQuestions/JargonAndAcronyms)
+<br> [Jargon and Acronyms](https://github.com/openplans/OpenTripPlanner/wiki/JargonAndAcronyms)
 
 ## OTP is too slow.  Can I make it faster?
 
