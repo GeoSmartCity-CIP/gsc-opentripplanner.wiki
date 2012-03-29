@@ -661,6 +661,19 @@ If you want to build a graph for a region that is served by multiple transit age
 
 Note that when using multiple bundles it is necessary to include the *defaultAgencyId* property.
 
+### Using Transfers.txt to define in-station transfers
+
+By default, all transfers either go through the street network, or are defined using the pathways.txt proposal for GTFS.  However, some systems do not yet have pathways.txt, but need to have in-station transfers (i.e. the New York City subway system).  The fix for this is to use transfers.txt to define in-station transfers, with:
+
+    <bean class="org.opentripplanner.graph_builder.model.GtfsBundle">
+        <property name="path" value="/home/novalis/otp/opentripplanner/google_transit_nyct_subway.zip" />
+        <property name="defaultAgencyId" value="MTA NYCT" />
+        <property name="transfersTxtDefinesStationPaths" value="true" />
+        <property name="defaultStreetToStopTime" value="60" />
+    </bean>
+
+The defaultStreetToStopTime property is used to allow some time to get from the street to off-street (underground or elevated) stops, and may be used independently of transfers.txt.
+
 ## Street + Transit Data Linkage
 
 Graph builder class: `org.opentripplanner.graph_builder.impl.TransitToStreetNetworkGraphBuilderImpl` ([Javadoc](http://opentripplanner.org/javadoc/org/opentripplanner/graph_builder/impl/TransitToStreetNetworkGraphBuilderImpl.html))
