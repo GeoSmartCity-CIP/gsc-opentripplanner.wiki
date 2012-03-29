@@ -14,4 +14,6 @@ An approach for calculating accessibility via both transit and automobiles is pr
 <BR>Large-scale comparative public transit accessibility study.
 <BR>[http://www.brookings.edu/reports/2011/0512_jobs_and_transit.aspx]
 
-
+* Huang. "Bridging GTFS and GIS for Computing Transit Level of Service," Association of American Geographers Annual Meeting. (2011)
+<BR>Presents data models and techniques to bridge GTFS data and GIS data and facilitate computation of various transit system level of service (TLOS) indicators for U.S. metropolitan areas.
+<BR>[http://meridian.aag.org/callforpapers/program/AbstractDetail.cfm?AbstractID=39742]
