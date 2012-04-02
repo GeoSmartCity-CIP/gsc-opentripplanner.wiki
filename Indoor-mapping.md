@@ -2,12 +2,18 @@ This is a page to collect ideas about using OpenTripPlanner for indoor mapping. 
 
 ## Area Routing
 
-OTP needs to be able to route users through areas instead of only on linear features. This is a pretty big job, although since ways are currently converted to multi-entrance, multi-exit vertices, we may be able to get away without changing the graph structure.
+OTP should be able to route users through areas (such as large rooms, public plazas, &c.). Here's a more complex example:
 
-The way I was initially thinking of implementing this was to make each polygon on a node, and indeed this would always work in the case that the plaza is a convex polygon with no holes, and would often work in more complex polygons. The issue I see is that sometimes it might be more efficient for the planner to route through a polygon, onto a path and back onto the polygon. If the polygon were represented as a single node, this would not make sense. Consider the example below:
+For the best routing, I think we need to decompose a polygon to a [visibility graph](http://en.wikipedia.org/wiki/Visibility_graph) that should be integrated with the main graph. I haven't found a library that does this in Java yet, but some software is listed in the [Spatial network analysis software](http://en.wikipedia.org/wiki/Spatial_network_analysis_software) page on Wikipedia.
 
 <pre>
 __________________________________
+|                                |
+|           ______               |
+|           |~~~~|               |
+|           |~~~~|               |
+|           |____|               |
+|                                |
 |                                |
 |     _______________________    |
 |     |                     |    |
@@ -20,12 +26,20 @@ __________________________________
 |_____|                     |____|
 </pre>
 
-The horseshoe shape is a hard-surface plaza, and the dashed line is a path connecting the two sides of the plaza (this is something that one might see, for example, at a large university quad). If we modeled the entire polygon as an area, we'd have two problems. First of all, the path would connect the polygon node to itself, which doesn't make much sense. Second of all, a and b on opposite sides of the courtyard would be connected to the same node, and OTP would ask the node for a geometry. The node, not knowing about the path, would create a shortest path from a, north, east through the top of the shoe and then south to b, when the shortest path is actually to go due east from a, take the path across, and the traverse a different part of the same polygon again.
+The horseshoe shape is a hard-surface plaza, and the dashed line is a path connecting the two sides of the plaza (this is something that one might see, for example, at a large university quad). The area filled with ~ is my meager attempt at portraying water. I suspect that, in OSM, a pond or other untraversable area is often modeled as an area on top of other areas.
 
-For the best routing, I think we need to decompose a polygon to a [visibility graph](http://en.wikipedia.org/wiki/Visibility_graph) that should be integrated with the main graph. I haven't found a library that does this in Java yet, but some software is listed in the [Spatial network analysis software](http://en.wikipedia.org/wiki/Spatial_network_analysis_software) page on Wikipedia.
+Here is how I think we should build the visibility graph: first, we need to parse all the areas in OSM and retain ones that either a) are traversable or b) are not traversable but lie within traversable areas. Implementing this efficiently is left as an excercise for the reader. Once that is done, we subtract b) from a) to give us routable areas.
 
-This would also be useful outdoors, for public plazas &c.
+Then we can build a visibility graph. We loop through all the vertices of the polygons and build an edge from each vertex to every other vertex if a straight-line path does not go outside the polygon. It may be wise to simplify the polygons before doing this to avoid inflating the graph unnecessarily.
+
+This should be costed based on the surface type of the area. If it's a concrete plaza, it should be costed about the same as a sidewalk. However, if it's a grassy or gravel-covered area, it should be costed higher than concrete so that the trip planner will be inclined to use paths through parks instead of just cutting across them.
+
+The other little wrinkle is that, especially with parks, there often are untraversable areas. For instance, in Golden Gate Park, it's quite impossible to walk [from the conservatory up to Arguello Boulevard](http://www.openstreetmap.org/?lat=37.772851&lon=-122.46023&zoom=18&layers=M) but the OSM data does not indicate this. Probably we should only apply the feature to a limited set of OSM tags.
+
+Some have suggested that we might be able to generate these paths dynamically to keep the graph small. Probably the steps would be largely the same, but the data would be serialized after the subtracted polygons are made, and edges would be generated using a directed search.
+
+There is some discussion about this issue in [the 2012-01-19 check-in](https://github.com/openplans/OpenTripPlanner/wiki/2012.01.19-Weekly-Check-In).
 
 ## Elevators/Lifts
 
-This has been included in OpenTripPlanner 0.5. OSM nodes tagged highway=elevator connected to ways with levels defined by level= tags, layer= tags or level_map relations.
+This has been included in OpenTripPlanner 0.5, see ticket #582. OSM nodes tagged highway=elevator connected to ways with levels defined by level= tags, layer= tags or level_map relations will be routed on properly. 
