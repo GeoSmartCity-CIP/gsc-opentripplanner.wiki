@@ -28,4 +28,4 @@ This would also be useful outdoors, for public plazas &c.
 
 ## Elevators/Lifts
 
-Matt Conway (mattwigway) has started work on this in #582.
+This has been included in OpenTripPlanner 0.5. OSM nodes tagged highway=elevator connected to ways with levels defined by level= tags, layer= tags or level_map relations.
