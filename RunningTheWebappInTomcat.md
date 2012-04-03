@@ -1,4 +1,3 @@
-
 First, you will need to configure the `opentripplanner-api-webapp` with information about the location of your graph file, as well as some routing settings. See [[ConfiguringTheWebapp]] for more details.
 
 Next, install Tomcat 6 in whatever way you prefer if it is not already present on your system. Apt-get works great on Debian-based systems.
@@ -29,3 +28,11 @@ Add the following:
         permission java.lang.RuntimePermission "shutdownHooks";
         permission java.lang.RuntimePermission "accessClassInPackage.org.apache.tomcat.util.http";
     };
+
+## Using Tomcat 7
+
+Switch order of the below elements in web.xml so they match the order below:
+
+    <init-param> <param-name>com.sun.jersey.config.property.packages</param-name> <param-value>org.opentripplanner</param-value> </init-param>
+
+    <init-param> <param-name>com.sun.jersey.config.property.packages</param-name> <param-value>com.sun.jersey.samples.jsonfromjaxb</param-value> </init-param>
