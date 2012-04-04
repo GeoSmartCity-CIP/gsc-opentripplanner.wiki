@@ -420,7 +420,7 @@ By default, OTP downloads the OSM data from the OSM API server.  In some very de
 
 To choose another server, edit your graph builder config as follows:
 
-    <bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
+    <bean class="org.opentripplanner.openstreetmap.impl.RegionBasedOpenStreetMapProviderImpl">
         <!-- all of the usual stuff -->
         <property name="downloader">
             <bean class="org.opentripplanner.openstreetmap.impl.OSMDownloader">
@@ -711,7 +711,7 @@ The following shows an advanced example that builds a graph from a transit GTFS 
     
         <bean id="osmBuilder" class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
             <property name="provider">
-                <bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
+                <bean class="org.opentripplanner.openstreetmap.impl.RegionBasedOpenStreetMapProviderImpl">
                     <property name="regionsSource">
                         <bean class="org.opentripplanner.graph_builder.impl.TransitStopsRegionsSourceImpl" />
                     </property>
@@ -770,7 +770,7 @@ You could also manually download the data, or use some other source of elevation
      
          <bean id="osmBuilder" class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
              <property name="provider">
-                 <bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
+                 <bean class="org.opentripplanner.openstreetmap.impl.RegionBasedOpenStreetMapProviderImpl">
                      <property name="regionsSource">
                          <bean class="org.opentripplanner.graph_builder.impl.TransitStopsRegionsSourceImpl" />
                      </property>
