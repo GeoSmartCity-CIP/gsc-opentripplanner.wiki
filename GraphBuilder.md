@@ -135,10 +135,10 @@ GraphBuilder expects a path to an XML file that defines the recipes for building
                     <bean class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
                         <property name="provider">
                             <!-- Use an OSM provider that will automatically download OSM data in a specified region -->
-                            <bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
+                            <bean class="org.opentripplanner.graph_builder.openstreetmap.impl.RegionBasedOpenStreetMapProviderImpl">
                                 <property name="regionsSource">
                                     <!-- The region to collect OSM data -->
-                                    <bean class="org.opentripplanner.graph_builder.impl.FixedRegionSourceImpl">
+                                    <bean class="org.opentripplanner.openstreetmap.impl.FixedRegionSourceImpl">
                                         <property name="latFrom" value="47.64231867751335" />
                                         <property name="lonFrom" value="-122.32950210571289" />
                                         <property name="latTo" value="47.66839305008159" />
@@ -423,7 +423,7 @@ To choose another server, edit your graph builder config as follows:
     <bean class="org.opentripplanner.graph_builder.impl.osm.RegionBasedOpenStreetMapProviderImpl">
         <!-- all of the usual stuff -->
         <property name="downloader">
-            <bean class="org.opentripplanner.graph_builder.impl.osm.OSMDownloader">
+            <bean class="org.opentripplanner.openstreetmap.impl.OSMDownloader">
     
                 <property name="apiBaseUrl" value="http://osmxapi.hypercube.telascience.org/api/0.6/" />
             </bean>
