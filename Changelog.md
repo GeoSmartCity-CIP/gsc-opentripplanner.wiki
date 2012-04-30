@@ -1,3 +1,12 @@
+## 0.7.0 (release, 29 April 2012)
+- Bike rental support (thanks Laurent Grégoire)
+- Realtime bike rental availability feed support
+- Updated to new version of One Bus Away GTFS/CSV, fixing timezone and string interning issues (thanks Brian Ferris)
+- Bugfixes in area routing, OSM loading, nonexistant NED tiles, route short names
+- Dutch and French language updates
+- Catch negative edge weights due to broken GTFS
+- Significant (10-20%) speedup by moving a field into StateData (thanks Laurent Grégoire)
+
 ## 0.6.0 (release, 25 April 2012)
 - area routing
 - more lenient parsing of times
