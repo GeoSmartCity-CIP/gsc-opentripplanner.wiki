@@ -1,24 +1,20 @@
 OTP supports dynamic bike rental/bike sharing systems like Bixi.
 
 To use it, edit your application-context.xml thus:
-        <bean id="periodicGraphUpdater"
-class="org.opentripplanner.api.servlet.PeriodicGraphUpdater">
-                <property name="updaters">
-                        <list>
-                                <bean
-class="org.opentripplanner.updater.bike_rental.BikeRentalUpdater">
-                                        <property name="bikeRentalDataSource">
-                                                <bean
-class="org.opentripplanner.updater.bike_rental.KeolisRennesBikeRentalDataSource">
-                                                        <property name="url"
 
-value="http://data.keolis-rennes.com/xml/?version=2.0&amp;key=CFQKOUGDWGDO8NY&amp;cmd=getbikestations&amp;network=levelostar&amp;station=all" />
-                                                </bean>
-                                        </property>
-                                </bean>
-                        </list>
-                </property>
-        </bean>
+    <bean id="periodicGraphUpdater" class="org.opentripplanner.api.servlet.PeriodicGraphUpdater">
+        <property name="updaters">
+            <list>
+                <bean class="org.opentripplanner.updater.bike_rental.BikeRentalUpdater">
+                    <property name="bikeRentalDataSource">
+                        <bean class="org.opentripplanner.updater.bike_rental.KeolisRennesBikeRentalDataSource">
+                            <property name="url" value="[some URL]" />
+                        </bean>
+                    </property>
+                </bean>
+             </list>
+         </property>
+    </bean>
 
 If you already have a periodic updater for GTFS-realtime, you can just add the bike rental updater to that.
 
