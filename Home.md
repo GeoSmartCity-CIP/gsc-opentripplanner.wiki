@@ -28,6 +28,7 @@ The software currently:
  * Plans trips in about 100ms in a moderate sized city
  * Exposes a RESTful API (XML and JSON), which other apps or front-ends can build on
  * GTFS-realtime support for service changes and alerts
+ * [[Bike rental]] support
 
 See the [Milestones](https://github.com/openplans/OpenTripPlanner/issues/milestones) page for more information on what's next.  
 
