@@ -29,7 +29,7 @@ The software currently:
  * Exposes a RESTful API (XML and JSON), which other apps or front-ends can build on
  * GTFS-realtime support for service changes and alerts
 
-See the [hMilestones](https://github.com/openplans/OpenTripPlanner/issues/milestones) page for more information on what's next.  
+See the [Milestones](https://github.com/openplans/OpenTripPlanner/issues/milestones) page for more information on what's next.  
 
 ## Demos
 
