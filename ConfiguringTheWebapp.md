@@ -15,17 +15,18 @@ The contents of the file should look like:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-
 <beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-
     xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.5.xsd">
 
-    <bean id="graphBundle" class="org.opentripplanner.model.GraphBundle">
+	<!-- import api-webapp application context -->
+	<import resource="classpath:org/opentripplanner/api/application-context.xml" />
 
-        <property name="path" value="/path/to/your/graph-bundle/goes/here" />
-
-    </bean>
-
+	<!-- specify a GraphService, configuring the path to the serialized Graphs -->
+	<bean id="graphService" class="org.opentripplanner.routing.impl.GraphServiceImpl">
+		<!-- the placeholder {} in the path will be replaced with the routerId -->
+		<property name="path" value="/var/otp/graphs/{}/" />
+	</bean>
+	
 </beans>
 ```
 
@@ -55,28 +56,18 @@ It should look something like the following:
 
     <import resource="classpath:org/opentripplanner/application-context.xml" />
 
-	<bean id="graphService" class="org.opentripplanner.routing.impl.GraphServiceImpl">
-		<property name="bundle" ref="graphBundle" />
-	</bean>
-	
-	<bean id="pathService" class="org.opentripplanner.routing.impl.ContractionPathServiceImpl">
-		<property name="remainingWeightHeuristicFactory" ref="heuristicFactory" />
+    <context:component-scan base-package="org.opentripplanner.analyst"/>
+    <context:component-scan base-package="org.opentripplanner.api"/>
+
+    <bean id="pathService" class="org.opentripplanner.routing.impl.RetryingPathServiceImpl">
         <property name="firstPathTimeout" value="10.0" />
-        <property name="multiPathTimeout" value="0.6" />
-	</bean>
+        <property name="multiPathTimeout" value="1.0" />
+    </bean>
+ 
+  <bean id="heuristicFactory" class="org.opentripplanner.routing.impl.DefaultRemainingWeightHeuristicFactoryImpl"/>
+  <bean id="sptService" class="org.opentripplanner.routing.algorithm.GenericAStar"/>
+  <bean id="jsonpCallbackFilter" class="org.opentripplanner.jsonp.JsonpCallbackFilter" />
 
-	<bean id="heuristicFactory" 
-	      class="org.opentripplanner.routing.impl.DefaultRemainingWeightHeuristicFactoryImpl">
-		<!-- <constructor-arg ref="graphService" />  -->
-	</bean>
-
-	<bean id="patchService" class="org.opentripplanner.routing.impl.PatchServiceImpl">
-	</bean>
-
-	<bean id="pathServiceFactory" class="org.opentripplanner.routing.impl.SingletonPathServiceFactoryImpl">
-		<property name="pathService" ref="pathService" />
-	</bean>
-	
 </beans>
 ```
 
