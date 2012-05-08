@@ -120,15 +120,10 @@ GraphBuilder expects a path to an XML file that defines the recipes for building
            xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.5.xsd
                                http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-2.5.xsd">
 
-
-        <!-- The path where the graph bundle will be written -->
-        <bean id="graphBundle" class="org.opentripplanner.model.GraphBundle">
-            <property name="path" value="/tmp/graph-bundle" />
-        </bean>
-
         <!-- Configure the GraphBuilderTask -->
         <bean id="graphBuilderTask" class="org.opentripplanner.graph_builder.GraphBuilderTask">
-            <property name="graphBundle" ref="graphBundle" />
+            <!-- The path where the graph bundle will be written -->
+            <property name="path" value="/tmp/graph-bundle" />
             <property name="graphBuilders">
                 <list>
                     <!-- Include an OpenStreetMap graph builder plugin -->
@@ -161,25 +156,11 @@ GraphBuilder expects a path to an XML file that defines the recipes for building
 
 If the configuration file looks a lot like a [Spring IoC Container configuration file](http://static.springsource.org/spring/docs/2.5.x/reference/), you're right.  We're using Spring to configure the build process, so you can do anything you'd normally do in Spring to manage your configuration.
 
-
-
-So what's going on here?  We've configured two beans (objects, roughly).  The first is a GraphBundle object that determines the directory where the graph will be written.  The second bean is where the bulk of the configuration takes place as we configure the GraphBuildTask bean.  We first pass in a reference to the GraphBundle.  Next, we specify a list of graph builders, which can be any bean that implements `org.opentripplanner.graph_builder.services.GraphBuilder`.
-
-
+So what's going on here?  We've configured one top-level GraphBuilderTask bean (an object, roughly).  Its "path" property determines the directory where the graph will be written.  The bulk of the configuration takes place via the graphBuilders property. Here, we specify a list of "inner beans" implementing `org.opentripplanner.graph_builder.services.GraphBuilder`.
 
 OpenTripPlanner includes a number of useful builders by default.  In the example above, we've configured an OpenStreetMap graph builder.  This builder will automatically download OSM data for a configurable region and construct a street network from the resulting data.  The OSM builder has more configurable options, which are described below in the documentation for key graph builder plugins.
 
-
-
 When you execute the GraphBuilderMain application, it should pick up your configuration and run each of the graph builder plugins in-turn and then write the resulting graph to the graph bundle output directory you specified.
-
-# Graph bundles
-
-    <bean id="graphBundle" class="org.opentripplanner.model.GraphBundle">
-        <property name="path" value="/tmp/graph-bundle" />
-    </bean>
-
-A graph bundle is a **directory** where the graph is stored.  Right now it only contains one file, but this may change as OTP evolves.
 
 # Available Graph Builder Plugins
 
@@ -690,11 +671,7 @@ The following shows an advanced example that builds a graph from a transit GTFS 
         xmlns:context="http://www.springframework.org/schema/context"
         xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.5.xsd
                http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-2.5.xsd">
-    
-        <bean id="graphBundle" class="org.opentripplanner.model.GraphBundle">
-            <property name="path" value="/path/to/store/graph-bundle" />
-        </bean>
-    
+        
         <bean id="gtfsBuilder" class="org.opentripplanner.graph_builder.impl.GtfsGraphBuilderImpl">
             <property name="gtfsBundles">
                 <bean id="gtfsBundles" class="org.opentripplanner.graph_builder.model.GtfsBundles">
@@ -724,7 +701,7 @@ The following shows an advanced example that builds a graph from a transit GTFS 
         <bean id="optimizeTransit" class="org.opentripplanner.graph_builder.impl.OptimizeTransitGraphBuilderImpl" />
     
         <bean id="graphBuilderTask" class="org.opentripplanner.graph_builder.GraphBuilderTask">
-            <property name="graphBundle" ref="graphBundle" />
+            <property name="path" value="/path/to/store/graph-bundle" />
             <property name="graphBuilders">
                 <list>
                     <!-- GTFS comes before OSM, because we use the loaded set of stops to determine our OSM coverage -->
@@ -755,11 +732,7 @@ You could also manually download the data, or use some other source of elevation
          xmlns:context="http://www.springframework.org/schema/context"
          xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.5.xsd
                 http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-2.5.xsd">
-     
-         <bean id="graphBundle" class="org.opentripplanner.model.GraphBundle">
-             <property name="path" value="/path/to/store/graph-bundle" />
-         </bean>
-     
+          
          <bean id="nedBuilder" class="org.opentripplanner.graph_builder.impl.ned.NEDGraphBuilderImpl">
            <property name="gridCoverageFactory">
      	<bean class="org.opentripplanner.graph_builder.impl.ned.NEDGridCoverageFactoryImpl">
@@ -780,7 +753,7 @@ You could also manually download the data, or use some other source of elevation
          </bean>
      
          <bean id="graphBuilderTask" class="org.opentripplanner.graph_builder.GraphBuilderTask">
-             <property name="graphBundle" ref="graphBundle" />
+             <property name="path" value="/path/to/store/graph-bundle" />
              <property name="graphBuilders">
                  <list>
                      <ref bean="osmBuilder" />
