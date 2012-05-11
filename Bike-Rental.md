@@ -29,3 +29,22 @@ If your city's bike rental API is like Velib (with a separate query needed for a
 Realtime availability is only used for trips planned for times near now anyway; for future trips, we assume that everything is available.
 
 You can also enable static bike rental data from OSM at graph build time, if you prefer.  Just set the staticBikeRental property on OpenStreetMapGraphBuilderImpl to true, and OTP will do the rest.
+
+When building your graph, you can also describe a bike rental system's fare structure.  Here's an example:
+
+    <bean class="org.opentripplanner.graph_builder.impl.FareServiceGraphBuilderImpl" id ="fareBuilder">
+      <property name="service">
+        <bean class="org.opentripplanner.routing.bike_rental.TimeBasedBikeRentalFareService">
+          <property name="currency" value="USD" />
+          <property name="pricing">
+            <list value-type="java.lang.String">
+              <value>30:00,0</value>
+              <value>1:00:00,200</value>
+              <value>24:00:00,9400</value>
+            </list>
+          </property>
+        </bean>
+      </property>
+    </bean>
+
+This says that trips 30 minutes or less are free; trips of an hour or less cost $2, and trips less than 24 hours cost $94.  Later, we'll probably add support for cost-per-minute systems.
