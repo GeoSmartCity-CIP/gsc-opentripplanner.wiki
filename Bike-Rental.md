@@ -18,9 +18,9 @@ To use it, edit your application-context.xml thus:
 
 If you already have a periodic updater for GTFS-realtime, you can just add the bike rental updater to that.
 
-We support two bike rental APIs at present:
-KeolisRennesBikeRentalDataSource, and BixiBikeRentalDataSource (used in DC,
-for instance).  Just change the class and URL above.
+We support three bike rental APIs at present:
+KeolisRennesBikeRentalDataSource,  BixiBikeRentalDataSource (used in DC,
+for instance), and CityBikesBikeRentalDataSource (for http://api.citybik.es/).  Just change the class and URL above.
 
 If your city's bike rental API is anything like Bixi or Keolis, it's trivial to add support for it.
 
