@@ -31,9 +31,9 @@ A list of all tutorials for developing and using OpenTripPlanner
 
  * [[JsonOrXml]]
 
- * [[MultipleGraphs]] - Instruction to use the "multiple graph within a single webapp" feature.
+ * [[MultipleGraphs]] - Instructions on use of the "multiple graphs within a single webapp" feature.
 
-
+ * [[Bike-Rental]] - Instructions on adding rented bike support to an OTP instance.
 
  * [[FranksStepByStep]] - How I went from nothing to http://maps5.trimet.org/otp in ten easy steps
 
