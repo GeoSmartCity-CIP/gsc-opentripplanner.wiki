@@ -27,3 +27,4 @@ Following are known deployments of OTP in a demonstration capacity. Caveats/disc
      - [Enabling Cost-Effective Multimodal Trip Planners through Open Transit Data](http://www.nctr.usf.edu/2011/05/enabling-cost-effective-multimodal-trip-planners-through-open-transit-data-2/)
  * [**Tel Aviv, Israel**: BusInfo](http://www.businfo.co.il/)
  * [**Athens, Greece**: Athens Public Transport Planner](http://zee.gr/bus/) ([Description](http://entropy.disconnect.me.uk/2012/01/athens-public-transport-planner.html))
+ * [**Israel** : Hamakor – Israeli Society for FOSS](http://otp.hamakor.org.il/index.html)
