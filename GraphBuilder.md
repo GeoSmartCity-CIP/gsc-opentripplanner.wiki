@@ -3,13 +3,10 @@
 Trip planning operates on an object called a graph, which specifies all of the locations in your region, and how to get from one to another.  The GraphBuilder is a command line tool for configuring and building the trip planner graph and any other artifacts necessary for trip planning.  The tool is controlled by an XML configuration file that describes what features will be included in the graph and where the graph will be saved.
 
 
-
 Make sure that your GraphBuilder is built from an up-to-date copy of the source tree.  If you want to build in Eclipse, see GettingStartedEclipse.
 
 
-
 If you're having performance problems, please read the [Performance](#Performance) section.
-
 
 
 If you are interested in the internal details of the graph, see [[GraphStructure]].
@@ -39,13 +36,11 @@ The last thing you'll want to do is put the full path to your XML config file in
 
 You can also run GraphBuilder from the command line. To do this, just run the following inside your OpenTripPlanner checkout:
 
+    mvn package -DskipTests
 
+    cd opentripplanner-graph-builder/target
 
-mvn package -DskipTests
-
-cd opentripplanner-graph-builder/target
-
-java -Xmx2048M -jar graph-builder.jar /path/to/my/graph-config.xml
+    java -Xmx2048M -jar graph-builder.jar /path/to/my/graph-config.xml
 
 
 
@@ -55,15 +50,9 @@ Where `/path/to/my/graph-config.xml` is the path to your config file (see below 
 
 The graph builder configuration file describes what data and settings are used to build the graph.  
 
-
-
 <h4> Data sources </h4>
 
-
-
 The trip planner uses data from many sources: transit data from GTFS, street data from OpenStreetMap or shapefiles, and elevation data from the National Elevation Dataset.  Each data source has its own configuration options.
-
-
 
 <h4> Streets </h4>
 
@@ -73,11 +62,7 @@ For street data, whether OSM or shapefile, there are some common properties: per
 
 **Street segments**: Streets are broken into segments.  A segment is a portion of a street between two consecutive intersections (or between a dead end and the first intersection thereafter) -- for example, Lexington Avenue between 27th St and 28th St is one street segment.  This is complicated by the way that street networks are stored. For OSM, consecutive street segments that share attributes can be stored together as one "way".  For example, if 8th Ave has the same name, street type, bike lane, etc between W 12th and W 14th St, it may be stored as one way.  This is not a problem -- it's just worth knowing.  Conversely, in shapefiles, a street segment may be broken at an overpass even if there is no intersection.  This does require special handling, since we want to ensure that, even though two streets meet at the same point, they don't intersect if one passes over the other.
 
-
-
 **Permissions**: What types of users can traverse a given street segment.  For instance, an attribute can be used to make certain street segments traversable by bikes only in one direction. Alternatively, a street type attribute could be used to make certain segments (e.g., highways) inaccessible to pedestrians. Street traversal permissions are defined in `org.opentripplanner.routing.edgetype.StreetTraversalPermission` ([Javadoc](http://opentripplanner.org/javadoc/org/opentripplanner/routing/edgetype/StreetTraversalPermission.html)) and are:
-
-
 
  * NONE
 
@@ -98,8 +83,6 @@ For street data, whether OSM or shapefile, there are some common properties: per
 
 
 **Bicycle safety**: The relative safety of street segments for bicycling. A standard street has a safety of 1.  Safer streets have safeties between 0 and 1; more dangerous streets have safeties higher than 1.  Safety is per unit distance traveled, so a very short path along a dangerous street could still be safer than a longer path along a safe street.  The bicycle safety value only affects the relative weights given to street segments and does not affect the street segments' traversal permissions. That is, even if you say that all streets marked as "DANGEROUS" are 100 times less safe than a regular street, it is still possible that the trip planner will recommend a segment marked "DANGEROUS." If you want to guarantee that certain streets are never used by certain modes of transportation, you should do so using the permissions.
-
-
 
 **Slope Override**: Slope data comes from a source that is not aware of the street network.  It reflects the slope of the ground, even if the road is a bridge above the ground, or a tunnel underneath it.  The slope override can be used to set the slope to 0 on street segments that do not follow the ground.
 
@@ -763,6 +746,13 @@ You could also manually download the data, or use some other source of elevation
          </bean>
      
      </beans>
+
+### "Floating islands"
+
+Floating islands are sections of the graph that are not connected to any other section.  Sometimes, this is legitimate -- Governor's island in New York has no land connections to anywhere else.  But sometimes, it's an artifact of how the data in OSM is structured.  If you're having trouble making trips to a certain stop, you might consider using the PruneFloatingIslands graph builder.  It's pretty simple:
+
+    <bean id="floatingIslands" class="org.opentripplanner.graph_builder.impl.PruneFloatingIslands" />
+
 
 ## Performance
 <a name="Performance" />
