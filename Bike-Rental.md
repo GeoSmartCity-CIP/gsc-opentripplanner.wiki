@@ -1,6 +1,6 @@
 OTP supports dynamic bike rental/bike sharing systems like Bixi.
 
-To use it, edit your application-context.xml thus:
+To use it, edit your application-context.xml in opentripplanner-api-webapp thus:
 
     <bean id="periodicGraphUpdater" class="org.opentripplanner.api.servlet.PeriodicGraphUpdater">
         <property name="updaters">
