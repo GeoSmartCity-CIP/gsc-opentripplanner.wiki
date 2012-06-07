@@ -15,7 +15,7 @@
 
 ## Status
 
-[[OpenTripPlanner|About]] is presently at **version 0.7.0**. (see [[changelog]])
+[[OpenTripPlanner|About]] is presently at **version 0.7.6**. (see [[changelog]])
 
 The software currently:
 
