@@ -4,7 +4,7 @@ If you haven't already, please see the [2 minute introduction](https://github.co
 
 
 
-The intent of this 5 minute lesson is for you to build your own Graph.obj, first using the TriMet data...then using a transit agency GTFS file of your choosing.  Going past our 5 minutes, we'll dive into adding elevation data to your graph (which is needed for the nifty street slope chart seen with biking directions), and performance tuning via contraction hierarchies (see below).
+The intent of this 5 minute lesson is for you to build your own Graph.obj, first using the TriMet data...then using a transit agency GTFS file of your choosing.  Going past our 5 minutes, we'll dive into adding elevation data to your graph (which is needed for the nifty street slope chart seen with biking directions).
 
 ***
 
@@ -65,26 +65,6 @@ The intent of this 5 minute lesson is for you to build your own Graph.obj, first
  1. bin/startup.sh (or bin\startup.bat for Windows users), then open  [http://localhost:8080/opentripplanner-webapp](http://localhost:8080/opentripplanner-webapp) in a web browser to see OTP route around your new graph...
 
  1. See [[GraphStructure]] and [[GraphBuilder]] for more information on content and configuration of Graph.obj
-
-***
-
-### CONTRACTION
-
- 1. We can speed up routing by optimizing the graph.  The trade-off is slower graph building.
-
- 1. We'll again edit graph-builder.xml, and rebuild our graph.
-
- 1. open graph-builder.xml in a text editor
-
- 1. uncomment the 'contraction hierarchies' section on line 93.
-
- 1. cd to /otp
-
- 1. bin/build-graph.sh
-
-    NOTE: contraction hierarchies really help to speed up long-distance walk and bike routing (sometimes by many orders of magnitude).
-
- 1. etc...  see instructions above for running your new graph though otp ...
 
 ***
 
