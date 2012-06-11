@@ -1,4 +1,4 @@
-<img src="https://github.com/openplans/OpenTripPlanner/wiki/Demos/screenshot_small.png" align=right />
+<img src="https://github.com/openplans/OpenTripPlanner/wiki/Home/otp_logo_wiki.png" align=right />
 
 ## OpenTripPlanner
 _Note: this wiki is targeted primarily at the OTP development community. For general information about the project, please visit [**opentripplanner.com**](http://www.opentripplanner.com)_
