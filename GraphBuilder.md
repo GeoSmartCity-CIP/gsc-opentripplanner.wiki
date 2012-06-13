@@ -567,15 +567,12 @@ Transformer](http://developer.onebusaway.org/modules/onebusaway-gtfs-modules/cur
 
 <h4> Transit bikability </h4>
 
-
-
-By default, bikes may only be taken along on transit trips if the GTFS data allows them to be. If the GTFS data doesn't contain appropriate data, but the actual transit trips do allows bikes to be taken along, a `defaultBikesAllowed` property may be specified to allow bikes.
-
-
+By default, bikes may be taken along on all transit trips. The GTFS data (https://groups.google.com/forum/?fromgroups#!
+topic/gtfs-changes/QqaGO]uNmG7o) can specify whether bikes are allowed on specific trips.  If no data is available, and bikes are disallowed, defaultBikesAllowed can be set to false:
 
     <bean class="org.opentripplanner.graph_builder.model.GtfsBundle">
         <property name="url" value="http://developer.trimet.org/schedule/GTFS/20100117/google_transit.zip" />
-        <property name="defaultBikesAllowed" value="true" />
+        <property name="defaultBikesAllowed" value="false" />
     </bean>
 
 ### Example 1. Using a remote GTFS file
