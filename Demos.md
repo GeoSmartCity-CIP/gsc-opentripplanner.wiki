@@ -31,6 +31,8 @@ Following are known deployments of OTP in a demonstration capacity. Caveats/disc
  * [**Chattanooga, TN (USA)**: ROUTR Chattanooga ](http://routrcha.org/opentripplanner-webapp)
  * [**The Netherlands**: openOV's opentripplanner.nl](http://opentripplanner.nl/index.html)
 
-## OtpDeployer(http://deployer.opentripplanner.org/) instances
+## [OtpDeployer](http://deployer.opentripplanner.org/) instances
  * [**New York City**](http://nyc.deployer.opentripplanner.org/)
-  
+ * [**Washington D.C.**](http://dc.deployer.opentripplanner.org/)
+ * [**Chicago, IL**](http://chi.deployer.opentripplanner.org/)
+ * [**San Francisco, CA**](http://sfbay.deployer.opentripplanner.org/)
