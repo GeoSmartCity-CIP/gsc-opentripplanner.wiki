@@ -28,11 +28,3 @@ Add the following:
         permission java.lang.RuntimePermission "shutdownHooks";
         permission java.lang.RuntimePermission "accessClassInPackage.org.apache.tomcat.util.http";
     };
-
-## Using Tomcat 7
-
-Switch order of the below elements in web.xml so they match the order below:
-
-    <init-param> <param-name>com.sun.jersey.config.property.packages</param-name> <param-value>org.opentripplanner</param-value> </init-param>
-
-    <init-param> <param-name>com.sun.jersey.config.property.packages</param-name> <param-value>com.sun.jersey.samples.jsonfromjaxb</param-value> </init-param>
