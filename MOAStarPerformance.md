@@ -1,3 +1,3 @@
 To examine:
-hard walk limits
-slow transfers
+- hard walk limits
+- slow transfers
