@@ -13,6 +13,8 @@ You will also need the Eclipse [Web Tools Platform](http://www.eclipse.org/webto
 
 EGit, WTP, and m2eclipse (as of version 1.0) are hosted by the [Eclipse foundation](http://www.eclipse.org/org/), and they are bundled with some packages of Eclipse 3.7 (Indigo). See this [comparison of eclipse packages](http://www.eclipse.org/downloads/packages/compare-packages) when deciding which package to select from the download page. It is recommended that you download the "Eclipse IDE for Java EE Developers" package (rather than the package "for Java developers"), as it includes many of the necessary plugins for webapp and API development. Eclipse is intended to be modular, and you should be able to add all the components you need using the "Add new software" dialog and the "Eclipse marketplace" component discovery service available under Eclipse's help menu, but in practice it can be difficult to locate and add all the components that are missing from your particular package.
 
+You'll also need Project Lombok.  Maven will automatically install a copy, but you also need to configure
+Eclipse to use it.  You can download the [Lombok jar](http://projectlombok.org/mavenrepo/index.html) and run it to let its wizard configur your Eclipse properly.  If you get stuck, take a look [here](http://stackoverflow.com/questions/3418865/cannot-make-project-lombok-work-on-eclipse-helios).
 
 ## Configure Eclipse with Additional Components
 
@@ -139,4 +141,3 @@ You might look at:
 ## Having Problems?
 
  * Check out our [[Troubleshooting]] page
-
