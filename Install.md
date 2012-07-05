@@ -35,6 +35,18 @@ Before we start, a quick and very high-level overview of what we're going to do.
 
 The first thing you will need to do is make sure you have Eclipse installed as well as the M2Eclipse and EGit plugins for Maven and Git support inside of Eclipse. You can do this by following the GettingStartedEclipse tutorial. *Note*: Since we'll be testing out the web components of the project, you'll want to install the optional Web Standards Tools, as described in [[GettingStartedEclipse]].
 
+### Install Project Lombok
+
+As of July 2012, we are using Project Lombok for OTP.  It is designed to cut down on the amount of boilerplate code we have to write.  All new code should use Lombok @Getter and @Setter (unless there is a good reason why not), since this will reduce errors caused by code duplication.
+
+We will transition the older code over as we have time (patches accepted!)  
+
+You now need to configure your IDE to use Project Lombok.  Maven will automatically install a copy for command-line builds, but you also need to configure Eclipse or Netbeans to use it. You can download the Lombok jar and run it to let its wizard configure your IDE properly:
+http://projectlombok.org/mavenrepo/index.html
+
+If you get stuck, take a look here:
+http://stackoverflow.com/questions/3418865/cannot-make-project-lombok-work-on-eclipse-helios
+
 ### Install Tomcat and setup Eclipse integration
 
 The next thing you need to do is install the Tomcat servlet container and set it up to run inside of Eclipse. Follow the instructions on [[SettingUpATomcatServerInEclipse]], making sure to add both the `opentripplanner-api-webapp` and the `opentripplanner-webapp` project modules to the server. Don't worry about starting the server yet, we'll do that in a later step.
@@ -64,4 +76,3 @@ For a list of all tutorials, see [[Tutorials]].
 ### Releases
 
 Todo - create binary releases of OTP [[Releases]]
-
