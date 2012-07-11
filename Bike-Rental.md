@@ -1,4 +1,4 @@
-OTP supports dynamic bike rental/bike sharing systems like Bixi.
+OTP supports dynamic bike rental/bike sharing systems like Bixi.  Station location and availability data is loaded on the fly from the various APIs.
 
 To use it, edit your application-context.xml in opentripplanner-api-webapp thus:
 
