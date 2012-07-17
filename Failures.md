@@ -8,3 +8,4 @@ Contraction hierarchies: these depend on specific options.
 
 Reach: ditto, although an extremely limited version does seem to help a little bit: pre-processing paths to find out those that are not on any shortest path between two transit stops, and refusing to use them for transfers.  (This will also potentially be a bit messed up with the bike triangle, but probably survivable).
 
+SHARC: We haven't actually implemented this because handling scheduling is extremely complex.
