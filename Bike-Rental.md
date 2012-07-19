@@ -11,7 +11,7 @@ To use it, edit your application-context.xml in opentripplanner-api-webapp thus:
                             <property name="url" value="[some URL]" />
                         </bean>
                     </property>
-                    <property name="routerId" value="[this property is optional, but allows multiple graphs to be used with bike rental]
+                    <property name="routerId" value="[this property is optional, but allows multiple graphs to be used with bike rental]" />
                 </bean>
              </list>
          </property>
