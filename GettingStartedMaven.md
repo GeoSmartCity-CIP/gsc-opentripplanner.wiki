@@ -12,7 +12,7 @@ git clone git://github.com/openplans/OpenTripPlanner.git
 
 cd Opentripplanner
 
-mvn integration-test -DskipTests -P interactive
+mvn install integration-test -DskipTests -P interactive
 
 
 
