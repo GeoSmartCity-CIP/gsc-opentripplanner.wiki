@@ -32,17 +32,15 @@ You should now be able to browse to http://localhost:8080/opentripplanner-webapp
 
 
 
-What does running `mvn integration-test -DskipTests` do, exactly?
+What does running `mvn install integration-test -DskipTests` do, exactly?
 
 
 
  * First, it compiles the `opentripplanner-routing`, `opentripplanner-api-webapp`, `opentripplanner-graph-builder`, and `opentripplanner-webapp` modules.
 
-
+ * Then, it installs all these OTP Maven artifacts in your local repository. 
 
  * Next, the `-DskipTests` flag tells Maven not to run the standard suite of unit tests (using this flag is by no means necessary -- it just saves some time).
-
-
 
  * The `-P interactive` tell the interaction test to run in interactive mode, which means that Maven will pause after everything starts up so you can interact with it.
 
