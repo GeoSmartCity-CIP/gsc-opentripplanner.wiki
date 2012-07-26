@@ -16,7 +16,7 @@ _Note: this wiki is targeted primarily at the OTP development community. For gen
 
 ## Status
 
-[[OpenTripPlanner|About]] is presently at **version 0.7.7**. (see [[changelog]])
+[[OpenTripPlanner|About]] is presently at **version 0.7.8**. (see [[changelog]])
 
 The software currently:
 
