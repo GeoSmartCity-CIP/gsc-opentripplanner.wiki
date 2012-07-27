@@ -746,6 +746,7 @@ You could also manually download the data, or use some other source of elevation
 
 ### NED example (local file)
 This assumes you have a GeoTIFF elevation model at /otp/cache/ned/ned.tiff.
+
     <bean id="nedBuilder" class="org.opentripplanner.graph_builder.impl.ned.NEDGraphBuilderImpl">
         <property name="gridCoverageFactory">
              <bean class="org.opentripplanner.graph_builder.impl.ned.GeotiffGridCoverageFactoryImpl">
