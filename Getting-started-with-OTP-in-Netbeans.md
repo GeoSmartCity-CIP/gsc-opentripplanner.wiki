@@ -57,25 +57,7 @@ Don't build the projects yet, since we need to change a few things next, as disc
 
 We need to change a few things in the code to make OTP compile without problems in Netbeans.
 
-First, we need to edit *opentripplanner-api-webapp->enunciate.xml*.  
-
-To do this, switch to the *Files* tab that is next to the *Projects* tab where you see your OTP projects.  The *Files* tab let's you see files that don't show up in the *Projects* tab.  Drill down in the *opentripplanner-api-webapp* project structure until you find *enunciate.xml*.  Double-click to open the file.
-
-[[GettingStartedNetbeans/netbeans_modify_enunciate_relative.png]]
-
-Change:
-
-`<docs title="OpenTripPlanner API"
-      	base="${basedir}/src/main/resources/docs-theme"/>`
-
-To:
-
-`<docs title="OpenTripPlanner API"
-      	base="src/main/resources/docs-theme"/>`
-
-Then, switch back to the main *Projects* tab.
-
-Next, we need to edit the web.xml for opentripplanner-api-webapp to make the project deploy correctly to Apache 7 and Glassfish.
+We need to edit the web.xml for opentripplanner-api-webapp to make the project deploy correctly to Apache 7 and Glassfish.
 
 Drill down into the opentripplanner-api-webapp project under *Web Pages->WEB-INF* to find web.xml, and double-click to open the file.  
 
