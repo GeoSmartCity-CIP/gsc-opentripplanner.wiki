@@ -25,7 +25,7 @@ A list of all tutorials for developing and using OpenTripPlanner
  * [[RunningTheWebappInTomcat]] - Instructions for setting up and running the `opentripplanner-webapp` using Tomcat
  * [[SettingUpAnalyst]] - Instructions for setting up the OpenTripPlanner Analyst extension, which can produce travel time rasters for use in research and transportation planning.
 
- * [[BatchAnalyst]] - Background information and instructions for running large batches of OpenTripPlanner Analyst requests, which are useful for accessibility indicators (such as cumulative opportunities measures).
+ * [[Batch-Analyst]] - Background information and instructions for running large batches of OpenTripPlanner Analyst requests, which are useful for accessibility indicators (such as cumulative opportunities measures).
 
  * [[JsonOrXml]]
 
