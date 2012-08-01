@@ -113,7 +113,7 @@ GraphBuilder expects a path to an XML file that defines the recipes for building
                     <bean class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
                         <property name="provider">
                             <!-- Use an OSM provider that will automatically download OSM data in a specified region -->
-                            <bean class="org.opentripplanner.graph_builder.openstreetmap.impl.RegionBasedOpenStreetMapProviderImpl">
+                            <bean class="org.opentripplanner.openstreetmap.impl.RegionBasedOpenStreetMapProviderImpl">
                                 <property name="regionsSource">
                                     <!-- The region to collect OSM data -->
                                     <bean class="org.opentripplanner.openstreetmap.impl.FixedRegionSourceImpl">
