@@ -8,8 +8,6 @@ A list of all tutorials for developing and using OpenTripPlanner
 
  * [5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes)
 
-
-
  * [[GettingStartedEclipse]] - Working with the OTP code in Eclipse
 
  * [[GettingStartedMaven]] - Working with the OTP code using Maven
@@ -17,8 +15,6 @@ A list of all tutorials for developing and using OpenTripPlanner
  * [[Getting-started-with-OTP-in-Netbeans]] - Working with the OTP code using Netbeans
 
  * [[SettingUpATomcatServerInEclipse]] - Directions for setting up a Tomcat server within Eclipse
-
-
 
  * [[GraphBuilder]] - Instructions for building a trip planner graph
 
@@ -28,6 +24,8 @@ A list of all tutorials for developing and using OpenTripPlanner
 
  * [[RunningTheWebappInTomcat]] - Instructions for setting up and running the `opentripplanner-webapp` using Tomcat
  * [[SettingUpAnalyst]] - Instructions for setting up the OpenTripPlanner Analyst extension, which can produce travel time rasters for use in research and transportation planning.
+
+ * [[BatchAnalyst]] - Background information and instructions for running large batches of OpenTripPlanner Analyst requests, which are useful for accessibility indicators (such as cumulative opportunities measures).
 
  * [[JsonOrXml]]
 
@@ -39,17 +37,11 @@ A list of all tutorials for developing and using OpenTripPlanner
 
  * [[Mobile Devices]] - Existing projects and resources for OpenTripPlanner on mobile devices, including native OTP Android client
 
-
-
  * [[GettingStartedSystemMap]] - Getting up and running with the api-extended
-
-
 
  * [[DebuggingToolsAndTips]]
 
  * [[ReleaseManagement]]
-
-
 
  * List of [[TripPlanners]]
 
