@@ -1,8 +1,9 @@
-OTP supports dynamic bike rental/bike sharing systems like Bixi.  Station location and availability data is loaded on the fly from the various APIs.
+OTP supports dynamic bike rental/bike sharing systems like Bixi.  Station location and availability data is loaded on the fly from the various APIs. OTP does not recheck bike availability (make a web-request to an external page) every time someone makes an OTP request. OTP has a component that will periodically run updater modules listed in its Spring configuration. The updater component has an updateFrequency property which if unspecified defaults to 5 minutes. Updater modules will be run once at OTP startup, then at the specified frequency thereafter. 
 
 To use it, edit your application-context.xml in opentripplanner-api-webapp thus:
 
     <bean id="periodicGraphUpdater" class="org.opentripplanner.api.servlet.PeriodicGraphUpdater">
+        <property name="updateFrequency" value="[some number of milliseconds]" />
         <property name="updaters">
             <list>
                 <bean class="org.opentripplanner.updater.bike_rental.BikeRentalUpdater">
@@ -17,7 +18,9 @@ To use it, edit your application-context.xml in opentripplanner-api-webapp thus:
          </property>
     </bean>
 
-If you already have a periodic updater for GTFS-realtime, you can just add the bike rental updater to that.
+If your config XML already defines a periodic updater component to fetch GTFS-realtime updates, you can just add the bike rental updater module to the existing "updaters" list.
+
+If OTP cannot reach the bike rental API or the response data is corrupted, it generally interprets this as there being no new information available. Bike rental stations and availability information are then left as they were after the last successful update.
 
 We support three bike rental APIs at present:
 KeolisRennesBikeRentalDataSource,  BixiBikeRentalDataSource (used in DC,
