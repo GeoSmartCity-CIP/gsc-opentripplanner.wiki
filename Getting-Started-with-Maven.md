@@ -30,7 +30,7 @@ or
 ```
 
 
-You should now be able to browse to [http://localhost:8080/opentripplanner-webapp] and plan trips in Portland.** Note:** Since there is no geocoder provided with the project, the easiest way to specify starting and ending locations is to right (or control) click on the map and choose either "_Start a trip here_" or "_End a trip here._" Note also that the first trip you plan may take 10 to 15 seconds to complete because some additional information is loaded on the initial request. Subsequent requests should be considerably faster.
+You should now be able to browse to [http://localhost:8080/opentripplanner-webapp](http://localhost:8080/opentripplanner-webapp) and plan trips in Portland.** Note:** Since there is no geocoder provided with the project, the easiest way to specify starting and ending locations is to right (or control) click on the map and choose either "_Start a trip here_" or "_End a trip here._" Note also that the first trip you plan may take 10 to 15 seconds to complete because some additional information is loaded on the initial request. Subsequent requests should be considerably faster.
 
 
 
