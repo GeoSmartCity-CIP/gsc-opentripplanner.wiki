@@ -36,11 +36,11 @@ The last thing you'll want to do is put the full path to your XML config file in
 
 You can also run GraphBuilder from the command line. To do this, just run the following inside your OpenTripPlanner checkout:
 
-    mvn package -DskipTests
-
-    cd opentripplanner-graph-builder/target
-
-    java -Xmx2048M -jar graph-builder.jar /path/to/my/graph-config.xml
+```shell
+mvn package -DskipTests
+cd opentripplanner-graph-builder/target
+java -Xmx2048M -jar graph-builder.jar /path/to/my/graph-config.xml
+```
 
 
 
@@ -64,21 +64,14 @@ For street data, whether OSM or shapefile, there are some common properties: per
 
 **Permissions**: What types of users can traverse a given street segment.  For instance, an attribute can be used to make certain street segments traversable by bikes only in one direction. Alternatively, a street type attribute could be used to make certain segments (e.g., highways) inaccessible to pedestrians. Street traversal permissions are defined in `org.opentripplanner.routing.edgetype.StreetTraversalPermission` ([Javadoc](http://opentripplanner.org/javadoc/org/opentripplanner/routing/edgetype/StreetTraversalPermission.html)) and are:
 
- * NONE
-
- * ALL
-
- * PEDESTRIAN
-
- * BICYCLE
-
- * PEDESTRIAN_AND_BICYCLE
-
- * PEDESTRIAN_AND_CAR
-
- * BICYCLE_AND_CAR
-
- * CAR
+ * `NONE`
+ * `ALL`
+ * `PEDESTRIAN`
+ * `BICYCLE`
+ * `PEDESTRIAN_AND_BICYCLE`
+ * `PEDESTRIAN_AND_CAR`
+ * `BICYCLE_AND_CAR`
+ * `CAR`
 
 
 
@@ -96,46 +89,46 @@ For street data, whether OSM or shapefile, there are some common properties: per
 GraphBuilder expects a path to an XML file that defines the recipes for building the graph.  Let's start with a simple example:
 
 
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.5.xsd
+                           http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-2.5.xsd">
 
-    <?xml version="1.0" encoding="UTF-8"?>
-    <beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-           xmlns:context="http://www.springframework.org/schema/context"
-           xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.5.xsd
-                               http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-2.5.xsd">
-
-        <!-- Configure the GraphBuilderTask -->
-        <bean id="graphBuilderTask" class="org.opentripplanner.graph_builder.GraphBuilderTask">
-            <!-- The path where the graph bundle will be written -->
-            <property name="path" value="/tmp/graph-bundle" />
-            <property name="graphBuilders">
-                <list>
-                    <!-- Include an OpenStreetMap graph builder plugin -->
-                    <bean class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
-                        <property name="provider">
-                            <!-- Use an OSM provider that will automatically download OSM data in a specified region -->
-                            <bean class="org.opentripplanner.openstreetmap.impl.RegionBasedOpenStreetMapProviderImpl">
-                                <property name="regionsSource">
-                                    <!-- The region to collect OSM data -->
-                                    <bean class="org.opentripplanner.openstreetmap.impl.FixedRegionSourceImpl">
-                                        <property name="latFrom" value="47.64231867751335" />
-                                        <property name="lonFrom" value="-122.32950210571289" />
-                                        <property name="latTo" value="47.66839305008159" />
-                                        <property name="lonTo" value="-122.29001998901367" />
-                                    </bean>
-                                </property>
-                                <!-- Specify where downloaded OSM data will be cached -->
-                                <property name="cacheDirectory" value="/tmp/osm-cache" />
-                            </bean>
-                        </property>
-                        <property name="defaultWayPropertySetSource">
-                            <bean class="org.opentripplanner.graph_builder.impl.osm.DefaultWayPropertySetSource" />
-                        </property>
-                    </bean>
-                </list>
-            </property>
-        </bean>
-    </beans>
-
+    <!-- Configure the GraphBuilderTask -->
+    <bean id="graphBuilderTask" class="org.opentripplanner.graph_builder.GraphBuilderTask">
+        <!-- The path where the graph bundle will be written -->
+        <property name="path" value="/tmp/graph-bundle" />
+        <property name="graphBuilders">
+            <list>
+                <!-- Include an OpenStreetMap graph builder plugin -->
+                <bean class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
+                    <property name="provider">
+                        <!-- Use an OSM provider that will automatically download OSM data in a specified region -->
+                        <bean class="org.opentripplanner.openstreetmap.impl.RegionBasedOpenStreetMapProviderImpl">
+                            <property name="regionsSource">
+                                <!-- The region to collect OSM data -->
+                                <bean class="org.opentripplanner.openstreetmap.impl.FixedRegionSourceImpl">
+                                    <property name="latFrom" value="47.64231867751335" />
+                                    <property name="lonFrom" value="-122.32950210571289" />
+                                    <property name="latTo" value="47.66839305008159" />
+                                    <property name="lonTo" value="-122.29001998901367" />
+                                </bean>
+                            </property>
+                            <!-- Specify where downloaded OSM data will be cached -->
+                            <property name="cacheDirectory" value="/tmp/osm-cache" />
+                        </bean>
+                    </property>
+                    <property name="defaultWayPropertySetSource">
+                        <bean class="org.opentripplanner.graph_builder.impl.osm.DefaultWayPropertySetSource" />
+                    </property>
+                </bean>
+            </list>
+        </property>
+    </bean>
+</beans>
+```
 
 If the configuration file looks a lot like a [Spring IoC Container configuration file](http://static.springsource.org/spring/docs/2.5.x/reference/), you're right.  We're using Spring to configure the build process, so you can do anything you'd normally do in Spring to manage your configuration.
 
@@ -159,7 +152,6 @@ This builder can construct a street network from OpenStreetMap data.  The plugin
 
 
  * org.opentripplanner.openstreetmap.impl.AnyFileBasedOpenStreetMapProviderImpl
-
  * org.opentripplanner.openstreetmap.impl.RegionBasedOpenStreetMapProviderImpl
 
 
@@ -169,16 +161,18 @@ This builder can construct a street network from OpenStreetMap data.  The plugin
 
 An example for building the graph from an OSM file would include a provider with the following declaration:
 
-    <property name="providers">
-        <list>
-          <!-- Use an OSM provider that reads a file-->
-          <bean class="org.opentripplanner.openstreetmap.impl.AnyFileBasedOpenStreetMapProviderImpl">
-              <property name="path" value="/path/to/osm/file.osm" />
-          </bean>
-          <!-- you could have more than one of these beans,
-          if you have multiple OSM files -->
-        </list>
-    </property>
+```xml
+<property name="providers">
+    <list>
+      <!-- Use an OSM provider that reads a file-->
+      <bean class="org.opentripplanner.openstreetmap.impl.AnyFileBasedOpenStreetMapProviderImpl">
+          <property name="path" value="/path/to/osm/file.osm" />
+      </bean>
+      <!-- you could have more than one of these beans,
+      if you have multiple OSM files -->
+    </list>
+</property>
+```
 
 
 
@@ -215,55 +209,59 @@ You can use the "defaultWayPropertySetSource" property to specify a
 collected a good default set in
 `org.opentripplanner.graph_builder.impl.osm.DefaultWayPropertySetSource`:
 
-    <property name="defaultWayPropertySetSource">
-        <bean class="org.opentripplanner.graph_builder.impl.osm.DefaultWayPropertySetSource" />
-    </property>
+```xml
+<property name="defaultWayPropertySetSource">
+    <bean class="org.opentripplanner.graph_builder.impl.osm.DefaultWayPropertySetSource" />
+</property>
+```
 
 
 ### Permissions and bicycle safety
 
 The default way property source specifies permissions and safety, but you can also specify your own permissions to replace them.  To set the permissions for OpenStreetMap data, you can use the `wayProperties` property.  Here's an example:
 
-    <property name="wayPropertySet">
-        <bean class="org.opentripplanner.graph_builder.impl.osm.WayPropertySet">
-            <property name="wayProperties">
-                <list>
-                    <bean class="org.opentripplanner.graph_builder.impl.osm.WayPropertyPicker">
-                        <property name="specifier" value="highway=motorway" />
-                        <property name="properties">
-                            <bean class="org.opentripplanner.graph_builder.impl.osm.WayProperties">
-                                <property name="permission" value="CAR" />
-                            </bean>
-                        </property>
-                    </bean>
+```xml
+<property name="wayPropertySet">
+    <bean class="org.opentripplanner.graph_builder.impl.osm.WayPropertySet">
+        <property name="wayProperties">
+            <list>
+                <bean class="org.opentripplanner.graph_builder.impl.osm.WayPropertyPicker">
+                    <property name="specifier" value="highway=motorway" />
+                    <property name="properties">
+                        <bean class="org.opentripplanner.graph_builder.impl.osm.WayProperties">
+                            <property name="permission" value="CAR" />
+                        </bean>
+                    </property>
+                </bean>
 
-                    <bean class="org.opentripplanner.graph_builder.impl.osm.WayPropertyPicker">
-                        <property name="specifier" value="highway=motorway;cycleway=lane" />
-                        <property name="properties">
-                            <bean class="org.opentripplanner.graph_builder.impl.osm.WayProperties">
-                                <property name="safetyFeatures" value="1.5,1.5" />
-                                <property name="permission" value="BICYCLE_AND_CAR" />
-                            </bean>
-                        </property>
-                    </bean>
+                <bean class="org.opentripplanner.graph_builder.impl.osm.WayPropertyPicker">
+                    <property name="specifier" value="highway=motorway;cycleway=lane" />
+                    <property name="properties">
+                        <bean class="org.opentripplanner.graph_builder.impl.osm.WayProperties">
+                            <property name="safetyFeatures" value="1.5,1.5" />
+                            <property name="permission" value="BICYCLE_AND_CAR" />
+                        </bean>
+                    </property>
+                </bean>
 
 
-                    <bean class="org.opentripplanner.graph_builder.impl.osm.WayPropertyPicker">
-                        <property name="specifier" value="surface=gravel" />
-                        <property name="properties">
-                            <bean class="org.opentripplanner.graph_builder.impl.osm.WayProperties">
-                                <property name="safetyFeatures" value="2.0,2.0" />
-                                <property name="safetyMixin" value="true" />
-                            </bean>
-                        </property>
-                    </bean>
+                <bean class="org.opentripplanner.graph_builder.impl.osm.WayPropertyPicker">
+                    <property name="specifier" value="surface=gravel" />
+                    <property name="properties">
+                        <bean class="org.opentripplanner.graph_builder.impl.osm.WayProperties">
+                            <property name="safetyFeatures" value="2.0,2.0" />
+                            <property name="safetyMixin" value="true" />
+                        </bean>
+                    </property>
+                </bean>
 
-                    ...
-                </list>
-            </property>
-            ...
-        </bean>
-    </property>
+                ...
+            </list>
+        </property>
+        ...
+    </bean>
+</property>
+```
 
 In this example, ways with the tag highway=motorway (and no cycleway tags) can only be traversed by car.  In this example, ways with the tags highway=motorway  can only be traversed by car.  Ways with the tags highway=motorway and cycleway=lane are traversable by bicycles and cars, but are considered to be less safe (in both directions) per unit distance.
 
@@ -290,22 +288,24 @@ The [OSM Wiki](http://wiki.openstreetmap.org/wiki/Key:cycleway) has more informa
 
 When computing the slopes of streets, we use the values from the National Elevation Dataset.  This sometimes reflects the value of the underlying terrain rather than the streets.  So in the case of bridges (and certain other structures), slope should be ignored.
 
-    <bean id="osmBuilder" class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
-        <property name="wayPropertySet">
-            <bean class="org.opentripplanner.graph_builder.impl.osm.WayPropertySet">
-                 ...
-                <property name="slopeOverrides">
-                    <list>
-                        <bean class="org.opentripplanner.graph_builder.impl.osm.SlopeOverridePicker">
-                           <property name="specifier" value="bridge=yes" />
-                           <property name="override" value="true" />
-                         </bean>
-                         ...
-                    </list>
-                </property>
-            </bean>
-	</property>
-    </bean>
+```xml
+<bean id="osmBuilder" class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
+    <property name="wayPropertySet">
+        <bean class="org.opentripplanner.graph_builder.impl.osm.WayPropertySet">
+             ...
+            <property name="slopeOverrides">
+                <list>
+                    <bean class="org.opentripplanner.graph_builder.impl.osm.SlopeOverridePicker">
+                       <property name="specifier" value="bridge=yes" />
+                       <property name="override" value="true" />
+                     </bean>
+                     ...
+                </list>
+            </property>
+        </bean>
+</property>
+</bean>
+```
 
 ### Names for unnamed ways
 
@@ -317,26 +317,7 @@ can instead generate a more generic name, which will lead to prettier
 directions.
 
 
-    <bean id="osmBuilder" class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
-        <property name="wayPropertySet">
-            <bean class="org.opentripplanner.graph_builder.impl.osm.WayPropertySet">
-                <property name="creativeNamers">
-                    <list>
-                        <bean class="org.opentripplanner.graph_builder.impl.osm.CreativeNamerPicker">
-                              <property name="specifier" value="highway=cycleway" />
-                              <property name="namer" value="Bike path" />
-                         </bean>
-                        <bean class="org.opentripplanner.graph_builder.impl.osm.CreativeNamerPicker">
-                              <property name="specifier" value="highway=path" />
-                              <property name="namer" value="Path with surface {surface}" />
-                         </bean>
-                    </list>
-                    ...
-                </property>
-                ...
-            </bean>
-        </property>
-    </bean>
+    
 
 Note the "{surface}" in the second namer.  This is replaced by the
 value of the surface tag for each way that it is applied to.
@@ -345,20 +326,28 @@ value of the surface tag for each way that it is applied to.
 
 Notes work just like creative naming.
 
+```xml
+<bean id="osmBuilder" class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
     <property name="wayPropertySet">
         <bean class="org.opentripplanner.graph_builder.impl.osm.WayPropertySet">
-            <property name="notes">
+            <property name="creativeNamers">
                 <list>
-                    <bean class="org.opentripplanner.graph_builder.impl.osm.NotePicker">
-                        <property name="specifier" value="surface=yellow_brick" />
-                        <property name="notes" value="Warning: following the yellow brick road may lead to disillusionment about supreme power" />
+                    <bean class="org.opentripplanner.graph_builder.impl.osm.CreativeNamerPicker">
+                          <property name="specifier" value="highway=cycleway" />
+                          <property name="namer" value="Bike path" />
                      </bean>
-                     ...
-                 </list>
-	    </property>
+                    <bean class="org.opentripplanner.graph_builder.impl.osm.CreativeNamerPicker">
+                          <property name="specifier" value="highway=path" />
+                          <property name="namer" value="Path with surface {surface}" />
+                     </bean>
+                </list>
+                ...
+            </property>
             ...
         </bean>
     </property>
+</bean>
+```
 
 ### Custom naming
 
@@ -406,7 +395,6 @@ This builder can construct a street network from shapefile data.  The plugin nee
 
 
  * A shapefile datasource
-
  * A schema that tells us how to map shapefile-specific field values into street names and travel permissions
 
 
