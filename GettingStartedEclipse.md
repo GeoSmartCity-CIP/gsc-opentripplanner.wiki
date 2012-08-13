@@ -1,4 +1,4 @@
-# Getting Started with OTP in Eclipsee
+# Getting Started with OTP in Eclipse
 
 ## Download Eclipse
 
