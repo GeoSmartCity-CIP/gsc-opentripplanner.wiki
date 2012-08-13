@@ -23,10 +23,17 @@ If this succeeds, you should see the following output
 
 ...
 
+```shell
 [INFO](INFO) [{execution: tomcat-execution}](cargo:start)
-
 [INFO](INFO) Press Ctrl-C to stop the container...
+```
 
+or
+
+```shell
+[INFO] --- cargo-maven2-plugin:1.2.0:run (tomcat-execution) @ opentripplanner-integration ---
+[INFO] Press Ctrl-C to stop the container...
+```
 
 
 You should now be able to browse to http://localhost:8080/opentripplanner-webapp and plan trips in Portland. Note that since there is no geocoder provided with the project, the easiest way to specify starting and ending locations is to right (or control) click on the map and choose either "Start a trip here" or "End a trip here." Note also that the first trip you plan may take 10 to 15 seconds to complete because some additional information is loaded on the initial request. Subsequent requests should be considerably faster.
@@ -158,4 +165,3 @@ mvn reactor:make -Dmake.folders=opentripplanner-api-webapp/ -Dmake.goals=clean,p
 
 
 To walk through what's going on, we are running a Reactor build ("reactor:make"), targeting the `opentripplanner-api-webapp` module (`-Dmake.folders=opentripplanner-api-webapp/`).  We want to execute the following goals: clean and package, while skipping tests (`-Dmake.goals=clean,package,-DskipTests=true`).
-
