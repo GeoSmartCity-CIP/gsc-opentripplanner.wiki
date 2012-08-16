@@ -7,7 +7,9 @@ _Note: this wiki is targeted primarily at the OTP development community. For gen
 
 **Latest Project Updates:**
 
- * The [Portland Regional Trip Planner](http://rtp.trimet.org) launched October 15! Read [more about the project](https://github.com/openplans/OpenTripPlanner/wiki/Portland-Regional-Trip-Planner), and see also TriMet's 2009-2011 [OTP Final Report](https://github.com/openplans/OpenTripPlanner/wiki/Reports/OTP%20Final%20Report%20-%20Metro%202009-2011%20RTO%20Grant.pdf).
+ * Portland's TriMet relaunched its [official trip planner](http://ride.trimet.org), now powered by OTP, on August 6, 2012, following a successful 10-month beta run. Read [more about the project](https://github.com/openplans/OpenTripPlanner/wiki/Portland-Regional-Trip-Planner), and see also TriMet's 2009-2011 [OTP Final Report](https://github.com/openplans/OpenTripPlanner/wiki/Reports/OTP%20Final%20Report%20-%20Metro%202009-2011%20RTO%20Grant.pdf).
+
+ * [BikePlanner.org](http://bikeplanner.org) and [CiBi.me](http://cibi.me) launch in Washington DC and New York City, respectively, showcasing OTP's support for real-time [[bike rental]] trip planning as well as a new mobile-friendly, [Leaflet](http://leaflet.cloudmade.com/)-based UI.
 
  * See schedule/notes for our [[Weekly Check-In Discussions]], held Thursdays at 1:30pm EDT (13:30 GMT-4) 
 
@@ -16,7 +18,7 @@ _Note: this wiki is targeted primarily at the OTP development community. For gen
 
 ## Status
 
-[[OpenTripPlanner|About]] is presently at **version 0.7.8**. (see [[changelog]])
+[[OpenTripPlanner|About]] is presently at **version 0.7.12**. (see [[changelog]])
 
 The software currently:
 
