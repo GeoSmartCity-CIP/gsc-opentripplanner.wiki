@@ -322,10 +322,6 @@ directions.
 Note the "{surface}" in the second namer.  This is replaced by the
 value of the surface tag for each way that it is applied to.
 
-### Notes
-
-Notes work just like creative naming.
-
 ```xml
 <bean id="osmBuilder" class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
     <property name="wayPropertySet">
@@ -364,6 +360,21 @@ suddenly become paths (for instance NW 29th Ave at Wilson St).
           <bean class="org.opentripplanner.graph_builder.impl.osm.PortlandCustomNamer" />
         </property>
     </bean>
+
+### Notes
+
+Notes work much like creative naming. You add notes by specifying a notes property on WayPropertySet, and then putting NotePicker beans in it, like so:
+
+```xml
+<property name="notes">
+    <list>
+        <bean class="org.opentripplanner.graph_builder.impl.osm.NotePicker">
+            <property name="specifier" value="highway=primary" />
+            <property name="noteProperties" value="{name} is a large road" />
+        </bean>
+    </list>
+</property>
+```
 
 ### OSM API server
 
