@@ -1,16 +1,13 @@
 ![image](https://github.com/openplans/OpenTripPlanner/wiki/kick-off-workshop/workshop1.jpg)
 
-# Kick-off workshop, July 15-17, 2009
+# OTP Kick-off Workshop, Portland, OR, July 15-17, 2009
 
-(complete notes still being compiled)
+In July 2009 a three-day workshop was hosted by TriMet, bringing together a number of developers and practitioners interested in the topic of open source multimodal trip planning. It was at this workshop that the OpenTripPlanner project was formally established. Below are some of the notes and materials from the event.
 
 
+ * Notes from group exercise: [Problems with current trip planners](https://github.com/openplans/OpenTripPlanner/wiki/problems-with-current-trip-planners)
 
- * Presentations -- see "attachments" section at the bottom of this page
-
- * Group exercise: [Problems with current trip planners](https://github.com/openplans/OpenTripPlanner/wiki/problems-with-current-trip-planners)
-
- * Group exercise [Brainstorming and prioritization session](https://github.com/openplans/OpenTripPlanner/wiki/brainstorming-features)
+ * Notes from group exercise: [Brainstorming and prioritization session](https://github.com/openplans/OpenTripPlanner/wiki/brainstorming-features)
 
  * [Technical and architectural notes](https://github.com/openplans/OpenTripPlanner/wiki/architectural-notes) from developer workshop session
 
