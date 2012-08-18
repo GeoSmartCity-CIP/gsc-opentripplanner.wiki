@@ -10,7 +10,7 @@ Intent is to get OTP running on your system with pre-built binaries and data (fo
 
     NOTE: it's very important to have the pre-built web app run from /otp (or C:\otp) directory.  If you want to run from another location, you'll need to edit the file WEB-INF/classes/data-sources.xml within /otp/webapps/opentripplanner-api-webapp.war.
 
- 1. Download pre-built Graph.org file from [http://maps5.trimet.org/otp-dev/Graph.obj](http://maps5.trimet.org/otp-dev/Graph.obj) (~370 megs ... IMPORTANT: do a mouse right-click on this hyperlink, then 'Save link as on this url').  
+ 1. Download pre-built Graph.obj file from [http://maps5.trimet.org/otp-dev/Graph.obj](http://maps5.trimet.org/otp-dev/Graph.obj) (~370 megs ... IMPORTANT: do a mouse right-click on this hyperlink, then 'Save link as on this url').  
 
  1. Move Graph.obj to /otp/Graph.obj
 
