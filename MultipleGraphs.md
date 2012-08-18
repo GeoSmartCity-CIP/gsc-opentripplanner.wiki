@@ -12,11 +12,13 @@ Multi-graph mode uses the `routerId` query parameter. A router ID can be any str
 
 The key to multi-graph operation is to include the routerId placeholder "{}" somewhere in the GraphService's path property. Every API request to the OTP server can contain a routerId parameter, and the "{}" in the path will be replaced with that routerId to form a directory name, where OTP will look for the corresponding Graph.obj. Modify the GraphService bean in data-sources.xml as shown below:
 
+```XML
 <!-- specify a GraphService, configuring the path to the serialized Graphs -->
 <bean id="graphService" class="org.opentripplanner.routing.impl.GraphServiceImpl">
   <property name="path" value="/var/otp/graphs/{}/" />
   <property name="defaultRouterId" value="arbor" />
 </bean>
+```
 
 In the event that no routerId is specified in a request, the defaultRouterId will be used. If no defaultRouterId is specified, the empty string will be substituted. This means that if the above configuration did not specify a defaultRouterId, the default graph would be found at `/var/otp/graphs/Graph.obj` and the graph for routerId "alpha" would be found in `/var/otp/graphs/alpha/Graph.obj`.
 
