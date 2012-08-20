@@ -638,8 +638,6 @@ The defaultStreetToStopTime property is used to allow some time to get from the 
 
 Graph builder class: `org.opentripplanner.graph_builder.impl.TransitToStreetNetworkGraphBuilderImpl` ([Javadoc](http://opentripplanner.org/javadoc/org/opentripplanner/graph_builder/impl/TransitToStreetNetworkGraphBuilderImpl.html))
 
-For memory and performance reasons, we recommend that you use OptimizeTransitGraphBuilderImpl after TransitToStreetNetworkGraphBuilderImpl.  This will compress the transit schedules.  
-
 ### Advanced Example
 
 The following shows an advanced example that builds a graph from a transit GTFS feed and uses the set of transit stops in that feed to automatically download OSM data to provide street coverage for ~ 1 mile around each transit stop.
@@ -677,7 +675,6 @@ The following shows an advanced example that builds a graph from a transit GTFS 
         </bean>
     
         <bean id="transitStreetLink" class="org.opentripplanner.graph_builder.impl.TransitToStreetNetworkGraphBuilderImpl" />
-        <bean id="optimizeTransit" class="org.opentripplanner.graph_builder.impl.OptimizeTransitGraphBuilderImpl" />
     
         <bean id="graphBuilderTask" class="org.opentripplanner.graph_builder.GraphBuilderTask">
             <property name="path" value="/path/to/store/graph-bundle" />
@@ -687,7 +684,6 @@ The following shows an advanced example that builds a graph from a transit GTFS 
                     <ref bean="gtfsBuilder" />
                     <ref bean="osmBuilder" />
                     <ref bean="transitStreetLink" />
-                    <ref bean="optimizeTransit" />
                 </list>
             </property>
         </bean>
