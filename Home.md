@@ -28,8 +28,8 @@ The software currently:
  * Imports data from GTFS, shapefiles, OpenStreetMap and the National Elevation Dataset
  * Plans trips in about 100ms in a moderate sized city
  * Exposes a RESTful API (XML and JSON), which other apps or front-ends can build on
- * [[GTFS-Realtime]] support for service changes and alerts
- * [[Bike rental]] support
+ * Supports [[GTFS-Realtime]] for service changes and alerts
+ * Supports [[Bike rental]] 
 
 See the [Milestones](https://github.com/openplans/OpenTripPlanner/issues/milestones) page for more information on what's next.  
 
