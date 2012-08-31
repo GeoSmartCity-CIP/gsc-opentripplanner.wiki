@@ -67,3 +67,7 @@ Check that your GTFS has a shapes.txt file, and that it is correct.
 ## I can't plan a bicycle + transit trip
 
 Set defaultBikesAllowed=true on your GtfsBundle.
+
+## How do I visualize the graph?
+
+OTP comes with VizGui, a developer-focused tool for graph visualization.  There is also a plugin for gvsig (unmaintained), and one for [OpenJump](http://sourceforge.net/projects/jump-pilot/files/OpenJUMP_plugins/More%20Plugins/OTP%20Tools%20Plugin/)
