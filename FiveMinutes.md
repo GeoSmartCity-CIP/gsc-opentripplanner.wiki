@@ -26,7 +26,7 @@ The intent of this 5 minute lesson is for you to build your own Graph.obj, first
 
  1. bin/build-graph.sh (or bin\build-graph.bat for Windows users)
 
-    NOTE: this takes a while...but you should end up with a new Graph.obj file.  If you don't see any log messages for more than about ten minutes, try increasing the amount of memory used with -Xmx.
+    NOTE: this takes a while...but you should end up with a new Graph.obj file.  If you don't see any log messages for more than about ten minutes, try increasing the amount of memory used with -Xmx, or not using MapBuilder.
 
  1. run bin/graph-vis.sh (or bin\graph-viz.bat for Windows users) to view your new Graph.obj 
 
@@ -58,7 +58,7 @@ The intent of this 5 minute lesson is for you to build your own Graph.obj, first
 
  1. bin/build-graph.sh (or bin\build-graph.bat for Windows users)
 
-    NOTE: this takes awhile...but you should end up with a new Graph.obj file.
+    NOTE: this takes a while...but you should end up with a new Graph.obj file.  If you don't see any log messages for more than about ten minutes, try increasing the amount of memory used with -Xmx, or not using MapBuilder.
 
  1. run bin/graph-viz.sh (or bin\graph-viz.bat for Windows users) to view your new Graph.obj 
 
