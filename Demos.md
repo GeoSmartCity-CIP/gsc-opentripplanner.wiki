@@ -2,7 +2,7 @@
 
 Following are known deployments of OTP in an agency-sponsored production capacity.
 
- * [**Portland, Oregon, USA** -- TriMet Regional Trip Planner (RTP)](http://rtp.trimet.org)
+ * [**Portland, Oregon, USA** -- TriMet Map Trip Planner](http://ride.trimet.org)
  * [**Valencia, Spain** -- Municipal Transport Company of Valencia S.A.U](http://www.emtvalencia.es/geoportal/?lang=en_otp)
  * [**Poznan, Poland** -- Urban Transport Authority in Poznan (ZTM Poznan)](http://ztm.poznan.pl/planer)
  * [**Lublin, Poland** -- Urban Transport Authority in Poznan (ZTM Lublin)](http://lublin.iplaner.pl)
