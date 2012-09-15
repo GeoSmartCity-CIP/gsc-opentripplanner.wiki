@@ -1,4 +1,110 @@
 OTP supports automobile routing fairly well at this point. However, the times are inaccurate. Here, I (mattwigway) propose a new method for modeling the travel time for automobile travel (this could also be applied to bicycle travel, although that might reach the point of diminishing returns).
 
 A very simple model for on-street travel time is:
-[[T_{total} = T_{travel} + {\Delta}T_{acceleration} + {\Delta}T_{deceleration} + T_{intersection} + {\Delta}T_{traffic}]]
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>T</mi>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mi>t</mi>
+      <mi>o</mi>
+      <mi>t</mi>
+      <mi>a</mi>
+      <mi>l</mi>
+    </mrow>
+  </msub>
+  <mo>=</mo>
+  <msub>
+    <mi>T</mi>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mi>t</mi>
+      <mi>r</mi>
+      <mi>a</mi>
+      <mi>v</mi>
+      <mi>e</mi>
+      <mi>l</mi>
+    </mrow>
+  </msub>
+  <mo>+</mo>
+  <mrow class="MJX-TeXAtom-ORD">
+    <mi mathvariant="normal">&#x0394;<!-- Δ --></mi>
+  </mrow>
+  <msub>
+    <mi>T</mi>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mi>a</mi>
+      <mi>c</mi>
+      <mi>c</mi>
+      <mi>e</mi>
+      <mi>l</mi>
+      <mi>e</mi>
+      <mi>r</mi>
+      <mi>a</mi>
+      <mi>t</mi>
+      <mi>i</mi>
+      <mi>o</mi>
+      <mi>n</mi>
+    </mrow>
+  </msub>
+  <mo>+</mo>
+  <mrow class="MJX-TeXAtom-ORD">
+    <mi mathvariant="normal">&#x0394;<!-- Δ --></mi>
+  </mrow>
+  <msub>
+    <mi>T</mi>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mi>d</mi>
+      <mi>e</mi>
+      <mi>c</mi>
+      <mi>e</mi>
+      <mi>l</mi>
+      <mi>e</mi>
+      <mi>r</mi>
+      <mi>a</mi>
+      <mi>t</mi>
+      <mi>i</mi>
+      <mi>o</mi>
+      <mi>n</mi>
+    </mrow>
+  </msub>
+  <mo>+</mo>
+  <msub>
+    <mi>T</mi>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mi>i</mi>
+      <mi>n</mi>
+      <mi>t</mi>
+      <mi>e</mi>
+      <mi>r</mi>
+      <mi>s</mi>
+      <mi>e</mi>
+      <mi>c</mi>
+      <mi>t</mi>
+      <mi>i</mi>
+      <mi>o</mi>
+      <mi>n</mi>
+    </mrow>
+  </msub>
+  <mo>+</mo>
+  <mrow class="MJX-TeXAtom-ORD">
+    <mi mathvariant="normal">&#x0394;<!-- Δ --></mi>
+  </mrow>
+  <msub>
+    <mi>T</mi>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mi>t</mi>
+      <mi>r</mi>
+      <mi>a</mi>
+      <mi>f</mi>
+      <mi>f</mi>
+      <mi>i</mi>
+      <mi>c</mi>
+    </mrow>
+  </msub>
+</math>
+
+Where T_{travel} is is the on-street travel time, as defined by the length of each segment divided by the segment that is traversed,
+\Delta T_{acceleration} is the additional time taken by acceleration from an intersection,
+\Delta T_{deceleration} is the additional time taken by deceleration to an intersection,
+T_{intersection} is the amount of actual delay at the intersection (i.e. waiting time for a light to change or traffic to clear),
+and \Delta T_{traffic} is the additional time needed for traffic.
+
