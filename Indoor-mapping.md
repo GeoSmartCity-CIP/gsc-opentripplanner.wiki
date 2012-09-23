@@ -2,6 +2,8 @@ This is a page to collect ideas about using OpenTripPlanner for indoor mapping. 
 
 ## Area Routing
 
+This is now included in OTP, see [the blog post](http://openplans.org/2012/06/04/b-roll-david-solves-the-plaza-problem-with-help-from-de-berg-and-matt-conway/).
+
 OTP should be able to route users through areas (such as large rooms, public plazas, &c.). Here's a more complex example:
 
 For the best routing, I think we need to decompose a polygon to a [visibility graph](http://en.wikipedia.org/wiki/Visibility_graph) that should be integrated with the main graph. I haven't found a library that does this in Java yet, but some software is listed in the [Spatial network analysis software](http://en.wikipedia.org/wiki/Spatial_network_analysis_software) page on Wikipedia.
