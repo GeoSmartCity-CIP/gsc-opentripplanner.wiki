@@ -4,6 +4,6 @@ The OpenTripPlanner Analyst extension was previously an external module, but has
 
 In order to try out OTP Analyst, you must first [build a graph](GraphBuilder) and set up the opentripplanner-api-webapp module just as you would for normal OTP use: first [configure](ConfiguringTheWebapp), then deploy it from within a development environment like [Eclipse](RunningTheWebappInEclipse) or directly in a servlet container like [Tomcat](RunningTheWebappInTomcat).
 
-You will also need to deploy the opentripplanner-analyst-client module in your servlet container, then point your browser at http://localhost:8080/opentripplanner-analyst-client/ (or wherever you deployed it) to work with the travel time tile layers.
+Once you have verified that OTP is configured correctly and planning trips, you can modify opentripplanner-api-webapp/src/main/resources/org/opentripplanner/api/application-context.xml, un-commenting the line `<context:component-scan base-package="org.opentripplanner.analyst"/>`. This will activate the analyst components when you restart the webapp.
 
-(To do: An explanation of the client itself once it assumes a more stable form...) 
+You will also need to deploy the opentripplanner-analyst-client module in your servlet container, then point your browser at http://localhost:8080/opentripplanner-analyst-client/ (or wherever you deployed it) to work with the travel time tile layers. This separate client will talk to the appropriate Analyst API endpoint rather than the main trip planning API.
