@@ -18,11 +18,11 @@ _Note: this wiki is targeted primarily at the OTP development community. For gen
 
 ## Status
 
-[[OpenTripPlanner|About]] is presently at **version 0.7.12**. (see [[changelog]])
+[[OpenTripPlanner|About]] is presently at **version 0.9**. (see [[changelog]])
 
 The software currently:
 
- * Plans multi-modal walking, biking and transit trips
+ * Plans multi-modal walking, wheelchair, biking and transit trips
  * Takes travel time, road type/safety, and elevation data into account when planning bike trips, and provides an interface for customizing the weighting of these three factors
  * Shows graphical elevation profiles for bike trips
  * Imports data from GTFS, shapefiles, OpenStreetMap and the National Elevation Dataset
@@ -30,7 +30,7 @@ The software currently:
  * Exposes a RESTful API (XML and JSON), which other apps or front-ends can build on
  * Supports [[GTFS-Realtime]] for service changes and alerts
  * Supports [[Bike rental]] 
-
+ * Experimental support for [[Raptor]] 
 See the [Milestones](https://github.com/openplans/OpenTripPlanner/issues/milestones) page for more information on what's next.  
 
 ## Demos
