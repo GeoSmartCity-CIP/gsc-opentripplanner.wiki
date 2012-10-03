@@ -1,4 +1,4 @@
-Raptor is an alternative transit routing algorithm that is faster on large networks. 
+Raptor is an alternative transit routing algorithm that is faster on large networks (NYC) and not much slower on small networks.  In general, its performance is more predictable than the default A*; there are fewer very long queries, although also fewer very short queries.
 
 [Here is a paper describing the algorithm](http://research.microsoft.com/apps/pubs/default.aspx?id=156567)
 
@@ -32,3 +32,9 @@ And
                 <bean id="raptorDataBuilder" class="org.opentripplanner.graph_builder.impl.raptor.RaptorDataBuilder" />
             </list>
         </property>
+
+Then you must edit your application-context.xml to replace the pathService with:
+
+    <bean id="pathService" class="org.opentripplanner.routing.impl.raptor.Raptor">
+        <property name="multiPathTimeout" value="1.0" />
+    </bean>
