@@ -27,6 +27,8 @@ A list of all tutorials for developing and using OpenTripPlanner
 
  * [[Batch-Analyst]] - Background information and instructions for running large batches of OpenTripPlanner Analyst requests, which are useful for accessibility indicators (such as cumulative opportunities measures).
 
+ * Setting up [[Raptor]]
+ 
  * [[JsonOrXml]]
 
  * [[MultipleGraphs]] - Instructions on use of the "multiple graphs within a single webapp" feature.
