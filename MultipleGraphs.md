@@ -14,9 +14,10 @@ A routerId is invalid for use in API requests until it is registered, and become
 
 In basic single-graph operation, the OTP server has a single mapping from the default defaultRouterId (the empty string) to a graph loaded from a serialized graph object found in the GraphServiceImpl's base directory (which defaults to /var/otp/graphs/).
 
-## Spring XML routerId registration
 
-When an OTP server starts up, it will look for a graph on disk corresponding to the defaultRouterId and load it (unless told not to by setting its attemptLoadDefault property to 'false'). Additional routerIds can be registered automatically via the autoRegister property of the GraphServiceImpl component, which takes a list of Strings specifying the routerIds to attempt to register on startup. Here is an example GraphServiceImpl configuration for use in data-sources.xml:
+## Registering routerIds at startup with Spring XML
+
+When an OTP server starts up, it will look for a graph on disk corresponding to the defaultRouterId and load it (unless told not to by setting the attemptLoadDefault property to 'false'). Additional routerIds can be registered automatically via the autoRegister property of the GraphServiceImpl component, which takes a list of Strings specifying the routerIds to attempt to register on startup. Here is an example GraphServiceImpl configuration for use in data-sources.xml:
 
 ```xml
   <!-- specify a GraphService, configuring the path to the serialized Graphs -->
@@ -31,9 +32,20 @@ When an OTP server starts up, it will look for a graph on disk corresponding to 
       </property>
     </bean>
 ```
-Using this configuration, after startup mappings will exist for routerIds `pdx`, `nyc`, and `seattle`, which will resolve to graphs loaded from `/var/otp/graphs/pdx/Graph.obj`, `/var/otp/graphs/nyc/Graph.obj`, and `/var/otp/graphs/seattle/Graph.obj` respectively. If any of these files does not exist or is corrupted or otherwise unreadable, the corresponding routerId will not be registered.
+When using this configuration, upon startup OTP will attempt to register the routerIds `pdx`, `nyc`, and `seattle`, which will resolve to graphs loaded from `/var/otp/graphs/pdx/Graph.obj`, `/var/otp/graphs/nyc/Graph.obj`, and `/var/otp/graphs/seattle/Graph.obj` respectively. If any of these files does not exist or is corrupted or otherwise unreadable, the corresponding routerId will not be registered.
 
-## Reloading graph data
+
+## The routers REST API
+
+
+### Registering a routerId
+
+*HTTP PUT*
+`curl -u user:PASS -v -X PUT http://opentripplanner-api-webapp/ws/routers/{routerId}`
+`curl -u user:PASS -v -X PUT http://opentripplanner-api-webapp/ws/routers/`
+
+
+### Reloading graph data
 
 Graphs can be reloaded from disk if they have changed (i.e. if you have some automated system producing new graphs when GTFS files change). Graph reloads must be triggered via the routers API. A graph will not be automatically reloaded when its corresponding file changes on disk because a) this carries a risk of loading a partially written graph file, and b) because graph loading is a relatively slow operation that will either make a routerId unavailable or double memory use for up to several minutes.
 
@@ -45,9 +57,8 @@ There is internal protection against truncated graph files, but if you are still
 
  * On Windows NTFS, use a transactional move (TODO: is there a scriptable command existing here?) (see http://msdn.microsoft.com/en-us/magazine/cc163388.aspx)
 
-## Asynchronous Graph Reloading
 
-OTP can be configured to reload a graph file when it is modified, without restarting the entire servlet. However, for large graphs the loading process may take a long time and force the user to wait. The asyncReload option will keep the old graph in memory until the new one is ready, in order to serve other requests made while the new one is being loaded. Please note that in the worst case, this may require double the amount of RAM, as two graphs will be present in memory at the same time. This can have a huge impact if you update all graphs for all routerIds at once. In production scripts you can follow the following sequence if you use the asyncReload feature:
+Please note that in the worst case, this may require double the amount of RAM, as two graphs will be present in memory at the same time. This can have a huge impact if you update all graphs for all routerIds at once. In production scripts you can follow the following sequence if you use the asyncReload feature:
 
  * (If needed) Copy the new data to the same filesystem as the old data
  * Atomically move the new data over the old
@@ -57,14 +68,17 @@ OTP can be configured to reload a graph file when it is modified, without restar
 This will ensure that 1) the blocking request which will reload the data will not be a user request, and 2) you minimize the number of graph objects present at the same time in RAM.
 
 
-## Graph registration
+### Graph eviction
 
-## Pre-eviction
-
-## Graph eviction
-For now there is no option to evict from memory a previously loaded graph. The only solution is to force a webapp reload. It has been planned to add an admin webservice to do that. 
+HTTP DELETE
+curl -u user:PASS -v -X DELETE http://opentripplanner-api-webapp/ws/routers/{routerId}
 
 You may not see memory use drop immediately upon graph eviction because Java is a garbage-collected language. We simply release all references to the graph; externally visible indicators like used/free memory and the overall size of the heap may not reflect this change until the next time the JVM goes looking for some free memory.
+
+### Pre-eviction
+
+### Sample series of REST commands
+
 
 ## Security Config
 OpenTripPlanner API endpoints that allow modifying sensitive information, as well as those that might put an unreasonable amount of load on the server are secured. This includes the routers API, since it allows you to load graphs into memory or evict them. Security is handled by Spring and is configured in `opentripplanner-api-webapp/src/main/resources/org/opentripplanner/security-application-context.xml`. You will need to configure credentials for ROLE_DEPLOYER to use the routers API. Below is an example file configuring HTTP basic access authentication, which is far from truly secure but will get you started. Besides ROLE_DEPLOYER which grants access to the routers API, you can configure ROLE_USER which grants access to secured endpoints in the OTP internals API.
