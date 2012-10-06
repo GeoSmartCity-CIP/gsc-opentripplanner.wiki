@@ -37,8 +37,6 @@ When using this configuration, upon startup OTP will attempt to register the rou
 
 At startup, routerIds can be registered and graphs loaded via the Spring configuration files. We also provide a REST API that allows remotely loading, reloading, and evicting graphs on an OTP server once it is up and running. 
 
-### Introduction
-
 A GraphService maintains a mapping between routerIds and specific Graph objects. The HTTP verbs are used as follows to manipulate that mapping:
  
 - **GET** - see registered routerIds and Graphs, or verify whether a particular routerId is registered
@@ -57,7 +55,9 @@ The `-v` switch will allow you to see response codes and other information, `-u`
 
 ### Registering a routerId and loading the associated graph (PUT)
 
-`PUT http://opentripplanner-api-webapp/ws/routers/{routerId}` will attempt to load the graph at /var/otp/graphs/{routerId}/Graph.obj and associate it with the given routerId. If the routerId is already registered, it will be overwritten. 
+`PUT http://opentripplanner-api-webapp/ws/routers/{routerId}` 
+
+will attempt to load the graph at /var/otp/graphs/{routerId}/Graph.obj and associate it with the given routerId. If the routerId is already registered, it will be overwritten. 
 
 This method has a boolean query parameter `preEvict`, which defaults to `true`. When preEvict is `true`, the existing graph will be removed (see DELETE entry below) before loading the new one. This avoids having two copies of the same graph in memory at once, which can cause memory use to double during the reload. If pre-eviction is performed, routing will be unavailable on this routerId for the duration of the load operation.
 
@@ -70,7 +70,10 @@ If a graph load fails (i.e. if the file is corrupted), the existing routerId map
 Graphs can be reloaded from disk if they have changed (i.e. if you have some automated system producing new graphs when GTFS files change). The PUT verb can also be used for this purpose. Graph reloads must be triggered via the routers API. A graph will not be automatically reloaded when its corresponding file changes on disk because a) this carries a risk of loading a partially written graph file, and b) because graph loading is a relatively slow operation that will either make a routerId unavailable or double memory use for up to several minutes.
 
 The put verb can also be used on the base routers API URL with no routerId:
-`PUT http://opentripplanner-api-webapp/ws/routers/` will reload the graphs for all currently registered routerIds from disk, just as if you had retrieved a list of routerIds and called PUT on each of them.
+
+`PUT http://opentripplanner-api-webapp/ws/routers/` 
+
+will reload the graphs for all currently registered routerIds from disk, just as if you had retrieved a list of routerIds and called PUT on each of them.
  
 There is internal protection against truncated graph files, but you should be careful not to request a reload while another process may be writing to the graph file. If you are still concerned about partially written graphs being loaded, you can use an atomic copy/move. 
 
@@ -78,15 +81,19 @@ There is internal protection against truncated graph files, but you should be ca
  * Within JAVA, use the Files.move(...) function with the "ATOMIC_MOVE" option set (see http://download.oracle.com/javase/tutorial/essential/io/move.html). It throws an exception if atomic move is not supported by the underlying file system
  * On Windows NTFS, use a transactional move (TODO: is there a scriptable command existing here?) (see http://msdn.microsoft.com/en-us/magazine/cc163388.aspx)
 
-### Listing and veifying registered routerIds (GET)
+### Listing and verifying registered routerIds (GET)
 
-`GET http://localhost/opentripplanner-api-webapp/ws/routers` will retrieve a list of all registered routerId to Graph mappings as well as the geographic bounds of the graphs.
+`GET http://localhost/opentripplanner-api-webapp/ws/routers` 
 
-`GET http://localhost/opentripplanner-api-webapp/ws/routers/london` will return status code 200 and a brief description of the 'london' graph including geographic bounds, or a 404 if the 'london' routerId is not registered.
+will retrieve a list of all registered routerId to Graph mappings as well as the geographic bounds of the graphs.
+
+`GET http://localhost/opentripplanner-api-webapp/ws/routers/london` 
+
+will return status code 200 and a brief description of the 'london' graph including geographic bounds, or a 404 if the 'london' routerId is not registered.
 
 ### Graph eviction (DELETE)
 
-`DELETE http://opentripplanner-api-webapp/ws/routers/{routerId}` 
+`DELETE http://localhost/opentripplanner-api-webapp/ws/routers/{routerId}` 
 
 will de-register the given routerId and evict the associated graph from memory. It will no longer be available for routing. It will return status code 200 if the routerId was successfully de-registered or a 404 if the routerId was not previously registered.
 
@@ -95,11 +102,6 @@ will de-register the given routerId and evict the associated graph from memory. 
 will de-register all currently registered routerIds. The OTP server will not be usable for routing until more graphs are loaded and registered.
 
 You may not see memory use drop immediately upon graph eviction because Java is a garbage-collected language. We simply release all references to the graph. Externally visible indicators like used/free memory and the overall size of the heap may not reflect this change until the next time the JVM goes looking for some free memory.
-
-### Example session interacting with the routers API
-
-PUT http://localhost/opentripplanner-api-webapp/ws/routers/paris
-will load a Graph from a sub-directory called 'paris' and associate it with the routerId 'paris'.
 
 ## Security Config
 OpenTripPlanner API endpoints that allow modifying sensitive information, as well as those that might put an unreasonable amount of load on the server are secured. This includes the routers API, since it allows you to load graphs into memory or evict them. Security is handled by Spring and is configured in `opentripplanner-api-webapp/src/main/resources/org/opentripplanner/security-application-context.xml`. You will need to configure credentials for ROLE_DEPLOYER to use the routers API. Below is an example file configuring HTTP basic access authentication, which is far from truly secure but will get you started. Besides ROLE_DEPLOYER which grants access to the routers API, you can configure ROLE_USER which grants access to secured endpoints in the OTP internals API.
