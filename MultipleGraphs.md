@@ -37,15 +37,32 @@ When using this configuration, upon startup OTP will attempt to register the rou
 
 ## The routers REST API
 
+RouterIds can be registered and graphs loaded at startup via the Spring configuration files. We also provide a REST API that allows remotely loading, reloading, and evicting graphs on an OTP server once it is up and running. 
 
-### Registering a routerId
+Results will be returned in JSON or XML depending on the Accept header of the HTTP request.
 
-*HTTP PUT*
+A GraphService maintains a mapping between routerIds and specific Graph objects. The HTTP verbs are used as follows to manipulate that mapping:
+ 
+- **GET** - see registered routerIds and Graphs, or verify whether a particular routerId is registered
+- **PUT** - create or replace a mapping from a routerId to a Graph loaded from the server filesystem
+- **POST** - create or replace a mapping from a routerId to a serialized Graph sent in the request
+- **DELETE** - de-register a routerId, releasing the reference to the associated graph
+
+The HTTP request URLs are of the form /ws/routers/{routerId}, where the routerId is optional. If a routerId is supplied in the URL, the verb will act upon the mapping for that specific routerId. If no routerId is given, the verb will act upon all routerIds currently registered. More specific examples are given below in the sections for each verb.
+
+The GET methods are not secured, but all other methods are secured under ROLE_DEPLOYER (see the final section of this page on security). 
+
+### Registering a routerId (PUT)
 `curl -u user:PASS -v -X PUT http://opentripplanner-api-webapp/ws/routers/{routerId}`
 `curl -u user:PASS -v -X PUT http://opentripplanner-api-webapp/ws/routers/`
 
+PUT http://localhost/opentripplanner-api-webapp/ws/routers
+will reload the graphs for all currently registered routerIds from disk.
+ 
+PUT http://localhost/opentripplanner-api-webapp/ws/routers/paris
+will load a Graph from a sub-directory called 'paris' and associate it with the routerId 'paris'.
 
-### Reloading graph data
+### Reloading graph data (PUT)
 
 Graphs can be reloaded from disk if they have changed (i.e. if you have some automated system producing new graphs when GTFS files change). Graph reloads must be triggered via the routers API. A graph will not be automatically reloaded when its corresponding file changes on disk because a) this carries a risk of loading a partially written graph file, and b) because graph loading is a relatively slow operation that will either make a routerId unavailable or double memory use for up to several minutes.
 
@@ -67,13 +84,24 @@ Please note that in the worst case, this may require double the amount of RAM, a
 
 This will ensure that 1) the blocking request which will reload the data will not be a user request, and 2) you minimize the number of graph objects present at the same time in RAM.
 
+### Listing and veifying registered graphIds
+ * GET http://localhost/opentripplanner-api-webapp/ws/routers
+ * will retrieve a list of all registered routerId -> Graph mappings and their geographic bounds.
+ * 
+ * GET http://localhost/opentripplanner-api-webapp/ws/routers/london
+ * will return status code 200 and a brief description of the 'london' graph including geographic 
+ * bounds, or 404 if the 'london' routerId is not registered.
 
-### Graph eviction
-
-HTTP DELETE
+### Graph eviction (DELETE)
 curl -u user:PASS -v -X DELETE http://opentripplanner-api-webapp/ws/routers/{routerId}
 
 You may not see memory use drop immediately upon graph eviction because Java is a garbage-collected language. We simply release all references to the graph; externally visible indicators like used/free memory and the overall size of the heap may not reflect this change until the next time the JVM goes looking for some free memory.
+
+DELETE http://localhost/opentripplanner-api-webapp/ws/routers/paris
+will release the Paris Graph and de-register the 'paris' routerId.
+
+DELETE http://localhost/opentripplanner-api-webapp/ws/routers
+will de-register all currently registered routerIds.
 
 ### Pre-eviction
 
