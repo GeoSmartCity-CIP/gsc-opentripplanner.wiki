@@ -37,11 +37,11 @@ When using this configuration, upon startup OTP will attempt to register the rou
 
 At startup, routerIds can be registered and graphs loaded via the Spring configuration files. We also provide a REST API that allows remotely loading, reloading, and evicting graphs on an OTP server once it is up and running. 
 
-A GraphService maintains a mapping between routerIds and specific Graph objects. The HTTP verbs are used as follows to manipulate that mapping:
+A GraphService maintains a mapping between routerIds and specific graph objects. The HTTP verbs are used as follows to manipulate that mapping:
  
-- **GET** - see registered routerIds and Graphs, or verify whether a particular routerId is registered
-- **PUT** - create or replace a mapping from a routerId to a Graph loaded from the server filesystem
-- **POST** - create or replace a mapping from a routerId to a serialized Graph sent in the request
+- **GET** - see registered routerIds and graphs, or verify whether a particular routerId is registered
+- **PUT** - create or replace a mapping from a routerId to a graph loaded from the server filesystem
+- **POST** - create or replace a mapping from a routerId to a serialized graph sent in the request
 - **DELETE** - de-register a routerId, releasing the reference to the associated graph
 
 The HTTP request URLs are of the form `/ws/routers/{routerId}`, where the routerId is optional. If a routerId is supplied in the URL, the verb will act upon the mapping for that specific routerId. If no routerId is given, the verb will act upon all routerIds currently registered. More specific examples are given below in the sections for each verb. All examples assume that the base path is left at the default of `/var/otp/graphs/`.
@@ -85,7 +85,7 @@ There is internal protection against truncated graph files, but you should be ca
 
 `GET http://localhost/opentripplanner-api-webapp/ws/routers` 
 
-will retrieve a list of all registered routerId to Graph mappings as well as the geographic bounds of the graphs.
+will retrieve a list of all registered routerId to graph mappings as well as the geographic bounds of the graphs.
 
 `GET http://localhost/opentripplanner-api-webapp/ws/routers/london` 
 
