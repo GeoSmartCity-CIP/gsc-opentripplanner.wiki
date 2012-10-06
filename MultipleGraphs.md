@@ -6,32 +6,32 @@ If you want to provide OpenTripPlanner services for several distinct geographic 
 
 Most OTP API methods support an optional routerId query parameter specifying which graph the query is to be  executed against. When no routerId is provided in a query, OTP falls back on a default routerId which can be configured via the defaultRouterId property of the GraphServiceImpl. The defaultRouterId is the empty string unless set to a different value. RouterIds are strings composed of alphanumeric characters, dashes, and underscores only.
 
-Before handling each request, an OTP server resolves the routerId to a specific Graph object. The server maintains a mapping from routerIds to Graphs, and a routerId must be registered and associated with a loaded Graph to be valid for use in OTP API requests. You can register graphs via Spring configuration or using the routers API at `.../opentripplanner-api-webapp/ws/routers/`.
+Before handling each request, an OTP server resolves the routerId to a specific Graph object. The server maintains a mapping from routerIds to Graphs, and a routerId must be registered and associated with a loaded Graph to be valid for use in OTP API requests. You can register graphs via Spring configuration or using the routers API at `opentripplanner-api-webapp/ws/routers/`.
 
 A client must send a routerId if it wants to use any graph other than the default one. The `config.js` configuration file in the `opentripplanner-webapp` module contains a default empty value you can modify for this purpose. 
 
-## Spring XML Configuration
+A routerId is invalid for use in API requests until it is registered, and becomes invalid again if it is de-registered. When a routerId is registered it is associated with an OTP Graph object, which is typically loaded from a serialized graph file on disk. The filesystem or resource path provided to the GraphServiceImpl via the Spring XML config file is in fact a base path. When a graph is loaded from disk, it will always be found in an immediate subdirectory of that base path, and the subdirectory's name will be the same as the routerId. When the routerId is the empty string, the graph file will be found in the base path itself rather than any subdirectory of that base path.
 
-The filesystem or resource path provided to the GraphServiceImpl via the Spring XML config file is in fact a base path. Here are some basic rules governing the  
+In basic single-graph operation, the OTP server has a single mapping from the default defaultRouterId (the empty string) to a graph loaded from a serialized graph object found in the GraphServiceImpl's base directory (which defaults to /var/otp/graphs/).
 
-1. A routerId is invalid for use in API requests until it is registered, and becomes invalid again if it is de-registered.
-2. When a routerId is registered it must be associated with an OTP Graph object. That Graph object is typically loaded from a serialized Graph file on disk.
-3. When a graph is loaded from the filesystem, it will always be found in an immediate subdirectory of the GraphService base path, and that subdirectory's name will be the same as the routerId.
-4. A routerId of the empty string refers to the base path itself rather than any subdirectory of that base path.
+## Spring XML routerId registration
 
-In basic single-graph operation, the OTP server has a single mapping from the default defaultRouterId (the empty string) to a Graph loaded from a serialized graph object found in the GraphServiceImpl's base directory (which defaults to /var/otp/graphs/).
+When an OTP server starts up, it will look for a graph on disk corresponding to the defaultRouterId and load it (unless told not to by setting its attemptLoadDefault property to 'false'). Additional routerIds can be registered automatically via the autoRegister property of the GraphServiceImpl component, which takes a list of Strings specifying the routerIds to attempt to register on startup. Here is an example GraphServiceImpl configuration for use in data-sources.xml:
 
-When an OTP server starts up, it will look for a graph on disk corresponding to the defaultRouterId and load it (unless told not to by setting its attemptLoadDefault property to 'false').
-
-Here is an example GraphServiceImpl configuration for use in your application-context.xml:
 ```xml
-<!-- specify a GraphService, configuring the path to the serialized Graphs -->
-<bean id="graphService" class="org.opentripplanner.routing.impl.GraphServiceImpl">
-  <property name="path" value="/var/otp/graphs/" />
-  <property name="defaultRouterId" value="arbor" />
-  <property name="attemptLoadDefault" value="true" />
-</bean>
+  <!-- specify a GraphService, configuring the path to the serialized Graphs -->
+    <bean id="graphService" class="org.opentripplanner.routing.impl.GraphServiceImpl">
+      <property name="path" value="/var/otp/graphs/" />
+      <property name="defaultRouterId" value="pdx" />
+      <property name="autoRegister">
+        <list>
+          <value>nyc</value>
+          <value>seattle</value>
+        </list>
+      </property>
+    </bean>
 ```
+Using this configuration, after startup mappings will exist for routerIds `pdx`, `nyc`, and `seattle`, which will resolve to graphs loaded from `/var/otp/graphs/pdx/Graph.obj`, `/var/otp/graphs/nyc/Graph.obj`, and `/var/otp/graphs/seattle/Graph.obj` respectively. If any of these files does not exist or is corrupted or otherwise unreadable, the corresponding routerId will not be registered.
 
 ## Reloading graph data
 
