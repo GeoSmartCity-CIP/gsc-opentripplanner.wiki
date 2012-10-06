@@ -46,7 +46,7 @@ A GraphService maintains a mapping between routerIds and specific Graph objects.
 
 The HTTP request URLs are of the form `/ws/routers/{routerId}`, where the routerId is optional. If a routerId is supplied in the URL, the verb will act upon the mapping for that specific routerId. If no routerId is given, the verb will act upon all routerIds currently registered. More specific examples are given below in the sections for each verb. All examples assume that the base path is left at the default of `/var/otp/graphs/`.
 
-The GET methods are not secured, but all other methods are secured under ROLE_DEPLOYER (see the final section of this page on security). Results will be returned in JSON or XML depending on the Accept header of the HTTP request.
+The GET methods are not secured, but all other methods are secured under ROLE_ROUTERS (see the final section of this page on security). Results will be returned in JSON or XML depending on the Accept header of the HTTP request.
 
 For testing or even regular use of this API in scripts, you can use the `curl` command as follows:
 `curl -u user:PASS -v -X VERB http://opentripplanner-api-webapp/ws/routers/{routerId}`
@@ -104,7 +104,7 @@ will de-register all currently registered routerIds. The OTP server will not be 
 You may not see memory use drop immediately upon graph eviction because Java is a garbage-collected language. We simply release all references to the graph. Externally visible indicators like used/free memory and the overall size of the heap may not reflect this change until the next time the JVM goes looking for some free memory.
 
 ## Security Config
-OpenTripPlanner API endpoints that allow modifying sensitive information, as well as those that might put an unreasonable amount of load on the server are secured. This includes the routers API, since it allows you to load graphs into memory or evict them. Security is handled by Spring and is configured in `opentripplanner-api-webapp/src/main/resources/org/opentripplanner/security-application-context.xml`. You will need to configure credentials for ROLE_DEPLOYER to use the routers API. Below is an example file configuring HTTP basic access authentication, which is far from truly secure but will get you started. Besides ROLE_DEPLOYER which grants access to the routers API, you can configure ROLE_USER which grants access to secured endpoints in the OTP internals API.
+OpenTripPlanner API endpoints that allow modifying sensitive information, as well as those that might put an unreasonable amount of load on the server are secured. This includes the routers API, since it allows you to load graphs into memory or evict them. Security is handled by Spring and is configured in `opentripplanner-api-webapp/src/main/resources/org/opentripplanner/security-application-context.xml`. You will need to configure credentials for ROLE_ROUTERS to use the routers API. Below is an example file configuring HTTP basic access authentication, which is far from truly secure but will get you started. Besides ROLE_ROUTERS which grants access to the routers API, you can configure ROLE_USER which grants access to secured endpoints in the OTP internals API.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -125,8 +125,8 @@ OpenTripPlanner API endpoints that allow modifying sensitive information, as wel
     <security:authentication-manager  alias="authenticationManager">
         <security:authentication-provider>
             <security:user-service>
-                <security:user name="admin" password="{password}" authorities="ROLE_USER" />
-                <security:user name="router" password="{router_pwd}" authorities="ROLE_DEPLOYER" />
+                <security:user name="{user1}" password="{password1}" authorities="ROLE_USER" />
+                <security:user name="{user2}" password="{password2}" authorities="ROLE_ROUTERS" />
             </security:user-service>
         </security:authentication-provider>
     </security:authentication-manager>
