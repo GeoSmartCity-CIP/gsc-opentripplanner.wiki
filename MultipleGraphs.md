@@ -6,13 +6,11 @@ If you want to provide OpenTripPlanner services for several distinct geographic 
 
 Most OTP API methods support an optional routerId query parameter specifying which graph the query is to be  executed against. When no routerId is provided in a query, OTP falls back on a default routerId which can be configured via the defaultRouterId property of the GraphServiceImpl. The defaultRouterId is the empty string unless set to a different value. RouterIds are strings composed of alphanumeric characters, dashes, and underscores only.
 
-Before handling each request, an OTP server resolves the routerId to a specific Graph object. The server maintains a mapping from routerIds to Graphs, and a routerId must be registered and associated with a loaded Graph to be valid for use in OTP API requests. You can register graphs via Spring configuration or using the routers API at `opentripplanner-api-webapp/ws/routers/`.
+Before handling each request, an OTP server resolves the routerId to a specific graph object. The server maintains a mapping from routerIds to graphs, and a routerId must be registered and associated with a loaded graph to be valid for use in OTP API requests. You can register graphs via Spring configuration or using the routers API at `opentripplanner-api-webapp/ws/routers/`.
 
 A client must send a routerId if it wants to use any graph other than the default one. The `config.js` configuration file in the `opentripplanner-webapp` module contains a default empty value you can modify for this purpose. 
 
-A routerId is invalid for use in API requests until it is registered, and becomes invalid again if it is de-registered. When a routerId is registered it is associated with an OTP Graph object, which is typically loaded from a serialized graph file on disk. The filesystem or resource path provided to the GraphServiceImpl via the Spring XML config file is in fact a base path. When a graph is loaded from disk, it will always be found in an immediate subdirectory of that base path, and the subdirectory's name will be the same as the routerId. When the routerId is the empty string, the graph file will be found in the base path itself rather than any subdirectory of that base path.
-
-In basic single-graph operation, the OTP server has a single mapping from the default defaultRouterId (the empty string) to a graph loaded from a serialized graph object found in the GraphServiceImpl's base directory (which defaults to /var/otp/graphs/).
+A routerId is invalid for use in API requests until it is registered (put), and becomes invalid again if it is de-registered (deleted). When a routerId is registered it is associated with an OTP Graph object, which is typically loaded from a serialized graph file on disk. The filesystem or resource path provided to the GraphServiceImpl via the Spring XML config file is in fact a base path. When a graph is loaded from disk, it will always be found in an immediate subdirectory of that base path, and the subdirectory's name will be the same as the routerId. When the routerId is the empty string, the graph file will be found in the base path itself rather than any subdirectory of that base path.
 
 
 ## Registering routerIds at startup with Spring XML
@@ -32,12 +30,12 @@ When an OTP server starts up, it will look for a graph on disk corresponding to 
       </property>
     </bean>
 ```
-When using this configuration, upon startup OTP will attempt to register the routerIds `pdx`, `nyc`, and `seattle`, which will resolve to graphs loaded from `/var/otp/graphs/pdx/Graph.obj`, `/var/otp/graphs/nyc/Graph.obj`, and `/var/otp/graphs/seattle/Graph.obj` respectively. If any of these files does not exist or is corrupted or otherwise unreadable, the corresponding routerId will not be registered.
+When using this configuration, upon startup OTP will attempt to register the routerIds `pdx`, `nyc`, and `seattle`, which will resolve to graphs loaded from `/var/otp/graphs/pdx/Graph.obj`, `/var/otp/graphs/nyc/Graph.obj`, and `/var/otp/graphs/seattle/Graph.obj` respectively. If any of these files does not exist or is corrupted or otherwise unreadable, the corresponding routerId will not be registered. All of these properties are optional. Not setting them will result in basic single-graph operation, where the OTP server has a single mapping from the default defaultRouterId (the empty string) to a graph loaded from a serialized graph object found in the GraphServiceImpl's base directory (which defaults to /var/otp/graphs/Graph.obj).
 
 
 ## The routers REST API
 
-RouterIds can be registered and graphs loaded at startup via the Spring configuration files. We also provide a REST API that allows remotely loading, reloading, and evicting graphs on an OTP server once it is up and running. 
+At startup, routerIds can be registered and graphs loaded via the Spring configuration files. We also provide a REST API that allows remotely loading, reloading, and evicting graphs on an OTP server once it is up and running. 
 
 ### Introduction
 
@@ -55,12 +53,11 @@ The GET methods are not secured, but all other methods are secured under ROLE_DE
 For testing or even regular use of this API in scripts, you can use the `curl` command as follows:
 `curl -u user:PASS -v -X VERB http://opentripplanner-api-webapp/ws/routers/{routerId}`
 
-The `-v` switch will allow you to see response codes and other information, `-u` is used to specify the username and password, and -X is used to specify the HTTP verb for the request.
+The `-v` switch will allow you to see response codes and other information, `-u` is used to specify the username and password, and `-X` is used to specify the HTTP verb for the request.
 
 ### Registering a routerId and loading the associated graph (PUT)
 
-`PUT http://opentripplanner-api-webapp/ws/routers/{routerId}`
-Will attempt to load the graph at /var/otp/graphs/{routerId}/Graph.obj and associate it with the given routerId. If the routerId is already registered, it will be overwritten. 
+`PUT http://opentripplanner-api-webapp/ws/routers/{routerId}` will attempt to load the graph at /var/otp/graphs/{routerId}/Graph.obj and associate it with the given routerId. If the routerId is already registered, it will be overwritten. 
 
 This method has a boolean query parameter `preEvict`, which defaults to `true`. When preEvict is `true`, the existing graph will be removed (see DELETE entry below) before loading the new one. This avoids having two copies of the same graph in memory at once, which can cause memory use to double during the reload. If pre-eviction is performed, routing will be unavailable on this routerId for the duration of the load operation.
 
@@ -73,8 +70,7 @@ If a graph load fails (i.e. if the file is corrupted), the existing routerId map
 Graphs can be reloaded from disk if they have changed (i.e. if you have some automated system producing new graphs when GTFS files change). The PUT verb can also be used for this purpose. Graph reloads must be triggered via the routers API. A graph will not be automatically reloaded when its corresponding file changes on disk because a) this carries a risk of loading a partially written graph file, and b) because graph loading is a relatively slow operation that will either make a routerId unavailable or double memory use for up to several minutes.
 
 The put verb can also be used on the base routers API URL with no routerId:
-`PUT http://opentripplanner-api-webapp/ws/routers/`
-will reload the graphs for all currently registered routerIds from disk, just as if you had retrieved a list of routerIds and called PUT on each of them.
+`PUT http://opentripplanner-api-webapp/ws/routers/` will reload the graphs for all currently registered routerIds from disk, just as if you had retrieved a list of routerIds and called PUT on each of them.
  
 There is internal protection against truncated graph files, but you should be careful not to request a reload while another process may be writing to the graph file. If you are still concerned about partially written graphs being loaded, you can use an atomic copy/move. 
 
@@ -84,18 +80,18 @@ There is internal protection against truncated graph files, but you should be ca
 
 ### Listing and veifying registered routerIds (GET)
 
-`GET http://localhost/opentripplanner-api-webapp/ws/routers`
-will retrieve a list of all registered routerId to Graph mappings as well as the geographic bounds of the graphs.
+`GET http://localhost/opentripplanner-api-webapp/ws/routers` will retrieve a list of all registered routerId to Graph mappings as well as the geographic bounds of the graphs.
 
-`GET http://localhost/opentripplanner-api-webapp/ws/routers/london`
-will return status code 200 and a brief description of the 'london' graph including geographic bounds, or a 404 if the 'london' routerId is not registered.
+`GET http://localhost/opentripplanner-api-webapp/ws/routers/london` will return status code 200 and a brief description of the 'london' graph including geographic bounds, or a 404 if the 'london' routerId is not registered.
 
 ### Graph eviction (DELETE)
 
-`DELETE http://opentripplanner-api-webapp/ws/routers/{routerId}`
+`DELETE http://opentripplanner-api-webapp/ws/routers/{routerId}` 
+
 will de-register the given routerId and evict the associated graph from memory. It will no longer be available for routing. It will return status code 200 if the routerId was successfully de-registered or a 404 if the routerId was not previously registered.
 
 `DELETE http://localhost/opentripplanner-api-webapp/ws/routers`
+
 will de-register all currently registered routerIds. The OTP server will not be usable for routing until more graphs are loaded and registered.
 
 You may not see memory use drop immediately upon graph eviction because Java is a garbage-collected language. We simply release all references to the graph. Externally visible indicators like used/free memory and the overall size of the heap may not reflect this change until the next time the JVM goes looking for some free memory.
