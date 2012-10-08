@@ -93,6 +93,8 @@ There is internal protection against truncated graph files, but you should be ca
 
 ### Injecting a graph over the wire (POST)
 
+_was PUT with query parameter upload=true through release 0.9.1_
+
 It is also possible to send a serialized graph over the network to an OTP server using the POST verb. For example, if you have an OTP instance deployed at otp.example.org and a graph saved locally in /var/otp/graphs/london, the command
 `curl -v -u user:PWD -T /var/otp/graphs/london/Graph.obj -X POST "http://otp.example.org/opentripplanner-api-webapp/ws/routers/test"`
 
