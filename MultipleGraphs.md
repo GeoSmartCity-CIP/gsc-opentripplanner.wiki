@@ -67,7 +67,7 @@ will return status code 200 and a brief description of the 'london' graph includ
 
 `PUT http://opentripplanner-api-webapp/ws/routers/{routerId}` 
 
-will attempt to load the graph at /var/otp/graphs/{routerId}/Graph.obj and associate it with the given routerId. If the routerId is already registered, it will be overwritten. If the operation succeeds, OTP will return a status code 201 ("created"). If it fails OTP will return a 404.
+will attempt to load the graph at /var/otp/graphs/{routerId}/Graph.obj and associate it with the given routerId. If the routerId is already registered, it will be overwritten. If the operation succeeds, OTP will return status code 201 ("created"); upon failure it will return a 404.
 
 This method has a boolean query parameter `preEvict`, which defaults to `true`. When preEvict is `true`, the existing graph will be removed (see DELETE entry below) before loading the new one. This avoids having two copies of the same graph in memory at once, which can cause memory use to double during the reload. If pre-eviction is performed, routing will be unavailable on this routerId for the duration of the load operation.
 
@@ -96,7 +96,7 @@ There is internal protection against truncated graph files, but you should be ca
 It is also possible to send a serialized graph over the network to an OTP server using the POST verb. For example, if you have an OTP instance deployed at otp.example.org and a graph saved locally in /var/otp/graphs/london, the command
 `curl -v -u user:PWD -T /var/otp/graphs/london/Graph.obj -X POST "http://otp.example.org/opentripplanner-api-webapp/ws/routers/test"`
 
-will send the serialized graph over the network, causing it to be deserialized on the server and associated with the routerId 'test'. This request is authenticated, and requires you to configure a user with ROLE_ROUTERS (see last section below).
+will send the serialized graph over the network, causing it to be deserialized on the server and associated with the routerId 'test'. Like a PUT, it will return status code 201 if the operation succeeds, and 404 if it fails. This request is authenticated, and requires you to configure a user with ROLE_ROUTERS (see last section below).
 
 ### Graph eviction (DELETE)
 
