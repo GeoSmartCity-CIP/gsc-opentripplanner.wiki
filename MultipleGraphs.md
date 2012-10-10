@@ -93,7 +93,7 @@ There is internal protection against truncated graph files, but you should be ca
 
 ### Injecting a graph over the wire (POST)
 
-_was PUT with query parameter upload=true through release 0.9.1_
+_(NOTE: was PUT with query parameter upload=true through release 0.9.1)_
 
 It is also possible to send a serialized graph over the network to an OTP server using the POST verb. For example, if you have an OTP instance deployed at otp.example.org and a graph saved locally in /var/otp/graphs/london, the command
 `curl -v -u user:PWD -T /var/otp/graphs/london/Graph.obj -X POST "http://otp.example.org/opentripplanner-api-webapp/ws/routers/test"`
@@ -114,6 +114,8 @@ You may not see memory use drop immediately upon graph eviction because Java is 
 
 ## Security Config
 OpenTripPlanner API endpoints that allow modifying sensitive information, as well as those that might put an unreasonable amount of load on the server are secured. This includes the routers API, since it allows you to load graphs into memory or evict them. Security is handled by Spring and is configured in `opentripplanner-api-webapp/src/main/resources/org/opentripplanner/api/security-application-context.xml`. You will need to configure credentials for ROLE_ROUTERS to use the routers API. Below is an example file configuring HTTP basic access authentication, which is far from truly secure but will get you started. Besides ROLE_ROUTERS which grants access to the routers API, you can configure ROLE_USER which grants access to secured endpoints in the OTP internals API.
+
+_(NOTE: the role was called ROLE_DEPLOYER rather than ROLE_ROUTERS in the 0.9.0 release but was changed for consistency with the class name)_
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
