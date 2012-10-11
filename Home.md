@@ -30,7 +30,7 @@ The software currently:
  * Exposes a RESTful API (XML and JSON), which other apps or front-ends can build on
  * Supports [[GTFS-Realtime]] for service changes and alerts
  * Supports [[Bike rental]] 
- * Experimental support for [[Raptor]]
+ * Has experimental support for [[Raptor]]
 
 See the [Milestones](https://github.com/openplans/OpenTripPlanner/issues/milestones) page for more information on what's next.  
 
