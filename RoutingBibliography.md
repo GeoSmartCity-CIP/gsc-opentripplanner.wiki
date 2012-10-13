@@ -11,14 +11,17 @@ Please feel free to add references or summaries!
 
 - Delling, Daniel. Engineering and augmenting route planning algorithms. (2009, dissertation)
 <BR>Overview, including time-dependent and Pareto shortest paths.
+<BR>http://i11www.ira.uka.de/extra/publications/d-earpa-09.pdf
 
 - Delling, Sanders, Schultes, and Wagner. Engineering Route-Planning Algorithms. (2009)
 <BR>Overview.
+<BR>http://i11www.ira.uka.de/extra/publications/dssw-erpa-09.pdf
 
 - Delling and Wagner. Time-Dependent Route Planning. (2009)
 <BR>Overview.
 
 - Delling and Wagner. Landmark-Based Routing in Dynamic Graphs. (2008)
+<BR>http://i11www.ira.uka.de/extra/publications/dw-lbrdg-07.pdf
 
 - Bauer, Delling, Sanders, Schultes, and Wagner. Combining Hierarchical and Goal-Directed
 Speed-Up Techniques for Dijkstra’s Algorithm. (2008)
@@ -66,9 +69,11 @@ Speed-Up Techniques for Dijkstra’s Algorithm. (2008)
 ## Contraction and Transfer Patterns
 
 - Geisberger, Robert. Contraction Hierarchies: Faster and Simpler Hierarchical Routing in Road Networks. (2008, dissertation)
+<BR>http://algo2.iti.kit.edu/documents/routeplanning/geisberger_dipl.pdf
 
 - Geisberger, Robert. Contraction of Timetable Networks with Realistic Tranfers (2010)
 <BR>Introduces the "Station Model Graph".
+<BR>http://algo2.iti.kit.edu/download/time_table_ch.pdf
 
 - Bast, Carlsson, Eigenwillig, Geisberger Harrelson, Raychev, and Viger. Fast Routing in Very Large Public Transportation Networks Using Transfer Patterns. (2010)
 
@@ -82,6 +87,7 @@ Speed-Up Techniques for Dijkstra’s Algorithm. (2008)
 
 - Goldberg and Werneck. Computing Point-to-Point Shortest Paths from External Memory. (2005)
 <BR>Introduced the ALT algorithm.
+<BR>http://www.cs.princeton.edu/courses/archive/spring06/cos423/Handouts/GW05.pdf
 
 - Linial, London, and Rabinovich. The Geometry of Graphs and Some of its Algorithmic Applications. (1995)
 
@@ -96,3 +102,9 @@ Speed-Up Techniques for Dijkstra’s Algorithm. (2008)
 
 - Chen, Chowdhury, Roche, Ramachandran, Tong. Priority Queues and Dijkstra’s Algorithm.
 <BR>Summary: Despite better theoretical complexity for Fibonacci heaps, it is often as good or better to use a binary heap as a priority queue when doing path searches.
+
+## Round-Based Public Transit Routing
+
+- Delling, Pajor, Werneck. Round-Based Public Transit Routing (2012)
+<BR>This is a completely different approach to routing in public transit networks that does not use a graph. It is much simpler, more flexible and faster.
+<BR>http://research.microsoft.com/pubs/156567/raptor_alenex.pdf
