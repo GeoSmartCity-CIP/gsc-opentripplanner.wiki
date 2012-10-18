@@ -45,6 +45,8 @@ A list of all tutorials for developing and using OpenTripPlanner
 
  * [[ReleaseManagement]]
 
+ * [[AnalystAnimations]] - making animations of how accessibility varies over time
+
  * List of [[TripPlanners]]
 
  * List of [[GeoCoders]]
