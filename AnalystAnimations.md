@@ -4,6 +4,8 @@ This page provides some scripts and commands that serve as starting points for m
 
 First we want to generate a series of images covering the same geographic area, modifying one search parameter by a small amount from one image to the next. We can accomplish this by writing a shell script that uses the wget tool in a loop. If we request geotiffs from OTP, we will get 8-bit images with pixel values are in minutes. Specifying the color30 style will include a color map with 30-minute bands. The (nonstandard) 'timestamp' WMS query parameter will overlay the time, date, latitude, and longitude of the origin point on the image, as well as a legend for the chosen color map.
 
+One way to get a rough bounding box to work with is using the image download tool in the analyst client. In the webapp's index.html, uncomment the section called Download Image Tool (it's commented out by default because it can place a heavy load on the server). Frame up your area of interest and use the URL for the downloaded image as a model for your shell script.
+
 Varying time:
 ```bash
 #!/bin/bash
@@ -28,6 +30,8 @@ for s in {0..59..20}; do
     i=$((i+1))
 done; done; done
 ```
+
+When you're varying the departure time you will need to calculate the pixel values based on total elapsed time rather than "active time" (without initial wait) to really see the reach expand and contract. Currently this requires modifying the code but will soon be configurable.
 
 Varying position (floating point math is not straightforward in shell scripts, but you can use the 'bc' calculator language):
 ```bash
@@ -58,8 +62,6 @@ done
 
 When varying position instead of time you may get very jerky animation because the departure point snaps to a point on the nearest edge. The off-street distance is not taken into account so you only get smooth variations in travel time when motion is parallel to the nearest street.
 
-One way to get a rough bounding box to work with is using the image download tool in the analyst client. In the webapp's index.html, uncomment the section called Download Image Tool (it's commented out by default because it can place a heavy load on the server). Frame up your area of interest and use the URL for the downloaded image as a model for your shell script.
-
 ## Encoding the images into video
 
 Now we want to take the sequence of TIFF images and combine them into an animation.
@@ -77,4 +79,3 @@ The crop filter parameters are left,top,right,bottom and the values in the comma
 If you prefer to use Theora, the `ffmpeg2theora` package will do the job with a command like:
 
 `ffmpeg2theora %d.tif -o theora.ogv`
-
