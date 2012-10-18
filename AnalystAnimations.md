@@ -1,4 +1,8 @@
+This page provides some scripts and commands that serve as starting points for making animated visualizations of OTP Analyst travel time maps.
+
 ## Generating images (shell scripts)
+
+First we want to generate a series of images covering the same geographic area, modifying one search parameter by a small amount from one image to the next. We can accomplish this by writing a shell script that uses the wget tool in a loop. If we request geotiffs from OTP, we will get 8-bit images with pixel values are in minutes. Specifying the color30 style will include a color map with 30-minute bands. The (nonstandard) 'timestamp' WMS query parameter will overlay the time, date, latitude, and longitude of the origin point on the image, as well as a legend for the chosen color map.
 
 Varying time:
 ```bash
@@ -52,15 +56,21 @@ for c in {0..1000}; do
 done
 ```
 
+When varying position instead of time you may get very jerky animation because the departure point snaps to a point on the nearest edge. The off-street distance is not taken into account so you only get smooth variations in travel time when motion is parallel to the nearest street.
+
 ## Encoding the images into video
-At least in the Ubuntu package, h.264 encoding support is not built in to avconv or ffmpeg. You can install the x264 package which has command line utilities to handle encoding images to video with h.264. 
 
-The YUV colorspace called i420 has separate luminance for each pixel, but only one blue and red value for each block of 4 pixels. This is the native representation for h264 encoding. Therefore the input images' width and height must be multiples of 2. x264 will not do autocropping on principle. Fortunately x264 has crop / resize filters built in.
+Now we want to take the sequence of TIFF images and combine them into an animation.
 
-Example command line:
-`x264 "./%d.tif" --crf 25 --vf crop:129,100,120,103 -o test.mp4`
-crop values are left,top,right,bottom
-(these were chosen to get 1280x720 720p video)
-The -crf switch controls the quality. Smaller numbers mean larger file sizes.
+Some popular image hosting sites suggest that you upload videos in h.264 format. This standard does provide very good quality in smaller files than the previous generation of codecs, and using it may minimize the loss of quality due to transcoding on some video hosting sites. The package x264, an open source implementation of h.264, has command line utilities that will handle encoding a sequence of images. However, while the source code of x264 is released under the GPL license, use of the code is governed by the MPEG-LA patent portfolio. Since h264 is encumbered with patents, you may want to consider other options such as Ogg Theora (distributed freely following an open standards philosophy) or Google's V8 (hopefully free of patent issues).
 
-You can specify the output color space with --output-csp rgb but this makes the file much bigger and VLC can't seem to play it.
+Here is an example h.264 command line:
+
+`x264 "./%d.tif" --crf 25 --fps 25 --vf crop:129,100,120,103 -o output.mp4`
+
+The `--crf` parameter sets the video quality. Higher numbers give lower quality but smaller file sizes; 0 is lossless. The `--fps` parameter sets the frame rate. 25 and 30 are standard rates. `--vf` specifies video filters, the most common of which are `crop` and `resize`. Besides fitting somewhat odd-sized images into standard resolutions, there is a technical reason for resizing with h.264.
+
+The input to h.264 encoding is always in YUV format. Instead of red, green, and blue values it has one brightness channel and two color channels. This more closely matches human visual perception and contains less redundant information. We are specifically working with the i420 format, where the color channels are sampled at half the frequency of the luminance channel. The input images' width and height must be multiples of 2, and x264 will not automatically crop or resize on principle. 
+
+The crop filter parameters are left,top,right,bottom and the values in the command above were simply chosen to get a 1280x720 (720p) video.
+
