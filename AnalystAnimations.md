@@ -64,13 +64,15 @@ Now we want to take the sequence of TIFF images and combine them into an animati
 
 Some popular image hosting sites suggest that you upload videos in h.264 format. This standard does provide very good quality in smaller files than the previous generation of codecs, and using it may minimize the loss of quality due to transcoding on some video hosting sites. The package x264, an open source implementation of h.264, has command line utilities that will handle encoding a sequence of images. However, while the source code of x264 is released under the GPL license, use of the code is governed by the MPEG-LA patent portfolio. Since h264 is encumbered with patents, you may want to consider other options such as Ogg Theora (distributed freely following an open standards philosophy) or Google's V8 (hopefully free of patent issues).
 
-Here is an example h.264 command line:
+Here is an example x264 command line:
 
 `x264 "./%d.tif" --crf 25 --fps 25 --vf crop:129,100,120,103 -o output.mp4`
 
-The `--crf` parameter sets the video quality. Higher numbers give lower quality but smaller file sizes; 0 is lossless. The `--fps` parameter sets the frame rate. 25 and 30 are standard rates. `--vf` specifies video filters, the most common of which are `crop` and `resize`. Besides fitting somewhat odd-sized images into standard resolutions, there is a technical reason for resizing with h.264.
-
-The input to h.264 encoding is always in YUV format. Instead of red, green, and blue values it has one brightness channel and two color channels. This more closely matches human visual perception and contains less redundant information. We are specifically working with the i420 format, where the color channels are sampled at half the frequency of the luminance channel. The input images' width and height must be multiples of 2, and x264 will not automatically crop or resize on principle. 
+The `--crf` parameter sets the video quality. Higher numbers give lower quality but smaller file sizes; 0 is lossless. The `--fps` parameter sets the frame rate. 25 and 30 are standard rates. `--vf` specifies video filters, the most common of which are `crop` and `resize`. Besides fitting somewhat odd-sized images into standard resolutions, there is a technical reason for resizing with h.264: the input to h.264 encoding is always in YUV format. Instead of red, green, and blue values it has one brightness channel and two color channels. This more closely matches human visual perception and contains less redundant information. We are specifically working with the i420 format, where the color channels are sampled at half the frequency of the luminance channel. The input images' width and height must be multiples of 2, and x264 will not automatically crop or resize on principle. x264 will automatically convert our indexed color input images into the YUV color representation as long as there are an even number of rows and columns.
 
 The crop filter parameters are left,top,right,bottom and the values in the command above were simply chosen to get a 1280x720 (720p) video.
+
+If you prefer to use Theora, the `ffmpeg2theora` package will do the job with a command like:
+
+`ffmpeg2theora %d.tif -o theora.ogv`
 
