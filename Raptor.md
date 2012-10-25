@@ -38,3 +38,6 @@ Then you must edit your application-context.xml to replace the pathService with:
     <bean id="pathService" class="org.opentripplanner.routing.impl.raptor.Raptor">
         <property name="multiPathTimeout" value="1.0" />
     </bean>
+
+You will also need to have this (RAPTOR uses it as a fallback for non-transit routes and even short transit routes):
+    <bean id="sptService" class="org.opentripplanner.routing.algorithm.GenericAStar"/>
