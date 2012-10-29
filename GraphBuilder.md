@@ -695,10 +695,10 @@ The following shows an advanced example that builds a graph from a transit GTFS 
 Graph builder class: `org.opentripplanner.graph_builder.impl.ned.NEDGraphBuilderImpl` ([Javadoc](http://opentripplanner.org/javadoc/org/opentripplanner/graph_builder/impl/ned/NEDGraphBuilderImpl.html))
 
 
+OTP can use elevation data in GeoTIFF format and use it to help create bike routes with fewer hills.
 
-OTP can download data from the National Elevation Dataset, and use it to help create bike routes with fewer hills.
-
-You could also manually download the data, or use some other source of elevation data.
+You can find global elevation data from ASTER at a http://reverb.echo.nasa.gov. The data has a resolution of up to 15m. Using the site is a bit complicated: The process is a written down [here](http://www.echo.nasa.gov/reference/reverbastergdem_tutorial.htm).
+For the US data can be downloaded from the National Elevation Dataset (resolution up to 10m)
 
 ### NED Example
 
