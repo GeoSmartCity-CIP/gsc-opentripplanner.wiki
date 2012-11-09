@@ -1,6 +1,6 @@
 OTP supports dynamic bike rental/bike sharing systems like Bixi.  Station location and availability data is loaded on the fly from the various APIs. OTP does not recheck bike availability (make a web-request to an external page) every time someone makes an OTP request; instead we use a component that will periodically run updater modules listed in its Spring configuration. This updater component has an updateFrequency property which (if unspecified) defaults to 5 minutes. Updater modules will be run once at OTP startup, then at the specified frequency thereafter. 
 
-To use it, edit your application-context.xml in opentripplanner-api-webapp thus:
+To use it, edit your application-context.xml in opentripplanner-api-webapp (in /org/opentripplanner/api/), adding a periodicGraphUpdater bean declaration before the closing </beans> tag:
 
     <bean id="periodicGraphUpdater" class="org.opentripplanner.api.servlet.PeriodicGraphUpdater">
         <property name="updateFrequency" value="[some number of milliseconds]" />
@@ -22,11 +22,15 @@ If your config XML already defines a periodic updater component to fetch GTFS-re
 
 If OTP cannot reach the bike rental API or the response data is corrupted, it generally interprets this as there being no new information available. Bike rental stations and availability information are then left as they were after the last successful update.
 
-We support three bike rental APIs at present:
-KeolisRennesBikeRentalDataSource,  BixiBikeRentalDataSource (used in DC,
-for instance), and CityBikesBikeRentalDataSource (for http://api.citybik.es/).  Just change the class and URL above.
+There are different bike rental providers, you need to tell OTP which type of feed you're providing. We support three bike rental APIs at present: KeolisRennesBikeRentalDataSource,  BixiBikeRentalDataSource (used in DC, for instance), and CityBikesBikeRentalDataSource (for http://api.citybik.es/). For example, if you want to use City Bikes, just change the class and URL above like so:
 
-If your city's bike rental API is anything like Bixi or Keolis, it's trivial to add support for it.
+`<bean class="org.opentripplanner.updater.bike_rental.KeolisRennesBikeRentalDataSource">`
+
+To:
+
+`<bean class="org.opentripplanner.updater.bike_rental.CityBikesBikeRentalDataSource">`
+
+If your city's bike rental API is anything like Bixi or Keolis, it's trivial to add support for it by writing a new subclass.
 
 If your city's bike rental API is like Velib (with a separate query needed for availability data, for no good reason), I would recommend simply not providing any availability data and assuming that all stops are available for pickup/dropoff.  We haven't implemented Velib as apparently the people who run it get cranky when people use their API.
 
