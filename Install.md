@@ -47,8 +47,10 @@ Then run lombok.jar (by double-clicking it or running java -jar lombok.jar in a 
 
 You will want to check that your eclipse.ini contains the following lines (except with the correct path to your copy of lombok.jar):
 
+```
 -javaagent:/home/novalis/eclipse/lombok.jar
 -Xbootclasspath/a:/home/novalis/eclipse/lombok.jar
+```
 
 Make sure you install Lombok when Eclipse is not running, or at least restart it once Lombok is installed.
 
