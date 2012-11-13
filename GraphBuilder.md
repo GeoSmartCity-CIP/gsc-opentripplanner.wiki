@@ -354,13 +354,14 @@ Portland, we have used this to rename sidewalks which have the same
 name as their corresponding street, as well as cases where streets
 suddenly become paths (for instance NW 29th Ave at Wilson St).  
 
-    <bean id="osmBuilder" class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
-        ...
-        <property name="customNamer">
-          <bean class="org.opentripplanner.graph_builder.impl.osm.PortlandCustomNamer" />
-        </property>
-    </bean>
-
+```xml
+<bean id="osmBuilder" class="org.opentripplanner.graph_builder.impl.osm.OpenStreetMapGraphBuilderImpl">
+    ...
+    <property name="customNamer">
+      <bean class="org.opentripplanner.graph_builder.impl.osm.PortlandCustomNamer" />
+    </property>
+</bean>
+```
 ### Notes
 
 Notes work much like creative naming. You add notes by specifying a notes property on WayPropertySet, and then putting NotePicker beans in it, like so:
@@ -384,16 +385,18 @@ By default, OTP downloads the OSM data from the OSM API server.  In some very de
 
 To choose another server, edit your graph builder config as follows:
 
-    <bean class="org.opentripplanner.openstreetmap.impl.RegionBasedOpenStreetMapProviderImpl">
-        <!-- all of the usual stuff -->
-        <property name="downloader">
-            <bean class="org.opentripplanner.openstreetmap.impl.OSMDownloader">
+```xml
+<bean class="org.opentripplanner.openstreetmap.impl.RegionBasedOpenStreetMapProviderImpl">
+    <!-- all of the usual stuff -->
+    <property name="downloader">
+        <bean class="org.opentripplanner.openstreetmap.impl.OSMDownloader">
     
-                <property name="apiBaseUrl" value="http://osmxapi.hypercube.telascience.org/api/0.6/" />
-            </bean>
-        </property>
-       ...
-    </bean>
+            <property name="apiBaseUrl" value="http://osmxapi.hypercube.telascience.org/api/0.6/" />
+        </bean>
+    </property>
+   ...
+</bean>
+```
 
 ## Street Data - Shapefile
 
@@ -417,7 +420,7 @@ A shapefile must have at least one feature per street segment; OTP will not atte
 Let's jump right into an example to show you how to wire things up.  The following example is for a Portland, OR street shapefile:
 
 
-
+```xml
     <bean id="shapefileStreetBuilder" class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileStreetGraphBuilderImpl">
         <!-- Shapefile data source -->
         <property name="featureSourceFactory">
@@ -433,7 +436,7 @@ Let's jump right into an example to show you how to wire things up.  The followi
             </bean>
         </property>
     </bean>
-
+```
 
 
 In the above example, we read shapefile data from a local path.  The schema mapping is very simple.  We specify that we read the street id and name from the "LOCALID" and "FULL_NAME" columns of the shapefile.
@@ -443,7 +446,7 @@ In the above example, we read shapefile data from a local path.  The schema mapp
 By default, the ShapefileStreetSchema allows travel in both directions of a street for pedestrians, bicycles, and cars.  Let's look at an example with more complex rules.  The following example is for a NYC street shapefile:
 
 
-
+```xml
     <bean id="shapefileStreetBuilder" class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileStreetGraphBuilderImpl">
         <property name="featureSourceFactory">
             <bean class="org.opentripplanner.graph_builder.impl.shapefile.ShapefileFeatureSourceFactoryImpl">
@@ -470,7 +473,7 @@ By default, the ShapefileStreetSchema allows travel in both directions of a stre
             </bean>
         </property>
     </bean>
-
+```
 
 We specify the shapefile path as in the first example.  In the second example, we specify different column names for street id and name ("StreetCode" and "Street" respectively).  The new addition is the specification of a `permissionsConverter`.  This is how street directions are handled.  Though you can plug-in your own implementation, we went with the `CaseBasedTraversalPermissionConverter`, which allows us to set traversal permissions using a simple case-based ruleset from an attribute value.  Specifically, we are using the value of the "TrafDir" column to tell us how traffic can proceed along both directions of a given street.  By default, we only allow transit by pedestrians and bicyclists.  However, based on the value of "TrafDir" we can specify both the forward and reverse permission.  So, in this example, a one-way street is one with TrafDir W or A.  The first element in the pair of permissions refers to travel along the direction of the street's geometry, the second against.  So, on a street from longitude, latitude (-74, 40) to (-74,40.1), the first element refers to travel North, and the second refers to travel South.
 
@@ -486,14 +489,14 @@ Note the comma separating the travel permissions in the case map.
 
 **nameConverter** (optional): A converter to use to extract the street name attribute from the shapefile. Specifying a `nameConverter` is optional, however, if you do specify one, you should *not* specify a `nameAttribute`. The most common use of a `nameConverterer` is to handle data sets that have unnamed streets for which you want to provide a default value. For example, the following configuration would name streets using the values in the FULL_NAME attribute. If FULL_NAME is missing for a street segment, it will name the segment "Unnamed street."
 
-
+```xml
     <property name="nameConverter">
         <bean class="org.opentripplanner.graph_builder.impl.shapefile.StringAttributeFeatureConverter">
            <property name="attributeName" value="FULL_NAME" />
            <property name="defaultValue" value="Unnamed street" />
         </bean>
     </property>
-
+```
 
 **idAttribute** (required): The attribute (e.g., "LOCALID") in the shapefile that uniquely identifies the feature. 
 
@@ -521,6 +524,7 @@ Sometimes your bike lane data will be in a separate shapefile from your streets.
 
 In this case, use the `JoinedFeatureConverter` ([Javadoc](http://opentripplanner.org/javadoc/org/opentripplanner/graph_builder/impl/shapefile/JoinedFeatureConverter.html)).  
 
+```xml
     <property name="bicycleSafetyConverter">
        <bean class="org.opentripplanner.graph_builder.impl.shapefile.JoinedFeatureConverter">
            <property name="mainKey" value="SEG_ID" />
@@ -537,14 +541,17 @@ In this case, use the `JoinedFeatureConverter` ([Javadoc](http://opentripplanner
            </property>
         </bean>
     </property>
+```
 
 ### Notes
 
+```xml
     <property name="noteConverter">
        <bean class="org.opentripplanner.graph_builder.impl.shapefile.AttributeFeatureConverter">
            <property name="attributeName" value="notes" />
         </bean>
     </property>
+```
 
 Unlike OSM notes, shapefile notes do not support templates.
 
@@ -569,16 +576,17 @@ Transformer](http://developer.onebusaway.org/modules/onebusaway-gtfs-modules/cur
 By default, bikes may be taken along on all transit trips. The GTFS data (https://groups.google.com/forum/?fromgroups#!
 topic/gtfs-changes/QqaGO]uNmG7o) can specify whether bikes are allowed on specific trips.  If no data is available, and bikes are disallowed, defaultBikesAllowed can be set to false:
 
+```xml
     <bean class="org.opentripplanner.graph_builder.model.GtfsBundle">
         <property name="url" value="http://developer.trimet.org/schedule/GTFS/20100117/google_transit.zip" />
         <property name="defaultBikesAllowed" value="false" />
     </bean>
-
+```
 ### Example 1. Using a remote GTFS file
 
 The following configures a GTFS builder using a single remote GTFS file. 
 
-
+```xml
     <bean id="gtfsBuilder" class="org.opentripplanner.graph_builder.impl.GtfsGraphBuilderImpl">
         <property name="gtfsBundles">
             <bean id="gtfsBundles" class="org.opentripplanner.graph_builder.model.GtfsBundles">
@@ -592,12 +600,13 @@ The following configures a GTFS builder using a single remote GTFS file.
             </bean>
         </property>
     </bean>
+```
 
 ### Example 2. Using multiple local GTFS files
 
 If you want to build a graph for a region that is served by multiple transit agencies, you will likely need to use multiple GTFS files. The snippet below demonstrates how to build a graph using multiple local GTFS files.
 
-
+```xml
     <bean id="gtfsBuilder" class="org.opentripplanner.graph_builder.impl.GtfsGraphBuilderImpl">
         <property name="gtfsBundles">
             <bean id="gtfsBundles" class="org.opentripplanner.graph_builder.model.GtfsBundles">
@@ -617,7 +626,7 @@ If you want to build a graph for a region that is served by multiple transit age
             </bean>
         </property>
     </bean>
-
+```
 
 Note that when using multiple bundles it is necessary to include the *defaultAgencyId* property.
 
@@ -625,13 +634,14 @@ Note that when using multiple bundles it is necessary to include the *defaultAge
 
 By default, all transfers either go through the street network, or are defined using the pathways.txt proposal for GTFS.  However, some systems do not yet have pathways.txt, but need to have in-station transfers (i.e. the New York City subway system).  The fix for this is to use transfers.txt to define in-station transfers, with:
 
+```xml
     <bean class="org.opentripplanner.graph_builder.model.GtfsBundle">
         <property name="path" value="/home/novalis/otp/opentripplanner/google_transit_nyct_subway.zip" />
         <property name="defaultAgencyId" value="MTA NYCT" />
         <property name="transfersTxtDefinesStationPaths" value="true" />
         <property name="defaultStreetToStopTime" value="60" />
     </bean>
-
+```
 The defaultStreetToStopTime property is used to allow some time to get from the street to off-street (underground or elevated) stops, and may be used independently of transfers.txt.
 
 ## Street + Transit Data Linkage
@@ -642,7 +652,7 @@ Graph builder class: `org.opentripplanner.graph_builder.impl.TransitToStreetNetw
 
 The following shows an advanced example that builds a graph from a transit GTFS feed and uses the set of transit stops in that feed to automatically download OSM data to provide street coverage for ~ 1 mile around each transit stop.
 
-
+```xml
     <?xml version="1.0" encoding="UTF-8"?>
     <beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xmlns:context="http://www.springframework.org/schema/context"
@@ -689,6 +699,7 @@ The following shows an advanced example that builds a graph from a transit GTFS 
         </bean>
     
     </beans>
+```
 
 ## Elevation data
 
@@ -702,6 +713,7 @@ For the US data can be downloaded from the National Elevation Dataset (resolutio
 
 ### NED Example
 
+```xml
      <?xml version="1.0" encoding="UTF-8"?>
      <beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xmlns:context="http://www.springframework.org/schema/context"
@@ -738,10 +750,12 @@ For the US data can be downloaded from the National Elevation Dataset (resolutio
          </bean>
      
      </beans>
+```
 
 ### NED example (local file)
 This assumes you have a GeoTIFF elevation model at /otp/cache/ned/ned.tiff.
 
+```xml
     <bean id="nedBuilder" class="org.opentripplanner.graph_builder.impl.ned.NEDGraphBuilderImpl">
         <property name="gridCoverageFactory">
              <bean class="org.opentripplanner.graph_builder.impl.ned.GeotiffGridCoverageFactoryImpl">
@@ -749,13 +763,15 @@ This assumes you have a GeoTIFF elevation model at /otp/cache/ned/ned.tiff.
              </bean>
         </property>
     </bean>
+```
 
 ### "Floating islands"
 
 Floating islands are sections of the graph that are not connected to any other section.  Sometimes, this is legitimate -- Governor's island in New York has no land connections to anywhere else.  But sometimes, it's an artifact of how the data in OSM is structured.  If you're having trouble making trips to a certain stop, you might consider using the PruneFloatingIslands graph builder.  It's pretty simple:
 
+```xml
     <bean id="floatingIslands" class="org.opentripplanner.graph_builder.impl.PruneFloatingIslands" />
-
+```
 
 ## Performance
 <a name="Performance" />
@@ -770,8 +786,9 @@ The contraction factor offers a tradeoff of memory used and graph building time 
 
 Ordinary graph building does not benefit from multiple cores, but the performance optimization phase will automatically use as many cores as you have.  
 
+```xml
     <bean id="graphBuilderTask" class="org.opentripplanner.graph_builder.GraphBuilderTask">
-	<property name="modes">
+        <property name="modes">
 	  <list>
 	    <bean class="org.opentripplanner.routing.core.TraverseOptions">
 	      <property name="mode" value="BICYCLE" />
@@ -789,6 +806,7 @@ Ordinary graph building does not benefit from multiple cores, but the performanc
         </property>
         <property name="contractionFactor" value="0.992" />
     </bean>
+```
 
 For geeks in the audience, the technique used is core-based contraction hierarchies.
 
