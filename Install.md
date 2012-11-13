@@ -41,11 +41,17 @@ As of July 2012, we are using Project Lombok for OTP.  It is designed to cut dow
 
 We will transition the older code over as we have time (patches accepted!)  
 
-You now need to configure your IDE to use Project Lombok.  Maven will automatically install a copy for command-line builds, but you also need to configure Eclipse or Netbeans to use it. You can download the Lombok jar and run it to let its wizard configure your IDE properly:
-http://projectlombok.org/mavenrepo/index.html
+You now need to configure your IDE to use Project Lombok.  Maven will automatically install a copy for command-line builds, but you also need to configure Eclipse or Netbeans to use it. The two are completely independent. First, download the Lombok jar here: http://projectlombok.org/download.html
 
-If you get stuck, take a look here:
-http://stackoverflow.com/questions/3418865/cannot-make-project-lombok-work-on-eclipse-helios
+Then run lombok.jar (by double-clicking it or running java -jar lombok.jar in a terminal). This should present you with a GUI wizard that will install Lombok support in your IDE. If this does not work (for example, if you see lots of errors in Eclipse about missing getter and setter methods), take a look here: http://stackoverflow.com/a/9805990/778449
+
+You will want to check that your eclipse.ini contains the following lines (except with the correct path to your copy of lombok.jar):
+
+-javaagent:/home/novalis/eclipse/lombok.jar
+-Xbootclasspath/a:/home/novalis/eclipse/lombok.jar
+
+Make sure you install Lombok when Eclipse is not running, or at least restart it once Lombok is installed.
+
 
 ### Install Tomcat and setup Eclipse integration
 
