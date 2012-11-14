@@ -34,7 +34,7 @@ The software currently:
 
 See the [Milestones](https://github.com/openplans/OpenTripPlanner/issues/milestones) page for more information on what's next.  
 
-See [PerformanceNYC] for performance characteristics in a larger Metropolitan area.
+See [[PerformanceNYC]] for performance characteristics in a larger Metropolitan area.
 
 ## Demos
 
