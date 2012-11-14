@@ -34,6 +34,8 @@ The software currently:
 
 See the [Milestones](https://github.com/openplans/OpenTripPlanner/issues/milestones) page for more information on what's next.  
 
+See [PerformanceNYC] for performance characteristics in a larger Metropolitan area.
+
 ## Demos
 
 See the OTP [NYC demo](http://nyc.deployer.opentripplanner.org/), plus other [working demos](https://github.com/openplans/OpenTripPlanner/wiki/Demos) of OTP. 
