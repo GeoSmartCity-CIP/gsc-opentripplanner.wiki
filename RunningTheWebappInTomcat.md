@@ -2,6 +2,8 @@ First, you will need to configure the `opentripplanner-api-webapp` with informat
 
 Next, install Tomcat 6 in whatever way you prefer if it is not already present on your system. Apt-get works great on Debian-based systems.
 
+You will usually need to increase the amount of memory available to Tomcat. This is usually done by editing the file /etc/default/tomcat6 and increasing the -Xmx parameter (often to several gigabytes for larger cities) before starting or restarting the server.
+
 Build OTP (including the webapp) using `mvn package -DskipTests`.  
 
 Use the Tomcat manager webapp to upload the `opentripplanner-webapp.war` and `opentripplanner-api-webapp.war` files.
