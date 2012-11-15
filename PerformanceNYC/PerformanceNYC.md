@@ -12,10 +12,22 @@ _7.5 GiB memory and 2 cores (in this case, 2 non-hyperthreaded cores of a shared
 
 Amazon rates this instace at 2.5 EC2 units per core.
 
+![walk](PerformanceNYC/m1large_walk.png "m1.large walk")
+
+![bike](PerformanceNYC/m1large_bike.png "m1.large bike")
+
+![transit](PerformanceNYC/m1large_transit.png "m1.large transit")
+
 ### m2.xlarge instance
 _17GiB RAM and 2 cores (in this case, 2 hyperthreaded cores on a shared 4-core X5550)_
 
 Java heap space was intentionally limited to 6GiB, so the main difference here is that the processor is rated at 3.25EC2 units per core.
+
+![walk](PerformanceNYC/m2xlarge_walk.png "m2.xlarge walk")
+
+![bike](PerformanceNYC/m2xlarge_bike.png "m2.xlarge bike")
+
+![transit](PerformanceNYC/m2xlarge_transit.png "m2.xlarge transit")
 
 In a public-facing server or behind a load balancer, you may want to use EC2 instances with similar computing capacity per core to the above test cases, but with more cores to handle more simultaneous requests. In the 2.5 EC2 unit / core category you might choose a c1.xlarge instance with 8 cores. In the 3.5 EC2 unit / core category you might choose an m3.xlarge instance with 4 cores. 
 
