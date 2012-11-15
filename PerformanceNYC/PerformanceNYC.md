@@ -7,8 +7,8 @@ These measurements were made on a New York City graph including 11 GTFS feeds an
 
 This server was configured to use the retrying path service backed by the A* algorithm. Server heap space was set to 6GiB. An identical run was performed on two different EC2 instance types for comparison.
 
-### m1.large instance
-_7.5 GiB memory and 2 cores (in this case, 2 non-hyperthreaded cores of a shared 4-core E5507)_
+## m1.large instance
+**7.5 GiB memory and 2 cores (in this case, 2 non-hyperthreaded cores of a shared 4-core E5507)**
 
 Amazon rates this instace at 2.5 EC2 units per core.
 
@@ -18,8 +18,8 @@ Amazon rates this instace at 2.5 EC2 units per core.
 
 ![transit](PerformanceNYC/m1large_transit.png "m1.large transit")
 
-### m2.xlarge instance
-_17GiB RAM and 2 cores (in this case, 2 hyperthreaded cores on a shared 4-core X5550)_
+## m2.xlarge instance
+**17GiB RAM and 2 cores (in this case, 2 hyperthreaded cores on a shared 4-core X5550)**
 
 Java heap space was intentionally limited to 6GiB, so the main difference here is that the processor is rated at 3.25EC2 units per core.
 
