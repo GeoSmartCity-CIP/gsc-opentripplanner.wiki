@@ -29,6 +29,8 @@ Java heap space was intentionally limited to 6GiB, so the main difference here i
 
 ![transit](PerformanceNYC/m2xlarge_transit.png "m2.xlarge transit")
 
+## Throughput with multiple cores
+
 In a public-facing server or behind a load balancer, you may want to use EC2 instances with similar computing capacity per core to the above test cases, but with more cores to handle more simultaneous requests. In the 2.5 EC2 unit / core category you might choose a c1.xlarge instance with 8 cores. In the 3.5 EC2 unit / core category you might choose an m3.xlarge instance with 4 cores. 
 
 ![throughput](PerformanceNYC/otpa_throughput.png "otp analyst throughput")
