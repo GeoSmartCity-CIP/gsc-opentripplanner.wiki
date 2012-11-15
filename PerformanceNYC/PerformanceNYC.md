@@ -31,7 +31,7 @@ Note that this plot uses a logarithmic scale on both axes -- response times for 
 
 The same holds true for bicycle trips. For any path length, responses are returned roughly twice as fast from the m2.xlarge instance.
 
-![transit](PerformanceNYC/transit_anim.gif "m2.xlarge transit")
+![transit](PerformanceNYC/transit_anim_1itin.gif "transit")
 
 
 
