@@ -21,13 +21,19 @@ Amazon rates this instace at 2.5 EC2 units per core.
 ## m2.xlarge instance
 **17GiB RAM and 2 cores (in this case, 2 hyperthreaded cores on a shared 4-core X5550)**
 
-Java heap space was intentionally limited to 6GiB, so the main difference here is that the processor is rated at 3.25EC2 units per core.
+Java heap space was intentionally limited to 6GiB, so the main difference here is that the processor is rated at 3.25EC2 units per core. In the plots below, we have superimposed the m2.xlarge response times on the m1.large response times for comparison.
 
 ![walk](PerformanceNYC/m2xlarge_walk.png "m2.xlarge walk")
 
+Note that this plot uses a logarithmic scale on both axes -- response times for the m2.xlarge instance are half those for the m1.large instance across all path lengths, despite the 30% higher EC2 rating.
+
 ![bike](PerformanceNYC/m2xlarge_bike.png "m2.xlarge bike")
 
-![transit](PerformanceNYC/m2xlarge_transit.png "m2.xlarge transit")
+The same holds true for bicycle trips. For any path length, responses are returned roughly twice as fast from the m2.xlarge instance.
+
+![transit](PerformanceNYC/transit_anim.gif "m2.xlarge transit")
+
+
 
 ## Throughput with multiple cores
 
