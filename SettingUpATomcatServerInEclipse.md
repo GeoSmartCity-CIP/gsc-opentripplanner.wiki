@@ -16,7 +16,7 @@ Uncompress the software package somewhere permanent.
 
 Alternatively, you can install tomcat from the Ubuntu repositories and tweak slightly to make Eclipse happy.
 
-`sudo aptitude install tomcat6`
+`sudo apt-get install tomcat6`
 
 Stop the tomcat (you want to run it from eclipse)
 
