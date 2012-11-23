@@ -33,6 +33,7 @@ Following are known deployments of OTP in a demonstration capacity. Caveats/disc
  * [**South Africa**: fromA2B Gauteng Public Transport Planner](http://app.fromA2B.co.za)
  * [**London, UK**: Opti-Trans](http://london.optitrans.net/)
  * [**Canberra, Austrailia**: Action Busses, etc...](http://bus.lambdacomplex.org/tripPlanner.php)
+ * [**Singapore**](http://map.nextride.sg/)
 
 ## [OtpDeployer](http://deployer.opentripplanner.org/) instances
  * [**New York City**](http://nyc.deployer.opentripplanner.org/)
