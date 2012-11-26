@@ -22,7 +22,7 @@ OpenTripPlanner is a community based open source project, and we welcome all who
 
  * [File a bug or new feature request](http://github.com/openplans/OpenTripPlanner/issues/new).
 
- * Submit patches.  If you're not yet a committer, please attach patches to the relevant issue.
+ * Submit patches.  If you're not yet a committer, please attach patches to the relevant issue. A pull request for the relevant issue is probably the easiest way to do this.
 
  * Become a committer. If you'd like to contribute code to the project beyond the occasional patch, you can request commit rights for the project. Before doing so, you should:
 
