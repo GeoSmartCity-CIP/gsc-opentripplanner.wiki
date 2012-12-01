@@ -765,6 +765,18 @@ This assumes you have a GeoTIFF elevation model at /otp/cache/ned/ned.tiff.
     </bean>
 ```
 
+You may wish to merge a series of GeoTIFFs together if your area encompasses multiple tif regions. First install the binary:
+
+```
+sudo apt-get install python-gdal
+```
+
+Then use the gdal_merge.py command to merge them together [[http://invisibleroads.com/tutorials/gdal-raster-merge.html]]:
+
+```
+gdal_merge.py image1.tif image2.tif -o merged.tif
+```
+
 ### "Floating islands"
 
 Floating islands are sections of the graph that are not connected to any other section.  Sometimes, this is legitimate -- Governor's island in New York has no land connections to anywhere else.  But sometimes, it's an artifact of how the data in OSM is structured.  If you're having trouble making trips to a certain stop, you might consider using the PruneFloatingIslands graph builder.  It's pretty simple:
