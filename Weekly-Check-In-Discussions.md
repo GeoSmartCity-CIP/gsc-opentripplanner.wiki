@@ -49,7 +49,11 @@ We hold weekly project check-in discussions via IRC (#opentripplanner on FreeNod
 * _Thursday November 8_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2012.11.08-Weekly-Check-In)
 * _Thursday November 15_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2012.11.15-Weekly-Check-In)
 * _Thursday November 22_ - **NO CHAT**, due to Thanksgiving holiday in US
-* _Thursday November 29_ - **IRC Chat**, #opentripplanner on freenode
+* _Thursday November 29_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2012.11.29-Weekly-Check-In)
+* _Thursday December 6_ - **IRC Chat**, #opentripplanner on freenode
+* _Thursday December 13_ - **IRC Chat**, #opentripplanner on freenode
+* _Thursday December 20_ - **IRC Chat**, #opentripplanner on freenode
+* _Thursday December 27_ - **IRC Chat**, #opentripplanner on freenode
 
 **2011 chats/calls:**
 
