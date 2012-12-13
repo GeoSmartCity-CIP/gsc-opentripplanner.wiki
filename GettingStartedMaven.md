@@ -10,7 +10,7 @@ If you'd like to build, deploy, and try out the trip planner locally without usi
 
 ```shell
 git clone git://github.com/openplans/OpenTripPlanner.git
-cd Opentripplanner
+cd OpenTripPlanner
 mvn install integration-test -DskipTests -P interactive
 ```
 
