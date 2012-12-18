@@ -23,8 +23,7 @@ The contents of the file should look like:
 
 	<!-- specify a GraphService, configuring the path to the serialized Graphs -->
 	<bean id="graphService" class="org.opentripplanner.routing.impl.GraphServiceImpl">
-		<!-- the placeholder {} in the path will be replaced with the routerId -->
-		<property name="path" value="/var/otp/graphs/{}/" />
+		<property name="path" value="/var/otp/graphs/" />
 	</bean>
 	
 </beans>
