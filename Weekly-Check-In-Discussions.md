@@ -1,5 +1,13 @@
 We hold weekly project check-in discussions via IRC (#opentripplanner on FreeNode) **every Thursday at 1:30pm New York time (17:30 UTC)**. These are informal chats to discuss current issues and priorities with the OpenTripPlanner project. Anyone with an interest in OTP is welcome to join. The weekly chat is occasionally replaced by a phone conference as needed; check this page for updates.
 
+**2013 chats/calls:**
+
+* _Thursday January 3_ - **IRC Chat**, #opentripplanner on freenode
+* _Thursday January 10_ - **IRC Chat**, #opentripplanner on freenode
+* _Thursday January 17_ - **IRC Chat**, #opentripplanner on freenode
+* _Thursday January 24_ - **IRC Chat**, #opentripplanner on freenode
+* _Thursday January 31_ - **IRC Chat**, #opentripplanner on freenode
+
 **2012 chats/calls:**
 
 * _Thursday January 5_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2012.01.05-Weekly-Check-In)
@@ -52,8 +60,8 @@ We hold weekly project check-in discussions via IRC (#opentripplanner on FreeNod
 * _Thursday November 29_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2012.11.29-Weekly-Check-In)
 * _Thursday December 6_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2012.12.06-Weekly-Check-In)
 * _Thursday December 13_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2012.12.13-Weekly-Check-In)
-* _Thursday December 20_ - **IRC Chat**, #opentripplanner on freenode
-* _Thursday December 27_ - **IRC Chat**, #opentripplanner on freenode
+* _Thursday December 20_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2012.12.20-Weekly-Check-In)
+* _Thursday December 27_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2012.12.27-Weekly-Check-In)
 
 **2011 chats/calls:**
 
