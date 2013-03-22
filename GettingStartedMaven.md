@@ -1,5 +1,12 @@
 [[PageOutline]([PageOutline)]
 
+## Prologue: Windows
+If you're using Windows, you'll need some additional tools.  We have heard recommendations for "Git for Windows", which includes both git (needed to download OTP) and bash (a better shell than the built-in Windows shell):
+
+http://code.google.com/p/msysgit/downloads/list?q=label:Featured
+
+(you want the one labeled Git-[version number]-preview-[numbers].exe)
+
 ## Setting Up Maven
 
 Maven is a command-line tool for building Java projects.  Start by making sure you are using a recent version Maven, which you can find at http://maven.apache.org/
