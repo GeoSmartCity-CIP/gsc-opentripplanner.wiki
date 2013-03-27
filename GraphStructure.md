@@ -1,3 +1,7 @@
+# WARNING
+
+This page is out of date. The edge based graph is no longer being used in the master branch of OTP. Rather, and edge-based search is executed on a directed, vertex-based graph of the kind shown in Figure 1. Turn restrictions are handled by annotating edges to explicitly allow or disallow turns onto other edges. These restrictions are applied during the search. 
+
 ### Graph Structure
 
 Street and transport networks are represented in OTP using [directed graphs](http://en.wikipedia.org/wiki/Graph_%28mathematics%29#Directed_graph). The purpose of this page is to explain how vertices (aka nodes) and edges are arranged to allow finding optimal paths through a complex transportation system.
