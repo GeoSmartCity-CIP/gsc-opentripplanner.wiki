@@ -1,4 +1,4 @@
-# WARNING
+## WARNING
 
 This page is out of date. The edge based graph is no longer being used in the master branch of OTP. Rather, and edge-based search is executed on a directed, vertex-based graph of the kind shown in Figure 1. Turn restrictions are handled by annotating edges to explicitly allow or disallow turns onto other edges. These restrictions are applied during the search. 
 
