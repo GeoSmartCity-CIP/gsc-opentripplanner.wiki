@@ -6,7 +6,7 @@ The intent is to get OTP running on your system with pre-built binaries and data
 
  1. Unzip the contents to the root (/) directory (or C:\ for Windows users).  This will create an otp directory directly under the root containing the pre-built OTP binaries.
 
-    **NOTE:** it's very important to have the pre-built web app run from the `/otp` (or `C:\otp`) directory. If you want to run it from another location, you'll need to edit the file `WEB-INF/classes/data-sources.xml` within `/otp/webapps/opentripplanner-api-webapp.war`.
+    **NOTE:** it's very important to have the pre-built web app run from the `/otp` (or `C:\otp`) directory. If you want to run it from another location, you'll need to edit the file `WEB-INF/classes/data-sources.xml` within `/otp/webapps/opentripplanner-api-webapp.war`. Yes, this defies all convention on *nix platforms, but it's the only way to make the demo cross-platform for now.
 
  1. Download pre-built Graph.obj file from [http://maps5.trimet.org/otp-dev/Graph.obj](http://maps5.trimet.org/otp-dev/Graph.obj) (~370 megs ... IMPORTANT: do a mouse right-click on this hyperlink, then 'Save link as' on this url).  
 
