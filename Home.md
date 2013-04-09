@@ -36,15 +36,21 @@ See the [Milestones](https://github.com/openplans/OpenTripPlanner/issues/milesto
 
 See [[PerformanceNYC]] for performance characteristics in a larger metropolitan area with extensive transit coverage.
 
-## Download
+## OTP Test Drive
 
-http://maps5.trimet.org/otp-dev/otp.zip  (90 megs)
+Users and developers who want to try out OTP without building the project or installing a servlet container may use the following self-contained packages:
 
-Please see the following tutorials:
+* Bleeding edge build: http://maps5.trimet.org/otp-dev/otp.zip  (90 megs)
+* Release build: 
+
+*Note*: The above zip files combine a pre-built copy of OTP with a small servlet container called [Winstone](http://winstone.sourceforge.net/). In a production trip planning system, OTP is typically deployed as a plugin ("servlet") in a server like Tomcat (see architecture notes below). Developers and more advanced users may want to simply build OTP from source and deploy the resulting WAR files to such a server.
+
+The following tutorials will help you experiment with the above pre-built zip files:
 
  * [2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes)
  * [5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes)
  * [Available web app language translations](https://github.com/openplans/OpenTripPlanner/wiki/Translation)
+
 
 ## Code Repository
 
