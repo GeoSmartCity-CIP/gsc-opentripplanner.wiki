@@ -38,24 +38,26 @@ See [[PerformanceNYC]] for performance characteristics in a larger metropolitan 
 
 ## Basic OTP Architecture
 
-At the core of OpenTripPlanner is a library of Java code that finds efficient paths through multi-modal transportation networks built from [OpenStreetMap] and [GTFS] data. Several different services are built upon this library:
+At the core of OpenTripPlanner is a library of Java code that finds efficient paths through multi-modal transportation networks built from [OpenStreetMap](http://wiki.openstreetmap.org/wiki/Main_Page) and [GTFS](https://developers.google.com/transit/gtfs/) data. Several different services are built upon this library:
 
 The **OTP routing API** is a [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer) web service that responds to journey planning requests with initineraries in a JSON or XML representation. You can combine this API with OTP's standard Javascript front end to provide users with trip planning functionality in a familiar map interface, or write your own applications that talk directly to the API. This API is provided by a Java [servlet](http://docs.oracle.com/javaee/6/tutorial/doc/bnafd.html) which can be dropped into any [servlet container](http://en.wikipedia.org/wiki/Web_container). In simpler terms, the OTP REST API is provided by a plug-in for standards-compliant Java web servers.
 
-"OTP Analyst" refers to modules and services within OTP that apply the routing engine to transportation network analysis rather than end-to-end trip planning. OTP Analyst can be further broken down into:
+The term "OTP Analyst" refers to parts of OTP that apply the routing engine to transportation network analysis rather than end-to-end trip planning. OTP Analyst includes:
 
-The **OTP Analyst Web Services** provide network analysis results such as travel time maps and isochrones as standard web Mercator tiles or GIS rasters via a [WMS](http://en.wikipedia.org/wiki/Web_Map_Service)-derived API. These web services are conceptually separate from the routing API, but are provided by the same servlet: once you have a working OTP trip planner you can also use it to produce travel time maps and other visualizations of transit service. See [this blog post](http://openplans.org/2012/06/visualizing-urban-accessibility-with-opentripplanner-analyst/) for more information.
+The **OTP Analyst Web Services** provide network analysis results such as travel time maps and isochrones as standard web Mercator tiles or GIS rasters via a [WMS](http://en.wikipedia.org/wiki/Web_Map_Service)-derived API. These web services are conceptually separate from the routing API, but are provided by the same servlet: once you have a working OTP trip planner you can also use it to produce travel time maps and other visualizations of transit service. See [this blog post](http://openplans.org/2012/06/visualizing-urban-accessibility-with-opentripplanner-analyst/) for discussion and examples.
 
-The **OTP Analyst Batch Processor** is a command-line tool that handles more complex one-off network analysis tasks. It uses the same routing core and data sources as the other OTP services, but allows for very open-ended configuration and the inclusion of population or opportunity data. While configuration and use are currently somewhat opaque for non-developers, the "Batch Analyst" is becoming a powerful tool for visualizing how transportation networks. See [this article](http://www.theatlanticcities.com/commute/2013/01/best-maps-weve-seen-sandys-transit-outage-new-york/4488/) for an example case study on the effects of hurricane Sandy in New York.
+The **OTP Analyst Batch Processor** is a command-line tool that handles more complex one-off network analysis tasks. It uses the same core routing library and data sources as other OTP services, but allows for very open-ended configuration and the inclusion of population or opportunity data. While configuration and use are currently somewhat opaque for non-developers, the "Batch Analyst" is becoming a powerful tool for visualizing how transportation networks affect access to urban opportunities. See [this article](http://www.theatlanticcities.com/commute/2013/01/best-maps-weve-seen-sandys-transit-outage-new-york/4488/) for an example case study on the effects of hurricane Sandy in New York.
 
 ## OTP Test Drive
 
 Users and developers who want to try out OTP without manually building the project or installing a servlet container on their machine may use the following self-contained packages. These zip files combine a pre-built copy of OTP with a lightweight servlet container called [Winstone](http://winstone.sourceforge.net/). 
 
-* Bleeding edge build: http://maps5.trimet.org/otp-dev/otp.zip  (90 megs)
+* Bleeding edge build: http://maps5.trimet.org/otp-dev/otp.zip 
 * Release build: 
 
-*Note*: In a production trip planning system, OTP is typically deployed as a plugin ("servlet") in a full-featured server like Tomcat (see architecture notes). Developers and more advanced users may want to simply build OTP from source and deploy the resulting WAR files to such a server.
+*Note 1*: These files are currently very large (over 200MB). We plan to modify the build to reduce their size.
+
+*Note 2*: In a production trip planning system, OTP is typically deployed as a plugin ("servlet") in a full-featured server like Tomcat (see architecture notes). Developers and more advanced users may want to simply build OTP from source and deploy the resulting WAR files to such a server.
 
 The following tutorials will guide you through some experiments with the above pre-built zip files:
 
