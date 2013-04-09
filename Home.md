@@ -36,10 +36,6 @@ See the [Milestones](https://github.com/openplans/OpenTripPlanner/issues/milesto
 
 See [[PerformanceNYC]] for performance characteristics in a larger metropolitan area with extensive transit coverage.
 
-## Demos
-
-See the OTP [NYC demo](http://nyc.deployer.opentripplanner.org/), plus other [working demos](https://github.com/openplans/OpenTripPlanner/wiki/Demos) of OTP. 
-
 ## Download
 
 http://maps5.trimet.org/otp-dev/otp.zip  (90 megs)
