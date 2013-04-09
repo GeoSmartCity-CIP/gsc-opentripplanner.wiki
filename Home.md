@@ -101,8 +101,11 @@ To create a local copy of the repository, use the following command:
 
 Send questions and comments to the [user mailing list](http://groups.google.com/group/opentripplanner-users).  
 
+Discuss internal developement details on the [dev mailing list](http://groups.google.com/group/opentripplanner-dev).  
+
 Chat with us via IRC on Freenode channel `#opentripplanner` or [chat through the web](http://webchat.freenode.net/?channels=opentripplanner) 
 
+File bug reports via the Github [issue tracker](https://github.com/openplans/OpenTripPlanner/issues). Note that the issue tracker is not intended for support questions or discussions. Please post them to one of the mailing lists instead.
 
 ## Stakeholders and User Information
 
