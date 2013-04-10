@@ -73,5 +73,4 @@ Set defaultBikesAllowed=true on your GtfsBundle.
 OTP comes with VizGui, a developer-focused tool for graph visualization.  There is also a plugin for gvsig (unmaintained), and one for [OpenJump](http://sourceforge.net/projects/jump-pilot/files/OpenJUMP_plugins/More%20Plugins/OTP%20Tools%20Plugin/)
 
 ## In my IDE I see compilation errors about missing setter methods, and OTP does not start.
-See "Install Project Lombok" at [Install]. <http://projectlombok.org/> generates boilerplate leaving us with cleaner, simpler code, but requires a plugin for IDEs. It works automatically in command line Maven builds.
-
+<http://projectlombok.org/> generates boilerplate leaving us with cleaner, simpler code, but requires a plugin for IDEs. It works automatically in command line Maven builds. See the section "Install Project Lombok" under [Install][Install].
