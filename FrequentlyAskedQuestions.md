@@ -60,7 +60,7 @@ this problem replacing the JAXB Jar files in Tomcat's lib directory with
 * jaxb-impl-2.1.12.jar
 * jaxws-2.1.7.jar
 
-## My planned trips are correct, but the transit paths drawn on the map are wrong
+## My planned trips are correct, but the transit paths drawn on the map are wrong.
 
 Check that your GTFS has a shapes.txt file, and that it is correct.
 
@@ -71,3 +71,7 @@ Set defaultBikesAllowed=true on your GtfsBundle.
 ## How do I visualize the graph?
 
 OTP comes with VizGui, a developer-focused tool for graph visualization.  There is also a plugin for gvsig (unmaintained), and one for [OpenJump](http://sourceforge.net/projects/jump-pilot/files/OpenJUMP_plugins/More%20Plugins/OTP%20Tools%20Plugin/)
+
+## In my IDE I see compilation errors about missing setter methods, and OTP does not start.
+See "Install Project Lombok" at [Install]. <http://projectlombok.org/> generates boilerplate leaving us with cleaner, simpler code, but requires a plugin for IDEs. It works automatically in command line Maven builds.
+
