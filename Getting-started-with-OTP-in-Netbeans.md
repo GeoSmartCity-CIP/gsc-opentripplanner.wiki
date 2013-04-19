@@ -2,7 +2,7 @@
 
 *IMPORTANT CAVEAT:* 
 
-Netbeans 7.1, the first version of Netbeans to have native Git support, recently emerged from beta status (Jan. 2012).  While Git functionality seems to work fine, there are always risks to being an early adopter of technology.  If you have problems with Git in Netbeans, check out their [issues page](http://netbeans.org/community/issues.html) to see if the problem is a known issue.
+Netbeans 7.1 is the first version of Netbeans to have native Git support.  While Git functionality seems to work fine, there are always risks to being an early adopter of technology.  If you have problems with Git in Netbeans, check out their [issues page](http://netbeans.org/community/issues.html) to see if the problem is a known issue.
 
 ## Prerequisites
 
