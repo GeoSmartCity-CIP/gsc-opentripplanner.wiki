@@ -11,7 +11,7 @@ This set of tutorials is designed to guide you through the process of getting st
 *  Eclipse
 *  Netbeans
 
-The majority of developers contributing to the OTP project are using Eclipse, and instructions for Netbeans have only recently been added (early October 2011).  So, if you have a strong preference for Netbeans you can check out what we know so far about OTP and Netbeans in the [Getting Started in Netbeans](https://github.com/openplans/OpenTripPlanner/wiki/Getting-started-with-OTP-in-Netbeans) page.  Otherwise, continue below to use Eclipse.
+The majority of developers contributing to the OTP project are using Eclipse, and instructions for Netbeans were added in October 2011 and have not been actively maintained.  So, if you have a strong preference for Netbeans you can check out what we know so far about OTP and Netbeans in the [Getting Started in Netbeans](https://github.com/openplans/OpenTripPlanner/wiki/Getting-started-with-OTP-in-Netbeans) page.  Otherwise, continue below to use Eclipse.
 
 Most of these instructions are dedicated to getting the various development tools installed and configured properly. If you're an Eclipse wizard or already have some of these tools installed, you'll be able to skip some of these steps. However, unless you have a significant amount of experience developing Java web applications using Eclipse, Maven, and Tomcat, it's recommended that you follow these instructions all the way through to make sure you get set up properly.
 
