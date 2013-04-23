@@ -6,6 +6,7 @@ Following are known deployments of OTP in an agency-sponsored production capacit
  * [**Valencia, Spain** -- Municipal Transport Company of Valencia S.A.U](http://www.emtvalencia.es/geoportal/?lang=en_otp)
  * [**Poznan, Poland** -- Urban Transport Authority in Poznan (ZTM Poznan)](http://ztm.poznan.pl/planer)
  * [**Lublin, Poland** -- Urban Transport Authority in Poznan (ZTM Lublin)](http://lublin.iplaner.pl)
+ * [**Adelaide, Australia** -- Adelaide Metro Journey Planner](http://jp.adelaidemetro.com.au/opentripplanner-webapp/)
 
 ## Technical Preview / Demo
 
