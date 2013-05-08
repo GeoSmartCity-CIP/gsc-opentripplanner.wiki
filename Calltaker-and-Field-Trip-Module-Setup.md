@@ -51,7 +51,7 @@ Then deploy the WAR file generated in `opentripplanner-municoder/target/` to the
 
 ### Setting up the Front-End
 
-The front-end is contained in the opentripplanner-leaflet-webapp module of OTP. 
+The front-end is contained in the **opentripplanner-leaflet-webapp** module of OTP. 
 
 First, you need to set the locations of the various services you just set up. Open the configuration file at `opentripplanner-leaflet-webapp/src/main/webapp/js/otp/config.js` and look for these lines:
 
