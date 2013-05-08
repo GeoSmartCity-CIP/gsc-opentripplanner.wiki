@@ -12,10 +12,30 @@ For now, work on these modules is taking place in the branch "leaflet-ui". Switc
 
 ### Setting up the Data Store / Play! Backend
 
+Download the latest version of Play! from http://downloads.typesafe.com/releases/play-1.2.5.zip and install per the instructions at http://www.playframework.com/documentation/1.2.5/install.
 
-### Setting up the Municipal Boundary Reverse-Geocoder
+Switch to the directory 
 
-A special reverse geocoder is included to support 
+
+
+### (Optional) Setting up the Municipal Boundary Reverse-Geocoder
+
+A special reverse geocoder (the 'municoder') is included to support an optional feature of the modules that allows for resolution of city names based on lat/lon locations. It is included as an OTP module called **opentripplanner-municoder**.
+
+First, you must point it to a polygon shapefile on the local machine that will be sued for the reverse-geocoding. This is done in the file `opentripplanner-municoder/src/main/resources/org/opentripplanner/municoder/application-context.xml`. Open this file and look for the following lines:
+
+```
+    	<property name="shapefile" value="/var/otp/shp/pdx_boundaries.shp" />
+    	<property name="nameField" value="CITYNAME" /> 
+```
+
+Replace these example values with ones for your setup. The `shapefile` property is the location of the .shp file on the local machine and `nameField` is the name of the field in the shapefile's attribute table that corresponds to the municipality's name (i.e. the field whose values will be displayed in the UI).
+
+Once the file is updated, build the WAR for the module (from the `OpenTripPlanner` directory):
+
+`$ mvn package -DskipTests -pl opentripplanner-municoder`
+
+The deploy the WAR file generated in `opentripplanner-municoder/target/` to the servlet container.
 
 ### Setting up the Front-End
 
@@ -42,6 +62,6 @@ Once the configuration is updated, there are two options for making the UI publi
 
 2. If a servlet container such as Tomcat is running (and presumably one is if you are also running OTP and/or the municoder), the UI may be deployed as a WAR file. To build the file (from the ../OpenTripPlanner directory):
 
-> mvn package -DskipTests -pl opentripplanner-api-webapp
+`$ mvn package -DskipTests -pl opentripplanner-api-webapp`
 
 Then deploy the WAR generated at opentripplanner-leaflet-webapp/target/opentripplanner-leaflet-webapp.war. Note that any changes to config.js will require rebuilding and redeploying the WAR.
