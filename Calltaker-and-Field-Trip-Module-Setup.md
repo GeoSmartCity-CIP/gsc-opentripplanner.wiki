@@ -14,8 +14,17 @@ For now, work on these modules is taking place in the branch "leaflet-ui". Switc
 
 Download the latest version of Play! from http://downloads.typesafe.com/releases/play-1.2.5.zip and install per the instructions at http://www.playframework.com/documentation/1.2.5/install.
 
-Switch to the directory 
+Switch to the `OpenTripPlanner/opentripplanner-datastore` directory, which contains the Play! app. 
 
+Within this directory, there is a file `conf/application.conf`. By default, Play! backs the webapp with a file-based H2 database (per line 85 of this file). This is fine for testing and development purposes, but for production it is recommended you replace this with a more heavy-duty DB; see commented-out examples of other configurations in the `application.conf` file.
+
+Before you run it for the first time, run the following command from that directory to set up the dependencies:
+
+`$ play dependencies`
+
+Then, too start the Play! app:
+
+`$ play run`
 
 
 ### (Optional) Setting up the Municipal Boundary Reverse-Geocoder
@@ -35,7 +44,7 @@ Once the file is updated, build the WAR for the module (from the `OpenTripPlanne
 
 `$ mvn package -DskipTests -pl opentripplanner-municoder`
 
-The deploy the WAR file generated in `opentripplanner-municoder/target/` to the servlet container.
+Then deploy the WAR file generated in `opentripplanner-municoder/target/` to the servlet container.
 
 ### Setting up the Front-End
 
@@ -58,7 +67,7 @@ These need to be updated to reflect the locations of the web services the webapp
 
 Once the configuration is updated, there are two options for making the UI public:
 
-1. If you have an ordinary web server running on the machine and port 80 is publicly accessible, you may simply copy the contents of `OpenTripPlanner/opentripplanner-leaflet-webapp/src/main/webapp` to a web-visible location on the server.
+1. If you have an ordinary web server running on the machine and port 80 is publicly accessible, you may simply copy the contents of `OpenTripPlanner/opentripplanner-leaflet-webapp/src/main/webapp` to a web-visible location on the server (or create a sym-link from the web server directory to the webapp.)
 
 2. If a servlet container such as Tomcat is running (and presumably one is if you are also running OTP and/or the municoder), the UI may be deployed as a WAR file. To build the file (from the `OpenTripPlanner` directory):
 
