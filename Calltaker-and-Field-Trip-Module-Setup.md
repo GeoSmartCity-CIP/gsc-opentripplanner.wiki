@@ -18,7 +18,7 @@ Download version 1.2.5 of Play! from http://downloads.typesafe.com/releases/play
 
 Switch to the `OpenTripPlanner/opentripplanner-datastore` directory, which contains the OTP Play! app. 
 
-Within this directory, there is a file `conf/application.conf`. By default, Play! backs the webapp with a file-based H2 database (per line 85 of this file). This is fine for testing and development purposes, but for production you may want to replace this with a more heavy-duty DB; see commented-out examples of other configurations in the `application.conf` file.
+**Note**: Within this directory, there is a file `conf/application.conf`. By default, Play! backs the webapp with a file-based H2 database (per line 85 of this file). This is fine for testing and development purposes, but for production you may want to replace this with a more heavy-duty DB; see commented-out examples of other configurations in the `application.conf` file.
 
 Before you run the Play! app for the first time, run the following command from the `OpenTripPlanner/opentripplanner-datastore` directory to set up the dependencies:
 
