@@ -2,7 +2,7 @@ This page contains instructions for setting up the Calltaker and Field Trip Plan
 
 ### Download OTP and Switch to the Development Branch
 
-First, grab the latest copy of OTP:
+Once logged into the machine where you want to install the modules, grab the latest copy of OTP:
 
 `$ git clone git://github.com/openplans/OpenTripPlanner.git`
 
@@ -12,17 +12,19 @@ For now, work on these modules is taking place in the branch "leaflet-ui". Switc
 
 ### Setting up the Data Store / Play! Backend
 
-Download the latest version of Play! from http://downloads.typesafe.com/releases/play-1.2.5.zip and install per the instructions at http://www.playframework.com/documentation/1.2.5/install.
+A freestanding web application is used for storing and managing the Calltaker and Field Trip data, contained in the OTP module **opentripplanner-datastore**. It is built using the Play! web application framework.
 
-Switch to the `OpenTripPlanner/opentripplanner-datastore` directory, which contains the Play! app. 
+Download version 1.2.5 of Play! from http://downloads.typesafe.com/releases/play-1.2.5.zip and install per the instructions at http://www.playframework.com/documentation/1.2.5/install.
+
+Switch to the `OpenTripPlanner/opentripplanner-datastore` directory, which contains the OTP Play! app. 
 
 Within this directory, there is a file `conf/application.conf`. By default, Play! backs the webapp with a file-based H2 database (per line 85 of this file). This is fine for testing and development purposes, but for production it is recommended you replace this with a more heavy-duty DB; see commented-out examples of other configurations in the `application.conf` file.
 
-Before you run it for the first time, run the following command from that directory to set up the dependencies:
+Before you run the Play! app for the first time, run the following command from the `opentripplanner-datastore` directory to set up the dependencies:
 
 `$ play dependencies`
 
-Then, too start the Play! app:
+Then, to start the Play! app:
 
 `$ play run`
 
