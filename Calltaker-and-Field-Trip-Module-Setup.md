@@ -73,5 +73,7 @@ Once the configuration is updated, there are two options for making the UI publi
 1. If you have an ordinary web server running on the machine and port 80 is publicly accessible, you may simply copy the contents of `OpenTripPlanner/opentripplanner-leaflet-webapp/src/main/webapp` to a web-visible location on the server (or create a sym-link from the web server directory to the `webapp` directory.)
 
 2. If a servlet container such as Tomcat is running (and presumably one is if you are also running OTP and/or the municoder), the UI may be deployed as a WAR file. To build the file (from the `OpenTripPlanner` directory):
+
 `$ mvn package -DskipTests -pl opentripplanner-api-webapp`
+
 Then deploy the WAR generated at `opentripplanner-leaflet-webapp/target/opentripplanner-leaflet-webapp.war`. Note that any changes to `config.js` will require rebuilding and redeploying the WAR.
