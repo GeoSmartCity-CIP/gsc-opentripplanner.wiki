@@ -18,9 +18,9 @@ Download version 1.2.5 of Play! from http://downloads.typesafe.com/releases/play
 
 Switch to the `OpenTripPlanner/opentripplanner-datastore` directory, which contains the OTP Play! app. 
 
-Within this directory, there is a file `conf/application.conf`. By default, Play! backs the webapp with a file-based H2 database (per line 85 of this file). This is fine for testing and development purposes, but for production it is recommended you replace this with a more heavy-duty DB; see commented-out examples of other configurations in the `application.conf` file.
+Within this directory, there is a file `conf/application.conf`. By default, Play! backs the webapp with a file-based H2 database (per line 85 of this file). This is fine for testing and development purposes, but for production you may want to replace this with a more heavy-duty DB; see commented-out examples of other configurations in the `application.conf` file.
 
-Before you run the Play! app for the first time, run the following command from the `opentripplanner-datastore` directory to set up the dependencies:
+Before you run the Play! app for the first time, run the following command from the `OpenTripPlanner/opentripplanner-datastore` directory to set up the dependencies:
 
 `$ play dependencies`
 
@@ -28,19 +28,20 @@ Then, to start the Play! app:
 
 `$ play run`
 
+(If you are logged in to a remote server, you may want to run this in the background using an instance of screen)
 
 ### (Optional) Setting up the Municipal Boundary Reverse-Geocoder
 
 A special reverse geocoder (the 'municoder') is included to support an optional feature of the modules that allows for resolution of city names based on lat/lon locations. It is included as an OTP module called **opentripplanner-municoder**.
 
-First, you must point it to a polygon shapefile on the local machine that will be sued for the reverse-geocoding. This is done in the file `opentripplanner-municoder/src/main/resources/org/opentripplanner/municoder/application-context.xml`. Open this file and look for the following lines:
+First, you must point it to a polygon shapefile on the local machine that will be used for the reverse-geocoding. This is done in the file `opentripplanner-municoder/src/main/resources/org/opentripplanner/municoder/application-context.xml`. Open this file and look for the following lines:
 
 ```
     	<property name="shapefile" value="/var/otp/shp/pdx_boundaries.shp" />
     	<property name="nameField" value="CITYNAME" /> 
 ```
 
-Replace these example values with ones for your setup. The `shapefile` property is the location of the .shp file on the local machine and `nameField` is the name of the field in the shapefile's attribute table that corresponds to the municipality's name (i.e. the field whose values will be displayed in the UI).
+Replace these example values with ones for your setup. The `shapefile` property is the location of the .shp file on the local machine and `nameField` is the name of the field in the shapefile's attribute table that corresponds to the municipality names (i.e. the field whose values will be displayed in the UI).
 
 Once the file is updated, build the WAR for the module (from the `OpenTripPlanner` directory):
 
