@@ -2,11 +2,18 @@ We hold weekly project check-in discussions via IRC (#opentripplanner on FreeNod
 
 **2013 chats/calls:**
 
-* _Thursday January 3_ - **IRC Chat**, #opentripplanner on freenode
-* _Thursday January 10_ - **IRC Chat**, #opentripplanner on freenode
-* _Thursday January 17_ - **IRC Chat**, #opentripplanner on freenode
-* _Thursday January 24_ - **IRC Chat**, #opentripplanner on freenode
-* _Thursday January 31_ - **IRC Chat**, #opentripplanner on freenode
+_Note: regular check-ins were not held during January and February 2013 due to OTP project reorganization._
+* _Thursday March 7_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2012.03.07-Weekly-Check-In)
+* _Thursday March 14_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2012.03.14-Weekly-Check-In)
+* _Thursday March 21_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2012.03.21-Weekly-Check-In)
+* _Thursday March 28_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2012.03.28-Weekly-Check-In)
+* _Thursday April 4_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2012.04.04-Weekly-Check-In)
+* _Thursday April 11_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2012.04.11-Weekly-Check-In)
+* _Thursday April 18_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2012.04.18-Weekly-Check-In)
+* _Thursday April 25_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2012.04.25-Weekly-Check-In)
+* _Thursday May 2_ - **NO CHAT**
+* _Thursday May 9_ - **NO CHAT**
+* _Thursday May 16_ - **IRC Chat**, #opentripplanner on freenode | [notes](https://github.com/openplans/OpenTripPlanner/wiki/2012.05.16-Weekly-Check-In)
 
 **2012 chats/calls:**
 
