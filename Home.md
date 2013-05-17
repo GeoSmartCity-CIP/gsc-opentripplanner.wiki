@@ -76,6 +76,7 @@ To create a local copy of the repository, use the following command:
 
 `$ git clone git://github.com/openplans/OpenTripPlanner.git`
 
+[![Build Status](http://ci.opentripplanner.org:8080/job/OpenTripPlanner/badge/icon)](http://ci.opentripplanner.org:8080/job/OpenTripPlanner/)
 
 ## Developer Information
 
