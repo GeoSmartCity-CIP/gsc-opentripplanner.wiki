@@ -23,20 +23,33 @@ Guice 3.0 is integrated with JSR-330 (and is the reference implementation). "JSR
 
 In practice in OTP, outside Jersey REST resources we are only applying injection to fields (not constructors or method paramters) and all of our injected components are singletons. The range of functionality needed is quite small, and does not require a complex framework. See for example the OTPComponentProvider  added in OTP commit 091bac427125d019683e7f31657442a4f06e6385.
 
-Notes: Spring's @Autowired annotation interferes with Jersey @InjectParam if they are on the same field.
+*Notes:* Spring's @Autowired annotation interferes with Jersey @InjectParam if they are on the same field.
 
 ***
 
 References:
+
 fn1. http://jcp.org/en/jsr/
+
 fn2. http://stackoverflow.com/questions/2652126/google-guice-vs-jsr-299-cdi-weld
+
 fn3. https://java.net/jira/browse/JERSEY-517
-fn4. http://atinject.googlecode.com/svn/trunk/javadoc/javax/inject/package-summary.html (the annotations)
+
+fn4. http://atinject.googlecode.com/svn/trunk/javadoc/javax/inject/package-summary.html (the 
+annotations)
+
 fn5. https://java.net/projects/hk2
+
 fn6. http://codahale.com/what-makes-jersey-interesting-injection-providers/
+
 fn7. http://jersey.576304.n2.nabble.com/Simplest-Dependency-Injection-with-Jersey-td3393338.html
+
 fn8. https://java.net/projects/jersey/lists/users/archive/2009-07/message/272
+
 fn9. https://code.google.com/p/google-guice/wiki/JSR330
+
 fn10. http://stackoverflow.com/questions/3071891/guice-and-properties-files?rq=1
+
 fn11. https://code.google.com/p/google-guice/wiki/GettingStarted
+
 fn12. http://www.adam-bien.com/roller/abien/entry/what_is_the_relation_between
