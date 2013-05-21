@@ -1,8 +1,8 @@
-h2. Dependency Injection / Inversion of Control
+h1. Dependency Injection
 
-The javax.inject package Javadoc describes dependency injection (DI) / inversion of control (IoC) is "a means for obtaining objects in such a way as to maximize reusability, testability and maintainability compared to traditional approaches such as constructors, factories, and service locators (e.g., JNDI). This process, known as dependency injection, is beneficial to most nontrivial applications." "^1^":http://docs.oracle.com/javaee/6/api/javax/inject/package-summary.html
+The javax.inject package Javadoc describes dependency injection (DI) (also known as Inversion of Control (IoC)) is "a means for obtaining objects in such a way as to maximize reusability, testability and maintainability compared to traditional approaches such as constructors, factories, and service locators (e.g., JNDI). This process, known as dependency injection, is beneficial to most nontrivial applications." "^1^":http://docs.oracle.com/javaee/6/api/javax/inject/package-summary.html
 
-Since its inception, OTP has used Spring dependency injection to wire up its components and set component parameter values at startup. Spring is relatively complex and makes heavy use of XML for configuration. There is agreement among many OTP developers that we should move away from Spring to a more lightweight dependency framework. Annotation-based dependency injection is now standardized and there are several implementations to choose from. The Java Community Process (JCP) produces Java Specification Requests (JSRs) "^2^":http://jcp.org/en/jsr/. 
+Since its inception, OTP has used Spring dependency injection to wire up its components and set component parameter values at startup. Spring is relatively complex and makes heavy use of XML for configuration. There is agreement among many OTP developers that we should move away from Spring to a more lightweight injection framework. Annotation-based dependency injection is now standardized and there are several implementations to choose from. The Java Community Process (JCP) produces Java Specification Requests (JSRs) "^2^":http://jcp.org/en/jsr/. 
 
 |_.Spec|_.Name/Description|_.Full reference implementation|
 |JSR-299|CDI: Java EE Contexts and Injection|Weld|
