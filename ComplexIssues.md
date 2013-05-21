@@ -11,3 +11,4 @@ These pages cover issues that require extensive discussion or documentation, or 
 * [[ResourceConstraints]] (maxtransfers/maxwalk search pruning)
 * [[Elevation]]
 * [[Vertex-Edge-Proposals]]
+* [[DependencyInjection]]
