@@ -12,3 +12,4 @@ These pages cover issues that require extensive discussion or documentation, or 
 * [[Elevation]]
 * [[Vertex-Edge-Proposals]]
 * [[DependencyInjection]]
+* [[Logging]]
