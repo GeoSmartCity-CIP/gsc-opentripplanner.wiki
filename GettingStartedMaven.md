@@ -1,5 +1,3 @@
-[[PageOutline]([PageOutline)]
-
 ## Prologue: Windows
 If you're using Windows, you'll need some additional tools.  We have heard recommendations for "Git for Windows", which includes both git (needed to download OTP) and bash (a better shell than the built-in Windows shell):
 
@@ -9,7 +7,7 @@ http://code.google.com/p/msysgit/downloads/list?q=label:Featured
 
 ## Setting Up Maven
 
-Maven is a command-line tool for building Java projects.  Start by making sure you are using a recent version Maven, which you can find at http://maven.apache.org/
+Maven is a command-line tool for building Java projects.  Start by making sure you are using a recent version Maven, which you can find at http://maven.apache.org/ Use version 3.x if at all possible, since OTP is a multi-module project and pre-3.x versions of Maven seem to have problems with multi-module builds.
 
 ## Quick Start
 
@@ -18,45 +16,43 @@ If you'd like to build, deploy, and try out the trip planner locally without usi
 ```shell
 git clone git://github.com/openplans/OpenTripPlanner.git
 cd OpenTripPlanner
-mvn install integration-test -DskipTests -P interactive
+mvn clean package -DskipTests
 ```
 
 If this succeeds, you should see the following output
 
-
-```shell
-[INFO](INFO) [{execution: tomcat-execution}](cargo:start)
-[INFO](INFO) Press Ctrl-C to stop the container...
+```
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary:
+[INFO] 
+[INFO] OpenTripPlanner ................................... SUCCESS [0.154s]
+[INFO] OpenTripPlanner Open Street Map Support ........... SUCCESS [1.822s]
+[INFO] OpenTripPlanner Administration Webapp ............. SUCCESS [1.931s]
+[INFO] OpenTripPlanner Utilities ......................... SUCCESS [2.000s]
+[INFO] OpenTripPlanner Routing ........................... SUCCESS [5.769s]
+[INFO] OpenTripPlanner Graph Builder ..................... SUCCESS [15.697s]
+[INFO] OpenTripPlanner System Map ........................ SUCCESS [4.185s]
+[INFO] OpenTripPlanner Updater ........................... SUCCESS [11.544s]
+[INFO] OpenTripPlanner Thrift API Server ................. SUCCESS [16.785s]
+[INFO] OpenTripPlanner Analyst ........................... SUCCESS [6.208s]
+[INFO] OpenTripPlanner Web Utils ......................... SUCCESS [0.394s]
+[INFO] OpenTripPlanner API Webapp ........................ SUCCESS [6.305s]
+[INFO] OpenTripPlanner Geocoder .......................... SUCCESS [1.452s]
+[INFO] OpenTripPlanner Graph Visualizer .................. SUCCESS [16.063s]
+[INFO] OpenTripPlanner Main Client ....................... SUCCESS [2.926s]
+[INFO] OpenTripPlanner Integration Testing ............... SUCCESS [0.549s]
+[INFO] OpenTripPlanner Analyst Client .................... SUCCESS [0.553s]
+[INFO] OpenTripPlanner Leaflet Client .................... SUCCESS [0.692s]
+[INFO] OpenTripPlanner Municipal Boundary Reverse Geocoder  SUCCESS [1.733s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
 ```
 
-or
+This command will download all the dependencies for OTP, compile all the modules, and assemble the compiled software into JAR and WAR packages.
 
-```shell
-[INFO] --- cargo-maven2-plugin:1.2.0:run (tomcat-execution) @ opentripplanner-integration ---
-[INFO] Press Ctrl-C to stop the container...
-```
+**Note: The integration tests are being revised, so the `mvn install integration-test -DskipTests -Pinteractive` method for running a test server no longer applies. We will post new instructions once the new system is in place.**
 
-
-You should now be able to browse to [http://localhost:8080/opentripplanner-webapp](http://localhost:8080/opentripplanner-webapp) and plan trips in Portland.** Note:** Since there is no geocoder provided with the project, the easiest way to specify starting and ending locations is to right (or control) click on the map and choose either "_Start a trip here_" or "_End a trip here._" Note also that the first trip you plan may take 10 to 15 seconds to complete because some additional information is loaded on the initial request. Subsequent requests should be considerably faster.
-
-
-
-### What does running `mvn install integration-test -DskipTests` do, exactly?
-
-1. First, it compiles the `opentripplanner-routing`, `opentripplanner-api-webapp`, `opentripplanner-graph-builder`, and `opentripplanner-webapp` modules.
-1.  Then, it installs all these OTP Maven artifacts in your local repository. 
-1. Next, the `-DskipTests` flag tells Maven not to run the standard suite of unit tests (using this flag is by no means necessary -- it just saves some time).
-1. The `-P interactive` tell the interaction test to run in interactive mode, which means that Maven will pause after everything starts up so you can interact with it.
-1. It then compiles a `Graph.obj` file using the `opentripplanner-graph-builder` module. `opentripplanner-graph-builder` is a command-line application that is run with a single argument, the path to a graph configuration XML file. By default, the integration test looks for the file `opentripplanner-integration/src/main/resources/graph-builder.xml`. If no such file exists, it copies the file `opentripplanner-integration/src/defaults/resources/graph-builder.xml` to that location and uses it to build the graph. The default config file uses a limited set of GTFS data from Portland in conjunction with the Portland street centerline shapefile to build a combined street and transit graph (you should inspect the `graph-builder.xml` file or read the [GraphBuilder](https://github.com/openplans/OpenTripPlanner/wiki/GraphBuilder) page to better understand how this works).
-1. Next, it checks for the file `opentripplanner-integration/src/main/resoureces/data-sources.xml`. If this file does not exist, it copies a default file from `opentripplanner-integration/src/defaults/resources/data-sources.xml`. This file is used by `opentripplanner-api-webapp` to tell it where to find the `Graph.obj` that was created in the previous step.
-1. Lastly, `mvn integration-test` downloads and configures the Tomcat servlet container and deploys the `opentripplanner-webapp-api` and `opentripplanner-api` .war files.
-
-
-
-To experiment with different data sets after running the above, edit the `opentripplanner-integration/src/main/resources/graph-builder.xml` file and rerun `mvn integration-test`. For example, you can switch to using GTFS data for another transit agency. If you don't have shapefiles for that region, you can configure the graph builder to automatically download OpenStreetMap data, though this can significantly increase the amount of time it takes to initially build the graph since it has to download a substantial amount of street data. See the GraphBuilder page for more on editing its configuration files.
-
-
-**Note:** By default, the command line pipeline will not rebuild the graph if the graph file already exists.  For most developers who are not debugging the graph builder itself, this setup saves you from having to rebuild the graph each time you want to test out some code.  However, there are times you will want to generate a new graph.  To do so, just delete the existing graph.  It can be found, by default, at `opentripplanner-integration/target/graph-bundle/Graph.obj`.  If you are working on the the graph builder itself and ALWAYS want to force a rebuild of the graph, you can add a property to your `opentripplanner-integration/src/main/resources/graph-builder.xml` file.  For the `graphBuilderTask` bean config, add a property that specifies "alwaysRebuild" equal to "true" (use the xml snippet: `<property name="alwaysRebuild" value="true" />`).
 
 ## Project Structure
 
