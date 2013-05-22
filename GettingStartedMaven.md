@@ -7,11 +7,11 @@ http://code.google.com/p/msysgit/downloads/list?q=label:Featured
 
 ## Setting Up Maven
 
-Maven is a command-line tool for building Java projects.  Start by making sure you are using a recent version Maven, which you can find at http://maven.apache.org/ Use version 3.x if at all possible, since OTP is a multi-module project and pre-3.x versions of Maven seem to have problems with multi-module builds.
+Maven is a command-line tool for building Java projects.  Start by making sure you are using a recent version Maven, which you can find at http://maven.apache.org/ Use version 3.x if at all possible, since OTP is a multi-module project and pre-3.x versions of Maven seem to have problems with multi-module builds. Rin `mvn --version` to see which version of Maven you have installed.
 
 ## Quick Start
 
-If you'd like to build, deploy, and try out the trip planner locally without using Eclipse or reading lots of documentation, run the following:
+If you'd like to build the trip planner locally without using Eclipse, run the following:
 
 ```shell
 git clone git://github.com/openplans/OpenTripPlanner.git
@@ -19,7 +19,7 @@ cd OpenTripPlanner
 mvn clean package -DskipTests
 ```
 
-If this succeeds, you should see the following output
+This command will download all the dependencies for OTP, compile all the modules, and assemble the compiled software into JAR and WAR packages. If this succeeds, you should see the following output
 
 ```
 [INFO] ------------------------------------------------------------------------
@@ -48,8 +48,6 @@ If this succeeds, you should see the following output
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
 ```
-
-This command will download all the dependencies for OTP, compile all the modules, and assemble the compiled software into JAR and WAR packages.
 
 **Note: The integration tests are being revised, so the `mvn install integration-test -DskipTests -Pinteractive` method for running a test server no longer applies. We will post new instructions once the new system is in place.**
 
@@ -103,13 +101,6 @@ If you want to temporarily disable unit tests, add the following to your Maven c
 
 ```shell
 -DskipTests
-```
-
-
-If you want to skip the integration tests, set an environment variable BUILD_NUMBER
-
-```shell
-export BUILD_NUMBER=42
 ```
 
 ## Running Specific Tests
