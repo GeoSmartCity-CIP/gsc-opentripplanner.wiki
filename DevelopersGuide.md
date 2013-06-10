@@ -96,21 +96,21 @@ Please use only ISO 8601 date format (YYYY-MM-DD) on the wiki and throughout the
 
 ### Java
 
-OpenTripPlanner uses the same code formatting and style as used by both the [GeoTools](http://www.geotools.org/) and [GeoServer](htp://geoserver.org) projects. It's a minor variant of the [Sun coding convention](http://java.sun.com/docs/codeconv/). Notably, **we do not use tabs** and we allow for lines up to 100 characters wide. 
+OpenTripPlanner uses the same code formatting and style as the [GeoTools](http://www.geotools.org/) and [GeoServer](htp://geoserver.org) projects. It's a minor variant of the [Sun coding convention](http://java.sun.com/docs/codeconv/). Notably, **we do not use tabs** and we allow for lines up to 100 characters wide. 
+
+The [Eclipse formatter config supplied by the GeoTools project](http://svn.osgeo.org/geotools/trunk/build/eclipse/formatter.xml) allows comments up to 150 characters wide. A modified version included in the OpenTripPlanner repository will wrap comments to the same width as lines of code, which makes for easier reading in a narrow window.
 
 If you use Eclipse, you should do the following to make sure your code is automatically formatted correctly:
 
- 1. Download the [Eclipse profile from GeoTools](http://svn.osgeo.org/geotools/trunk/build/eclipse/formatter.xml).
+1. Open the project `Properties` (right-click on the project directory in Eclipse and select `Properties` or choose `Project` -> `Properties`).
 
- 2. Open the project `Properties` (right-click on the project directory in Eclipse and select `Properties` or choose `Project` -> `Properties`).
+2. Select `Java`, then `Code Style`, and finally `Formatter`.  
 
- 3. Select `Java`, then `Code Style`, and finally `Formatter`.  
+3. Check the `Enable project specific settings` checkbox.
 
- 4. Check the `Enable project specific settings` checkbox.
+4. Click `Import...`, select the `formatter.xml` file in the root of the OpenTripPlanner git repository, and click `Open`.
 
- 5. Click `Import...`, select the `formatter.xml` file you downloaded above, and click `Open`.
-
- 6. Click `OK` to close the `Properties` window.
+5. Click `OK` to close the `Properties` window.
 
 ### JavaScript
 
