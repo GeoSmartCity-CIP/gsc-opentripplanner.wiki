@@ -54,8 +54,8 @@ The **OTP Analyst Batch Processor** is a command-line tool that handles more com
 
 Users and developers who want to try out OTP without manually building the project or installing a servlet container on their machine may use the following self-contained packages. These zip files combine a pre-built copy of OTP with a lightweight servlet container called [Winstone](http://winstone.sourceforge.net/). 
 
-* Bleeding edge build: 
-* Release build: http://maps5.trimet.org/otp-dev/otp.zip 
+* Bleeding edge build: (not currently provided)
+* Stable build: http://maps5.trimet.org/otp-dev/otp.zip 
 
 *Note 1*: These files are currently very large (over 200MB). We plan to modify the build to reduce their size.
 
@@ -77,6 +77,27 @@ To create a local copy of the repository, use the following command:
 `$ git clone git://github.com/openplans/OpenTripPlanner.git`
 
 [![Build Status](http://ci.opentripplanner.org:8080/job/OpenTripPlanner/badge/icon)](http://ci.opentripplanner.org:8080/job/OpenTripPlanner/)
+
+## Stand-alone mode
+
+As of June 2013 we have begun implementing a stand-alone mode that will allow you to run OTP without a 
+servlet container (and without Spring for that matter). It currently does work, but is barely configurable (it will always use the default search algorithm etc.) That might be all you need. This work is not yet complete but if you are interested in trying it out, try:
+
+```
+~/git$ git clone https://github.com/openplans/OpenTripPlanner.git
+~/git$ cd OpenTripPlanner
+~/git/OpenTripPlanner$ mvn clean package 
+~/git/OpenTripPlanner$ java -jar otp-standalone/target/otp.jar 
+```
+
+By default this will look for graphs in `/var/otp/graphs` and bind to port 8080. The REST API is available at `/opentripplanner-api-webapp/ws/` or `/opentripplanner-api-webapp/`, and `/` serves up static content (the client javascript). You could also do: 
+
+```
+$ java -jar otp-standalone/target/otp.jar -p 9090 -r mexico
+```
+
+in order to run on port 9090 and use routerId 'mexico'. You can also specify the base directory for graphs with -g. As we continue to work on standalone mode, it should continue to function in the same way but just be enriched with more command line options.
+
 
 ## Developer Information
 
