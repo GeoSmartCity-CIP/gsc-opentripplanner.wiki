@@ -83,17 +83,21 @@ To create a local copy of the repository, use the following command:
 As of June 2013 we have begun implementing a stand-alone mode that will allow you to run OTP without a 
 servlet container (and without Spring for that matter). It currently does work, but is barely configurable (it will always use the default search algorithm etc.) That might be all you need. This work is not yet complete but if you are interested in trying it out, try:
 
-```
-~/git$ git clone https://github.com/openplans/OpenTripPlanner.git
-~/git$ cd OpenTripPlanner
-~/git/OpenTripPlanner$ mvn clean package 
-~/git/OpenTripPlanner$ java -jar otp-standalone/target/otp.jar 
+```bash
+git clone https://github.com/openplans/OpenTripPlanner.git
+cd OpenTripPlanner
+mvn clean package 
+java -jar otp-standalone/target/otp.jar 
 ```
 
-By default this will look for graphs in `/var/otp/graphs` and bind to port 8080. The REST API is available at `/opentripplanner-api-webapp/ws/` or `/opentripplanner-api-webapp/`, and `/` serves up static content (the client javascript). You could also do: 
+By default this will look for graphs in `/var/otp/graphs` and bind to port 8080. The REST API is available at `/opentripplanner-api-webapp/ws/` or `/opentripplanner-api-webapp/`, and `/` serves up static content (the client javascript). Once the server starts up, try some REST API URLs to verify that it's working:
+- `http://localhost:8080/opentripplanner-api-webapp/ws/metadata` 
+- `http://localhost:8080/opentripplanner-api-webapp/ws/routers`
 
-```
-$ java -jar otp-standalone/target/otp.jar -p 9090 -r mexico
+You could also do: 
+
+```bash
+java -jar otp-standalone/target/otp.jar -p 9090 -r mexico
 ```
 
 in order to run on port 9090 and use routerId 'mexico'. You can also specify the base directory for graphs with -g. As we continue to work on standalone mode, it should continue to function in the same way but just be enriched with more command line options.
