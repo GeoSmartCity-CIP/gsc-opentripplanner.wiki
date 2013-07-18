@@ -96,7 +96,7 @@ Please use only ISO 8601 date format (YYYY-MM-DD) on the wiki and throughout the
 
 ### Java
 
-OpenTripPlanner uses the same code formatting and style as the [GeoTools](http://www.geotools.org/) and [GeoServer](htp://geoserver.org) projects. It's a minor variant of the [Sun coding convention](http://java.sun.com/docs/codeconv/). Notably, **we do not use tabs** and we allow for lines up to 100 characters wide. 
+OpenTripPlanner uses the same code formatting and style as the [GeoTools](http://www.geotools.org/) and [GeoServer](htp://geoserver.org) projects. It's a minor variant of the [Sun coding convention](http://www.oracle.com/technetwork/java/codeconv-138413.html). Notably, **we do not use tabs** and we allow for lines up to 100 characters wide. 
 
 The [Eclipse formatter config supplied by the GeoTools project](http://svn.osgeo.org/geotools/trunk/build/eclipse/formatter.xml) allows comments up to 150 characters wide. A modified version included in the OpenTripPlanner repository will wrap comments to the same width as lines of code, which makes for easier reading in a narrow window.
 
