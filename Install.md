@@ -67,7 +67,7 @@ You can learn more about the `opentripplanner-graph-builder` module on the [[Gra
 Now, select the `opentripplanner-graph-builder` project inside of Eclipse and choose *Run -> Run Configurations*. Create a new  *Java Application* configuration .
 
 
-Under the *Arguments* tab, put the path to the `graph-config.xml` file you just created in the text area labeld *Program arguments*. You will also likely want to increase the amount of RAM allocated for the Java VM. To do this, add the following under *VM arguments*: `-Xmx1024m` (this will allow the Java VM to consume up to 1GB before running out of space). Run this configuration and go grab a cup of coffee while OpenTripPlanner downloads the appropriate OSM data and compiles the graph.
+Under the *Arguments* tab, put the path to the `graph-config.xml` file you just created in the text area labeld *Program arguments*. You will also likely want to increase the amount of RAM allocated for the Java VM. To do this, add the following under *VM arguments*: `-Xmx2048m` (this will allow the Java VM to consume up to 2GB before running out of space). Run this configuration and go grab a cup of coffee while OpenTripPlanner downloads the appropriate OSM data and compiles the graph.
 
 ### Configure and run the web app
 
