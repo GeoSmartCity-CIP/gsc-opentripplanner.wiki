@@ -55,7 +55,7 @@ The **OTP Analyst Batch Processor** is a command-line tool that handles more com
 Users and developers who want to try out OTP without manually building the project or installing a servlet container on their machine may use the following self-contained packages. These zip files combine a pre-built copy of OTP with a lightweight servlet container called [Winstone](http://winstone.sourceforge.net/). 
 
 * Bleeding edge build: (not currently provided)
-* Stable build: http://maps5.trimet.org/otp-dev/otp.zip 
+* Stable build: http://maps.trimet.org/otp-dev/otp.zip 
 
 *Note 1*: These files are currently very large (over 200MB). We plan to modify the build to reduce their size.
 
