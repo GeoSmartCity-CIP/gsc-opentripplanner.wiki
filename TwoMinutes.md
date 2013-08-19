@@ -2,13 +2,13 @@
 
 The intent is to get OTP running on your system with pre-built binaries and data (for Portland, Oregon), so you can see OTP running locally quickly. This should take less than 10 minutes, not considering download delays. 
 
- 1. Download [http://maps5.trimet.org/otp-dev/otp.zip](http://maps5.trimet.org/otp-dev/otp.zip) (~60 megs). `otp.zip` is packaged nightly from the latest OTP source code on the 'stable' branch.
+ 1. Download [http://maps.trimet.org/otp-dev/otp.zip](http://maps.trimet.org/otp-dev/otp.zip) (~60 megs). `otp.zip` is packaged nightly from the latest OTP source code on the 'stable' branch.
 
  1. Unzip the contents to the root (/) directory (or C:\ for Windows users).  This will create an otp directory directly under the root containing the pre-built OTP binaries.
 
     **NOTE:** it's very important to have the pre-built web app run from the `/otp` (or `C:\otp`) directory. If you want to run it from another location, you'll need to edit the file `WEB-INF/classes/data-sources.xml` within `/otp/webapps/opentripplanner-api-webapp.war`. Yes, this defies all convention on *nix platforms, but it's the only way to make the demo cross-platform for now.
 
- 1. Download pre-built Graph.obj file from [http://maps5.trimet.org/otp-dev/Graph.obj](http://maps5.trimet.org/otp-dev/Graph.obj) (~270 Mb ... IMPORTANT: do a mouse right-click on this hyperlink, then 'Save link as' on this url).  
+ 1. Download pre-built Graph.obj file from [http://maps.trimet.org/otp-dev/Graph.obj](http://maps.trimet.org/otp-dev/Graph.obj) (~270 Mb ... IMPORTANT: do a mouse right-click on this hyperlink, then 'Save link as' on this url).  
 
  1. Move `Graph.obj` to `/otp/Graph.obj`
 
