@@ -34,6 +34,8 @@ Properties of the BatchProcessor itself allow the user to customize the search p
 
 Here is an example batch-context.xml for a bare-bones Batch Analyst run:
 
+(Note: if you need some help understanding how the GraphServiceImpl part of this example works such as the defaultRouterId property, see [[MultipleGraphs#registering-routerids-at-startup-with-spring-xml]])
+
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
