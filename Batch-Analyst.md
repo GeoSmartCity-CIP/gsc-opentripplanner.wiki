@@ -76,7 +76,7 @@ Here is an example batch-context.xml for a bare-bones Batch Analyst run:
     </bean>
 
 <!-- this loads a population from a comma-separated flat text file -->
-	<bean id="origins" class="org.opentripplanner.analyst.batch.CSVPopulation">
+	<bean id="destinations" class="org.opentripplanner.analyst.batch.CSVPopulation">
         <property name="sourceFilename" value="/home/abyrd/access/annarbor.csv" />
         <property name="latCol" value="1" />
         <property name="lonCol" value="2" />
