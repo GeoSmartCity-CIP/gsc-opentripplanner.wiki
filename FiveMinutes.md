@@ -10,7 +10,7 @@ The intent of this 5 minute lesson is for you to build your own Graph.obj, first
 
 ### PORTLAND GRAPH
 
- 1. (A bit of a repeat from the [2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes)) Download [http://maps.trimet.org/otp-dev/otp.zip](http://maps.trimet.org/otp-dev/otp.zip) (~100 megs file ... so do a mouse right-click, then 'Save link as...'.  BTW, otp.zip is packaged nightly from the latest OTP source code).
+ 1. (A bit of a repeat from the [2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes)) Download [http://maps.trimet.org/otp-dev/otp.zip](http://maps.trimet.org/otp-dev/otp.zip) (otp.zip is a 240mb file ... do a mouse right-click and save-as ... or better yet, use a cmd-line client like curl or wget to download). NOTE: otp.zip was last packaged on July 18, 2013 -- it is fairly old code from November 2012.
 
  1. Unzip the contents to the / directory (or C:\ for Windows users).
 
