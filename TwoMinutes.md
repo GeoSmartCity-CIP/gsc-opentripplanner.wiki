@@ -2,7 +2,7 @@
 
 The intent is to get OTP running on your system with pre-built binaries and data (for Portland, Oregon), so you can see OTP running locally quickly. This should take less than 10 minutes, not considering download delays. 
 
- 1. Download [http://maps.trimet.org/otp-dev/otp.zip](http://maps.trimet.org/otp-dev/otp.zip) (~60 megs). `otp.zip` is packaged nightly from the latest OTP source code on the 'stable' branch.
+ 1. Download [http://maps.trimet.org/otp-dev/otp.zip](http://maps.trimet.org/otp-dev/otp.zip) `otp.zip`  (240mb file ... use a cmd-line client like curl or wget to download). NOTE: otp.zip was last packaged on July 18, 2013 -- it is fairly old code from November 2012.
 
  1. Unzip the contents to the root (/) directory (or C:\ for Windows users).  This will create an otp directory directly under the root containing the pre-built OTP binaries.
 
