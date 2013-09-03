@@ -1,0 +1,1 @@
+This page will contain a log of my installation of the standalone version.
