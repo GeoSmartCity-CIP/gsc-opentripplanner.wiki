@@ -123,6 +123,7 @@ in order to run on port 9090 and use routerId 'mexico'. You can also specify the
  * [[RoutingBibliography]] articles that have informed development of the OTP routing engine.
  * [[AnalyticsBibliography]] articles on non-passenger-facing applications of multi-modal routing engines (including OTP) in urban planning, public policy, and the social sciences.
  * Discussion/details of other [[complex issues|ComplexIssues]] and proposals requiring more space than a single ticket.
+ * [[Translation]] on making OpenTripPlanner speak your local language.
  * [[Libraries]] notes on libraries OTP depends on.
 
 ## Contact Info
