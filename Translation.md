@@ -1,4 +1,5 @@
 There are several places where localization can be performed:
+
 1. The Javascript client (otp-leaflet-client or otp-openlayers-client)
 1. Error messages returned from the server in API responses (server side).
 1. OpenStreetMap tags describing road types (when building a graph).
@@ -29,6 +30,6 @@ NOTES:
 
 The OTP server translates strings based on the JVM's default locale, using translation properties files placed in `otp-core/src/main/resources` (`opentripplanner-api-webapp/src/defaults/resources/` in the old module layout). These files are named Message_XY.properties for server messages and WayProperties_XY.properties for the OpenStreetMap tag translations.
 
-In order to you may need to modify the JVM's default locale (if you do not want the value derived from your system settings). This can be accomplished with JVM arguments:
+In order to see the language of your choice, you may need to modify the JVM's default locale (if you do not want the value derived from your system settings). This can be accomplished with JVM arguments:
 
 `$java -Duser.country=DE -Duser.language=de ...`
