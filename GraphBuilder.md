@@ -785,6 +785,22 @@ Floating islands are sections of the graph that are not connected to any other s
     <bean id="floatingIslands" class="org.opentripplanner.graph_builder.impl.PruneFloatingIslands" />
 ```
 
+## Resource Consumption
+
+Here are some examples of memory consumption and run time for two graph builds on a 4-core Intel i5 machine:
+
+**Portland (GTFS + OSM PBF)**
+- Run time: real 1m32s user 2m56s
+- Heap usage: With -Xmx2G, 1.4GB is actually used.
+- Build runs fine with -Xmx1500M.
+
+**New York (11 GTFS + OSM PBF)**
+- Run time: real 5m8s user 7m48s
+- Heap usage: With -Xmx8G, 4GB is actually used.
+- Build completes with -Xmx3G, but takes 6m12s wall clock time.
+
+On the routing side we have some more formal results. See [PerformanceNYC].
+
 ## Performance
 <a name="Performance" />
 
