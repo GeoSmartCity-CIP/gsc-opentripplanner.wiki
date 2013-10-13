@@ -799,7 +799,7 @@ Here are some examples of memory consumption and run time for two graph builds o
 - Heap usage: With -Xmx8G, 4GB is actually used.
 - Build completes with -Xmx3G, but takes 6m12s wall clock time.
 
-On the routing side we have some more formal results. See [PerformanceNYC].
+On the routing side we have some more formal results. See [[PerformanceNYC]].
 
 ## Performance
 <a name="Performance" />
