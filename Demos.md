@@ -7,6 +7,8 @@ Following are known deployments of OTP in an agency-sponsored production capacit
  * [**Poznan, Poland** -- Urban Transport Authority in Poznan (ZTM Poznan)](http://ztm.poznan.pl/planer)
  * [**Lublin, Poland** -- Urban Transport Authority in Poznan (ZTM Lublin)](http://lublin.iplaner.pl)
  * [**Adelaide, Australia** -- Adelaide Metro Journey Planner](http://jp.adelaidemetro.com.au/opentripplanner-webapp/)
+ * **Trento Province, Italy** -- [ViaggiaTrento](https://play.google.com/store/apps/details?id=eu.trentorise.smartcampus.viaggiatrento), [ViaggiaRovereto](https://play.google.com/store/apps/details?id=eu.trentorise.smartcampus.viaggiarovereto)
+* Implemented as part of [SmartCampus project](http://www.smartcampuslab.it), the research project founded by [TrentoRise](http://trentorise.eu), [UNITN](http://www.unitn.it), & [FBK.](http://www.fbk.eu)
 
 ## Technical Preview / Demo
 
