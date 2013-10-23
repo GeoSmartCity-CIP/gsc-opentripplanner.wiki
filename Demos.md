@@ -7,8 +7,8 @@ Following are known deployments of OTP in an agency-sponsored production capacit
  * [**Poznan, Poland** -- Urban Transport Authority in Poznan (ZTM Poznan)](http://ztm.poznan.pl/planer)
  * [**Lublin, Poland** -- Urban Transport Authority in Poznan (ZTM Lublin)](http://lublin.iplaner.pl)
  * [**Adelaide, Australia** -- Adelaide Metro Journey Planner](http://jp.adelaidemetro.com.au/opentripplanner-webapp/)
- * **Trento Province, Italy** -- [ViaggiaTrento](https://play.google.com/store/apps/details?id=eu.trentorise.smartcampus.viaggiatrento), [ViaggiaRovereto](https://play.google.com/store/apps/details?id=eu.trentorise.smartcampus.viaggiarovereto)
-* Implemented as part of [SmartCampus project](http://www.smartcampuslab.it), the research project founded by [TrentoRise](http://trentorise.eu), [UNITN](http://www.unitn.it), & [FBK.](http://www.fbk.eu)
+ * **Trento Province, Italy** -- <a href="https://play.google.com/store/apps/details?id=eu.trentorise.smartcampus.viaggiatrento" target="_blank">ViaggiaTrento</a>, <a href="https://play.google.com/store/apps/details?id=eu.trentorise.smartcampus.viaggiarovereto" target="_blank">ViaggiaRovereto</a>
+* Implemented as part of <a href="http://www.smartcampuslab.it" target="_blank">SmartCampus Project</a>, the research project founded by <a href="http://trentorise.eu" target="_blank">TrentoRise</a>, <a href="http://www.unitn.it" target="_blank">UNITN</a>, and <a href="http://www.fbk.eu" target="_blank">FBK.</a>
 
 ## Technical Preview / Demo
 
