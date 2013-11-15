@@ -87,20 +87,20 @@ servlet container (and without Spring for that matter). It currently does work, 
 git clone https://github.com/openplans/OpenTripPlanner.git
 cd OpenTripPlanner
 mvn clean package 
-java -jar otp-standalone/target/otp.jar 
+java -jar otp-core/target/otp.jar --server
 ```
 
-By default this will look for graphs in `/var/otp/graphs` and bind to port 8080. The REST API is available at `/opentripplanner-api-webapp/ws/` or `/opentripplanner-api-webapp/`, and `/` serves up static content (the client javascript). Once the server starts up, try some REST API URLs to verify that it's working:
-- `http://localhost:8080/opentripplanner-api-webapp/ws/metadata` 
-- `http://localhost:8080/opentripplanner-api-webapp/ws/routers`
+By default this will look for graphs in `/var/otp/graphs` and bind to port 8080. The REST API is available at `/otp-rest-servlet/ws/` or `/otp-rest-servlet/`, and `/` serves up static content (the client javascript). Once the server starts up, try some REST API URLs to verify that it's working:
+- `http://localhost:8080/otp-rest-servlet/ws/metadata` 
+- `http://localhost:8080/otp-rest-servlet/ws/routers`
 
 You could also do: 
 
 ```bash
-java -jar otp-standalone/target/otp.jar -p 9090 -r mexico
+java -jar otp-core/target/otp.jar -p 9090 -r mexico --server
 ```
 
-in order to run on port 9090 and use routerId 'mexico'. You can also specify the base directory for graphs with -g. As we continue to work on standalone mode, it should continue to function in the same way but just be enriched with more command line options.
+in order to run on port 9090 and load the graph for routerId 'mexico'. You can also specify the base directory for graphs with -g. As we continue to work on standalone mode, it should continue to function in the same way but just be enriched with more command line options. Try the `--help` option for a full list of command line parameters.
 
 
 ## Developer Information
