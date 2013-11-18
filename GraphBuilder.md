@@ -709,15 +709,7 @@ OTP can load elevation data in GeoTIFF format and use it to help create bike rou
 
 You can find global elevation data from ASTER at a http://reverb.echo.nasa.gov. The data is available in horizontal resolutions down to 15m. Using the site is a bit complicated: The process is a written down [here](http://www.echo.nasa.gov/reference/reverbastergdem_tutorial.htm).
 
-For the United States, data can be downloaded from the National Elevation Dataset (resolution up to 10m). In order to import NED data you will need some additional data files that describe a vertical datum. Download one of the datum archives at http://www.opentripplanner.org/resources/datum.zip or http://www.opentripplanner.org/resources/datum.tar.xz (smaller) and decompress it into the NED cache directory you specify in your graph builder config.
-
-Like GPS, OpenStreetMap uses the World Geodetic System of 1984 (WGS84) coordinate system, and altitudes in OSM are measured relative to the WGS84 datum. On the other hand, USGS elevation data from the National Elevation Dataset (NED, http://ned.usgs.gov/) are referenced to the North American Vertical Datum of 1988 (NAVD88). 
-
-The NAVD88 datum used by NED is an *orthometric* datum based on mean sea level in one particular part of the world; the datums used in GPS and OSM are ellipsoids intended to cover the whole Earth. Orthometric datums like NAVD 88 are equipotential (gravitational) surfaces of the Earth (geoids) which include the effects of topography because the Earth's mass is irregularly distributed. Ellipsoid datums like NAD83 are smooth geometric approximations of the earth’s surface (ellipsoids) without topography. Differences between the two are significant (up to 100 meters).
-
-Current geoid models relate NAD83 ellipsoid heights to NAVD88 orthometric heights, i.e. the geoid for the continental United States is calibrated against and defined relative to the GPS ellipsoid. 
-
-According to [this surveying article](http://www.profsurv.com/magazine/article.aspx?i=561), "it is generally assumed that WGS 84 (original) is identical to NAD 83 (1986)." According to [the NOAA](http://www.nauticalcharts.noaa.gov/csdl/learn_datum.html) "there is a 2 meter difference between two of the most frequently used 3-D datums, the North American Datum of 1983 (NAD 83) and the World Geodetic System of 1984 (WGS 84)." In OTP we perform the conversion using one of these geoids defined relative to an ellipsoid.
+For the United States, data can be downloaded from the National Elevation Dataset (resolution up to 10m). In order to import NED data you will need some additional data files that describe a vertical datum. Download one of the datum archives at http://www.opentripplanner.org/resources/datum.zip or http://www.opentripplanner.org/resources/datum.tar.xz (smaller) and decompress it into the NED cache directory you specify in your graph builder config. See the section "datum transformation" below for more information.
 
 ### NED Example
 
@@ -784,6 +776,18 @@ Then use the gdal_merge.py command to merge them together [[http://invisibleroad
 ```
 gdal_merge.py image1.tif image2.tif -o merged.tif
 ```
+
+### Datum Transformation
+
+Like GPS, OpenStreetMap uses the World Geodetic System of 1984 (WGS84) coordinate system, and altitudes in OSM are measured relative to the WGS84 datum. On the other hand, USGS elevation data from the National Elevation Dataset (NED, http://ned.usgs.gov/) are referenced to the North American Vertical Datum of 1988 (NAVD88). 
+
+The NAVD88 datum used by NED is an *orthometric* datum based on mean sea level in one particular part of the world; the datums used in GPS and OSM are ellipsoids intended to cover the whole Earth. Orthometric datums like NAVD 88 are equipotential (gravitational) surfaces of the Earth (geoids) which include the effects of topography because the Earth's mass is irregularly distributed. Ellipsoid datums like NAD83 are smooth geometric approximations of the earth’s surface (ellipsoids) without topography. Differences between the two are significant (up to 100 meters).
+
+Current geoid models relate NAD83 ellipsoid heights to NAVD88 orthometric heights, i.e. the geoid for the continental United States is calibrated against and defined relative to the GPS ellipsoid. 
+
+According to [this surveying article](http://www.profsurv.com/magazine/article.aspx?i=561), "it is generally assumed that WGS 84 (original) is identical to NAD 83 (1986)." According to [the NOAA](http://www.nauticalcharts.noaa.gov/csdl/learn_datum.html) "there is a 2 meter difference between two of the most frequently used 3-D datums, the North American Datum of 1983 (NAD 83) and the World Geodetic System of 1984 (WGS 84)" though this is probably also referring to horizontal differences.
+
+In OTP we perform the conversion using a geoid defined relative to a NAD83 ellipsoid. This is backed up by an [NOAA publication](http://www.ngs.noaa.gov/PUBS_LIB/FedRegister/FRdoc95-19408.pdf) which states they are for all practical purposes identical, especially when using handheld equipment. NAD 83 and WGS 84 ellipsoid equivalence is also backed up by [this post](http://forums.groundspeak.com/GC/index.php?showtopic=97337).
 
 ### "Floating islands"
 
