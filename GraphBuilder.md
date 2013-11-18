@@ -705,11 +705,19 @@ The following shows an advanced example that builds a graph from a transit GTFS 
 
 Graph builder class: `org.opentripplanner.graph_builder.impl.ned.NEDGraphBuilderImpl` ([Javadoc](http://opentripplanner.org/javadoc/org/opentripplanner/graph_builder/impl/ned/NEDGraphBuilderImpl.html))
 
+OTP can load elevation data in GeoTIFF format and use it to help create bike routes with fewer hills.
 
-OTP can use elevation data in GeoTIFF format and use it to help create bike routes with fewer hills.
+You can find global elevation data from ASTER at a http://reverb.echo.nasa.gov. The data is available in horizontal resolutions down to 15m. Using the site is a bit complicated: The process is a written down [here](http://www.echo.nasa.gov/reference/reverbastergdem_tutorial.htm).
 
-You can find global elevation data from ASTER at a http://reverb.echo.nasa.gov. The data has a resolution of up to 15m. Using the site is a bit complicated: The process is a written down [here](http://www.echo.nasa.gov/reference/reverbastergdem_tutorial.htm).
-For the US data can be downloaded from the National Elevation Dataset (resolution up to 10m). NOTE: in order to use NED data you will need some additional data files that describe a vertical datum. Download one of the datum archives at http://www.opentripplanner.org/resources/datum.zip or http://www.opentripplanner.org/resources/datum.tar.xz (smaller) and decompress it into the NED cache directory you specify in your graph builder config.
+For the United States, data can be downloaded from the National Elevation Dataset (resolution up to 10m). In order to import NED data you will need some additional data files that describe a vertical datum. Download one of the datum archives at http://www.opentripplanner.org/resources/datum.zip or http://www.opentripplanner.org/resources/datum.tar.xz (smaller) and decompress it into the NED cache directory you specify in your graph builder config.
+
+Like GPS, OpenStreetMap uses the World Geodetic System of 1984 (WGS84) coordinate system, and altitudes in OSM are measured relative to the WGS84 datum. On the other hand, USGS elevation data from the National Elevation Dataset (NED, http://ned.usgs.gov/) are referenced to the North American Vertical Datum of 1988 (NAVD88). 
+
+The NAVD88 datum used by NED is an *orthometric* datum based on mean sea level in one particular part of the world; the datums used in GPS and OSM are ellipsoids intended to cover the whole Earth. Orthometric datums like NAVD 88 are equipotential (gravitational) surfaces of the Earth (geoids) which include the effects of topography because the Earth's mass is irregularly distributed. Ellipsoid datums like NAD83 are smooth geometric approximations of the earth’s surface (ellipsoids) without topography. Differences between the two are significant (up to 100 meters).
+
+Current geoid models relate NAD83 ellipsoid heights to NAVD88 orthometric heights, i.e. the geoid for the continental United States is calibrated against and defined relative to the GPS ellipsoid. 
+
+According to [this surveying article](http://www.profsurv.com/magazine/article.aspx?i=561), "it is generally assumed that WGS 84 (original) is identical to NAD 83 (1986)." According to [the NOAA](http://www.nauticalcharts.noaa.gov/csdl/learn_datum.html) "there is a 2 meter difference between two of the most frequently used 3-D datums, the North American Datum of 1983 (NAD 83) and the World Geodetic System of 1984 (WGS 84)." In OTP we perform the conversion using one of these geoids defined relative to an ellipsoid.
 
 ### NED Example
 
