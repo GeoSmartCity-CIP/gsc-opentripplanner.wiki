@@ -123,6 +123,7 @@ in order to run on port 9090 and load the graph for routerId 'mexico'. You can a
  * Discussion/details of other [[complex issues|ComplexIssues]] and proposals requiring more space than a single ticket.
  * [[Translation]] on making OpenTripPlanner speak your local language.
  * [[Libraries]] notes on libraries OTP depends on.
+ * Here is the [OTP logo](Home/otp_logo.svg) in vector (SVG) format.
 
 ## Contact Info
 
