@@ -81,7 +81,7 @@ To create a local copy of the repository, use the following command:
 ## Stand-alone mode
 
 As of June 2013 we have begun implementing a stand-alone mode that will allow you to run OTP without a 
-servlet container (and without Spring for that matter). It currently does work, but is barely configurable (it will always use the default search algorithm etc.) That might be all you need. This work is not yet complete but if you are interested in trying it out, try:
+servlet container (and without Spring for that matter). It currently does work in the 'master' branch, but is barely configurable (it will always use the default search algorithm etc.) That might be all you need. This work is not yet complete but if you are interested in trying it out, try:
 
 ```bash
 git clone https://github.com/openplans/OpenTripPlanner.git
