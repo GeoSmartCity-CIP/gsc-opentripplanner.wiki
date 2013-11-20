@@ -10,7 +10,7 @@ That being said, these instructions will help you get up and running with the sy
 
 ## OpenTripPlanner install
 
-First, you'll need to have OpenTripPlanner itself up and running. You can find information on how to get up and running on the GettingStartedEclipse pag. (If you prefer not to use Eclipse, you follow the instructions on the GettingStartedMaven page instead.)
+First, you'll need to have OpenTripPlanner itself up and running. You can find information on how to get up and running on the GettingStartedEclipse page. (If you prefer not to use Eclipse, you follow the instructions on the GettingStartedMaven page instead.)
 
 ## Geoserver
 
