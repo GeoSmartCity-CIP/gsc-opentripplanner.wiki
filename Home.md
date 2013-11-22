@@ -85,7 +85,7 @@ To create a local copy of the repository, use the following command:
 As of June 2013 we have begun implementing a stand-alone mode that will allow you to run OTP without a 
 servlet container (and without Spring for that matter). It currently does work in the 'master' branch, but is barely configurable (it will always use the default search algorithm etc.) That might be all you need. This work is not yet complete but if you are interested in trying it out.
 
-### Building OTP
+#### Building OTP
 ```bash
 git clone https://github.com/openplans/OpenTripPlanner.git
 cd OpenTripPlanner
@@ -94,7 +94,7 @@ mvn clean package
 
 This will give you the `otp.jar` file (in the `otp-core/target/otp.jar` directory) that you'll need to build a graph and run the server.
 
-### Building a graph
+#### Building a graph
 You'll need a GTFS data file (e.g., `google_transit.zip`) and [an OpenStreetMap data file](http://wiki.openstreetmap.org/wiki/Downloading_data) (e.g., `map.osm`) in a single directory on your computer (e.g., the directory above `OpenTripPlanner` where you first executed the command to clone the repo).
 
 Then, from the OpenTripPlanner directory where you first cloned the Git repo:
@@ -103,7 +103,7 @@ Then, from the OpenTripPlanner directory where you first cloned the Git repo:
 
 ...if your GTFS and OSM files are in the directory above your `OpenTripPlanner` directory.  This will give you the `Graph.obj` file you need to run the server.
 
-### Running the server
+#### Running the server
 
 Copy the `Graph.obj` file into the `/var/otp/graphs` directory.  Then, from the OpenTripPlanner directory, do:
 
