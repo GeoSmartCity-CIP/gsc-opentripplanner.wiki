@@ -97,7 +97,7 @@ This will give you the `otp.jar` file (in the `otp-core/target/otp.jar` director
 #### Building a graph
 You'll need a GTFS data file (e.g., `google_transit.zip`) and [an OpenStreetMap data file](http://wiki.openstreetmap.org/wiki/Downloading_data) (e.g., `map.osm`) in a single directory on your computer (e.g., the directory above `OpenTripPlanner` where you first executed the command to clone the repo).
 
-Then, from the OpenTripPlanner directory where you first cloned the Git repo:
+Then, from the `OpenTripPlanner` directory:
 
 `java -Xmx2G -jar otp-core/target/otp.jar --build ../`
 
@@ -105,7 +105,7 @@ Then, from the OpenTripPlanner directory where you first cloned the Git repo:
 
 #### Running the server
 
-Copy the `Graph.obj` file into the `/var/otp/graphs` directory.  Then, from the OpenTripPlanner directory, do:
+Copy the `Graph.obj` file into the `/var/otp/graphs` directory.  Then, from the `OpenTripPlanner` directory, do:
 
 ```bash
 java -Xmx2G -jar otp-core/target/otp.jar --server
