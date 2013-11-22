@@ -146,6 +146,36 @@ File bug reports via the Github [issue tracker](https://github.com/openplans/Ope
  * [Kick-off workshop](https://github.com/openplans/OpenTripPlanner/wiki/kick-off-workshop) (notes from the workshop that launched this project)
 
 
-## About
+## Background
 
 The project began a collaborative effort among [TriMet](http://trimet.org), [OpenPlans](http://openplans.org), and the developers of [FivePoints](http://fpdev.org/), [OneBusAway](https://github.com/OneBusAway/onebusaway/wiki) and [Graphserver](http://bmander.github.com/graphserver/), and has since grown to encompass a global community of users and developers. More information on OTP's origins is available at the [Project History](https://github.com/openplans/OpenTripPlanner/wiki/Project-History) page.
+
+OpenTripPlanner is a member project of the <a href="http://sfconservancy.org/">Software Freedom Conservancy.</a>
+<img src="http://www.swig.org/images/conservancy-black.png">
+
+## Financial Support
+
+OpenTripPlanner is a member project of Software Freedom Conservancy, a 501(c)(3) organization incorporated in New York, and donations made to it are fully tax-deductible to the extent permitted by law.
+
+### Donate via Paypal (including Visa, Mastercard, AMEX or ACH)
+<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+<input type="hidden" name="cmd" value="_s-xclick">
+<input type="hidden" name="hosted_button_id" value="AVPYMNLYATCZG">
+<input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif" border="0" name="submit" alt="PayPal - The safer, easier way to pay online!">
+<img alt="" border="0" src="https://www.paypalobjects.com/en_US/i/scr/pixel.gif" width="1" height="1">
+</form>
+
+### Donate by wire transfer
+Donations are accepted by wire transfer. Please contact <accounting@sfconservancy.org> for wire transfer instructions. Please be sure to note in the email what country the wire transfer will initiate from and what currency it will be in.
+
+### Donate by paper check
+Send paper check donations, drawn in USD, to:
+
+```
+Software Freedom Conservancy, Inc.
+137 Montague ST STE 380
+Brooklyn, NY 11201-3548 USA
+```
+
+Checks should be payable to Software Freedom Conservancy, Inc.
+Please indicate "directed donation: OpenTripPlanner" in the memo field of the check.
