@@ -150,8 +150,7 @@ File bug reports via the Github [issue tracker](https://github.com/openplans/Ope
 
 The project began a collaborative effort among [TriMet](http://trimet.org), [OpenPlans](http://openplans.org), and the developers of [FivePoints](http://fpdev.org/), [OneBusAway](https://github.com/OneBusAway/onebusaway/wiki) and [Graphserver](http://bmander.github.com/graphserver/), and has since grown to encompass a global community of users and developers. More information on OTP's origins is available at the [Project History](https://github.com/openplans/OpenTripPlanner/wiki/Project-History) page.
 
-OpenTripPlanner is a member project of the <a href="http://sfconservancy.org/">Software Freedom Conservancy.</a>
-<img src="http://www.swig.org/images/conservancy-black.png">
+In November of 2013, OpenTripPlanner became the thirty-first member project of the <a href="http://sfconservancy.org/">Software Freedom Conservancy.</a>
 
 ## Financial Support
 
