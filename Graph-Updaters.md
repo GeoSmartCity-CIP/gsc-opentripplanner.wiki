@@ -1,4 +1,4 @@
-**NOTE:** this is a recent change and the information applies to the master branch (i.e. the version of OTP whose modules are named otp-* rather than opentripplanner-*) not the stable branch.
+**NOTE** this is a recent change and the information applies to the master branch (i.e. the version of OTP whose modules are named otp-* rather than opentripplanner-*) not the stable branch.
 
 OTP is moving away from using Spring to wire together and configure its components. In multi-graph operation, rather than one big XML file for the entire server with nested elements configuring each individual graph, we have moved some of the graph- or router-specific information to simple properties files that are stored alongside the graph in the same directory.
 
@@ -37,7 +37,6 @@ rt.source.defaultAgencyId = TA1
 ```
 
 ## Polling for GTFS-RT alerts
-[is this still valid?]
 
 ```
 alerts.type = real-time-alerts 
