@@ -16,6 +16,19 @@ bike1.url = http://host.domain.tld
 
 This creates an updater called bike1, specifying what kind of information it fetches, the URL it will poll, and how often it polls for updates. You can choose the name of each updater (the first part of its hierarchical name) arbitrarily. It simply serves to distinguish between separate updaters. To add a second bike rental organization associated to the same graph, you would follow the same pattern but use a different prefix in place of 'bike1'.
 
+Currently, for bike rental, the valid values of "sourceType" and their implementation classes are:
+- jcdecaux
+- b-cycle
+- bixi
+- keolis-rennes
+- ov-fiets
+- city-bikes
+
+B-cycle requires an Api Key and this patch https://github.com/opentripplanner/OpenTripPlanner/issues/1285  (if it is not already in the Master Branch) 
+
+bike1.apiKey = ........
+
+
 Currently, the valid values of "type" and their implementation classes are:
 
 - bike-rental BikeRentalUpdater();
