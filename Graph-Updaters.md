@@ -14,7 +14,7 @@ bike1.sourceType = city-bikes
 bike1.url = http://host.domain.tld
 ```
 
-This creates an updater called bike1, specifying what kind of information it fetches, the URL it will poll, and how often it polls for updates. You can choose the name of each updater (the first part of its hierarchical name) arbitrarily. It simply serves to distinguish between separate updaters.
+This creates an updater called bike1, specifying what kind of information it fetches, the URL it will poll, and how often it polls for updates. You can choose the name of each updater (the first part of its hierarchical name) arbitrarily. It simply serves to distinguish between separate updaters. To add a second bike rental organization associated to the same graph, you would follow the same pattern but use a different prefix in place of 'bike1'.
 
 Currently, the valid values of "type" and their implementation classes are:
 
@@ -25,23 +25,11 @@ Currently, the valid values of "type" and their implementation classes are:
 - example-updater ExampleGraphUpdater();
 - example-polling-updater ExamplePollingGraphUpdater();
 
-## Bicycle rental updaters
-
-```
-# bike connector City Bikes
-bike1.type = bike-rental
-bike1.frequencySec = 300
-bike1.sourceType = city-bikes
-bike1.url = { City Bikes API URL here }
-```
-
-To add a second bike rental organization associated to the same graph, follow the same pattern, but use a different prefix in place of 'bike1'.
-
 ## GTFS-RT incremental over a websocket
-This type of endpoint is provided by One Bus Away. It provides streaming, incremental GTFS-RT rather than a single large file.
+This type of endpoint is provided by One Bus Away. It provides streaming, incremental GTFS-RT rather than a single large file. The defaultAgencyId is used for matching incoming messages to those in a GTFS feed.
 
 ```
-mywebsocket.type = websocket-stop-time-updater
+mywebsocket.type = websocket-gtfs-rt-updater
 mywebsocket.defaultAgencyId = <your agency>
 mywebsocket.url = ws://localhost:8088/tripUpdates
 ```
