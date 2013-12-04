@@ -39,7 +39,7 @@ Currently, the valid values of "type" and their implementation classes are:
 - example-polling-updater ExamplePollingGraphUpdater();
 
 ## GTFS-RT incremental over a websocket
-This type of endpoint is provided by One Bus Away. It provides streaming, incremental GTFS-RT rather than a single large file. The defaultAgencyId is used for matching incoming messages to those in a GTFS feed.
+This type of endpoint is provided by the [OneBusAway GTFS-realtime exporter project](https://github.com/OneBusAway/onebusaway-gtfs-realtime-exporter). It provides streaming, incremental GTFS-RT rather than a single large file. The defaultAgencyId is used for matching incoming messages to those in a GTFS feed.
 
 ```
 mywebsocket.type = websocket-gtfs-rt-updater
