@@ -78,8 +78,6 @@ To create a local copy of the repository, use the following command:
 
 **NOTE** as part of a large project in the Netherlands we are currently restructuring the OpenTripPlanner project to reduce the number of Maven modules, clarify the naming scheme for those modules, and simplify installation and configuration for new users (see "stand-alone mode" below). The documentation in this wiki is therefore not in sync with the `master` branch of OTP (on which we carry out active development). All users and developers referencing this documentation will want to check out the `stable` git branch instead of the `master` branch, as it is quite recent but still follows the old naming scheme and structure.
 
-[![Build Status](http://ci.opentripplanner.org:8080/job/OpenTripPlanner/badge/icon)](http://ci.opentripplanner.org:8080/job/OpenTripPlanner/)
-
 ## Stand-alone mode
 
 As of June 2013 we have begun implementing a stand-alone mode that will allow you to run OTP without a 
