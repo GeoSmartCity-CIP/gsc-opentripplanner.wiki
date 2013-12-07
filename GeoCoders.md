@@ -2,7 +2,9 @@
 
 The OTP journey planning API only understands latitude and longitude coordinates and internal stop IDs from GTFS feeds as start and end points. In order to support place names, an OTP client must use an external web service called a geocoder which converts text into geographic coordinates. The client then uses those coordinates when talking to the OTP trip planning API.
 
-### Setting up a geocoder for your OTP server (this part valid for all clients)
+## Setting up your OTP server to use a geocoder
+
+### Configuration needed for all clients)
 
 You need to deploy an additional servlet called otp-geocoder (opentripplanner-geocoder in the older module layout). That servlet is configured (via its application-context.xml) with the url of the geocoding service you want to use. The OTP client talks to otp-geocoder (usually hosted on the same servlet container as the OTP trip planning API) and otpp-geocoder in turn talks to the main geocoding service.
 
@@ -11,7 +13,7 @@ You need to deploy an additional servlet called otp-geocoder (opentripplanner-ge
 2. Optional: in src/main/resources/org/opentripplanner/geocoder/application-context.xml , you can change the geocoder that is used by changing the property on line 84 to geocoderUSCSV or geocoderGoogle or geocoderYahoo (the three other geocoders that are supported so far). By default it uses Nominatim. 
 
 
-## Configuring the openlayers client to use a geocoder
+### Configuring the openlayers client to use a geocoder
 
 These instructions are for the older openlayers-based OTP client located in the module otp-openlayers-client (opentripplanner-webapp in the old module layout).
 
@@ -21,7 +23,7 @@ These instructions are for the older openlayers-based OTP client located in the 
 
 3. You have to comment the line 41 'fromToOverride...'  in config.js so that the text boxes to input the addresses appear in the form.
 
-## Configuring the Leaflet client to use a geocoder
+### Configuring the Leaflet client to use a geocoder
 
 These instructions are for the newer leaflet-based OTP client located in the module otp-leaflet-client (opentripplanner-leaflet-client in the old module layout). Edit the geocoders section of /otp-leaflet-client/src/main/webapp/js/otp/config.js to tell the client about your geocoder servlet:
 
