@@ -1,23 +1,63 @@
-An explanation of how to set up a geocoder, supplied by Vivien Deparday on the dev mailing list:
+## What is a geocoder and why do I want one?
 
-1. In the opentripplanner/opentripplanner-webapp/src/main/webapp/js/otp/config.js file, line 37, change the property of the geocoder enabled from false to true
+The OTP journey planning API only understands latitude and longitude coordinates and internal stop IDs from GTFS feeds as start and end points. In order to support place names, an OTP client must use an external web service called a geocoder which converts text into geographic coordinates. The client then uses those coordinates when talking to the OTP trip planning API.
 
-2. Double check the url parameter (line 38) in config.js It should be set to "/opentripplanner-geocoder/geocode" if you are using the trunk version of the geocoder.
+### Setting up a geocoder for your OTP server (this part valid for all clients)
+
+You need to deploy an additional servlet called otp-geocoder (opentripplanner-geocoder in the older module layout). That servlet is configured (via its application-context.xml) with the url of the geocoding service you want to use. The OTP client talks to otp-geocoder (usually hosted on the same servlet container as the OTP trip planning API) and otpp-geocoder in turn talks to the main geocoding service.
+
+1. Add the module otp-geocoder (opentriplanner-geocoder in the old module layout) to your servlet container (e.g. Tomcat).
+
+2. Optional: in src/main/resources/org/opentripplanner/geocoder/application-context.xml , you can change the geocoder that is used by changing the property on line 84 to geocoderUSCSV or geocoderGoogle or geocoderYahoo (the three other geocoders that are supported so far). By default it uses Nominatim. 
+
+
+## Configuring the openlayers client to use a geocoder
+
+These instructions are for the older openlayers-based OTP client located in the module otp-openlayers-client (opentripplanner-webapp in the old module layout).
+
+1. In src/main/webapp/js/otp/config.js file, around line 37, change the property of the geocoder enabled from false to true
+
+2. Double check the url parameter (line 38) in config.js. It should be set to "otp-geocoder/geocode" (or "/opentripplanner-geocoder/geocode" in the old module layout).
 
 3. You have to comment the line 41 'fromToOverride...'  in config.js so that the text boxes to input the addresses appear in the form.
 
-4. Add the module opentriplanner-geocoder to your tomcat instance
+## Configuring the Leaflet client to use a geocoder
 
-5. Optional: in /opentripplanner/opentripplanner-geocoder/src/main/resources/org/opentripplanner/geocoder/application-context.xml , you can change the geocoder that is used by changing the ref of the property(line 84) to geocoderUSCSV or geocoderGoogle or geocoderYahoo (the three other geocoders that are supported so far). By default it is using Nominatim. As mentioned in this previous thread [1], there are some restrictions to use the Google and Yahoo geocoders.
+These instructions are for the newer leaflet-based OTP client located in the module otp-leaflet-client (opentripplanner-leaflet-client in the old module layout). Edit the geocoders section of /otp-leaflet-client/src/main/webapp/js/otp/config.js to tell the client about your geocoder servlet:
+
+```
+geocoders : [
+    {
+        'name': 'geocoder',
+        'className': 'otp.core.Geocoder',
+        'url': 'http://localhost:8080/otp-geocoder/geocode',
+        'addressParam': 'q'
+    }
+]
+```
+
+The url in config.js refers to the local url of the OTP geocoder module, so if you're serving locally a master branch build, that should be:
+http://localhost:8080/otp-geocoder/geocode
+
+If you are using the stable branch (old module layout), then the geocoder would be at:
+http://localhost:8080/opentripplanner-geocoder/geocode
+
+You should be able to test it out with a query, like:
+http://localhost:8080/otp-geocoder/geocode?q=city%20hall
+
+or something like that, if your addressParam is 'q'.
+
+The url for the Nominatim server you're using is set in the geocoder's application-context.xml, which unless it's been changed, should be the MapQuest server's address.
+
+
+
+## A list of other geocoder services out there
 
 **Cloud Made Geo Coder Service** <br>
 
 http://developers.cloudmade.com/projects/geocoding-http-api/featured-apps <br>
 
 (like http://maps.cloudmade.com, a very cool service)
-
-
-
 
 
 **OSM Gazetteer** <br>
@@ -27,7 +67,6 @@ http://gazetteer.openstreetmap.org/namefinder/  OSM <br>
 http://gazetteer.openstreetmap.org/namefinder/?find=834+SE+Lambert+St <br>
 
 <br>
-
 
 
 **OSM Nominatim** <br>
