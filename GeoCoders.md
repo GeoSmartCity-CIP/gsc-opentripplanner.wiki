@@ -6,7 +6,7 @@ The OTP journey planning API only understands latitude and longitude coordinates
 
 ### Configuring the geocoder servlet (needed for all clients)
 
-You need to deploy an additional servlet called otp-geocoder (opentripplanner-geocoder in the older module layout). That servlet is configured (via its application-context.xml) with the url of the geocoding service you want to use. The OTP client talks to otp-geocoder (usually hosted on the same servlet container as the OTP trip planning API) and otpp-geocoder in turn talks to the main geocoding service.
+You need to deploy an additional servlet called otp-geocoder (opentripplanner-geocoder in the older module layout). That servlet is configured (via its application-context.xml) with the url of the geocoding service you want to use. The OTP client talks to otp-geocoder (usually hosted on the same servlet container as the OTP trip planning API) and otp-geocoder in turn talks to the main geocoding service.
 
 1. Add the module otp-geocoder (opentriplanner-geocoder in the old module layout) to your servlet container (e.g. Tomcat).
 
@@ -32,8 +32,8 @@ geocoders : [
     {
         'name': 'geocoder',
         'className': 'otp.core.Geocoder',
-        'url': 'http://localhost:8080/otp-geocoder/geocode',
-        'addressParam': 'q'
+        'url': '/otp-geocoder/geocode',
+        'addressParam': 'address'
     }
 ]
 ```
@@ -45,9 +45,9 @@ If you are using the stable branch (old module layout), then the geocoder would 
 http://localhost:8080/opentripplanner-geocoder/geocode
 
 You should be able to test it out with a query, like:
-http://localhost:8080/otp-geocoder/geocode?q=city%20hall
+http://localhost:8080/otp-geocoder/geocode?address=city%20hall
 
-or something like that, if your addressParam is 'q'.
+or something like that, if your addressParam is 'address'.
 
 The url for the Nominatim server you're using is set in the geocoder's application-context.xml, which unless it's been changed, should be the MapQuest server's address.
 
