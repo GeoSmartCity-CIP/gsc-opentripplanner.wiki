@@ -6,8 +6,11 @@ Currently, OTP uses a single time-dependent (as opposed to time-expanded) graph 
 
 Please feel free to add references or summaries!
 
-
 ## Path Search Speedup Techniques
+
+- Bast, Hannah. Car or public transport -- two worlds. (2009)<br>
+Explains how car routing is different from schedule-based public transport routing.<br>
+http://www.mpi-inf.mpg.de/~bast/papers/car_or_public_transport.pdf
 
 - Delling, Daniel. Engineering and augmenting route planning algorithms. (2009, dissertation)
 <BR>Overview, including time-dependent and Pareto shortest paths.
