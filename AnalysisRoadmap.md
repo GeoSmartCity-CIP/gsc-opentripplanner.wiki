@@ -30,6 +30,8 @@ require knowing how people get from point A to point B, not just that
 they want to do so, and are thus more suited to a full modelling suite
 than to a tool like Batch Analyst.
 
+  * Hmmm - not sure I agree with this - as a nice thing about OTP is that its ShortestPathTree data structure actually has reasonable methods for querying the path taken during each trip, including the mode of each segment. So it seems a feasible task to add a 'listener' functionality during a Batch Analyst run to save information about how many trips used a particular segment during a given set of trips to a back-end spatial database. I agree that we should consider whether this functionality really is appropriate for OTP but it does seem of significant utility. -- Pat Sunter, 20 Dec 2013.
+
 Location-based measures are what we have implemented right now. They
 measure accessibility from particular locations. For instance,
 Andrew's
