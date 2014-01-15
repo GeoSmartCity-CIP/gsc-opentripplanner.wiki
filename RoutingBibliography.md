@@ -120,8 +120,17 @@ Speed-Up Techniques for Dijkstra’s Algorithm. (2008)
 <BR>Summary: Despite better theoretical complexity for Fibonacci heaps, it is often as good or better to use a binary heap as a priority queue when doing path searches.
 <BR>http://www.cs.utexas.edu/users/shaikat/papers/TR-07-54.pdf
 
-## Round-Based Public Transit Routing
+## Post-Dijkstra Public Transit Routing
 
 - Delling, Pajor, Werneck. Round-Based Public Transit Routing (2012)
-<BR>This is a completely different approach to routing in public transit networks that does not use a graph. It is much simpler, more flexible and can even be faster.
+<BR>This is a tabular approach to routing in public transit networks that does not use an (explicit) graph. It is simpler and can outperform classic graph algorithms.
 <BR>http://research.microsoft.com/pubs/156567/raptor_alenex.pdf
+
+- Dibbelt, Pajor, Strasser, Wagner. Intriguingly Simple and Fast Transit Routing (2013).
+<BR>Introduces the Connection Scan Algorithm (CSA).
+<BR>http://www.ecompass-project.eu/sites/default/files/ECOMPASS-TR-021.pdf
+
+- Delling, Katz, and Pajor. Parallel computation of best connections in public transportation networks (2012).
+<BR>"In this work, we present a novel algorithm for the one-to-all profile-search problem in public transportation networks. It answers the question for all fastest connections between a given station S and any other station at any time of the day in a single query... two interesting questions arise for time-dependent route planning: compute the best connection for a given departure time and the computation of all best connections during a given time interval (e. g., a whole day). The former is called a time-query, while the latter is called a proﬁle-query."
+<BR>http://www.ecompass-project.eu/sites/default/files/ECOMPASS-TR-021.pdf
+
