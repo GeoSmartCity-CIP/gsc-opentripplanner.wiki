@@ -1,5 +1,3 @@
-`Ed: The old quickstart tutorial is out of date. Brandon Martin-Anderson is working on a new one.`
-
 Here's how to get a standalone instance of OTP running.
 
 Some things you'll need:
