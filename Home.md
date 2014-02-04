@@ -52,22 +52,9 @@ The **OTP Analyst Batch Processor** is a command-line tool that handles more com
 
 ## OTP Test Drive
 
-Users and developers who want to try out OTP without manually building the project or installing a servlet container on their machine may use the following self-contained packages. These zip files combine a pre-built copy of OTP with a lightweight servlet container called [Winstone](http://winstone.sourceforge.net/). 
-
-* Bleeding edge build: (not currently provided)
-* Stable build: http://maps.trimet.org/otp-dev/otp.zip (240mb file ... use a cmd-line client like curl or wget to download).
-
-*Note 1*: These files are currently very large (over 200MB). We plan to modify the build to reduce their size.
-
-*Note 2*: In a production trip planning system, OTP is typically deployed as a plugin ("servlet") in a full-featured server like Tomcat (see architecture notes). Developers and more advanced users may want to simply build OTP from source and deploy the resulting WAR files to such a server.
-
-The following tutorials will guide you through some experiments with the above pre-built zip files:
-
- * [2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes)
+ * [Very basic introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes)
  * [5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes)
  * [Available web app language translations](https://github.com/openplans/OpenTripPlanner/wiki/Translation)
- * [Standalone quickstart](https://github.com/openplans/OpenTripPlanner/wiki/Standalone-Quickstart)
-
 
 ## Code Repository
 
