@@ -1,27 +1,59 @@
-# Two Minute Introduction to OTP
+# Minimal Introduction to OTP
 
-The intent is to get OTP running on your system with pre-built binaries and data (for Portland, Oregon), so you can see OTP running locally quickly. This should take less than 10 minutes, not considering download delays. 
+Here's how to get a standalone instance of OTP running.
 
- 1. Download [http://maps.trimet.org/otp-dev/otp.zip](http://maps.trimet.org/otp-dev/otp.zip) `otp.zip`  (240mb file ... do a mouse right-click and save-as ... or better yet, use a cmd-line client like curl or wget to download). NOTE: otp.zip was last packaged on July 18, 2013 -- it is fairly old code from November 2012.
+Some things you'll need:
+* A Linux or Mac machine with over 1GB memory.
+* A number of supporting software packages, including:
+ * git
+ * maven2
 
- 1. Unzip the contents to the root (/) directory (or C:\ for Windows users).  This will create an otp directory directly under the root containing the pre-built OTP binaries.
+#### Get OTP
 
-    **NOTE:** it's very important to have the pre-built web app run from the `/otp` (or `C:\otp`) directory. If you want to run it from another location, you'll need to edit the file `WEB-INF/classes/data-sources.xml` within `/otp/webapps/opentripplanner-api-webapp.war`. Yes, this defies all convention on *nix platforms, but it's the only way to make the demo cross-platform for now.
+    $ cd /path/to/projects
+    $ git clone git@github.com:opentripplanner/OpenTripPlanner.git
 
- 1. Download pre-built Graph.obj file from [http://maps.trimet.org/otp-dev/Graph.obj](http://maps.trimet.org/otp-dev/Graph.obj) (~270 Mb ... IMPORTANT: do a mouse right-click on this hyperlink, then 'Save link as' on this url ... or better yet, use a cmd-line client like curl or wget to download).  
+#### Build OTP
 
- 1. Move `Graph.obj` to `/otp/Graph.obj`
+    $ cd OpenTripPlanner
+    $ mvn clean package
 
- 1. Open a command shell (`cmd.exe` on Windows). From here on, we'll be typing things into the shell, including starting OTP with the start-server script.
+This stage takes a while. If it completes with a message like `BUILD FAILED`, then the rest of this tutorial won't work.
 
- 1. Type: `java -version` into the command shell.  You should see something like `java version "1.6.0_1"`.  If you don't have Java installed (or if you're running a version lower than 1.6), you will need to download a Java environment from http://java.sun.com. The latest java 1.6 JRE or JDK is recommended.  Java 1.6 is usually installed on most PCs (look in c:\Program Files) and Macs.
+#### Build a graph
 
- 1. cd to `/otp/` (or `C:\otp`).
+A graph is a file that combines and links transportation information from a number of sources into a form that's easy for OTP use. Basic graphs use OpenStreetMap road data, and public transport data in GTFS format.
 
- 1. Run `bin/start-server.sh` (or `bin\start-server.bat` for Windows users). *Note* that in doing so you are starting up a web server on port 8080 and you can't have more than one server on the same port, so make sure you don't have other servers running on 8080.
+First, download a GTFS from your favorite city. Here's the GTFS for Portland's Trimet system.
 
- 1. Open [http://localhost:8080/opentripplanner-webapp](http://localhost:8080/opentripplanner-webapp) in a web browser.
+    $ cd /path/to/downloads
+    $ mkdir pdx
+    $ wget "http://developer.trimet.org/schedule/gtfs.zip" -O trimet.gtfs.zip
 
- 1. To kill OTP, you can either hit `control-C` in the command shell (or simply close the window).
+Then, get a subset of OpenStreetMap data corresponding to the same area. There are many ways to get OSM data. One convenient way is a collection of [metro extracts](http://metro.teczno.com/) compiled by Michal Migurski.
 
+    $ wget http://osm-extracted-metros.s3.amazonaws.com/portland.osm.pbf
+
+Build the graph
+  
+    $ cd /path/to/projects/OpenTripPlanner
+    $ java -Xmx2G -jar otp-core/target/otp.jar --build /path/to/downloads/pdx
+
+#### Run the server
+
+Make a `/var/otp/graphs` directory if necessary, and copy the graph there
+
+    $ sudo mkdir /var/otp/graphs
+    $ mv /path/to/downloads/pdx/Graph.obj /var/otp/graphs
+
+Then head over to the OTP directory and run the server:
+
+    $ cd /path/to/projects/OpenTripPlanner
+    $ java -Xmx2G -jar otp-core/target/otp.jar --server
+
+This will take a minute. Once you see `Grizzly server running.` check out [http://localhost:8080/](http://localhost:8080/)
+
+Once the server starts up, you can also try some REST API URLs to verify that it's working:
+- `http://localhost:8080/otp-rest-servlet/ws/metadata` 
+- `http://localhost:8080/otp-rest-servlet/ws/routers`
 See the [5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes) for instructions on how to build your own OTP Graph.obj...
