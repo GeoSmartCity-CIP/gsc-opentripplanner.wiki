@@ -11,7 +11,7 @@ Some things you'll need:
 #### Get OTP
 
     $ cd /path/to/projects
-    $ git clone git@github.com:opentripplanner/OpenTripPlanner.git`
+    $ git clone git@github.com:opentripplanner/OpenTripPlanner.git
 
 #### Build OTP
 
@@ -41,11 +41,15 @@ Build the graph
 
 #### Running the server
 
-Copy the `Graph.obj` file into the `/var/otp/graphs` directory.  Then, from the `OpenTripPlanner` directory, do:
+Make a `/var/otp/graphs` directory if necessary, and copy the graph there
 
-```bash
-java -Xmx2G -jar otp-core/target/otp.jar --server
-```
+    $ sudo mkdir /var/otp/graphs
+    $ mv /path/to/downloads/pdx/Graph.obj /var/otp/graphs
+
+Then head over to the OTP directory and run the server:
+
+    $ cd /path/to/projects/OpenTripPlanner
+    $ java -Xmx2G -jar otp-core/target/otp.jar --server
 
 This will take a minute. Once you see `Grizzly server running.` you're good to go.
 
