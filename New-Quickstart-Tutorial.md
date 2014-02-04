@@ -39,7 +39,7 @@ Build the graph
     $ cd /path/to/projects/OpenTripPlanner
     $ java -Xmx2G -jar otp-core/target/otp.jar --build /path/to/downloads/pdx
 
-#### Running the server
+#### Run the server
 
 Make a `/var/otp/graphs` directory if necessary, and copy the graph there
 
