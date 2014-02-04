@@ -53,6 +53,6 @@ Then head over to the OTP directory and run the server:
 
 This will take a minute. Once you see `Grizzly server running.` check out [http://localhost:8080/](http://localhost:8080/)
 
-By default this will look for graphs in `/var/otp/graphs` and bind to port 8080. The REST API is available at `/otp-rest-servlet/ws/` or `/otp-rest-servlet/`, and `/` serves up static content (the client javascript). Once the server starts up, try some REST API URLs to verify that it's working:
+Once the server starts up, you can also try some REST API URLs to verify that it's working:
 - `http://localhost:8080/otp-rest-servlet/ws/metadata` 
 - `http://localhost:8080/otp-rest-servlet/ws/routers`
