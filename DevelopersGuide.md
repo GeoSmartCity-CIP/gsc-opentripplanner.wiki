@@ -46,8 +46,6 @@ The OpenTripPlanner project is composed of a number of different modules. These 
 
  * *[opentripplanner-webapp](https://github.com/openplans/OpenTripPlanner/wiki/Web%20App)*. A front-end web application and user interface that communicates with the opentripplanner-api-webapp. The code is based on [TriMet's existing trip planner UI](http://ride.trimet.org).  Future plans call for a (set of) MobileDevice ui(s).
 
- * *[opentripplanner-gui](https://github.com/openplans/OpenTripPlanner/wiki/VizGui)*. A graphical interface for visualizing graph data compiled by the [opentripplanner-graph-builder](https://github.com/openplans/OpenTripPlanner/wiki/GraphBuilder) module. This is mostly helpful for troubleshooting and debugging purposes, as it allows you to quickly explore a graph.
-
  * *opentripplanner-integration*. A set of integration sets useful used both for testing that the entire system works together and for getting started with the project quickly. The tests will automatically generate a compiled graph using GTFS and OSM data for Portland and run the API and trip planner web app so you can try out planning trips.
 
  * *opentripplanner-api-extended* Exposes a RESTful API used by the optional system map view in the webapp. **Note:** This module is *experimental*, and both its implementation and the interface it exposes are subject to change substantially.
