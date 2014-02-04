@@ -66,6 +66,7 @@ The following tutorials will guide you through some experiments with the above p
  * [2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes)
  * [5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes)
  * [Available web app language translations](https://github.com/openplans/OpenTripPlanner/wiki/Translation)
+ * [Standalone quickstart](https://github.com/openplans/OpenTripPlanner/wiki/Standalone_Quickstart)
 
 
 ## Code Repository
