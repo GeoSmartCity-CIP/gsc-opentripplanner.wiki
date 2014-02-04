@@ -56,4 +56,5 @@ This will take a minute. Once you see `Grizzly server running.` check out [http:
 Once the server starts up, you can also try some REST API URLs to verify that it's working:
 - `http://localhost:8080/otp-rest-servlet/ws/metadata` 
 - `http://localhost:8080/otp-rest-servlet/ws/routers`
+
 See the [5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes) for instructions on how to build your own OTP Graph.obj...
