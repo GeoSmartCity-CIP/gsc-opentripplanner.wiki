@@ -1,3 +1,5 @@
+`Feb 4 2014: this page appears to be cruft; mark for deletion`
+
 # VizGui
 
 A graphical interface for visualizing graph data compiled by the opentripplanner-graph-builder module. This is mostly helpful for troubleshooting and debugging purposes, as it allows you to quickly explore a graph.
