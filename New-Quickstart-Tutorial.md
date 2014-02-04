@@ -18,7 +18,7 @@ Some things you'll need:
     $ cd OpenTripPlanner
     $ mvn clean package
 
-This stage takes a while. If it completes with a message like "BUILD FAILED", then the rest of this tutorial won't work.
+This stage takes a while. If it completes with a message like `BUILD FAILED`, then the rest of this tutorial won't work.
 
 #### Build a graph
 
