@@ -57,4 +57,14 @@ Once the server starts up, you can also try some REST API URLs to verify that it
 - `http://localhost:8080/otp-rest-servlet/ws/metadata` 
 - `http://localhost:8080/otp-rest-servlet/ws/routers`
 
-See the [5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes) for instructions on how to build your own OTP Graph.obj...
+You could also do: 
+
+```bash
+java -jar otp-core/target/otp.jar -p 9090 -r mexico --server
+```
+
+in order to run on port 9090 and load the graph for routerId 'mexico'. You can also specify the base directory for graphs with -g. As we continue to work on standalone mode, it should continue to function in the same way but just be enriched with more command line options. Try the `--help` option for a full list of command line parameters.
+
+#### Advanced graph building
+
+See the [5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes) for instructions on advanced graph-building techniques (carshare, bikeshare, elevation &c)...
