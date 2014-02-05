@@ -709,7 +709,7 @@ OTP can load elevation data in GeoTIFF format and use it to help create bike rou
 
 You can find global elevation data from ASTER at a http://reverb.echo.nasa.gov. The data is available in horizontal resolutions down to 15m. Using the site is a bit complicated: The process is a written down [here](http://www.echo.nasa.gov/reference/reverbastergdem_tutorial.htm).
 
-For the United States, data can be downloaded from the National Elevation Dataset (resolution up to 10m). In order to import NED data you will need some additional data files that describe a vertical datum. Download one of the datum archives at http://www.opentripplanner.org/resources/datum.zip or http://www.opentripplanner.org/resources/datum.tar.xz (smaller) and decompress it into the NED cache directory you specify in your graph builder config. See the section "datum transformation" below for more information.
+For the United States, data can be downloaded from the National Elevation Dataset (resolution up to 10m). In order to import NED data you will need some additional data files that describe a vertical datum. Download one of the datum archives at http://dev.opentripplanner.org/resources/datum.zip or http://dev.opentripplanner.org/resources/datum.tar.xz (which is somewhat smaller) and decompress it into the NED cache directory you specify in your graph builder config. See the section "datum transformation" below for more information.
 
 ### NED Example
 
