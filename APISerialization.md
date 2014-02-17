@@ -2,10 +2,16 @@
 - JAX-RS is the "Java API for RESTful Web Services". It defined @Path, @GET, @PUT, @Produces, @PathParam, @QueryParam etc. We use the JAX-RS reference implementation called Jersey. see http://en.wikipedia.org/wiki/Java_API_for_RESTful_Web_Services
 - JAXB is the "Java Architecture for XML Binding", which maps Java classes to XML representations so they can be marshalled and unmarshalled. see http://en.wikipedia.org/wiki/JAXB
 
-The JAX-RS implementation needs to receive and send objects (request payloads and responses) over HTTP, for which it uses JAXB. JAXB entails adding annotations to classes indicating what fields should be serialized and how. Those annotations (which include the letters XML) can be applied equally well to XML or JSON serialization, but there are ugly points (content vs. attributes distiction in XML).
+This Stack Overflow response clarifies the relationship: http://stackoverflow.com/a/17981041/778449
+The JAX-RS implementation needs to receive and send objects (request and response bodies) over HTTP. When JAX-RS wants to return a response with the application/xml media type, it uses JAXB to figure out how to write objects out as XML. 
+
+JAXB entails adding annotations to classes indicating what fields should be serialized and how. Those annotations (which include the letters XML) can be applied equally well to XML or JSON serialization, but there are ugly points (content vs. attributes distiction in XML).
 
 It appears that Jersey does not automatically include a JSON MessageWriter, because if you remove the Maven dependency com.fasterxml.jackson.jaxrs:jackson-jaxrs-json-provider from the POM, then requests for Content-type:appication/json will fail with a:
-```javax.ws.rs.WebApplicationException: com.sun.jersey.api.MessageException: A message body writer for Java class org.opentripplanner.api.model.transit.RouteList, and Java type class org.opentripplanner.api.model.transit.RouteList, and MIME media type application/json was not found```
+
+```
+javax.ws.rs.WebApplicationException: com.sun.jersey.api.MessageException: A message body writer for Java class org.opentripplanner.api.model.transit.RouteList, and Java type class org.opentripplanner.api.model.transit.RouteList, and MIME media type application/json was not found
+```
 
 You need a JSON library that implements the extension points MessageBodyReader/Writer of JAX-RS, then declares its implementations to Java's "service loader mechanism", allowing Jersey (and other software) to automatically detect and use it for JSON parsing/writing.
 
