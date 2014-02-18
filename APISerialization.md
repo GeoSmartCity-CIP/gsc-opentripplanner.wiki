@@ -33,17 +33,17 @@ Some wisdom gleaned from Stack Overflow and wikis on choosing and using a JSON l
 
 ## POJO Mapping
 
-We are using "POJO mapping" and "natural" serialization rather than JAXB. POJO mapping means just converting the public fields and getters of objects to JSON naturally, rather than requiring annotations.
+We are using "POJO mapping" rather than JAXB. POJO mapping means just reading the public fields and getters of objects and outputting them to JSON rather than requiring annotations. We were enabling a the "POJO mapping feature", which avoids the need for annotations but why this was necessary is not clear to me; perhaps for XML output.
 
-We do need to somehow enable the "POJO mapping feature", which maps public fields and getters of objects to XML/JSON instead of requiring annotations, and "natural mapping" lest we automatically get "Badgerfish" JSON style which perfectly reproduces the semantics of XML but is bizarrely non-idiomatic in JSON.
+The Jackson FAQ states that "Jackson 1.0 supports Bean method - based binding, where serialization requires 'getter' methods, and deserialization 'setters' (with optional 'creator' methods). Version 1.1 also supports direct access of member fields (public instance fields, annotated instance fields)."
 
-## POJO Serialization Rules
+However, "With version Jackson 1.1, it is also possible to use subset of JAXB annotations to denote getter and setter methods and fields." See http://wiki.fasterxml.com/JacksonJAXBAnnotations
 
-Jackson will simply include any public field or getter method when producing its JSON representation of an object.
+## Badgerfish Style
 
-## Natural vs. Badgerfish Serialization
+We initially had problems in OTP with the "Badgerfish" JSON mapping which is designed to perfectly reproduce the semantics of XML but is bizarrely non-idiomatic in JSON. At one point we had to disable this, specifying a more natural mapping from objects to JSON. However, the current Jackson FAQ asserts that Jackson  does not implement Badgerfish or any other mapping, as it is "100% JSON and does not try to imitate or emulate XML. Property name mapping is based on standard Java Bean naming convention (although can be overridden using annotations or custom naming strategy)."
 
-### Custom JSON response serialization using Jackson and Jersey
+## Custom JSON response serialization using Jackson and Jersey
 
 The Jackson API provides multiple ways to do many things. Here are a few ways to specify a custom serialization method for a class:
 - @JsonValue annotated method
@@ -120,6 +120,9 @@ public class OTPObjectMapperProvider implements ContextResolver<ObjectMapper> {
 ```
 
 Tracing execution, we see that the Jersey IOC component provider instantiates the ContextResolver<ObjectMapper> at startup, after the package scanning is finished and it logs "Initiating Jersey application". The specific ObjectMapper used to serialize a response is determined by calling getContext(Class type) while handling each incoming Jersey request. The "type" parameter contains the type of the response object being serialized, so you could provide differently configured ObjectMappers for different result types. The repeated calls to getContext are why we create the ObjectMapper once and return the pre-constructed instance in the getContext method. 
+
+Another option exists that allows specifying Jackson serialization annotations for third-party classes, which are called mix-In Annotations: http://wiki.fasterxml.com/JacksonMixInAnnotations
+This provides an annotation-driven alternative to Serializer<T>, and the mix-in class or interface must be registered with an ObjectWriter in much the same way. However, they do not need to be grouped into Modules to be registered, which makes the code simpler.
 
 ## Doc Links
 - http://wiki.fasterxml.com/JacksonDocumentation
