@@ -20,4 +20,23 @@ cd OpenTripPlanner
 mvn clean package
 ```
 
-Maven should then be able to download all the libraries and other dependencies necessary to compile OTP.
+Alternatively you can check out a specific tag or branch of OTP to work with. The Maven build also includes many time-consuming integration tests, and you may want to turn them off by adding a switch: `mvn clean package -DskipTests`:
+
+
+```bash
+cd OpenTripPlanner
+git checkout 1.0.0_test
+mvn clean package -DskipTests
+```
+
+Maven should then be able to download all the libraries and other dependencies necessary to compile OTP. If all goes well you should see a success message like the following:
+
+```
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time: 42.164s
+[INFO] Finished at: Tue Feb 18 19:35:48 CET 2014
+[INFO] Final Memory: 88M/695M
+[INFO] ------------------------------------------------------------------------
+```
