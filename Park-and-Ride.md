@@ -2,8 +2,8 @@ As of version 1.0 OpenTripPlanner will contain support for drive-to-transit trip
 
 Park-and-ride areas are created from OpenStreetMap nodes and areas under the following conditions:
 
-1. The *park_ride* tag has any value other than "no", or
-2. The *amenity* tag has the value "parking" and the *parking* tag has a value containing the text "park_and_ride".
+1. The *park_ride* tag has any value other than "no" *(preferred)*, or
+2. The *amenity* tag has the value "parking" and the *parking* tag has a value containing the text "park_and_ride" *(deprecated OSM convention)*.
 
 For more information on OpenStreetMap tags for park-and-ride see [here](http://wiki.openstreetmap.org/wiki/Key:park_ride). As OSM tagging practices/conventions change OTP can be adapted to reflect alternative scenarios.
 
