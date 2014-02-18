@@ -4,7 +4,8 @@ To build OTP locally from source you will need a few pieces of software:
 - Maven, a build and dependency management system
 
 To install these packages on a Debian/Ubuntu system, run: `sudo apt-get install openjdk-7-jdk maven git`.
-Make and/or switch to the directory where you keep your git repositories:
+
+Then create and/or switch to the directory where you keep your git repositories:
 
 ```shell
 mkdir git
@@ -12,7 +13,7 @@ cd git
 git clone git@github.com:opentripplanner/OpenTripPlanner.git
 ```
 
-Then change to the OpenTripPlanner repository directory and run a build:
+Then change to the newly cloned OpenTripPlanner repository directory and run a build:
 
 ```shell
 cd OpenTripPlanner
