@@ -41,4 +41,4 @@ Maven should then be able to download all the libraries and other dependencies n
 [INFO] ------------------------------------------------------------------------
 ```
 
-This build process should produce a JAR file called `otp.jar` in the `otp-core/target/` directory. This JAR file contains all the compiled OTP code and the dependencies it needs to run. The shell script called 'otp' in the root of the cloned repository will run that JAR file under a Java virtual machine, so you should be able to run `./otp --help` and see an OTP help message including command line options.
+This build process should produce a JAR file called `otp.jar` in the `otp-core/target/` directory which contains all the compiled OTP classes and their dependencies. The shell script called 'otp' in the root of the cloned repository will start the main class of that JAR file under a Java virtual machine, so you should be able to run `./otp --help` and see an OTP help message including command line options.
