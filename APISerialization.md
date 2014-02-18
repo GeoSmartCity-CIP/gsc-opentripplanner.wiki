@@ -39,6 +39,84 @@ Jackson will simply include any public field or getter method when producing its
 
 ## Natural vs. Badgerfish Serialization
 
+### Custom JSON response serialization using Jackson and Jersey
+
+The Jackson API provides multiple ways to do many things. Here are a few ways to specify a custom serialization method for a class:
+- @JsonValue annotated method
+- @JsonSerialize(using = CustomDateSerializer.class)
+- Jackson JSON views: http://wiki.fasterxml.com/JacksonJsonViews
+- Register the custom serializer in a Jackson module
+
+The first three require annotations. In OTP we have a third-party class (AgencyAndId) that we want to serialize in a nonstandard way. There is always the possibility of wrapping the third-party class in a custom class we have control over, but imagine how many small modifications that will entail throughout the code. It would also be possible to add @JsonSerialize to every field of the third-party type, but some of those fields might be found in other third-party types (e.g. the One Bus Away model of GTFS which contains AgencyAndId fields we want to serialize in OTP Transit Index API responses).
+
+The fourth option seems to be the best way to blanket-redefine how all instances of a third-party class are serialized. http://wiki.fasterxml.com/JacksonHowToCustomSerializers says that "Jackson 1.7 added ability to register serializers and deserializes via Module interface. This is the recommended way to add custom serializers."
+
+Most of these methods require a separate serializer class, defined like so:
+
+```Java
+public class ThingSerializer extends JsonSerializer<Thing> {
+
+    @Override
+    public void serialize(Thing thing, JsonGenerator jgen,
+        SerializerProvider provider) throws IOException, JsonProcessingException {
+        jgen.writeStartObject();
+        jgen.writeNumberField("x", thing.getNumber());
+        jgen.writeEndObject();
+    }
+
+    @Override
+    // Gets around type erasure, allowing 
+    // module.addSerializer(new ThingSerializer()) to correctly associate this 
+    // serializer with the proper type
+    public Class<Thing> handledType() {
+        return Thing.class;
+    }
+
+}
+```
+
+Once we have a custom serializer defined for AgencyAndId, we have to register it with Jackson. This involves making or getting an ObjectMapper, combining some serializers/deserializers into a Module, then registering that Module with the ObjectMapper, as described at http://wiki.fasterxml.com/JacksonHowToCustomSerializers. The ObjectMapper then constructs corresponding ObjectWriters which are used to output JSON. Unfortunately we are not calling ObjectMapper.writer().writeValue() manually. Instead JAX-RS (Jersey) is automatically writing out our result objects. Therefore need to somehow register our custom serializer Module with the specific ObjectMapper instance used by Jersey.
+
+The only way I have found to do this is via a ContextResolver<ObjectMapper> (thanks to this post http://jersey.576304.n2.nabble.com/Customizing-ObjectMapper-tp6234597p6234646.html). This ContextResolver is annotated with @Provider and detected by Jersey in package-scanning mode, in much the same way it detects REST resource classes or parameter classes. The purpose of a ContextResolver<ObjectMapper> is to provide a specific ObjectMapper as a function of the type we are serializing. For example:
+
+```Java
+@Provider
+@Produces(MediaType.APPLICATION_JSON)
+public class OTPObjectMapperProvider implements ContextResolver<ObjectMapper> {
+
+    private final ObjectMapper mapper;
+
+    /**
+     * Pre-instantiate a Jackson ObjectMapper that will be handed off to all incoming Jersey
+     * requests, and used to construct the ObjectWriters that will produce JSON responses.
+     */
+    public OTPObjectMapperProvider() {
+        // Create a module, i.e. a group of one or more Jackson extensions.
+        // Our module includes a single class-serializer relationship.
+        // Constructors are available for both unnamed, unversioned throwaway modules
+        // and named, versioned reusable modules.
+        SimpleModule module = new SimpleModule("OTP", Version.unknownVersion());
+        module.addSerializer(AgencyAndId.class, new AgencyAndIdSerializer());
+        mapper = new ObjectMapper();
+        mapper.registerModule(module);
+        mapper.setSerializationInclusion(Include.NON_NULL); // skip null fields
+    }
+
+    /** 
+     * When serializing any kind of result, use the same ObjectMapper.
+     * The "type" parameter will be the type of the object being serialized,  
+     * so you could provide different ObjectMappers for different result types.
+     */
+    @Override
+    public ObjectMapper getContext(Class<?> type) {
+        return mapper;
+    }
+
+}
+```
+
+Tracing execution, we see that the Jersey IOC component provider instantiates the ContextResolver<ObjectMapper> at startup, after the package scanning is finished and it logs "Initiating Jersey application". The specific ObjectMapper used to serialize a response is determined by calling getContext(Class type) while handling each incoming Jersey request. The "type" parameter contains the type of the response object being serialized, so you could provide differently configured ObjectMappers for different result types. The repeated calls to getContext are why we create the ObjectMapper once and return the pre-constructed instance in the getContext method. 
+
 ## Doc Links
 - http://wiki.fasterxml.com/JacksonDocumentation
 - https://github.com/FasterXML/jackson-docs/wiki/JacksonHowToCustomSerializers
