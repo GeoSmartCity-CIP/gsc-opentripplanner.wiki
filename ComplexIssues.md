@@ -13,3 +13,4 @@ These pages cover issues that require extensive discussion or documentation, or 
 * [[Vertex-Edge-Proposals]]
 * [[DependencyInjection]]
 * [[Logging]]
+* [[APISerialization]]
