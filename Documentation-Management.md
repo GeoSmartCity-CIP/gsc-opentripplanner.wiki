@@ -43,6 +43,8 @@ Sphinx http://sphinx-doc.org/ , which uses
 
 RestructuredText http://docutils.sourceforge.net/docs/ref/rst/restructuredtext.html
 
+which you can try out here: http://rst.ninjs.org/
+
 In case we don't want to use a documentation build/hosting service like readthedocs, there is a Maven plugin to run Sphinx as part of the site generation (when we also build Javadoc):
 http://tomdz.github.io/sphinx-maven/
 
