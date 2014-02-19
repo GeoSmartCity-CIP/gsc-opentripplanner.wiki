@@ -1,4 +1,4 @@
-# A summary of the current situation, as of 0.9.x:
+## A summary of the current situation, as of 0.9.x:
 
 During pre-1.0 development OpenTripPlanner had three kinds of documents:
 - The wiki on Github
