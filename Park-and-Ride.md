@@ -52,3 +52,12 @@ early prototype using a constant large coefficient for weighting the driving
 portion, as we were lacking precise car speeds. Since that time OTP car support has improved 
 so this may be less necessary. But this weighting is usually harmless as it only impacts the generalized
 cost of the car vs. other modes, not timings or different alternatives within the same mode.
+
+---
+
+Note that many park and ride facilities are not properly tagged in OSM. The most common errors, in decreasing order of severity, are:
+
+- P+R area way does not exist at all
+- P+R area is not tagged as P+R (perhaps as a normal parking lot rather than P+R)
+- P+R lacks car or pedestrian access ways
+- P+R has access ways, but they do not share nodes with the P+R area.
