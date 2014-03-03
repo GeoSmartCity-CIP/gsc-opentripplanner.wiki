@@ -24,7 +24,13 @@ If your config XML already defines a periodic updater component to fetch GTFS-re
 
 If OTP cannot reach the bike rental API or the response data is corrupted, it generally interprets this as there being no new information available. Bike rental stations and availability information are then left as they were after the last successful update.
 
-There are different bike rental providers, you need to tell OTP which type of feed you're providing. We support three bike rental APIs at present: KeolisRennesBikeRentalDataSource,  BixiBikeRentalDataSource (used in DC, for instance), and CityBikesBikeRentalDataSource (for http://api.citybik.es/). For example, if you want to use City Bikes, just change the class and URL above like so:
+There are different bike rental providers, you need to tell OTP which type of feed you're providing. We support three bike rental APIs at present: 
+
+1. KeolisRennesBikeRentalDataSource,  
+2. BixiBikeRentalDataSource (used in DC, for instance), and 
+3. CityBikesBikeRentalDataSource (for http://api.citybik.es/). 
+
+For example, if you want to use City Bikes, just change the class and URL above like so:
 
 `<bean class="org.opentripplanner.updater.bike_rental.KeolisRennesBikeRentalDataSource">`
 
