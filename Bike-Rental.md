@@ -24,6 +24,7 @@ If your config XML already defines a periodic updater component to fetch GTFS-re
 
 If OTP cannot reach the bike rental API or the response data is corrupted, it generally interprets this as there being no new information available. Bike rental stations and availability information are then left as they were after the last successful update.
 
+## API Support
 There are different bike rental providers, you need to tell OTP which type of feed you're providing. We support three bike rental APIs at present: 
 
 1. KeolisRennesBikeRentalDataSource,  
