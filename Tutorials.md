@@ -14,6 +14,7 @@ A list of all tutorials for developing and using OpenTripPlanner
 * [[ConfiguringTheWebapp]] - Instructions for configuring the `opentripplanner-api-webapp` 
 * [[RunningTheWebappInEclipse]] - Instructions for setting up and running the `opentripplanner-webapp` using Eclipse
 * [[RunningTheWebappInTomcat]] - Instructions for setting up and running the `opentripplanner-webapp` using Tomcat
+* [[SettingUpOTPServer]] - Slightly outdated, but still useful instructions on setting up an OTP instance for production use on an Ubuntu server.
 * [[SettingUpAnalyst]] - Instructions for setting up the OpenTripPlanner Analyst extension, which can produce travel time rasters for use in research and transportation planning.
 * [[Batch-Analyst]] - Background information and instructions for running large batches of OpenTripPlanner Analyst requests, which are useful for accessibility indicators (such as cumulative opportunities measures).
 * Setting up [[Raptor]]
