@@ -3,9 +3,8 @@
 **Important:** Following instructions apply to Ubuntu servers (tested on Ubuntu Lucid Lynx). You might try to follow them also if your server is built on other Linux distribution, but there is less chance that everything will go smoothly.
 
 
-
 The validity of this tutorial is limited by changes brought by future OTP development. It is expected that particularly OTP setup configuration will be done significantly differently as OTP evolves.
-
+**Currently, these instructions are for the 'stable' OTP branch, running as a Tomcat container, and with XML-based configuration - not the stand-alone mode of the latest master branch.**
 
 
 To start with the installation, connect to your server via SSH and... 
@@ -22,13 +21,18 @@ sudo apt-get install tomcat6 maven2 subversion default-jdk wget iptables tomcat6
 
 If you are using other linux distribution (non debian-based), you will probably need to modify above command and install the packages in the way specific for your distribution.
 
-## 2. Download the project
+## 2. Configure Tomcat to work well with OpenTripPlanner
 
-2.1. Navigate to the directory where you want OTP project to be located. 
+Update the Tomcat server settings for maximum memory, thread and request handling, and (if needed) security, as per:
+https://github.com/opentripplanner/OpenTripPlanner/wiki/RunningTheWebappInTomcat
+
+## 3. Download the project
+
+3.1. Navigate to the directory where you want OTP project to be located. 
 
 
 
-2.2. Type in the console following command 
+3.2. Type in the console following command 
 
 
 
@@ -42,17 +46,17 @@ The last part of the command ("openplanner") defines the name of the folder whic
 
 The project will take some time to download to your server. 
 
-## 3. Configure main OTP settings 
+## 4. Configure main OTP settings 
 
-3.1. Create a folder outside of OTP home directory which will contain the graph object (a file which is based on osm map and which is used as basis for routing) and also graph configuration file. This can be anywhere you wish but a good idea is to create it alongside ***OTP home directory***. Lets call this new **folder XX**.
-
-
-
-3.2. Create Graph configuration file as described in GraphBuilder guide, and place it in the newly created folder.
+4.1. Create a folder outside of OTP home directory which will contain the graph object (a file which is based on osm map and which is used as basis for routing) and also graph configuration file. This can be anywhere you wish but a good idea is to create it alongside ***OTP home directory***. Lets call this new **folder XX**.
 
 
 
-3.3. Configure /PathToYourProjectHomeDirectory/opentripplanner-integration/src/defaults/resources/graph-builder.xml file as follows:
+4.2. Create Graph configuration file as described in GraphBuilder guide, and place it in the newly created folder.
+
+
+
+4.3. Configure /PathToYourProjectHomeDirectory/opentripplanner-integration/src/defaults/resources/graph-builder.xml file as follows:
 
 
 
@@ -68,7 +72,7 @@ More details in [GraphBuilder](http://opentripplanner.org/wiki/GraphBuilder) tut
 
 
 
-3.4. Configure /opentripplanner/opentripplanner-webapp/src/main/webapp/js/otp/config.js file as follows: 
+4.4. Configure /opentripplanner/opentripplanner-webapp/src/main/webapp/js/otp/config.js file as follows: 
 
 
 
@@ -134,15 +138,16 @@ metricsSystem : 'english', // => feet, miles
 
 
 
-3.5. Configure /PathToYourProjectHomeDirectory/opentripplanner-integration/src/defaults/resources/data-sources.xml and /PathToYourProjectHomeDirectory/opentripplanner-api-webapp/src/defaults/resources/data-sources.xml files as follows:
+4.5. Configure /PathToYourProjectHomeDirectory/opentripplanner-integration/src/defaults/resources/data-sources.xml and /PathToYourProjectHomeDirectory/opentripplanner-api-webapp/src/defaults/resources/data-sources.xml files as follows:
 
 
 
 Replace path to the graph-bundle folder by path to the new folder you created (*folder XX*)
 
-## 4. Build the graph 
 
-4.1.
+## 5. Build the graph 
+
+5.1.
 
 
 
@@ -150,7 +155,7 @@ cd opentripplanner-graph-builder/target
 
 
 
-4.2. Run the following command that will download OSM map source files and build OTP graph from it:
+5.2. Run the following command that will download OSM map source files and build OTP graph from it:
 
 
 
@@ -160,7 +165,7 @@ java -Xmx1024M -jar graph-builder.jar /PathToGraphConfigFileCreatedInStep3.2./gr
 
 This will take some time for the map files to download from OSM server and to be compiled into the Graph.obj file. You can follow the progress in the console.
 
-## 5. Run MVN integration test to create the OTP project
+## 6. Run MVN integration test to create the OTP project
 
 cd PathToYourProjectHomeDirectory and run following command: 
 
@@ -180,16 +185,22 @@ mvn -e package -DskipTests
 
 For details on this step see [GettingStartedMaven tutorial](http://opentripplanner.org/wiki/GettingStartedMaven)....
 
-## 6. Copy WAR files created by the integration test into Apache Tomcat working directory:
+## 7. Do any additional configuration of the web app such as default router requests & timeouts
+
+As per:
+https://github.com/opentripplanner/OpenTripPlanner/wiki/ConfiguringTheWebapp
+
+If you do make any changes, then make sure you re-run the build command above, to ensure these changed files get included in your WAR package files.
+
+## 8. Copy WAR files created by the integration test into Apache Tomcat working directory:
 
 cp /PathToYourProjectHomeDirectory/opentripplanner-webapp/target/opentripplanner-webapp.war /var/lib/tomcat6/webapps/ 
 
 cp /PathToYourProjectHomeDirectory/opentripplanner-api-webapp/target/opentripplanner-api-webapp.war /var/lib/tomcat6/webapps/
 
-## 7. Restart the server
+## 9. Restart the server
 
 /etc/init.d/tomcat6 restart
-
 
 
 Navigate to [http://YOURSERVERNAME:8080/opentripplanner-webapp/](http://YOURSERVERNAME:8080/opentripplanner-webapp/) Your OTP project should now be ready and running.
