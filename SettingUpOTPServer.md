@@ -35,16 +35,14 @@ https://github.com/opentripplanner/OpenTripPlanner/wiki/RunningTheWebappInTomcat
 3.2. Type in the console following command 
 
 
-
-svn co https://svn.opentripplanner.org/trunk opentripplanner
-
-
-
-The last part of the command ("openplanner") defines the name of the folder which will contain all OTP project files ***project home directory***. Name it anything you wish.
-
-
+git clone https://github.com/opentripplanner/OpenTripPlanner
 
 The project will take some time to download to your server. 
+
+Now - since the rest of these instructions are relevant for the 'stable' branch of OTP using XML-based configuration and the traditional folder structure - switch across to the stable branch by typing the following:
+
+cd OpenTripPlanner 
+git checkout stable
 
 ## 4. Configure main OTP settings 
 
