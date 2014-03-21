@@ -250,9 +250,9 @@ The default way property source specifies permissions and safety, but you can al
                     <property name="properties">
                         <bean class="org.opentripplanner.graph_builder.impl.osm.WayProperties">
                             <property name="safetyFeatures" value="2.0,2.0" />
-                            <property name="safetyMixin" value="true" />
                         </bean>
                     </property>
+                    <property name="safetyMixin" value="true" />
                 </bean>
 
                 ...
