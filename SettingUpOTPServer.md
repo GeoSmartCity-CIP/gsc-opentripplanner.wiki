@@ -180,7 +180,7 @@ mvn -e package -DskipTests
 
 
 
-For details on this step see [GettingStartedMaven tutorial](http://opentripplanner.org/wiki/GettingStartedMaven)....
+For details on this step see [[GettingStartedMaven]] tutorial....
 
 ## 7. Do any additional configuration of the web app such as default router requests & timeouts
 
