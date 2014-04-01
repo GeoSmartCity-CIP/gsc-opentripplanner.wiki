@@ -23,8 +23,7 @@ If you are using other linux distribution (non debian-based), you will probably 
 
 ## 2. Configure Tomcat to work well with OpenTripPlanner
 
-Update the Tomcat server settings for maximum memory, thread and request handling, and (if needed) security, as per:
-https://github.com/opentripplanner/OpenTripPlanner/wiki/RunningTheWebappInTomcat
+Update the Tomcat server settings for maximum memory, thread and request handling, and (if needed) security, as per [[RunningTheWebappInTomcat]]
 
 ## 3. Download the project
 
@@ -66,7 +65,7 @@ git checkout stable
 
 
 
-More details in [GraphBuilder](http://opentripplanner.org/wiki/GraphBuilder) tutorial.
+More details in [[GraphBuilder]] tutorial.
 
 
 
@@ -185,8 +184,7 @@ For details on this step see [GettingStartedMaven tutorial](http://opentripplann
 
 ## 7. Do any additional configuration of the web app such as default router requests & timeouts
 
-As per:
-https://github.com/opentripplanner/OpenTripPlanner/wiki/ConfiguringTheWebapp
+As per: [[ConfiguringTheWebapp]]
 
 If you do make any changes, then make sure you re-run the build command above, to ensure these changed files get included in your WAR package files.
 
