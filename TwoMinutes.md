@@ -28,6 +28,7 @@ First, download a GTFS from your favorite city. Here's the GTFS for Portland's T
 
     $ cd /path/to/downloads
     $ mkdir pdx
+    $ cd pdx
     $ wget "http://developer.trimet.org/schedule/gtfs.zip" -O trimet.gtfs.zip
 
 Then, get a subset of OpenStreetMap data corresponding to the same area. There are many ways to get OSM data. One convenient way is a collection of [metro extracts](http://metro.teczno.com/) compiled by Michal Migurski.
