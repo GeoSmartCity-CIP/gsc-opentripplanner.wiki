@@ -3,7 +3,7 @@
 ## OpenTripPlanner
 _Note: this wiki is targeted primarily at the OTP development community. For general information about the project, please visit [**opentripplanner.com**](http://www.opentripplanner.com)_
 
-**OpenTripPlanner** (OTP) is an open source multi-modal trip planner, which runs on Linux, Windows, or potentially any platform with a Java virtual machine. OTP is released under the [LGPL](http://www.gnu.org/licenses/lgpl-3.0.txt) license. As of Spring 2013, the code is under active development, with a variety of [working demos](https://github.com/openplans/OpenTripPlanner/wiki/Demos) from around the world.
+**OpenTripPlanner** (OTP) is an open source multi-modal trip planner, which runs on Linux, Windows, or potentially any platform with a Java virtual machine. OTP is released under the [LGPL](http://www.gnu.org/licenses/lgpl-3.0.txt) license. As of Spring 2013, the code is under active development, with a variety of [deployments](https://github.com/openplans/OpenTripPlanner/wiki/Demos) around the world.
 
 **Latest Project Updates:**
 
