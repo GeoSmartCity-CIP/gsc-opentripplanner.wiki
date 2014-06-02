@@ -11,7 +11,7 @@ Some things you'll need:
 #### Get OTP
 
     $ cd /path/to/projects
-    $ git clone git@github.com:opentripplanner/OpenTripPlanner.git
+    $ git clone git://github.com/opentripplanner/OpenTripPlanner.git
 
 #### Build OTP
 
