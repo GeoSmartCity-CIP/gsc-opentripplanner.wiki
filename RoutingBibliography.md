@@ -116,6 +116,8 @@ Speed-Up Techniques for Dijkstra’s Algorithm. (2008)
 - Wardman, Mark. Public Transport Values of Time. (2004)
 <BR>http://eprints.whiterose.ac.uk/2062/1/ITS37_WP564_uploadable.pdf
 
+- A.M. El-Geneidy, K.J. Krizek, M.J. Iacono. Predicting bicycle travel speeds along different facilities using GPS data: a proof of concept model. (2007)<BR>Proceedings of the 86th Annual Meeting of the Transportation Research Board, Compendium of Papers, TRB, Washington, D.C., USA (CD-ROM) 
+
 - Chen, Chowdhury, Roche, Ramachandran, Tong. Priority Queues and Dijkstra’s Algorithm.
 <BR>Summary: Despite better theoretical complexity for Fibonacci heaps, it is often as good or better to use a binary heap as a priority queue when doing path searches.
 <BR>http://www.cs.utexas.edu/users/shaikat/papers/TR-07-54.pdf
