@@ -14,6 +14,7 @@ To start with the installation, connect to your server via SSH and...
 ```sh
 sudo apt-get update
 sudo apt-get install tomcat6 maven2 subversion default-jdk wget iptables tomcat6-examples tomcat6-admin
+sudo apt-get install git
 ```
 
 
