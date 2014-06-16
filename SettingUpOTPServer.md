@@ -11,7 +11,9 @@ To start with the installation, connect to your server via SSH and...
 
 ## 1. Install necessary packages needed to install and run OTP:
 
-```sudo apt-get install tomcat6 maven2 subversion default-jdk wget iptables tomcat6-examples tomcat6-admin
+```sh
+sudo apt-get update
+sudo apt-get install tomcat6 maven2 subversion default-jdk wget iptables tomcat6-examples tomcat6-admin
 ```
 
 
@@ -33,29 +35,27 @@ Update the Tomcat server settings for maximum memory, thread and request handlin
 
 3.2. Type in the console following command 
 
-```git clone https://github.com/opentripplanner/OpenTripPlanner
+```sh
+git clone https://github.com/opentripplanner/OpenTripPlanner
 ```
 
 The project will take some time to download to your server. 
 
 Now - since the rest of these instructions are relevant for the 'stable' branch of OTP using XML-based configuration and the traditional folder structure - switch across to the stable branch by typing the following:
 
+```sh
 cd OpenTripPlanner 
 git checkout stable
+```
 
 ## 4. Configure main OTP settings 
 
 4.1. Create a folder outside of OTP home directory which will contain the graph object (a file which is based on osm map and which is used as basis for routing) and also graph configuration file. This can be anywhere you wish but a good idea is to create it alongside ***OTP home directory***. Lets call this new **folder XX**.
 
-
-
 4.2. Create Graph configuration file as described in GraphBuilder guide, and place it in the newly created folder.
 
 
-
 4.3. Configure /PathToYourProjectHomeDirectory/opentripplanner-integration/src/defaults/resources/graph-builder.xml file as follows:
-
-
 
 - Configure path in... 
 
@@ -64,48 +64,28 @@ git checkout stable
 ...so that it will point to the directory where your Graph.obj file (map graph) will be located ***Folder XX***
 
 
-
 More details in [[GraphBuilder]] tutorial.
-
-
 
 4.4. Configure /opentripplanner/opentripplanner-webapp/src/main/webapp/js/otp/config.js file as follows: 
 
-
-
 **Default map zoom**
-
-
 
 If you wish your OTP pages to load specific region as default (region for which you will be providing routing), you must edit following command in the section 
 
-
-
 // The default extent to zoom the map to when the web app loads.
-
-
 
 You want to edit the "defaultExtent" option. The default config file should have a comment explaining how to do this. You'll just want to replace the string "automatic" with the bounds of the extent you want, e.g:
 
-
-
 new OpenLayers.Bounds(-180, -90, 180, 90)
-
-
 
 (except obviously you'll want to replace the numbers with the actual coordinates you want) 
 
-
-
 **Loading OSM map as background**
-
 
 
 If the basemap layer is not satisfactory for your region then you can set OSM default tiles (the same which show on http://openstreetmap.org) to be your default basemap. Do it by modifying the http link in the section starting {{{
 
 baseLayer: new OpenLayers.Layer.OSM({ 
-
-
 
 "http://a.tah.openstreetmap.org/Tiles/tile/${z}/${x}/${y}.png", 
 
@@ -147,17 +127,17 @@ Replace path to the graph-bundle folder by path to the new folder you created (*
 5.1.
 
 
-
+```sh
 cd opentripplanner-graph-builder/target
-
+```
 
 
 5.2. Run the following command that will download OSM map source files and build OTP graph from it:
 
 
-
+```sh
 java -Xmx1024M -jar graph-builder.jar /PathToGraphConfigFileCreatedInStep3.2./graph-config.xml
-
+```
 
 
 This will take some time for the map files to download from OSM server and to be compiled into the Graph.obj file. You can follow the progress in the console.
@@ -167,17 +147,17 @@ This will take some time for the map files to download from OSM server and to be
 cd PathToYourProjectHomeDirectory and run following command: 
 
 
-
+```sh
 mvn -e integration-test -DskipTests
-
+```
 
 
 Alternatively, you can use the maven package goal if you just need the war files.
 
 
-
+```sh
 mvn -e package -DskipTests
-
+```
 
 
 For details on this step see [[GettingStartedMaven]] tutorial....
@@ -196,7 +176,8 @@ cp /PathToYourProjectHomeDirectory/opentripplanner-api-webapp/target/opentrippla
 
 ## 9. Restart the server
 
+```sh
 /etc/init.d/tomcat6 restart
-
+```
 
 Navigate to [http://YOURSERVERNAME:8080/opentripplanner-webapp/](http://YOURSERVERNAME:8080/opentripplanner-webapp/) Your OTP project should now be ready and running.
