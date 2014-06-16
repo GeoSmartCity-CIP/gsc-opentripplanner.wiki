@@ -170,9 +170,10 @@ If you do make any changes, then make sure you re-run the build command above, t
 
 ## 8. Copy WAR files created by the integration test into Apache Tomcat working directory:
 
+```sh
 cp /PathToYourProjectHomeDirectory/opentripplanner-webapp/target/opentripplanner-webapp.war /var/lib/tomcat6/webapps/ 
-
 cp /PathToYourProjectHomeDirectory/opentripplanner-api-webapp/target/opentripplanner-api-webapp.war /var/lib/tomcat6/webapps/
+```
 
 ## 9. Restart the server
 
