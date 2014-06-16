@@ -11,7 +11,7 @@ To start with the installation, connect to your server via SSH and...
 
 ## 1. Install necessary packages needed to install and run OTP:
 
-sudo apt-get install tomcat6 maven2 subversion default-jdk wget iptables tomcat6-examples tomcat6-admin
+bc sudo apt-get install tomcat6 maven2 subversion default-jdk wget iptables tomcat6-examples tomcat6-admin
 
 
 
@@ -34,7 +34,7 @@ Update the Tomcat server settings for maximum memory, thread and request handlin
 3.2. Type in the console following command 
 
 
-git clone https://github.com/opentripplanner/OpenTripPlanner
+bc git clone https://github.com/opentripplanner/OpenTripPlanner
 
 The project will take some time to download to your server. 
 
