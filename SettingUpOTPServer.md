@@ -125,23 +125,23 @@ Replace path to the graph-bundle folder by path to the new folder you created (*
 
 ## 5. Build the graph 
 
-5.1.
+See [[GraphBuilder]] page for main graph building instructions.
+If you want to make multiple graphs available from the same server (e.g. to support trip-planning for different regions, or if you are comparing the impact of between different networks in the same region), see [[MultipleGraphs]].
 
+Go to the directory where the graph builder jar file has been created.
 
 ```sh
 cd opentripplanner-graph-builder/target
 ```
 
-
-5.2. Run the following command that will download OSM map source files and build OTP graph from it:
+then run the following command that will build your OTP graph file from specified timetable and streetmap files (including, if you requested it, downloading the OSM map source files directly):
 
 
 ```sh
 java -Xmx1024M -jar graph-builder.jar /PathToGraphConfigFileCreatedInStep3.2./graph-config.xml
 ```
 
-
-This will take some time for the map files to download from OSM server and to be compiled into the Graph.obj file. You can follow the progress in the console.
+This will take some time to compile the results into a Graph.obj file (especially if you requested downloading the OSM files from the server rather than using a locally-saved version). You can follow the progress in the console.
 
 ## 6. Run MVN integration test to create the OTP project
 
