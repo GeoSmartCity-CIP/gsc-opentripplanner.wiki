@@ -8,10 +8,13 @@ Most OTP API methods support an optional routerId query parameter specifying whi
 
 Before handling each request, an OTP server resolves the routerId to a specific graph object. The server maintains a mapping from routerIds to graphs, and a routerId must be registered and associated with a loaded graph to be valid for use in OTP API requests. You can register graphs via Spring configuration or using the routers API at `opentripplanner-api-webapp/ws/routers/`.
 
-A client must send a routerId if it wants to use any graph other than the default one. The `config.js` configuration file in the `opentripplanner-webapp` module contains a default empty value you can modify for this purpose (NB - if you're specifying the routerId value in this .js file, remember to put the name in quotation marks - e.g. "seattle"). 
+A client must send a routerId if it wants to use any graph other than the default one. 
 
 A routerId is invalid for use in API requests until it is registered (put), and becomes invalid again if it is de-registered (deleted). When a routerId is registered it is associated with an OTP Graph object, which is typically loaded from a serialized graph file on disk. The filesystem or resource path provided to the GraphServiceImpl via the Spring XML config file is in fact a base path. When a graph is loaded from disk, it will always be found in an immediate subdirectory of that base path, and the subdirectory's name will be the same as the routerId. When the routerId is the empty string, the graph file will be found in the base path itself rather than any subdirectory of that base path.
 
+### Specifying a specific routerId to use other than the default in the opentripplanner-webapp
+
+The `config.js` configuration file in the `opentripplanner-webapp` module contains a default empty value you can modify for this purpose (NB - if you're specifying the routerId value in this .js file, remember to put the name in quotation marks - e.g. "seattle"). 
 
 ## Registering routerIds at startup with Spring XML
 
