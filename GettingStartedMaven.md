@@ -119,7 +119,7 @@ Most maven commands, such as `compile`, `test`, `package`, and `install` will ru
 The _solution _is the [Maven Reactor plugin](http://maven.apache.org/plugins/maven-reactor-plugin/), which is built in to Maven and is designed to allow working with just a subset of Maven modules.
 
 
-For example, if we wanted to package the `onebusaway-api-webapp` war, along with all its dependencies, we could execute:
+For example, if we wanted to package the `opentripplanner-api-webapp` war, along with all its dependencies, we could execute:
 
 ```shell
 mvn reactor:make -Dmake.folders=opentripplanner-api-webapp/ -Dmake.goals=clean,package,-DskipTests=true
