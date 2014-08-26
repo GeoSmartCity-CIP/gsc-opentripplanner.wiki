@@ -38,7 +38,7 @@ Then, get a subset of OpenStreetMap data corresponding to the same area. There a
 Build the graph
   
     $ cd /path/to/projects/OpenTripPlanner
-    $ java -Xmx2G -jar otp-core/target/otp.jar --build /path/to/downloads/pdx
+    $ java -Xmx2G -jar target/otp.jar --build /path/to/downloads/pdx
 
 #### Run the server
 
@@ -50,7 +50,7 @@ Make a `/var/otp/graphs` directory if necessary, and copy the graph there
 Then head over to the OTP directory and run the server:
 
     $ cd /path/to/projects/OpenTripPlanner
-    $ java -Xmx2G -jar otp-core/target/otp.jar --server
+    $ java -Xmx2G -jar target/otp.jar --server
 
 This will take a minute. Once you see `Grizzly server running.` check out [http://localhost:8080/](http://localhost:8080/)
 
@@ -61,7 +61,7 @@ Once the server starts up, you can also try some REST API URLs to verify that it
 You could also do: 
 
 ```bash
-java -jar otp-core/target/otp.jar -p 9090 -r mexico --server
+java -jar target/otp.jar -p 9090 -r mexico --server
 ```
 
 in order to run on port 9090 and load the graph for routerId 'mexico'. You can also specify the base directory for graphs with -g. As we continue to work on standalone mode, it should continue to function in the same way but just be enriched with more command line options. Try the `--help` option for a full list of command line parameters.
