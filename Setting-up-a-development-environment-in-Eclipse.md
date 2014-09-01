@@ -1,5 +1,3 @@
-Setting up a development environment for OTP used to be a rather irritating process, but things have been greatly simplified recently. The master branch of OTP no longer requires a multi-module Maven build, deployment to a servlet container, Spring-based configuration, or Lombok IDE plugins. This makes it much easier to dive in to the OTP code base than in the past.
-
 ## Eclipse
 
 This text was written using Eclipse "Luna" version 4.4. Eclipse provides packages with various combinations of plugins included for development in various languages and environments. We used to recommend getting the Java EE package of Eclipse for OTP development but OTP has become much simpler recently. The "Standard" package now contains everything necessary to work on the `master` branch.
