@@ -13,14 +13,10 @@ _Note: this wiki is targeted primarily at the OTP development community. For gen
 
  * Portland's TriMet relaunched its [official trip planner](http://ride.trimet.org), now powered by OTP, on August 6, 2012, following a successful 10-month beta run. Read [more about the project](https://github.com/openplans/OpenTripPlanner/wiki/Portland-Regional-Trip-Planner), and see also TriMet's 2009-2011 [OTP Final Report](https://github.com/openplans/OpenTripPlanner/wiki/Reports/OTP%20Final%20Report%20-%20Metro%202009-2011%20RTO%20Grant.pdf).
 
- * See schedule/notes for our [[Weekly Check-In Discussions]], held Thursdays at 1:30pm EDT (13:30 GMT-4) 
-
- * For information about the OTP Workshop held in Portland, OR on July 13-15, 2011, see [[2011 OTP Workshop]]
-
 
 ## Status
 
-[[OpenTripPlanner|About]] is presently at **version 0.9**. (see [[changelog]])
+[[OpenTripPlanner|About]] is presently at **version 0.11.0**. (see [[changelog]])
 
 The software currently:
 
@@ -32,7 +28,7 @@ The software currently:
  * Exposes a RESTful API (XML and JSON), which other apps or front-ends can build on
  * Supports [[GTFS-Realtime]] for service changes and alerts
  * Supports [[Bike rental]] 
- * Has experimental support for [[Raptor]]
+ * Supports one-to-many and many-to-many searches for planning, alternatives analysis, and accessibility research purposes.
 
 See the [Milestones](https://github.com/openplans/OpenTripPlanner/issues/milestones) page for more information on what's next.  
 
@@ -89,6 +85,7 @@ To create a local copy of the repository, use the following command:
  * [[Translation]] on making OpenTripPlanner speak your local language.
  * [[Libraries]] notes on libraries OTP depends on.
  * Here is the [OTP logo](Home/otp_logo.svg) in vector (SVG) format.
+ * See schedule/notes for our [[Weekly Check-In Discussions]], held Thursdays at 12:30pm EDT (GMT-4).
 
 ## Contact Info
 
@@ -107,6 +104,7 @@ File bug reports via the Github [issue tracker](https://github.com/openplans/Ope
  * [Frequently asked questions (FAQ)](https://github.com/openplans/OpenTripPlanner/wiki/FrequentlyAskedQuestions) (what is a trip planner?  who's behind this?)
  * [Phase One project plan](https://github.com/openplans/OpenTripPlanner/wiki/ProjectPlan)
  * [Kick-off workshop](https://github.com/openplans/OpenTripPlanner/wiki/kick-off-workshop) (notes from the workshop that launched this project)
+ * For information about the OTP Workshop held in Portland, OR on July 13-15, 2011, see [[2011 OTP Workshop]]
 
 
 ## Background
