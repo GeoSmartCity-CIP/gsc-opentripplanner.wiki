@@ -8,7 +8,7 @@ This is the most up-to-date branch where all new development occurs and is the b
 For detailed paths of specific resources under these base paths, see the API docs at [[http://docs.opentripplanner.org/apidoc/master/]]
 
 ## Version 0.11 (branch 0.11.x)
-This is the maintenance branch for release opentripplanner-0.11.0 from 24 March 2014. It is a multi-module Maven project and has several submodules which are described in the README.md in the root. It has already shifted toward the 1.0 API in that router IDs are systematically included in the API URLs (the router ID of "default" is still accepted) and the GTFS index is in the midst of an overhaul to 
+This is the maintenance branch for release opentripplanner-0.11.0 from 24 March 2014. It is a multi-module Maven project and has several submodules which are described in the README.md in the root. It has already shifted toward the 1.0 API in that router IDs are systematically included in the API URLs (the router ID of "default" is still accepted) and the GTFS index is in the midst of an overhaul to give it a more coherent hierarchical structure. 
 
 #### Standalone deployment 
 Running `otp-core/target/otp.jar` (which contains all dependencies) you will find:
