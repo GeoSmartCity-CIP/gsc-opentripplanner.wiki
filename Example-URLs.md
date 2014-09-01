@@ -1,28 +1,31 @@
 ## Version 1.0-SNAPSHOT (branch master)
-- Standalone JAR JS webapp path [http://localhost:8080/]
-- Standalone JAR API base path [http://localhost:8080/otp/]
-- Standalone JAR trip planner [http://localhost:8080/otp/routers/default/plan?...]
-- GTFS index (stops, trips, routes, etc.) [http://localhost:8080/otp/routers/default/index/stops/] 
-- Servlet container base path: *servlet WAR not yet implemented*
-- API docs [http://docs.opentripplanner.org/apidoc/master/]
+This is the most up-to-date branch where all new development occurs and is the basis for our upcoming 1.0 release of OTP. It does not currently support WAR deployment, only its built-in HTTP layer which is the same one used in the Glassfish application server. Running `target/otp.jar` with the `--server` option (use `--help` for a list of available options) resources will be available at the following URLs:
+- The JS map-based trip planner is at [[http://localhost:8080/]]
+- The OTP API base path is [[http://localhost:8080/otp/]]
+- The trip planning endpoint is at [[http://localhost:8080/otp/routers/default/plan?...]]
+- The GTFS index (stops, trips, routes, etc.) is at [[http://localhost:8080/otp/routers/default/index/routes/]]
+
+For detailed paths of specific resources under these base paths, see the API docs at [[http://docs.opentripplanner.org/apidoc/master/]]
 
 ## Version 0.11 (branch 0.11.x)
-This is the maintenance branch for release opentripplanner-0.11.0 from 24 March 2014. It is a multi-module Maven project and has several submodules which are described in the README.md in the root.
+This is the maintenance branch for release opentripplanner-0.11.0 from 24 March 2014. It is a multi-module Maven project and has several submodules which are described in the README.md in the root. It has already shifted somewhat toward the 1.0 API in that router IDs are systematically included in the API URLs, though the router ID of "default" is still accepted.
 
-### Standalone deployment (running `otp-core/target/otp.jar` which contains all dependencies)
-- Standalone JAR base path [http://localhost:8080/otp/]
-- Standalone JAR trip planner [http://localhost:8080/otp/routers/default/plan?...]
-- Standalone JAR GTFS index (agencies, stops, etc.) [http://localhost:8080/otp/routers/default/transit/agencyIds]
+#### Standalone deployment 
+Running `otp-core/target/otp.jar` (which contains all dependencies) you will find:
+- API base path [[http://localhost:8080/otp/]]
+- Trip planner endpoint [[http://localhost:8080/otp/routers/default/plan?...]]
+- The GTFS index (agencies, stops, etc.) [[http://localhost:8080/otp/routers/default/transit/agencyIds]]
 
-### Servlet container deployment 
-Deploy `otp-core/target/otp.war` (the core API server, including dependencies) and usually `otp-leaflet-client/target/otp-leaflet-client.war` (the Javascript map-based trip planning UI) to a Java application server such as Tomcat.
+#### Servlet container deployment 
+Deploy `otp-core/target/otp.war` (the core API server, including dependencies) and typically `otp-leaflet-client/target/otp-leaflet-client.war` (the Javascript map-based trip planning UI) to a Java application server such as Tomcat.
 
-- Servlet container base path [http://localhost:8080/opentripplanner-api-webapp/ws/]
+- API base path is [[http://localhost:8080/opentripplanner-api-webapp/ws/]]
+- The GTFS index (agencies, stops, etc.) [[http://localhost:8080/opentripplanner-api-webapp/ws/routers/default/transit/agencyIds]]
+- 
 
-- API docs [http://docs.opentripplanner.org/apidoc/0.11.0/]
+For detailed paths of specific resources under these base paths, see the API docs at [[http://docs.opentripplanner.org/apidoc/0.11.0/]]
 
 
 ## Version 0.10 (tag opentripplanner-0.10.0 or branch 0.10.x)
-- Base path [http://localhost:8080/opentripplanner-api-webapp/ws/]
-- API docs [http://docs.opentripplanner.org/apidoc/0.10.0/]
-
+- Base path [[http://localhost:8080/opentripplanner-api-webapp/ws/]]
+- API docs [[http://docs.opentripplanner.org/apidoc/0.10.0/]]
