@@ -12,3 +12,5 @@ Specific information is available for each of the above-mentioned IDEs:
 ## Working on older versions of OTP
 
 Older versions of OTP (the 0.11.x and 0.10.x branches) require significantly more plugins and configuration than the master branch. We encourage you to carry out development on the current master branch since we don't always have time to rebase bugfixes and patches between versions, and master will become our next relase. If for some reason you need to work with an older version, you will need to install a Lombok IDE plugin, import a multi-module Maven project, and possibly build OTP into a WAR package that is deployed to a Java application server.
+
+There are also differences in the OpenTripPlanner web service URLs from one version to another. For more information, see [[Version-Notes]].
