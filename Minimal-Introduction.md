@@ -1,12 +1,12 @@
 # Minimal Introduction to OTP
 
-Here's how to get a standalone instance of OTP running.
+Here's how to get an instance of OTP up and running quickly. In this tutorial you'll be using the "master" branch of OTP, the one on which most active development occurs.
 
 Some things you'll need:
-* A Linux or Mac machine with over 1GB memory.
+* A Linux or Mac machine with over 1GB memory. OTP should work on any platform with Java, but the filenames and commands in this page use UNIX-like conventions.
 * A number of supporting software packages, including:
- * git
- * maven2
+ * git (a version control system)
+ * maven2 (a build system)
 
 #### Get OTP
 
@@ -31,9 +31,9 @@ First, download a GTFS from your favorite city. Here's the GTFS for Portland's T
     $ cd pdx
     $ wget "http://developer.trimet.org/schedule/gtfs.zip" -O trimet.gtfs.zip
 
-Then, get a subset of OpenStreetMap data corresponding to the same area. There are many ways to get OSM data. One convenient way is a collection of [metro extracts](http://metro.teczno.com/) compiled by Michal Migurski.
+Then, get a subset of OpenStreetMap data corresponding to the same area. There are many ways to get OSM data. One convenient way is a collection of "metro extracts" originally compiled by Michal Migurski and now maintained by Mapzen at [[https://mapzen.com/metro-extracts/]]. You'll want to get map data in the OSM PBF format, which is much more compact and faster to load than the older XML format.
 
-    $ wget http://osm-extracted-metros.s3.amazonaws.com/portland.osm.pbf
+    $ wget https://s3.amazonaws.com/metro-extracts.mapzen.com/portland.osm.pbf
 
 Build the graph
   
