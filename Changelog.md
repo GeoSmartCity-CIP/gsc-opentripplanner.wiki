@@ -1,3 +1,23 @@
+## 1.0.0 (still under development on master branch)
+Completed work:
+- Complete removal of Spring
+- CORS replaces JSONP
+- Pointset classes for dealing with one-to-many calculations and accessibility calculations
+- "Profile routing" which enumerates reasonable route combinations over a time range rather than exact itineraries
+- Single-module Maven build (complete elimination of submodules)
+- Alternate Gradle build script
+- full internationalization of the map-based web client
+- basic Lucene-based built-in geocoder
+
+## 0.11.0 (release 24 March 2014) 
+- Built-in HTTP server layer, making it possible to distribute OTP as a standalone JAR
+- "Long-distance" mode for large graphs, including bidirectional goal direction heuristic.
+- Simplified Maven project structure with less submodules
+- GTFS-RT trip update support, including streaming incremental data, which directly affects route optimization
+
+## 0.10.0 (release 18 March 2014)
+This release was made to consolidate all the development that had occurred with a 0.9.x-SNAPSHOT Maven version. The changes were very significant and it was not appropriate to tag them as a minor bugfix release after the 0.9 tag. Though this release was performed at the same time as 0.11.0, it represents a much earlier stage in the development of OTP.
+
 ## 0.7.0 (release, 29 April 2012)
 - Bike rental support (thanks Laurent Grégoire)
 - Realtime bike rental availability feed support
