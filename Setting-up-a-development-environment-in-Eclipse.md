@@ -1,10 +1,8 @@
 ## Eclipse
 
-This text was written using Eclipse "Luna" version 4.4. Eclipse provides packages with various combinations of plugins included for development in various languages and environments. We used to recommend getting the Java EE package of Eclipse for OTP development but OTP has become much simpler recently. The "Standard" package now contains everything necessary to work on the `master` branch.
+Eclipse is a very widely used open source IDE for development in Java and other languages. This text was written using Eclipse "Luna" version 4.4. Eclipse provides packages with various combinations of plugins included for development in various languages and environments. We used to recommend getting the Java EE package of Eclipse for OTP development but OTP has become much simpler recently. The "Standard" package now contains everything necessary to work on the `master` branch.
 
-My first impression on trying this new release of Eclipse after several months working with IntelliJ IDEA is that Eclipse is still awkward, slow, and crash-prone. Within minutes of installing Luna it had crashed three times and locked up badly enough that I had to kill its JVM. There were also severe menu rendering problems, which to be fair might be caused by my OS rather than Eclipse itself. It still seems to suffer from things that plague the Java platform as a whole: obscure marketing-driven naming and packaging, exaggerated complexity, and gratuitous abstraction and automation. I have seen it characterized as a "meta IDE framework factory". Anyway, should you choose to use it the instructions below should help. Just remain calm when you see error messages like the one below.
-
-![](http://i.imgur.com/Cel4Ujn.png)
+My first impression on trying this new release of Eclipse after several months working with IntelliJ IDEA is that Eclipse is still awkward and crash-prone. Within minutes of installing Luna it had crashed three times and locked up badly enough that I had to kill its JVM. There were also severe menu rendering problems, which to be fair might be caused by my OS rather than Eclipse itself.
 
 Eclipse can be downloaded from [[https://www.eclipse.org/downloads/]]. Once you have extracted the package, you can run the `eclipse` binary in the root of the distribution. When you first start Eclipse or update any components, a maximized "Welcome" tab will appear obscuring the entire interface. Close this tab to gain access to the UI.
 
