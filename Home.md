@@ -113,21 +113,7 @@ In November of 2013, OpenTripPlanner became the thirty-first member project of t
 
 ## Financial Support
 
-OpenTripPlanner is a member project of Software Freedom Conservancy, a 501(c)(3) organization incorporated in New York, and donations made to it are fully tax-deductible to the extent permitted by law.
-
-### Donate via Paypal (including Visa, Mastercard, AMEX or ACH)
-<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
-<input type="hidden" name="cmd" value="_s-xclick">
-<input type="hidden" name="hosted_button_id" value="AVPYMNLYATCZG">
-<input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif" border="0" name="submit" alt="PayPal - The safer, easier way to pay online!">
-<img alt="" border="0" src="https://www.paypalobjects.com/en_US/i/scr/pixel.gif" width="1" height="1">
-</form>
-
-### Donate by wire transfer
-Donations are accepted by wire transfer. Please contact <accounting@sfconservancy.org> for wire transfer instructions. Please be sure to note in the email what country the wire transfer will initiate from and what currency it will be in.
-
-### Donate by paper check
-Send paper check donations, drawn in USD, to:
+OpenTripPlanner is a member project of Software Freedom Conservancy, a 501(c)(3) organization incorporated in New York, and donations made to it are fully tax-deductible to the extent permitted by law. Donations can be made by credit card, wire transfer or paper check. Please contact <accounting@sfconservancy.org> for wire transfer instructions. Please be sure to note in the email what country the wire transfer will initiate from and what currency it will be in. Send paper check donations, drawn in USD and payable to Software Freedom Conservancy, Inc., to:
 
 ```
 Software Freedom Conservancy, Inc.
@@ -135,5 +121,4 @@ Software Freedom Conservancy, Inc.
 Brooklyn, NY 11201-3548 USA
 ```
 
-Checks should be payable to Software Freedom Conservancy, Inc.
 Please indicate "directed donation: OpenTripPlanner" in the memo field of the check.
