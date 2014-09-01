@@ -64,6 +64,7 @@ You could also do:
 
 in order to run on port 9090 and load the graph for routerId 'mexico'. You can also specify the base directory for graphs with -g. As we continue to work on standalone mode, it should continue to function in the same way but just be enriched with more command line options. Try the `--help` option for a full list of command line parameters.
 
-#### Advanced graph building
+#### Next Steps
 
-See the [5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes) for instructions on advanced graph-building techniques (carshare, bikeshare, elevation &c)...
+We need pages on advanced graph building topics (carshare, bikeshare, elevation &c) in standalone OTP.
+The existing [5 minute detailed dive-in](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes) covers advanced graph-building techniques but using the older Spring XML-configured graph builder that no longer exists in the master branch.
