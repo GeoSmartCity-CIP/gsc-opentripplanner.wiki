@@ -20,7 +20,9 @@ Alternatively, if you prefer to use command-line Git tools you can manually clon
 
 ## Running OTP
 
-As in other IDEs, you need to set up "run configurations" to start up a Java program. By default these are available in the `Run -> Edit configurations` dialog, which is also available in the dropdown menu just to the right of the Make Project button (the downward green arrow with some ones and zeros in the top right of the IDEA window). Click the green plus sign to add a new Application configuration. You'll probably want at least two configurations to start: one to build a graph and one to start a server. In both cases your main class will be org.opentripplanner.standalone.OTPMain, and you may want to specify VM options to increase the JVM heap size (e.g. `-Xmx4G` to increase the limit to 4GB). Only the "Program arguments" will be different for building and serving a graph (see X Y Z). 
+As in other IDEs, you need to set up "run configurations" to start up a Java program. By default these are available in the `Run -> Edit configurations` dialog, which is also available in the dropdown menu just to the right of the Make Project button (the downward green arrow with some ones and zeros in the top right of the IDEA window). Click the green plus sign to add a new Application configuration. You'll probably want at least two configurations to start: one to build a graph and one to start a server. In both cases your main class will be org.opentripplanner.standalone.OTPMain, and you may want to specify VM options to increase the JVM heap size (e.g. `-Xmx4G` to increase the limit to 4GB). Only the "Program arguments" will be different for building and serving a graph (see "Standalone Graph Build" [article to be completed]). 
+
+Once run configurations are defined, you can select them in the dropdown menu and launch them in either normal or debug mode using the right-facing triangular "play" button or the bug icon next to it, respectively.
 
 ## Debugging
 
