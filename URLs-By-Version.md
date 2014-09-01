@@ -26,7 +26,7 @@ For detailed paths of specific resources under these base paths, see the API doc
 
 
 ## Version 0.10 (branch 0.10.x)
-This is the maintenance branch for release opentripplanner-0.10.0, which contains very few updates since early 2013. It uses a version of the API that is fast disappearing, and exists mainly for those who wish to avoid changing interfaces in long-standing deployments (e.g. router IDs are provided as query parameters). We recommend against using this branch if you are new to OTP.
+This is the maintenance branch for release opentripplanner-0.10.0, which contains very few updates since early 2013. It uses a version of the API that is fast disappearing, and exists mainly for those who wish to avoid changing interfaces in long-standing deployments (e.g. router IDs are provided as query parameters). It only allows deployment to a servlet container and does not contain its own HTTP layer. We recommend against using this branch if you are new to OTP.
 
 - API base path [[http://localhost:8080/opentripplanner-api-webapp/ws/]]
 - GTFS index base path [[http://localhost:8080/opentripplanner-api-webapp/ws/transit/]]
