@@ -19,6 +19,11 @@ The following OTP-based services are presented as production-quality deployments
 * [**Tel Aviv, Israel**](http://www.tranzmate.co.il) from TranzMate.
 * [**Poznań, Poland**](http://poznan.iplaner.pl) from iPlaner.
 
+## OTP Clients 
+OTP uses a client-server architecture, so any number of web or mobile clients can talk to it:
+* [OTP Android](https://play.google.com/store/apps/details?id=edu.usf.cutr.opentripplanner.android) by Vreixo González and CUTR-USF. Can find itineraries on many different OTP servers via a service discovery mechanism. Began as a Google Summer of Code project.
+* The **Rennes, France** STAR network provides an OTP client for [iOS](https://itunes.apple.com/us/app/starbusmetro/id899970416?mt=8), [Android](https://play.google.com/store/apps/details?id=com.bookbeo.starbusmetro), Windows Phone et Web.
+
 ## Prototypes, technical previews, and demos
 
 The following OTP-based services are demonstrations or prototypes. Caveats/disclaimers may apply regarding their use for actual on-the-ground trip planning; consult individual sites for details.
@@ -28,7 +33,6 @@ The following OTP-based services are demonstrations or prototypes. Caveats/discl
 * [**Tampa, Florida, USA**: University of South Florida's (USF) Center for Urban Transportation Research (CUTR) demo](http://opentripplanner.usf.edu/)
   - Implemented as part of a [research project](http://www.locationaware.usf.edu/ongoing-research/open-transit-data/) under the Florida Department of Transportation and National Center for Transit Research
   - [Enabling Cost-Effective Multimodal Trip Planners through Open Transit Data](http://www.nctr.usf.edu/2011/05/enabling-cost-effective-multimodal-trip-planners-through-open-transit-data-2/)
-  - [Android Application](https://play.google.com/store/apps/details?id=edu.usf.cutr.opentripplanner.android)
 * [**TransportesPúblicos.pt**](http://transportespublicos.pt) Portugal.
 * [**A Coruña, Spain**](http://galadriel.dc.fi.udc.es:8080/opentripplanner-webapp/) University of A Coruña.
 * [**Budapest, Hungary**](http://otp.flaktack.net) by [flaktack](https://github.com/flaktack).
