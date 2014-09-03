@@ -4,6 +4,7 @@ Following are known deployments of OTP in an agency-sponsored production capacit
 
 * [**Portland, Oregon, USA**](http://ride.trimet.org) TriMet Regional Trip Planner, the agency originally behind OpenTripPlanner.
 * [**Valencia, Spain** ](http://www.emtvalencia.es/geoportal/?lang=en_otp) Municipal Transport Company of Valencia S.A.U
+* The **Rennes, France** STAR network provides an OTP client for [iOS](https://itunes.apple.com/us/app/starbusmetro/id899970416?mt=8), [Android](https://play.google.com/store/apps/details?id=com.bookbeo.starbusmetro), Windows Phone et Web.
 * [**Poznań, Poland**](http://ztm.poznan.pl/planer) from Urban Transport Authority of Poznań (ZTM Poznan).
 * [**Lublin, Poland**](http://lublin.iplaner.pl) from ZTM Lublin.
 * [**Adelaide, Australia**](http://jp.adelaidemetro.com.au/opentripplanner-webapp/) the Adelaide Metro Journey Planner.
@@ -19,10 +20,8 @@ The following OTP-based services are presented as production-quality deployments
 * [**Tel Aviv, Israel**](http://www.tranzmate.co.il) from TranzMate.
 * [**Poznań, Poland**](http://poznan.iplaner.pl) from iPlaner.
 
-## OTP Clients 
-OTP uses a client-server architecture, so any number of web or mobile clients can talk to it:
+## Multi-region clients
 * [OTP Android](https://play.google.com/store/apps/details?id=edu.usf.cutr.opentripplanner.android) by Vreixo González and CUTR-USF. Can find itineraries on many different OTP servers via a service discovery mechanism. Began as a Google Summer of Code project.
-* The **Rennes, France** STAR network provides an OTP client for [iOS](https://itunes.apple.com/us/app/starbusmetro/id899970416?mt=8), [Android](https://play.google.com/store/apps/details?id=com.bookbeo.starbusmetro), Windows Phone et Web.
 
 ## Prototypes, technical previews, and demos
 
