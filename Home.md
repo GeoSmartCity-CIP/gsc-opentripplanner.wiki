@@ -52,6 +52,7 @@ The **OTP Analyst Batch Processor** is a command-line tool that handles more com
 
  * [Very basic introduction](Minimal-Introduction)
  * [Advanced introduction](https://github.com/openplans/OpenTripPlanner/wiki/FiveMinutes) *Note that this page does not correspond to the same version of OTP used in the above minimal introduction.* 
+ * [Set up a development environment and write some code](Setting-up-a-development-environment)
  * [Available web app language translations](https://github.com/openplans/OpenTripPlanner/wiki/Translation)
 
 ## Code Repository and Developer Information
