@@ -32,7 +32,7 @@ The software currently:
 
 See the [Milestones](https://github.com/openplans/OpenTripPlanner/issues/milestones) page for more information on what's next.  
 
-See [[PerformanceNYC]] for performance characteristics in a larger metropolitan area with extensive transit coverage.
+See [[NYCPerformance]] for performance characteristics in a larger metropolitan area with extensive transit coverage.
 
 ## Basic OTP Architecture
 
