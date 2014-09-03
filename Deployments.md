@@ -21,7 +21,7 @@ The following OTP-based services are presented as production-quality deployments
 * [**Poznań, Poland**](http://poznan.iplaner.pl) from iPlaner.
 
 ## Multi-region clients
-* [OTP Android](https://play.google.com/store/apps/details?id=edu.usf.cutr.opentripplanner.android) by Vreixo González and CUTR-USF. Can find itineraries on many different OTP servers via a service discovery mechanism. Began as a Google Summer of Code project.
+* [OTP Android](https://play.google.com/store/apps/details?id=edu.usf.cutr.opentripplanner.android) by CUTR-USF and Vreixo González. Can find itineraries on many different OTP servers via a service discovery mechanism.
 
 ## Prototypes, technical previews, and demos
 
