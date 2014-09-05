@@ -6,7 +6,7 @@ Some things you'll need:
 * A Linux or Mac machine with over 1GB memory. OTP should work on any platform with Java, but the filenames and commands in this page use UNIX-like conventions.
 * A number of supporting software packages, including:
  * git (a version control system)
- * maven2 (a build system)
+ * maven (a build system, install version 3 which is now common)
 
 #### Get OTP
 
