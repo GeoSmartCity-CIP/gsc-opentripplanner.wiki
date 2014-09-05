@@ -28,8 +28,6 @@ Unfortunately there is a lot of undocumented code still around. If you come acro
 ## Maintenance branches
 Whenever we tag a release (e.g. opentripplanner-0.11.0) we create an accompanying maintenance branch (in this case, 0.11.x). These maintenance branches will receive only critical bugfixes, and all development of new features will be done on the master branch. While you may choose to use these release tags and maintenance branches as stable snapshots for production systems, any pull requests you submit against them for new features will probably not be merged into the main OTP repository. Given the size of our team, we need to avoid the extra maintenance effort and cognitive load of parallel development paths.
 
-### Line widths
+## Line widths
 This is another arbitrary style issue where consistency matters more than the exact rule chosen. Monitors are wide these days and no one's using lineprinters, but many people find narrow lines easier to read and some people like to keep several files or IDE panes side by side. Therefore, try to limit line widths to 100 characters, but don't hesitate to go a few characters over to improve layout or readability.
 
- 
-###
