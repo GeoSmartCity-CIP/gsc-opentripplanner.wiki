@@ -1,9 +1,5 @@
 # Five Minute Deep-Dive into OTP
 
-If you haven't already, please see the [2 minute introduction](https://github.com/openplans/OpenTripPlanner/wiki/TwoMinutes) to running OTP (with Portland & TriMet data).
-
-
-
 The intent of this 5 minute lesson is for you to build your own Graph.obj, first using the TriMet data...then using a transit agency GTFS file of your choosing.  Going past our 5 minutes, we'll dive into adding elevation data to your graph (which is needed for the nifty street slope chart seen with biking directions).
 
 ***
