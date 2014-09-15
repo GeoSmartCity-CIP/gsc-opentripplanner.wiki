@@ -72,3 +72,7 @@ Exhaustive SPTs: elapsed: {14700, 5216, 4664, 3602, 3689, 3444, 3403, 3338}
 Our best running times in MapDB were about 2.0 seconds, of which 1.0 seconds was spent outside MapDB. So, while creating an exhaustive SPT over the dataset, MapDB spent about 1.0 seconds. We know that accessing every object in MapDB by key "in order" takes about 0.44 seconds, indicating that approximately half the time, 0.56 seconds, is a performance hit resulting from the particular order that the dijkstra algorithm accessed objects in MapDB.
 
 These running times are decent, but if the goal is to achieve routing times across the eastern seaboard in under 1.0 seconds it may not be possible unless the search is pruned to access a small fraction of the vertices in the graph.
+
+## Future Work
+
+It's important to understand how MapDB would work in a truly memory constrained scenario, where the operating system is not able to completely cache the underlying database file. On a OS X laptop with 8gb memory, this experiment was never truly memory constrained; never went into a swap. 
