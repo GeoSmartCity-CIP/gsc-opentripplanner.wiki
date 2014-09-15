@@ -75,4 +75,4 @@ These running times are decent, but if the goal is to achieve routing times acro
 
 ## Future Work
 
-It's important to understand how MapDB would work in a truly memory constrained scenario, where the operating system is not able to completely cache the underlying database file. On a OS X laptop with 8gb memory, this experiment was never truly memory constrained; never went into a swap. We'd need to set up an actual test along those lines.
+It's important to understand how MapDB would work in a truly memory constrained scenario, where the operating system is not able to completely cache the underlying database file. On a OS X laptop with 8gb memory, this experiment was never truly memory constrained; never went into a swap. We'd need to set up an actual test if we want to know the performance characteristics of MapDB in a memory constrained environment.
