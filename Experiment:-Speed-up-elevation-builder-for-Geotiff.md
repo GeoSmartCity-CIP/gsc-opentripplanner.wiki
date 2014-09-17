@@ -1,3 +1,5 @@
+Based on issue: [#1523](https://github.com/opentripplanner/OpenTripPlanner/issues/1523)
+
 I didn't test this on master, because I don't know how to read geotiff elevation data with master branch.
 
 I got elevation data from EU in geotiff format. File has 6.5 G for whole country. (I could split file for only my wanted city but sometimes you can't do that) And building a graph with it takes almost 3 minutes:
