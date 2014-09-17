@@ -5,3 +5,4 @@ Each of these experiments appears in the OTP Github issue tracker and is tagged 
 * [[Experiment:-Store-all-edges-in-MapDB]]
 * [[Experiment:-Memory-usage-statistics]]
 * [[Experiment:-Compact-LineString-geometry]]
+* [[Experiment:-Hash-Grid-edge-vertices-stations-spatial-index]]
