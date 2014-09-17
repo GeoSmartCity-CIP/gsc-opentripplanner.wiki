@@ -67,6 +67,7 @@ Answers:
 * The overhead of a map vs a static array is almost null: accessing a bin is an array indirection in both cases (using Trove maps and good hashing). The computation on load factor is right, but this should not add a lot of memory in general cases, and allow us to be able to handle sparse street networks (small street regions around far away train stations for example).
 * Also an important point is to get decent performances in case of out-of-bounds queries. With the "wrapped" implementation we get very bad performances for queries out of the covered bounds (it got a lots of false
 positive but still has to expand the query). With the map implementation out of bounds queries return mostly empty lists so are really fast.
+* Most of the memory is taken by the list instances of the bins (number of objects per bin is rather large so the list size is much higher compared to a single pointer). The impact in term of memory of null bins is rather low.
 
 ### On rasterizing
 
