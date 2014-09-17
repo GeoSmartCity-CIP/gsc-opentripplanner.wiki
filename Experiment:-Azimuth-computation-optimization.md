@@ -2,7 +2,7 @@ During profiling of spatial index queries, we realized that a very large percent
 
 The azimuth function from Geotools is an exact one but is really expensive: [see]( https://github.com/geotools/geotools/blob/master/modules/library/referencing/src/main/java/org/geotools/referencing/GeodeticCalculator.java#L974), it use an iterative process to get the result.
 
-We replaced it with an [appromixated version](https://github.com/laurentg/OpenTripPlanner-plannerstack/commit/7279ea465939958cb01e40e7bc8490d0e6e6083d), using a simpler and faster Math.atan2() on an equirectangular projection.
+We replaced it with an [approximated version](https://github.com/laurentg/OpenTripPlanner-plannerstack/commit/7279ea465939958cb01e40e7bc8490d0e6e6083d), using a simpler and faster Math.atan2() on an equirectangular projection.
 
 In term of performances, the new approximated version is more than 10 times faster than the exact one:
 
