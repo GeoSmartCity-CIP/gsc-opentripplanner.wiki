@@ -7,3 +7,6 @@ Each of these experiments appears in the OTP Github issue tracker and is tagged 
 * [[Experiment:-Compact-LineString-geometry]]
 * [[Experiment:-Hash-Grid-(edge-vertices-stations)-spatial-index]]
 * [[Experiment:-Azimuth-computation-optimization]]
+* [[Experiment:-Store-elevation-edges-in-MapDB]]
+* [[Experiment:-Speed-up-elevation-builder-for-Geotiff]] (useless for USA)
+* [[Experiment:-Use-fast-serialization-library-for-serializing-graph]]
