@@ -9,7 +9,7 @@
 
 We are trying a new implementation based on an optimized HashMap for long (Trove library) to store sparse bins, with a class implementing SpatialIndex interface. The advantage is to optimize memory use and remove all collisions to the wrapped (original hash grid) version.
 
-### Performances vs fastest R-tree
+### Performances vs R-tree
                          Full    10k Queries  10k Out-of-bounds
     (ms)                  indexing   edges vertx    edges vertx
     STRtree    -------------------------------------------------
