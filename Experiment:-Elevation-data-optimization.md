@@ -12,6 +12,8 @@ the segment) to more bounded and somehow simpler unit-length factors (or for ene
 
 ## Experiment results
 
+### With elevation data
+
 Some results on a graph covering a 1x1 degree square (111km x ~80km), street data only:
 
          Graph size            Class size
@@ -27,10 +29,22 @@ Some results on a graph covering a 1x1 degree square (111km x ~80km), street dat
 * B - compact elevation profile, var-len int packing, float bike safety
 * C - B + float elevation factors (slope work, slope speed, max slope).
 
+Note: we take as a base value for the various factors the "flattened" length (the projected length on the XY plane, not the effective one taking into account slope). But the effective result is the same in both case anyway.
+
+### Without elevation data
+
+Gain using a "flat profile" shared singleton instance:
+
+                  Graph (mem)  Gain
+    Original       156768000
+    Singleton      145567000     7%
+
+Note: the gain is 11% relative to the geometry-optimized version.
+
+### Boolean bit field
+
 Taking into account memory alignment rounding (8 bytes alignment), we did not reduce the plain street edge object size by replacing booleans by bit fields (88 bytes for the two versions). But we "potentially save
 in the long term" 5 bytes for every 353894 objects, that is 1769470 bytes, ie 0.4% of total memory (or 0.98% of a geometry-optimized graph size w/o elevation data). The change is rather simple and harmless so even if the gain is not that important we can keep it.
-
-Note: we take as a base value for the various factors the "flattened" length (the projected length on the XY plane, not the effective one taking into account slope). But the effective result is the same in both case anyway.
 
 ## Potential future improvements
 
