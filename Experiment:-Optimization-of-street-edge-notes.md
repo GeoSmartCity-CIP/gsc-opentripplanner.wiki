@@ -29,3 +29,9 @@ all states.
 help reduce code complexity and allow for more flexible note handling.
 - I18n now works for all notes, not only wheelchair notes.
 - Notes and matchers are interned, to reduce memory usage. Most of the notes are identical (toll roads, unpaved surface, mud, etc...) and matchers too (wheelchair matcher, bicycle matcher...)
+
+## Possible improvements
+
+As suggested by @JordenVerwer we could remove all synchronization issues on the edge->note index by splitting the note indexing in two:
+* A static only note index, for static edges built at graph compilation time, thus not needing synchronization (read-only index)
+* A temporary note index, either in the RoutingContext or in the PartialPlainStreetEdge, for temporary edges. This is local and visible only to a single client request context / thread so no synchronization are needed.
