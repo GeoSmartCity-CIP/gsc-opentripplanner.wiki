@@ -1,6 +1,8 @@
 I experimented something with graph reduction.
 For tests I used OSM of my country - Slovenia.
 
+This is based on ticket [1505](https://github.com/opentripplanner/OpenTripPlanner/issues/1505).
+
 First I removed all street names, because they are only used when
 showing the trip data not during search. This only meant couple of KB.
 Next thing I removed edge geometry data. Graph size was only 53% of
