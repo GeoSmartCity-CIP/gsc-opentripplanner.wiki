@@ -19,6 +19,10 @@ Below memory statistics:
 * B - A + note set removed (external index)
 * C - B + note interning + note i18n
 
+_Note_: Interning gain only 0.13% as there are only few notes on the test graph. If the number of notes increase in the long term the gain can only increase.
+
+_Note_: The removal of note set in state/state data does not appear here (memory usage are for static graph without request). The gain in term of memory on state is hard to profile as it depends on both the number of concurrent requests and the average search space in number of states. For large heavy-loaded graphs this gain may be not negligible however (2 pointers removed from the state data).
+
 ## Implementation details
 
 Some comments on implementation:
