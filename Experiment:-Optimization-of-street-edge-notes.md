@@ -1,0 +1,31 @@
+Some results for ticket [#1529](https://github.com/opentripplanner/OpenTripPlanner/issues/1529), on suppressing notes / wheelchair notes sets in street edges.
+
+## Results
+
+The graph memory size reduction is about 13%. Below memory statistics for all versions (including earlier elevation profile optimization):
+
+         Graph size            Class size
+             (mem)     (disk)  EPS   PSE   Gain (mem)
+    ----------------------------------------------------
+    A    304946000  119786150  32    88    --
+    B    265267000   91458168  32    80    13%
+    C    264909000   91349425  32    80    0.13%
+    ----------------------------------------------------
+    (Number of PlainStreetEdge objects: 353894)
+
+* A - original version (with elevation profile optimizations)
+* B - A + note set removed (external index)
+* C - B + note interning + note i18n
+
+## Implementation details
+
+Some comments on implementation:
+- We use a StreetNoteService to take care of the edge->notes index. When adding / removing an edge we need to go through this service to handle the changes (splitting edges, removing temporary edges...)
+- The state data do not contain the set of notes applicable to the step anymore. This help reduce memory usage and speed during route planning (this change reduce the number of state data cloning, as there was two
+clones for each edge transition with notes).
+- The notes are attached to the final itinerary only later on, in PlanGenerator, with the help of the StreetNoteService. The note index is only scanned for the final itinerary plan for a few edges, and not for
+all states.
+- Each note is attached to a "NoteMatcher" to specify if the note apply for a specific state/edge pair. This change allow the merge of all notes ("toll", "wheelchair", normal notes) in a consistent manner. This also
+help reduce code complexity and allow for more flexible note handling.
+- I18n now works for all notes, not only wheelchair notes.
+- Notes and matchers are interned, to reduce memory usage. Most of the notes are identical (toll roads, unpaved surface, mud, etc...) and matchers too (wheelchair matcher, bicycle matcher...)
