@@ -18,6 +18,8 @@ _Note: this wiki is targeted primarily at the OTP development community. For gen
 
 [[OpenTripPlanner|About]] is presently at **version 0.11.0**. (see [[changelog]])
 
+[![Build Status](http://ci.opentripplanner.org/buildStatus/icon?job=OpenTripPlanner)](http://ci.opentripplanner.org/job/OpenTripPlanner/)
+
 The software currently:
 
  * Plans multi-modal walking, wheelchair, biking and transit trips
