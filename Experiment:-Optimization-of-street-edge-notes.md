@@ -2,7 +2,9 @@ Some results for ticket [#1529](https://github.com/opentripplanner/OpenTripPlann
 
 ## Results
 
-The graph memory size reduction is about 13%. Below memory statistics for all versions (including earlier elevation profile optimization):
+The graph memory size reduction is about 13%.
+
+Below memory statistics:
 
          Graph size            Class size
              (mem)     (disk)  EPS   PSE   Gain (mem)
