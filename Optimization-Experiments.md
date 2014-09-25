@@ -11,3 +11,4 @@ Each of these experiments appears in the OTP Github issue tracker and is tagged 
 * [[Experiment:-Speed-up-elevation-builder-for-Geotiff]] (useless for USA)
 * [[Experiment:-Use-fast-serialization-library-for-serializing-graph]]
 * [[Experiment:-Elevation-data-optimization]]
+* [[Experiment:-Optimization-of-street-edge-notes]]
