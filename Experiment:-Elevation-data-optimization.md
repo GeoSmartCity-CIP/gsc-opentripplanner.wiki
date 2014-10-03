@@ -9,6 +9,7 @@ the segment) to more bounded and somehow simpler unit-length factors (or for ene
 - Extract the bike safety factor from the elevation profile data to the street edge.
 - Those two latter changes allow us to use a "flat elevation profile" singleton instance for the case where no elevation is needed, greatly reducing memory usage.
 - Compact the elevation profile exact data (which is not needed during path computation) using delta coding (which fits well with the type of data: arc-length curve starting from 0 and elevation), fixed float values and variable-length int coding (following the same method as for geometry).
+- Invert the EdgeWithElevation <- StreetEdge relationship to StreetEdge <- StreetWithElevationEdge, to remove the elevation profile pointer when it's not needed.
 
 ## Experiment results
 
@@ -40,6 +41,19 @@ Gain using a "flat profile" shared singleton instance:
     Singleton      145567000     7%
 
 Note: the gain is 11% relative to the geometry-optimized version.
+
+### Removal of the pointer when not needed
+
+The changes in this modifications:
+
+- Create a StreetWithElevationEdge, extending StreetEdge, storing elevationProfileSegment pointer
+- We use the StreetEdgeFactory for OSM builder and ShapeFileBuilder, removing any OSM specific-stuff (label removal helped in this)
+- Old classes deriving from StreetEdge are deriving now from StreetWithElevationEdge (PartialStreetEdge, AreaEdge)
+- Rework a bit the various interfaces, removing carSpeed as constructor argument (we have a single constructor now, if one want to specify carSpeed there is a setter for this)
+
+The only drawback with this optimization is that due to 8 bytes rounding of object size by the JVM, the StreetEdge object size goes down from 64 bytes to... 64 bytes. But in the "long term" we will shave off 4 bytes from every object, so it's an estimated 3% size improvement when no elevation data is needed.
+
+_Note_: Now when building a graph we need to know beforehand if we want to have elevation data or not, as OSM/Shapefile builders need to have the properly configured edge factory.
 
 ### Boolean bit field
 
