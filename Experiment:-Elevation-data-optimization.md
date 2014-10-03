@@ -42,7 +42,7 @@ Gain using a "flat profile" shared singleton instance:
 
 Note: the gain is 11% relative to the geometry-optimized version.
 
-### Removal of the pointer when not needed
+### Removal of elevationProfile pointer
 
 The changes in this modifications:
 
