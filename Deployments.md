@@ -3,7 +3,8 @@
 Following are known deployments of OTP in an agency-sponsored production capacity.
 
 * [**Portland, Oregon, USA**](http://ride.trimet.org) TriMet Regional Trip Planner, the agency originally behind OpenTripPlanner.
-* [**Valencia, Spain** ](http://www.emtvalencia.es/geoportal/?lang=en_otp) Municipal Transport Company of Valencia S.A.U
+* [**Valencia, Spain**](http://www.emtvalencia.es/geoportal/?lang=en_otp) Municipal Transport Company of Valencia S.A.U
+* [**Grenoble, France**](http://www.stationmobile.fr/) from SMTC, Grenoble Alpes métropole, l'État Français, the Rhône-alpes region, the Isère council and the City of Grenoble. 
 * The **Rennes, France** STAR network provides an OTP client for [iOS](https://itunes.apple.com/us/app/starbusmetro/id899970416?mt=8), [Android](https://play.google.com/store/apps/details?id=com.bookbeo.starbusmetro), Windows Phone et Web.
 * [**Poznań, Poland**](http://ztm.poznan.pl/planer) from Urban Transport Authority of Poznań (ZTM Poznan).
 * [**Lublin, Poland**](http://lublin.iplaner.pl) from ZTM Lublin.
