@@ -1,6 +1,6 @@
 ## Version 1.0-SNAPSHOT (branch master)
 This is the most up-to-date branch where all new development occurs and is the basis for our upcoming 1.0 release of OTP. It does not currently support WAR deployment, only its built-in HTTP layer which is the same one used in the Glassfish application server. Running `target/otp.jar` with the `--server` option (use `--help` for a list of available options), resources will be available at the following URLs:
-- The JS map-based trip planner is at [[http://localhost:8080/index.html]] _(index.html is currently mandatory because of a [Grizzly bug](https://github.com/opentripplanner/OpenTripPlanner/issues/1415).)_
+- The JS map-based trip planner is at [[http://localhost:8080/]]
 - The OTP API base path is [[http://localhost:8080/otp/]]
 - The trip planning endpoint is at [[http://localhost:8080/otp/routers/default/plan?...]]
 - The GTFS index (stops, trips, routes, etc.) is at [[http://localhost:8080/otp/routers/default/index/routes/]]
