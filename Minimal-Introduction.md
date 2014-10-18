@@ -12,6 +12,12 @@ Some things you'll need:
 
     $ cd /path/to/projects
     $ git clone git://github.com/opentripplanner/OpenTripPlanner.git
+For normal usage latest stable version is recommended. Curently this is version 0.11
+To get it you need to switch to [0.11.x branch](https://github.com/opentripplanner/OpenTripPlanner/tree/0.11.x):
+
+    $ git checkout 0.11.x
+
+If you want to try new unstable version or you want to help with developing you don't need to do anything, because master is development branch.
 
 #### Build OTP
 
