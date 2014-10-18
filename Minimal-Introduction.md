@@ -18,6 +18,7 @@ To get it you need to switch to [0.11.x branch](https://github.com/opentripplann
     $ git checkout 0.11.x
 
 If you want to try new unstable version or you want to help with developing you don't need to do anything, because master is development branch.
+More information about different versions in [[Version-Notes]].
 
 #### Build OTP
 
