@@ -1,6 +1,6 @@
 # Graph Builder
 
-**Most of these file describes building graph for version [0.10](https://github.com/opentripplanner/OpenTripPlanner/tree/0.10.x) and lower!** Current latest stable version is [0.11](https://github.com/opentripplanner/OpenTripPlanner/tree/0.11.x). Most up to date introduction to building graph is [[Minimal-Introduction]].
+**Most of these file describes building graph for version [0.10](https://github.com/opentripplanner/OpenTripPlanner/tree/0.10.x) and lower!** Current latest stable version is [0.11](https://github.com/opentripplanner/OpenTripPlanner/tree/0.11.x). Most up to date introduction to building graph is [[Minimal-Introduction]]. More information about different versions in [[Version-Notes]].
 
 Trip planning operates on an object called a graph, which specifies all of the locations in your region, and how to get from one to another.  The GraphBuilder is a command line tool for configuring and building the trip planner graph and any other artifacts necessary for trip planning.  The tool is controlled by an XML configuration file that describes what features will be included in the graph and where the graph will be saved.
 
