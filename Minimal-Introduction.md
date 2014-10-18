@@ -41,10 +41,17 @@ Then, get a subset of OpenStreetMap data corresponding to the same area. There a
 
     $ wget https://s3.amazonaws.com/metro-extracts.mapzen.com/portland.osm.pbf
 
-Build the graph
+Current way to build the graph
   
     $ cd /path/to/projects/OpenTripPlanner
     $ java -Xmx2G -jar target/otp.jar --build /path/to/downloads/pdx
+
+If you have old GraphBuilder.xml from previous versions or some specific settings that can't be represented yet in otp.jar parameters you can still use old [[GraphBuilder]] like:
+
+```shell
+mvn package -DskipTests
+./build-old /path/to/my/graph-config.xml
+```
 
 #### Run the server
 
