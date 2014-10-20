@@ -46,7 +46,9 @@ Current way to build the graph
   
     $ cd /path/to/projects/OpenTripPlanner
     $ java -Xmx2G -jar target/otp.jar --build /path/to/downloads/pdx
-    $ java -Xmx2G -jar otp-core/target/otp.jar --build /path/to/downloads/pdx (for version 0.11.x)
+
+
+In the version 0.11.x otp.jar is located in otp-core/target/otp.jar 
 
 If you have old GraphBuilder.xml from previous versions or some specific settings that can't be represented yet in otp.jar parameters you can still use old [[GraphBuilder]] like:
 
