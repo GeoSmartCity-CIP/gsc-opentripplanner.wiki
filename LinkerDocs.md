@@ -13,6 +13,60 @@ This new linker implementation should account for and resolve issues. Linking ru
 
 Of course there are all sorts of questionable assumptions in the stop linking code (as detailed in this ticket) and I think a series of small tweaks will not be satisfying -- it really needs a rewrite.
 
+## Short version
+
+### Countries differences
+#### UK:
+>If there is a pier or footpath much closer to a stop than a road, especially the case for trams, ferries and gondola, then the pier or footpath should be routed along rather than trying to snap to the nearest road.
+
+>Many parts of the British tram network does operate away from roads once you get outwith the town centre, where you only have a footpath between the tramstop and the nearby housing etc. Many of the tram stops are marked with the rail platform, including the connectivity to the street, e.g. if there are steps, thus allowing you to ensure that you get the correct routing avoiding steps.
+
+#### USA
+- Aerial tram connected to road instead of platform problem
+- Stops not linking to OSM ways that are highway unclassified
+This appears to be caused by linking the temporary from-vertex directly to the street intersection rather than splitting the street. Disabling that logic in getClosestVertex resolves the problem.
+
+This is caused by some sort of collusion between the path parser, the edge splitting process, and the two alternate endpoint linking methods, and I'm concerned that pushing the pieces into alignment in one place is just pushing them out of alignment someplace else.
+
+The problem is simple: street edges (usually) come in pairs, one for each direction. When those are split for linking to a transit stop during graph building, you get two splitter vertices (which are actually of type IntersectionVertex), one on the edge for each direction.
+
+When creating a temporary endpoint, before splitting the street temporarily we first check if there are intersections or transit stops nearby that we can connect to directly. If there is one or more IntersectionVertex nearby, we link to the closest one. **The problem arises when that closest vertex is a splitter vertex along a road rather than the intersection of two roads: we are linking to one side of the road and not the other.**
+
+One solution would be to link to every intersection vertex within a certain radius rather than a single vertex, and keep that radius small.
+
+#### Netherlands
+- Problem with linking on platform [160349080 Netherlands](http://www.openstreetmap.org/way/160349080)
+The reason it's not snapping to the stairs, footway, or cyclepath is more complicated. We recently made a change to try to avoid snapping to paths inside rooftop parks or other areas that are mostly disconnected from the rest of the system. The change was to only snap bus stops to platforms and streets which allow cars. This was at @kpwebb's suggestion.
+
+If you add public_transport=platform to the footway, the bus stop will snap to there.
+
+For the arrival, I agree that we should not snap bus stops to railway=platform. But if I change that, we'll still have Stationsplein (82770403) nearby, and we will snap to that instead. Instead, I think you should make 33814910 and the rest of the bus terminal public_transport=platform and remove access=no.
+
+**Problem is platform isn't tagged as highway=something**
+
+In the Netherland's there is a very conventional pattern where there are two cycleways along a non-cycleable road, where the busstops are put between the road and the cycleways. You're only allowed to leave the busstop via the cyclepaths. In some cases there is a semi-legal cross necessary to reach the busstop if there is only a cycleway on one side.
+
+Also there is a pattern of non-foot/non-cycle reserved busroutes (such as Zuidtangent) where the only thing reaching the busstops is a cyclepath or footpath.
+
+#### Slovenia 
+Bus stops should be linked to:
+- public station platform
+- walking paths next to them
+- or serviceways which are only for psv (Used in stations where buses turn)
+- streets
+
+Train stops should be linked to:
+- railway platform
+
+There is no other Public transit system
+
+### Other changes
+
+- Add GTFS pathways support
+Currently when starting a journey above a tunnel, the linker sometimes snap the starting position to it.
+
+If only it were so easy. Stations are often in tunnels, and GTFS data doesn't tell us which OSM level the station is at. If we create a preference for snapping to surface streets, in places like http://www.openstreetmap.org/node/40532724#map=19/45.51062/-122.71650 the GTFS stop would be connected to the surface walking paths instead of the underground platforms. One solution here is to make the OSM data more clear by adding a way for the transit platform and connecting it to the proper street/sidewalk. OTP has a strong preference for connecting transit stops to ways tagged as transit platforms.
+
 
 ## Problems with linking stops
 [Stops should snap to piers and footpaths when no road nearby #921](https://github.com/opentripplanner/OpenTripPlanner/issues/921)
