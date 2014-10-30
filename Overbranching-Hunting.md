@@ -40,8 +40,6 @@ Click on any of the entries in this list and the relevant route will appear on t
 
 Note on in a pane on the right is a list of "path states". If you click on any of the path states it will highlight the edge that leads to that path state on the map. 
 
-![](https://raw.githubusercontent.com/wiki/opentripplanner/OpenTripPlanner/visualizer/009.png)
-
 Also if you click on one of the path state list items, and then use tab navigation on the righthand pane to move to the "metadata" tab you can see a dump of all information about that state.
 
 The vertex I selected on the map happens to have ten different SPT states, each with a its own path leading back to the origin. It's common for many of the states to have essentially identical paths, which is inefficient.
