@@ -20,4 +20,13 @@ After a short animation, you should see something similar to this.
 
 ![](https://raw.githubusercontent.com/wiki/opentripplanner/OpenTripPlanner/visualizer/004.png)
 
-There's a lot going on here, so let's simplify the map a little.
+There's a lot going on here, so let's simplify the map a little. Click on the tab at the top labeled "Prefs". Unselect the checkboxes labeled "show transit", "show highlighted", and "show multistate vertices".
+
+![](https://raw.githubusercontent.com/wiki/opentripplanner/OpenTripPlanner/visualizer/005.png)
+
+Click on the Main tab to go back to the map. Then maybe zoom in a little. It should look like this.
+
+![](https://raw.githubusercontent.com/wiki/opentripplanner/OpenTripPlanner/visualizer/006.png)
+
+This is still pretty cluttered, but it's worth explaining what's going on. This is a visual depiction of the shortest path tree, where the width of each branch shows the total sum of the weight of all states up-branch. Because a vertex can have multiple states, several branches can overlap on a single point on the map. Each branch is colored according to the "height" of the tree branch. The algorithm is sort of complicated but the idea is to give a quick visual indication of where different fanning SPT regions overlie the same area, and it didn't really work out super great.
+
