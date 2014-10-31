@@ -1,5 +1,7 @@
 The intent of this page is to illustrate how to use the OTP visualizer to investigate scenarios that give rise to an inefficient amount of branching during the execution of the route planning algorithm.
 
+## A Quick Tour
+
 First, generate a graph of about medium size. Portland Oregon including Trimet's GTFS is about the right size.
 
 Next, start up the visualizer using a debugger. Eclipse's debugger works great.
@@ -44,6 +46,39 @@ Also if you click on one of the path state list items, and then use tab navigati
 
 The vertex I selected on the map happens to have ten different SPT states, each with a its own path leading back to the origin. It's common for many of the states to have essentially identical paths, which is inefficient.
 
+## Hunting for Overbranching
+
+The basic idea is:
+
+1. Find a place with a lot of similar paths
+1. Find two redundant paths
+1. Identify where they should have merged
+1. Run the debugger to investigate why the paths branched instead of merged.
+
 To style the map according to the number of states at each vertex, go to the Prefs panel and turn on "show multistate vertices". Here's the resulting map.
 
 ![](https://raw.githubusercontent.com/wiki/opentripplanner/OpenTripPlanner/visualizer/010.png)
+
+Large circles represent intersections with lots of codominant states. Click on an intersection with a big circle to see all the paths leading to that vertex listed in the "Paths" list box on the left. Here I've selected a vertex with eight states. The first two states have nearly identical paths, and the final path states have a weight difference of 0.002%.
+
+Next, we want to compare the two paths and identify where they improperly branched. Right click on the first path in the "Paths" window and select "compare" from the context menu.
+
+![](https://raw.githubusercontent.com/wiki/opentripplanner/OpenTripPlanner/visualizer/011.png)
+
+Do the same for the second (nearly identical) path. Then click on the "Diff" tab at the top of the screen. You should see the path diff tab.
+
+The two lists show a list of each state for each path. All the blue-colored list items represent the initial portion of the two paths before they diverge. All red-colored list items represent the portion of the path at the end when the paths have converged onto a string of identical vertices. If you select an item in either list some information will be printed in the box below.
+
+![](https://raw.githubusercontent.com/wiki/opentripplanner/OpenTripPlanner/visualizer/014.png)
+
+Here's where things get fun. Upon clicking the "traverse" button, the traverse method of the backedge of the most recently selected state will be executed. If you click the "dominates" button, MultiShortestPathTree#dominates will be called on the lefthand and righthand selected states. Each button won't initiate any visible behavior, but if you set a breakpoint on either of those functions, you get to see them spring into action with the offending input.
+
+In this arbitrary instance it turns out that s1 has a route sequence subset of s2, any epsilon comparison are waived, and since s1.getElapsedTimeSeconds() is 1 second larger than s2.getElapsedTimeSeconds(), it does not dominate.
+
+![](https://raw.githubusercontent.com/wiki/opentripplanner/OpenTripPlanner/visualizer/015.png)
+
+Likewise s2 does not dominate s1 because s2 has a backedge that is a street with no turn restrictions and it does not have the same backedge as s1. Which for some reason means that s2 cannot dominate s1.
+
+![](https://raw.githubusercontent.com/wiki/opentripplanner/OpenTripPlanner/visualizer/016.png)
+
+Since neither state dominates the other they are codominant and result in a planning branch. Since they are in fact nearly identical, they should not be allowed to produce peer branches of the trip planner.
