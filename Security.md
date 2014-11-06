@@ -28,3 +28,6 @@ You should also be able to fetch any other OTP resources over HTTPS. For example
 
 The other alternative is to place OTP behind a firewall, reverse proxy, etc. which will prevent access to dangerous API methods from untrusted networks, then turn off authentication entirely. This will allow you to sidestep the need for SSL/TLS certificates and authentication, but should be done with caution and careful planning. If you are sure you want to disable authentication, simply add the `--insecure` switch when starting up OTP the Grizzly server.
 
+## CORS
+
+TODO explain this
