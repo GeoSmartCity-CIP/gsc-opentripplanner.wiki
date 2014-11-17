@@ -1,9 +1,26 @@
-## 1.0.0 (still under development on master branch)
-Completed work:
+## 0.12.1 (bugfix release 17 November 2014)
+- Fixed threading problem caused by graph visualization instrumentation (#1611)
+- Fixed 'unconnected areas' infinite loop (#1605) 
+
+## 0.12.0 (release 11 November 2014)
+- Graph building from zipball of data sent over the wire
+- OTP-specific GTFS loader library with error checking and recovery
+- Bike and car park and ride improvements
+- Stable hash codes for stop patterns and trips
+- Bicycle safety and wheelchair access tile generators
+- Newer versions of Grizzly, Jackson, and Enunciate (documentation generation now works)
+- Redesigned HashGrid spatial index
+- Significant reduction in graph size in memory and on disk
+- Improved internationalization
+- Ability to pause and step search in graph visualizer
+- Additional graph visualizer modes for spotting overbranching
+- Movement toward 1.0 web services API
+- Kiss and Ride
 - Complete removal of Spring
+- Complete removal of Lombok
 - CORS replaces JSONP
 - Pointset classes for dealing with one-to-many calculations and accessibility calculations
-- "Profile routing" which enumerates reasonable route combinations over a time range rather than exact itineraries
+- Experimental "Profile routing" which enumerates reasonable route combinations over a time range rather than exact itineraries
 - Single-module Maven build (complete elimination of submodules)
 - Alternate Gradle build script
 - full internationalization of the map-based web client
