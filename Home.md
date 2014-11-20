@@ -16,7 +16,7 @@ _Note: this wiki is targeted primarily at the OTP development community. For gen
 
 ## Status
 
-[[OpenTripPlanner|About]] is presently at **version 0.12.1**. (see [[changelog]])
+[[OpenTripPlanner|About]] is presently at **version 0.12.1**. See the [[changelog]] and the [[version notes|Version-Notes]] to decide which branch or tag you want to work with.
 
 [![Build Status](http://ci.opentripplanner.org/buildStatus/icon?job=OpenTripPlanner)](http://ci.opentripplanner.org/job/OpenTripPlanner/)
 
