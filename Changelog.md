@@ -1,3 +1,11 @@
+## 0.13.0 (release 5 December 2014)
+- Detect apparent errors in GTFS interlining
+- Long distance mode: use a pure weight-based state comparison, and use trip-banning retrying logic to get multiple paths. This compromises correctness somewhat but brings search times back within reason for large regional graphs. Also, we create significantly less SimpleTransfers.
+- Progress on GTFS reading and writing library (not yet used by OTP).
+- Bug fixes for tiny street edges, time zones.
+- Deployment of artifacts to maven.conveyal.com via S3.
+- Handle park and ride lots that have roads running through them, but don't share nodes with those roads.
+
 ## 0.12.1 (bugfix release 17 November 2014)
 - Fixed threading problem caused by graph visualization instrumentation (#1611)
 - Fixed 'unconnected areas' infinite loop (#1605) 
