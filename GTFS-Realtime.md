@@ -10,3 +10,6 @@ To add support for GTFS-Realtime, make sure your graph is built with TransitInde
            </list>
        </property>
     </bean>
+
+In master branch (current unstable) this is configured in Graph.properties file.
+More information about this type of configuration is available on page about [[Graph Updaters]].
