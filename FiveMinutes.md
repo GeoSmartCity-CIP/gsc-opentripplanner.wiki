@@ -1,6 +1,6 @@
 # Five Minute Deep-Dive into OTP
 
-*Note that this page describes configuration and usage of older versions of OTP up to 0.11. It does not apply to the master branch, where graphs can be built and a server started entirely from the standalone JAR file, as described in the [minimal introduction page](Minimal-Introduction)*
+*Note that this page describes configuration and usage of older versions of OTP through 0.10.x. It does not apply to the master branch, where graphs can be built and a server started entirely from the standalone JAR file, as described in the [minimal introduction page](Minimal-Introduction).*
 
 The intent of this 5 minute lesson is for you to build your own Graph.obj, first using the TriMet data...then using a transit agency GTFS file of your choosing.  Going past our 5 minutes, we'll dive into adding elevation data to your graph (which is needed for the nifty street slope chart seen with biking directions).
 
