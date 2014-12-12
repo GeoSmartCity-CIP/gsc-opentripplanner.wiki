@@ -20,6 +20,8 @@ _Note: this wiki is targeted primarily at the OTP development community. For gen
 
 [![Build Status](http://ci.opentripplanner.org/buildStatus/icon?job=OpenTripPlanner)](http://ci.opentripplanner.org/job/OpenTripPlanner/)
 
+[![Documentation Build](https://readthedocs.org/projects/opentripplanner/?badge=latest)](http://opentripplanner.readthedocs.org)
+
 The software currently:
 
  * Plans multi-modal walking, wheelchair, biking and transit trips
