@@ -20,7 +20,7 @@ _Note: this wiki is targeted primarily at the OTP development community. For gen
 
 [![Build Status](http://ci.opentripplanner.org/buildStatus/icon?job=OpenTripPlanner)](http://ci.opentripplanner.org/job/OpenTripPlanner/)
 
-[![Documentation Build](https://readthedocs.org/projects/opentripplanner/?badge=latest)](http://opentripplanner.readthedocs.org)
+[![Documentation Build](https://readthedocs.org/projects/opentripplanner/badge/?version=latest)](https://readthedocs.org/projects/opentripplanner/)
 
 The software currently:
 
