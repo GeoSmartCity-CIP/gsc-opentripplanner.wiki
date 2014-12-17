@@ -1,5 +1,3 @@
-[[TOC]([TOC)]
-
 # Jargon and Acronyms
 
 What does xyz mean?
