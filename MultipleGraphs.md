@@ -14,7 +14,7 @@ A routerId is invalid for use in API requests until it is registered (put), and 
 
 ### Specifying a specific routerId to use other than the default in the opentripplanner-webapp
 
-The `config.js` configuration file in the `opentripplanner-webapp` module contains a default empty value you can modify for this purpose (NB - if you're specifying the routerId value in this .js file, remember to put the name in quotation marks - e.g. "seattle"). 
+The `config.js` configuration file in the `opentripplanner-webapp` module contains a default empty value for `routerId` that you can modify for this purpose (NB - if you're specifying the routerId value in this .js file, remember to put the name in quotation marks - e.g. "seattle"). 
 
 ## Registering routerIds at startup with Spring XML
 
