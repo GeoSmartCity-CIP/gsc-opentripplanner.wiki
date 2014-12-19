@@ -50,11 +50,11 @@ mywebsocket.url = ws://localhost:8088/tripUpdates
 ## Polling for GTFS-RT trip (stop time) updates
 
 ```
-rt.type = stop-time-updater 
-rt.frequencySec = 60 
-rt.source.type = gtfs-http 
-rt.source.url = http://domain.tld/stop-times 
-rt.source.defaultAgencyId = TA1 
+rt.type = stop-time-updater
+rt.frequencySec = 60
+rt.sourceType = gtfs-http
+rt.url = http://domain.tld/stop-times
+rt.defaultAgencyId = TA1
 ```
 
 ## Polling for GTFS-RT alerts
