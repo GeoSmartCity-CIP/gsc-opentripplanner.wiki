@@ -60,9 +60,9 @@ rt.defaultAgencyId = TA1
 ## Polling for GTFS-RT alerts
 
 ```
-alerts.type = real-time-alerts 
-alerts.frequencySec = 120 
-alerts.source.url = http://domain.tld/alerts 
-alerts.source.earlyStartSec = 3600 
-alerts.source.defaultAgencyId = TA1 
+alerts.type = real-time-alerts
+alerts.frequencySec = 120
+alerts.url = http://domain.tld/alerts
+alerts.earlyStartSec = 3600
+alerts.defaultAgencyId = TA1
 ```
