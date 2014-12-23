@@ -11,6 +11,7 @@ Following are known deployments of OTP in an agency-sponsored production capacit
 * [**Adelaide, Australia**](http://jp.adelaidemetro.com.au/opentripplanner-webapp/) the Adelaide Metro Journey Planner.
 * **Trento Province, Italy** -- <a href="https://play.google.com/store/apps/details?id=eu.trentorise.smartcampus.viaggiatrento" target="_blank">ViaggiaTrento</a> and <a href="https://play.google.com/store/apps/details?id=eu.trentorise.smartcampus.viaggiarovereto" target="_blank">ViaggiaRovereto</a> 
   - Implemented as part of <a href="http://www.smartcampuslab.it" target="_blank">SmartCampus Project</a>, the research project founded by <a href="http://trentorise.eu" target="_blank">TrentoRise</a>, <a href="http://www.unitn.it" target="_blank">UNITN</a>, and <a href="http://www.fbk.eu" target="_blank">FBK.</a>
+* [**Budapest, Hungary**](http://futar.bkk.hu) - Operated by [BKK Centre for Budapest Transport](http://www.bkk.hu).
 
 ## Unofficial Production
 
@@ -35,7 +36,6 @@ The following OTP-based services are demonstrations or prototypes. Caveats/discl
   - [Enabling Cost-Effective Multimodal Trip Planners through Open Transit Data](http://www.nctr.usf.edu/2011/05/enabling-cost-effective-multimodal-trip-planners-through-open-transit-data-2/)
 * [**TransportesPúblicos.pt**](http://transportespublicos.pt) Portugal.
 * [**A Coruña, Spain**](http://galadriel.dc.fi.udc.es:8080/opentripplanner-webapp/) University of A Coruña.
-* [**Budapest, Hungary**](http://otp.flaktack.net) by [flaktack](https://github.com/flaktack).
 * [**Athens, Greece**](http://zee.gr/bus/) Athens Public Transport Planner ([description](http://entropy.disconnect.me.uk/2012/01/athens-public-transport-planner.html))
 * [**South Africa**](http://app.fromA2B.co.za) fromA2B Gauteng Public Transport Planner.
 * [**London, UK**](http://london.optitrans.net/) from Opti-Trans.
