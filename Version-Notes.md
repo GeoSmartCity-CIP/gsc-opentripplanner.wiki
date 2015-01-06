@@ -17,7 +17,7 @@ Running `otp-core/target/otp.jar` (which contains all dependencies) you will fin
 - The GTFS index (agencies, stops, etc.) [[http://localhost:8080/otp/routers/default/transit/agencyIds]]
 
 #### Servlet container deployment 
-You can also deploy `otp-core/target/otp.war` (the core API server, including dependencies) and typically `otp-leaflet-client/target/otp-leaflet-client.war` (the Javascript map-based trip planning UI) to a Java application server such as Tomcat. Due to the fact that servlet containers will typically expose the services provided by a WAR file at a context path equal to the name of the WAR file, the API base path will probably be different when you use a servlet container.
+You can also deploy `otp-rest-servlet/target/otp-rest-servlet.war` (the core API server, including dependencies) and typically `otp-leaflet-client/target/otp-leaflet-client.war` (the Javascript map-based trip planning UI) to a Java application server such as Tomcat. Due to the fact that servlet containers will typically expose the services provided by a WAR file at a context path equal to the name of the WAR file, the API base path will probably be different when you use a servlet container.
 
 - API base path is [[http://localhost:8080/opentripplanner-api-webapp/ws/]]
 - The GTFS index (agencies, stops, etc.) [[http://localhost:8080/opentripplanner-api-webapp/ws/routers/default/transit/agencyIds]]
