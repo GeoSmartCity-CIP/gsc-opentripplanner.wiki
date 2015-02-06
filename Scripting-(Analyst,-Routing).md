@@ -81,4 +81,4 @@ Classes in this package are meant to be kept stable in time, at least regarding 
 
 ## Merging OSM data
 
-Please see [Merging-OSM-data] for tips and tricks on merging OSM data.
+Please see [[Merging-OSM-data]] for tips and tricks on merging OSM data.
