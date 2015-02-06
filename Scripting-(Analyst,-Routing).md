@@ -4,9 +4,9 @@
 
 The aim of OTP scripting is to be able to use and automate OTP from within scripts.
 
-The available languages right now are *Jython* and *Groovy*; Jython being the most tested and supported. All the examples in this page are using Python. OTP Scripting could easily support in the future every languages that supports BSF (Bean Scripting Framework), such as _Javascript_ of _Ruby_.
+The available languages right now are *Jython* and *Groovy*; Jython being the most tested and supported. All the examples in this page are using Python. OTP Scripting could easily support in the future any other language that supports BSF (Bean Scripting Framework), such as _Javascript_ or _Ruby_.
 
-_Note_: Jython is a Python-flavor using a Java JVM as runtime. Both languages are mostly compatible.
+_Note_: Jython is a Python-flavor using a Java JVM as runtime. Python and Jython are mostly compatible.
 
 ## Usage
 
