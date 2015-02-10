@@ -40,4 +40,5 @@ The following OTP-based services are demonstrations or prototypes. Caveats/discl
 * [**South Africa**](http://app.fromA2B.co.za) fromA2B Gauteng Public Transport Planner.
 * [**London, UK**](http://london.optitrans.net/) from Opti-Trans.
 * [**Canberra, Austrailia**](http://bus.lambdacomplex.org/tripPlanner.php) Action Busses, etc.
+* [**Melbourne, Australia**](http://analyst.melbptfutures.net/) As part of an Action-Research project into the potential of online GIS tools in evaluating scenarios for public transport network reform.
 * [**Helsinki**](http://dev.hsl.fi/navigator-proto/) With an interesting real-time interface.
