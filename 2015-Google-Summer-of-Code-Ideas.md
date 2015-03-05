@@ -1,7 +1,6 @@
 This page hosts ideas for the 2015 Google Summer of Code program, as [discussed on the mailing list](https://groups.google.com/forum/#!topic/opentripplanner-dev/MxRnbJoQ1G8).
 
 * **GTFS-realtime validation tool** - [GTFS](https://developers.google.com/transit/gtfs/) and [GTFS-realtime](https://developers.google.com/transit/gtfs-realtime/) have become dominant formats for open data in the transit industry.  While the GTFS format has a [GTFS Feed Validator](https://github.com/google/transitfeed/wiki/FeedValidator), no such open-source tool currently exists for GTFS-rt.  Due to the [implementation details of the GTFS-rt specification](https://groups.google.com/d/msg/gtfs-realtime/wm3W7QIEZ9Y/iqaARBOhOxoJ), the GTFS-rt spec itself does not provide strong guidance for what data fields should be populated for particular use cases of the data.  This proposal would implement a tool that takes a GTFS and GTFS-rt feed as input, and examines the GTFS-rt feed to determine if it properly meets GTFS-rt best practices, both those explicitly listed in the spec and those based on the needs of consuming applications.  Sample rules to validate include:
-
     - `stop_time_updates` for a given trip_id must be sorted by increasing `stop_sequence` *(failure)*
     - Frequency-based trip_updates must contain `trip_id` and `start_time` *(failure)*
     - Timestamps should be populated for all elements *(warning)*
@@ -9,3 +8,7 @@ This page hosts ideas for the 2015 Google Summer of Code program, as [discussed 
     - `vehicle_id` should be populated in `trip_update` *(warning)*
     - If both vehicle positions and trip updates are provided, VehicleDescriptor or TripDescriptor values should match between the two feeds *(warning)*
     - If only `delay` is provided in a `stop_time_update` (and not a `time`), then the GTFS stop_times.txt must contain arrival_times and/or departure_times for all stops (not just timepoints) *(failure)*
+
+* [**OpenTripPlanner for Android**](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki) - Many new enhancements could be implemented for this Android app, including:
+
+    - asdfsf
