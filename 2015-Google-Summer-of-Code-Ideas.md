@@ -7,8 +7,8 @@ This page hosts ideas for the 2015 Google Summer of Code program, as [discussed 
     - All timestamps must be in POSIX time (i.e., number of seconds since January 1st 1970 00:00:00 UTC) *(failure)*
     - `vehicle_id` should be populated in `trip_update` *(warning)*
     - If both vehicle positions and trip updates are provided, VehicleDescriptor or TripDescriptor values should match between the two feeds *(warning)*
-    - If only `delay` is provided in a `stop_time_update` (and not a `time`), then the GTFS stop_times.txt must contain arrival_times and/or departure_times for all stops (not just timepoints) *(failure)*
+    - If only `delay` is provided in a `stop_time_update` (and not a `time`), then the GTFS stop_times.txt must contain arrival_times and/or departure_times for all stops referenced in the GTFS-rt feed (i.e., not just timepoints) *(failure)*
 
-* [**OpenTripPlanner for Android**](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki) - Many new enhancements could be implemented for this Android app, including:
+* [**OpenTripPlanner for Android**](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki) - Many new enhancements could be implemented for this open-source Android app, including:
 
-    - asdfsf
+    - Implement real-time turn-by-turn navigation, as discussed in https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/issues/297
