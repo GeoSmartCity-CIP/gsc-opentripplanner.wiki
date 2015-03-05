@@ -11,4 +11,6 @@ This page hosts ideas for the 2015 Google Summer of Code program, as [discussed 
 
 * [**OpenTripPlanner for Android**](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki) - Many new enhancements could be implemented for this open-source Android app, including:
 
-    - Implement real-time turn-by-turn navigation, as discussed in https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/issues/297
+    - Implement real-time turn-by-turn navigation for transit, as discussed in [issue 297](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/issues/297)
+    - Update the app to the new Android Material Design concepts, as discussed in [issue 449](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/issues/449)
+    - Update the app to work with the newest OTP server master branch REST API
