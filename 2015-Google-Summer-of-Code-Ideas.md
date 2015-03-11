@@ -37,7 +37,12 @@ Possible projects that could be leveraged for this:
 * [OneBusAway GTFS-rt Visualizer](https://github.com/OneBusAway/onebusaway-gtfs-realtime-visualizer)
 * [OpenTripPlanner](http://www.opentripplanner.org/)
 
+Sample open-source GTFS-rt feed projects (to better understand how GTFS-rt is produced):
+* [HART-GTFS-realtime-generator](https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator)
+* [bullrunner-gtfs-realtime-generator](https://github.com/CUTR-at-USF/bullrunner-gtfs-realtime-generator)
 ### **OpenTripPlanner for Android**
+* [OneBusAway GTFS-rt Trip Updates producer demo](https://github.com/OneBusAway/onebusaway-gtfs-realtime-trip-updates-producer-demo/wiki)
+* [OneBusAway GTFS-rt Service Alerts producer demo](https://github.com/OneBusAway/onebusaway-gtfs-realtime-alerts-producer-demo/wiki)
 
 Many new enhancements could be implemented for the [OpenTripPlanner for Android open-source app](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki), including:
 
