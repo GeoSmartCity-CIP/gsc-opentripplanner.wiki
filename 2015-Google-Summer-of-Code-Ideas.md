@@ -31,6 +31,7 @@ Possible projects that could be leveraged for this:
 
 * Existing [GTFS validator](https://github.com/google/transitfeed/wiki/FeedValidator)
 * [OneBusAway](https://github.com/OneBusAway/onebusaway-application-modules/wiki)
+* [OneBusAway GTFS-rt Visualizer](https://github.com/OneBusAway/onebusaway-gtfs-realtime-visualizer)
 * [OpenTripPlanner](http://www.opentripplanner.org/)
 
 Our preference is that the tool is implemented in Java or Python.
