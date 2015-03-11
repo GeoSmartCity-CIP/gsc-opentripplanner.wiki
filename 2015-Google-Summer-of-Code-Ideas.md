@@ -12,6 +12,18 @@ This page hosts ideas for the 2015 Google Summer of Code program, as [discussed 
 * If both vehicle positions and trip updates are provided, VehicleDescriptor or TripDescriptor values should match between the two feeds *(warning)*
 * If only `delay` is provided in a `stop_time_update` (and not a `time`), then the GTFS stop_times.txt must contain arrival_times and/or departure_times for all stops referenced in the GTFS-rt feed (i.e., not just timepoints) *(failure)*
 
+Sample GTFS-rt feeds:
+
+* HART (Tampa, FL) - see the [HART GTFS-rt developer documentation page](https://github.com/Hillsborough-Transit-Authority/onebusaway-application-modules/wiki/Tampa---Third-Party-App-Interfaces#gtfs-realtime-feed).
+
+Possible projects that could be leveraged for this:
+
+* Existing [GTFS validator](https://github.com/google/transitfeed/wiki/FeedValidator)
+* [OneBusAway](https://github.com/OneBusAway/onebusaway-application-modules/wiki)
+* [OpenTripPlanner](http://www.opentripplanner.org/)
+
+Our preference is that the tool is implemented in Java or Python.
+
 ### **OpenTripPlanner for Android**
 
 Many new enhancements could be implemented for the [OpenTripPlanner for Android open-source app](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki), including:
