@@ -16,7 +16,7 @@ Some errors will be instantly visible (e.g., timestamps in the wrong format), wh
 
 Sample rules to validate include:
 
-* `stop_time_updates` for a given trip_id must be sorted by increasing `stop_sequence` (this should always be enforced whether or not the feed contains the `stop_sequence` field) *(failure)*
+* `stop_time_updates` for a given trip_id must be sorted by increasing `stop_sequence` (this should always be enforced whether or not the feed contains the `stop_sequence` field).  A TripUpdate can have multiple stop_time_updates (e.g., one prediction per stop) - so, this shouldn't be monitored across multiple feed messages, just in a single message. *(failure)*
 * Frequency-based trip_updates must contain `trip_id` and `start_time` *(failure)*
 * Timestamps should be populated for all elements *(warning)*
 * All timestamps must be in POSIX time (i.e., number of seconds since January 1st 1970 00:00:00 UTC) *(failure)*
