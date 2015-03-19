@@ -23,6 +23,7 @@ Sample rules to validate include:
 * `vehicle_id` should be populated in `trip_update` *(warning)*
 * If both vehicle positions and trip updates are provided, VehicleDescriptor or TripDescriptor values should match between the two feeds *(warning)*.  Note that in [a recent proposal](https://groups.google.com/d/msg/gtfs-realtime/_HtNTGp5LxM/VvDLkV4wTnAJ), it was suggested to allow both object types in the same GTFS-rt feed endpoint.  We should also clarify if this is officially allowed now, and if so suggest that developers implement both objects in a single feed.
 * If only `delay` is provided in a `stop_time_update` (and not a `time`), then the GTFS stop_times.txt must contain arrival_times and/or departure_times for all stops referenced in the GTFS-rt feed (i.e., not just timepoints) *(failure)*
+* All trip_ids provided in the GTFS-rt feed must appear in the GTFS data *(failure)*
 
 Sample GTFS-rt feeds:
 
