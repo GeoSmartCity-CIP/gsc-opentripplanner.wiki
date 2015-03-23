@@ -26,7 +26,7 @@ Sample rules to validate include:
 * All trip_ids provided in the GTFS-rt feed must appear in the GTFS data *(failure)*
 * All route_ids provided in the GTFS-rt feed must appear in the GTFS data *(failure)*
 * All units and ranges for all fields such as speed, latitude/longitude, bearing, etc. should be validated.  For example, `latitude` has a valid range of [-90 to 90], and `longitude` has a valid range of [-180 to 180] - any other values should generate a *failure*.  Latitude/longitudes that have the value of `(0,0)` should be flagged as a warning because it is a common, and also locations that fall outside of a "reasonable" (TBD) bounding box surrounding the agency should generate warnings.  In another example, `speed` values of `55` should generate a warning, since GTFS-rt requires meters/sec as the unit, and `55` would be 123 miles/hour, which is an unlikely speed for a bus. *(warning/failure)*
-* Some rules for GTFS schedule validation that are currently classified as *warnings* should be checked in this tool and classified as *failures*, because they will break real-time data propagation downstream in trips.  Examples include “Too Fast Travel” and “Too Many Consecutive Stop Times With Same Time”. *(failure)*
+* Some rules for GTFS schedule validation that are currently classified as *warnings* should be added to this tool and classified as *failures*, because they will break real-time data propagation downstream in trips.  Examples include “Too Fast Travel” and “Too Many Consecutive Stop Times With Same Time”. *(failure)*
 
 Sample GTFS-rt feeds:
 
