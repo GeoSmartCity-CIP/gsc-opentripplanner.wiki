@@ -24,6 +24,9 @@ Sample rules to validate include:
 * If both vehicle positions and trip updates are provided, VehicleDescriptor or TripDescriptor values should match between the two feeds *(warning)*.  Note that in [a recent proposal](https://groups.google.com/d/msg/gtfs-realtime/_HtNTGp5LxM/VvDLkV4wTnAJ), it was suggested to allow both object types in the same GTFS-rt feed endpoint.  We should also clarify if this is officially allowed now, and if so suggest that developers implement both objects in a single feed.
 * If only `delay` is provided in a `stop_time_update` (and not a `time`), then the GTFS stop_times.txt must contain arrival_times and/or departure_times for all stops referenced in the GTFS-rt feed (i.e., not just timepoints) *(failure)*
 * All trip_ids provided in the GTFS-rt feed must appear in the GTFS data *(failure)*
+* All route_ids provided in the GTFS-rt feed must appear in the GTFS data *(failure)*
+* All units and ranges for all fields such as speed, latitude/longitude, bearing, etc. should be validated.  For example, `latitude` has a valid range of [-90 to 90], and `longitude` has a valid range of [-180 to 180] - any other values should generate a *failure*.  Latitude/longitudes that have the value of `(0,0)` should be flagged as a warning because it is a common, and also locations that fall outside of a "reasonable" (TBD) bounding box surrounding the agency should generate warnings.  In another example, `speed` values of `55` should generate a warning, since GTFS-rt requires meters/sec as the unit, and `55` would be 123 miles/hour, which is an unlikely speed for a bus. *(warning/failure)*
+* Some rules for GTFS schedule validation that are currently classified as *warnings* should be checked in this tool and classified as *failures*, because they will break real-time data propagation downstream in trips.  Examples include “Too Fast Travel” and “Too Many Consecutive Stop Times With Same Time”. *(failure)*
 
 Sample GTFS-rt feeds:
 
