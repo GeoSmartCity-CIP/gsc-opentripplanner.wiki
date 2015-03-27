@@ -7,7 +7,7 @@ http://code.google.com/p/msysgit/downloads/list?q=label:Featured
 
 ## Setting Up Maven
 
-Maven is a command-line tool for building Java projects.  Start by making sure you are using a recent version Maven, which you can find at http://maven.apache.org/ Use version 3.x if at all possible, since OTP is a multi-module project and pre-3.x versions of Maven seem to have problems with multi-module builds. Rin `mvn --version` to see which version of Maven you have installed.
+Maven is a command-line tool for building Java projects.  Start by making sure you are using a recent version Maven, which you can find at http://maven.apache.org/ Use version 3.x if at all possible, since OTP is a multi-module project and pre-3.x versions of Maven seem to have problems with multi-module builds. Run `mvn --version` to see which version of Maven you have installed.
 
 ## Quick Start
 
