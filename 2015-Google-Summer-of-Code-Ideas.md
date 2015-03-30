@@ -1,4 +1,4 @@
-This page hosts ideas for the 2015 Google Summer of Code program, as [discussed on the mailing list](https://groups.google.com/forum/#!topic/opentripplanner-dev/MxRnbJoQ1G8).
+This page hosts ideas for the 2015 Google Summer of Code program, as [discussed on the OTP mailing list](https://groups.google.com/forum/#!topic/opentripplanner-dev/MxRnbJoQ1G8) and the [GTFS-realtime mailing list](https://groups.google.com/forum/#!topic/gtfs-realtime/GVZL77KvfXg).
 
 ### **GTFS-realtime validation tool**
 
