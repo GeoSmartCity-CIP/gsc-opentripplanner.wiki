@@ -1,4 +1,4 @@
-This page hosts ideas for the 2015 Google Summer of Code program, as [discussed on the OTP mailing list](https://groups.google.com/forum/#!topic/opentripplanner-dev/MxRnbJoQ1G8) and the [GTFS-realtime mailing list](https://groups.google.com/forum/#!topic/gtfs-realtime/GVZL77KvfXg).
+This page hosts ideas for the 2015 Google Summer of Code program, as [discussed on the OTP mailing list](https://groups.google.com/forum/#!topic/opentripplanner-dev/MxRnbJoQ1G8).
 
 ### **GTFS-realtime validation tool**
 
@@ -27,6 +27,8 @@ Sample rules to validate include:
 * All route_ids provided in the GTFS-rt feed must appear in the GTFS data *(failure)*
 * All units and ranges for all fields such as speed, latitude/longitude, bearing, etc. should be validated.  For example, `latitude` has a valid range of [-90 to 90], and `longitude` has a valid range of [-180 to 180] - any other values should generate a *failure*.  Latitude/longitudes that have the value of `(0,0)` should be flagged as a warning because it is a common error, and also locations that fall outside of a "reasonable" (to be determined) bounding box surrounding the agency should generate warnings.  In another example, `speed` values of `55` should generate a warning, since GTFS-rt requires meters/sec as the unit, and `55` would be 123 miles/hour, which is an unlikely speed for a bus. *(warning/failure)*
 * Some rules for GTFS schedule validation that are currently classified as *warnings* should be added to this tool and classified as *failures*, because they will break real-time data propagation downstream in trips.  Examples include “Too Fast Travel” and “Too Many Consecutive Stop Times With Same Time”. *(failure)*
+
+See the [GTFS-realtime mailing list](https://groups.google.com/forum/#!topic/gtfs-realtime/GVZL77KvfXg) for an extensive discussion.
 
 Sample GTFS-rt feeds:
 
