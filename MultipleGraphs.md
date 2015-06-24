@@ -14,7 +14,7 @@ A routerId is invalid for use in API requests until it is registered (put), and 
 
 ### Specifying a specific routerId to use other than the default in the opentripplanner-webapp
 
-The `config.js` configuration file in the `opentripplanner-webapp` module contains a default empty value you can modify for this purpose (NB - if you're specifying the routerId value in this .js file, remember to put the name in quotation marks - e.g. "seattle"). 
+The `config.js` configuration file in the `opentripplanner-webapp` module contains a default empty value for `routerId` that you can modify for this purpose (NB - if you're specifying the routerId value in this .js file, remember to put the name in quotation marks - e.g. "seattle"). 
 
 ## Registering routerIds at startup with Spring XML
 
@@ -99,7 +99,7 @@ There is internal protection against truncated graph files, but you should be ca
 _(NOTE: was PUT with query parameter upload=true through release 0.9.1)_
 
 It is also possible to send a serialized graph over the network to an OTP server using the POST verb. For example, if you have an OTP instance deployed at otp.example.org and a graph saved locally in /var/otp/graphs/london, the command
-`curl -v -u user:PWD -T /var/otp/graphs/london/Graph.obj -X POST "http://otp.example.org/opentripplanner-api-webapp/ws/routers/test"`
+`curl -v -u user:PWD -T /var/otp/graphs/london/Graph.obj -H "Content-Type: application/octet-stream" -X POST "http://otp.example.org/opentripplanner-api-webapp/ws/routers/test"`
 
 will send the serialized graph over the network, causing it to be deserialized on the server and associated with the routerId 'test'. Like a PUT, it will return status code 201 if the operation succeeds, and 404 if it fails. This request is authenticated, and requires you to configure a user with ROLE_ROUTERS (see last section below).
 
