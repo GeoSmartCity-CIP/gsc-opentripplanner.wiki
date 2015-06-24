@@ -4,7 +4,7 @@
 
 Legacy documentation is still present in this wiki for any developers using older versions of OTP who may wish to consult it. However, pages are being progressively removed in an effort to create a single authoritative location for OTP documentation.
 
-**The wiki is now used for brainstorming, drafting specifications, roadmaps, organizing community collaboration,** or anything else that does not belong in the "users' manual" that is docs.opentripplanner.org.
+**The wiki is now used for brainstorming, technical notes, whitepapers and draft specifications, roadmaps, organizing community collaboration,** or anything else that does not belong in the "users' manual" that is docs.opentripplanner.org.
 
 For more general information about the project, please visit [**opentripplanner.org**](http://www.opentripplanner.org).
 
