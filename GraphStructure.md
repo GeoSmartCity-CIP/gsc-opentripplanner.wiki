@@ -3,7 +3,7 @@
 Street and transport networks are represented in OTP using [directed graphs](http://en.wikipedia.org/wiki/Graph_%28mathematics%29#Directed_graph). The purpose of this page is to explain how vertices (aka nodes) and edges are arranged to allow finding optimal paths through a complex transportation system.
 
 
-![image](https://github.com/openplans/OpenTripPlanner/wiki/GraphStructure/transit_graph.png)
+![image](https://github.com/openplans/OpenTripPlanner/wiki/transit_graph.png)
 
 
 Figure 1 shows a small part of an OTP graph for New York, containing both street and public transit information. In the representation of the street network (derived from OSM data), nodes represent intersections and edges represent road segments between intersections. Edges in OTP are directed, so a street segment is usually composed of two edges, one in each direction. Certain modes of travel might be allowed in one direction, but not in the other (e.g. one-way streets, bike lanes).
