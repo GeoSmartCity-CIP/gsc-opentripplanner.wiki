@@ -55,21 +55,11 @@ The url for the Nominatim server you're using is set in the geocoder's applicati
 
 ## A list of other geocoder services out there
 
-**Cloud Made Geo Coder Service** <br>
+**Pelias Geocoder by Mapzen** <br>
 
-http://developers.cloudmade.com/projects/geocoding-http-api/featured-apps <br>
+https://github.com/pelias/pelias
 
-(like http://maps.cloudmade.com, a very cool service)
-
-
-**OSM Gazetteer** <br>
-
-http://gazetteer.openstreetmap.org/namefinder/  OSM <br>
-
-http://gazetteer.openstreetmap.org/namefinder/?find=834+SE+Lambert+St <br>
-
-<br>
-
+Their API is available at http://pelias.mapzen.com/, is usable without need for an API key and has generous rate-limits.
 
 **OSM Nominatim** <br>
 
@@ -79,6 +69,14 @@ http://nominatim.openstreetmap.org/search?q=834+SE+Lambert+St <br>
 
 http://wiki.openstreetmap.org/wiki/Nominatim <br>
 
+
+**OSM Gazetteer** <br>
+
+http://gazetteer.openstreetmap.org/namefinder/  OSM <br>
+
+http://gazetteer.openstreetmap.org/namefinder/?find=834+SE+Lambert+St <br>
+
+<br>
 
 
 **OSS GeoCoder using OSM & geonames data (Java/Solr/PostGIS/Mvn)** <br>
