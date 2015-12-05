@@ -57,9 +57,9 @@ The url for the Nominatim server you're using is set in the geocoder's applicati
 
 **Pelias Geocoder by Mapzen** <br>
 
-https://github.com/pelias/pelias
+https://mapzen.com/documentation/search/
 
-Their API is available at http://pelias.mapzen.com/, is usable without need for an API key and has generous rate-limits.
+Their API is available at https://search.mapzen.com/v1, it requires signing up for a free API key which provides generous rate-limits.
 
 **OSM Nominatim** <br>
 
@@ -118,4 +118,3 @@ http://dogg.ie/read/simple-osm-geocoder <br>
 http://svn.openstreetmap.org/applications/utils/export/osm2pgsql/gazetteer/ <br>
 
 http://www.geocoder.com.uy/geocoder_servicios.php <br>
-
