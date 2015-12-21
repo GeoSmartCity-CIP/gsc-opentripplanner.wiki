@@ -2,7 +2,7 @@ This service will implement the calculation of the nearest available parking are
 
 This service will indeed calculate the paths from a given departure point to all the different parking areas within a certain distance range. 
 
-No specific destination point is  needed, hence one of the most important parameters in the majority of the planning request will not be needed: the toPlace parameter.
+No specific destination point is  needed, hence one of the most important parameters in the majority of the planning request will not be needed: the `toPlace` parameter.
 
 To enable such requests it is necessary to set the mode parameter to a specific value:
 `mode=CAR_DRIVETOPARK`.
