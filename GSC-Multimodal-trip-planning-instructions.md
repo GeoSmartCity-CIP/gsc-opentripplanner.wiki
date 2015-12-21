@@ -16,7 +16,7 @@ There are different parameters needed:
 * preferredRoutes: use this option to give a route preference
 * otherThanPreferredRoutesPenalty: used with preferredRoutes, add a penalty to other route founded
 * optimize: another core parameter. Give to use different optimize options, QUICK, SAFE, GREENWAYS, TRIANGLE
-* triangleTimeFactor: used with TRIANGLE optimize option, values are decimal between 0 and 1, 
-* triangleSlopeFactor: used with TRIANGLE optimize option, values are decimal between 0 and 1,
-* triangleSafetyFactor: used with TRIANGLE optimize option, values are decimal between 0 and 1, 
+* triangleTimeFactor: used with TRIANGLE optimize option, values are decimal between 0 and 1
+* triangleSlopeFactor: used with TRIANGLE optimize option, values are decimal between 0 and 1
+* triangleSafetyFactor: used with TRIANGLE optimize option, values are decimal between 0 and 1
 * co2Produced: co2 produced value estimated for personal car
