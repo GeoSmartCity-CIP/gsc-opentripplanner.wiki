@@ -20,3 +20,16 @@ To sum everything up here is the complete list of parameters that can be passed 
 A sample request for the nextDepartureTime request is :
 
 http://hub.geosmartcity.eu/otp/routers/default/nextDepartureTime?lat=60.45199075564314&lon=22.264609336853027&buffer=72&time=11:45am&date=12-17-2015&timeOffset=15&lineNumber=21
+
+
+Work done
+
+All done
+
+Work remaining
+
+None
+
+Current issues
+
+None
