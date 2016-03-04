@@ -18,3 +18,15 @@ Moreover users are not allowed to use values greater than 2000, an error will be
 A sample request for this service is:
 
 http://hub.geosmartcity.eu/otp/routers/default/plan?fromPlace=60.451123027562986%2C22.26929783821106&time=9%3A24am&date=12-07-2015&mode=CAR_DRIVETOPARK&maxWalkDistance=804.672&arriveBy=false&wheelchair=false&locale=en&carToParkRange=1000
+
+**Work done**
+
+All done
+
+**Work remaining**
+
+None
+
+**Current issues**
+
+None
