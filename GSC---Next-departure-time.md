@@ -1,6 +1,6 @@
 # Next departure time service
 
-** Description ** 
+**Description** 
 
 Processing  and visualisation of next departure time (as scheduled at bus stop) or estimated time to arrive (based on real-time data) of public transport vehicles.
 This functionality is aiming at providing real-time information about public transport based on two different sources:
