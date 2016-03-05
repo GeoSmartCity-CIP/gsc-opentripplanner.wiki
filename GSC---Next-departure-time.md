@@ -1,4 +1,32 @@
-#Next departure time service
+# Next departure time service
+
+** Description ** 
+
+Processing  and visualisation of next departure time (as scheduled at bus stop) or estimated time to arrive (based on real-time data) of public transport vehicles.
+This functionality is aiming at providing real-time information about public transport based on two different sources:
+* from GTFS data, available from the local public transport service, with information about the scheduled time of arrival at bus stop
+* from the real-time bus positioning service, based on the SIRI standard
+
+
+**Work done**
+
+Deveolopment completed
+
+**Work remaining**
+
+Integrated test
+
+**Current issues**
+
+None
+
+
+## Details
+
+Processing  and visualisation of next departure time (as scheduled at bus stop) or estimated time to arrive (based on real-time data) of public transport vehicles.
+This functionality is aiming at providing real-time information about public transport based on two different sources:
+-	from GTFS data, available from the local public transport service, with information about the scheduled time of arrival at bus stop
+-	from the real-time bus positioning service, based on the SIRI standard
 
 The goal of this service is to provide information nearby public transport next departure times in a certain area at a given moment in time. 
 
@@ -20,16 +48,3 @@ To sum everything up here is the complete list of parameters that can be passed 
 A sample request for the nextDepartureTime request is :
 
 http://hub.geosmartcity.eu/otp/routers/default/nextDepartureTime?lat=60.45199075564314&lon=22.264609336853027&buffer=72&time=11:45am&date=12-17-2015&timeOffset=15&lineNumber=21
-
-
-**Work done**
-
-All done
-
-**Work remaining**
-
-None
-
-**Current issues**
-
-None
