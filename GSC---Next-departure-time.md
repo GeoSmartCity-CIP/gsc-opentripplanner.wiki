@@ -18,7 +18,7 @@ Integrated test
 
 **Current issues**
 
-Call Turku to know if there are real-time data
+Real-time data examples not yet available
 
 
 ## Details
