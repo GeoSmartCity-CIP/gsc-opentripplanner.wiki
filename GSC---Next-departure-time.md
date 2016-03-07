@@ -10,7 +10,7 @@ This functionality is aiming at providing real-time information about public tra
 
 **Work done**
 
-Deveolopment completed
+Development completed
 
 **Work remaining**
 
