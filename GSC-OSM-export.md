@@ -29,5 +29,5 @@ Check with Girona about WFS-T capabilities on top of OSM-derived data, stored in
 
 The export process consists of the following phases:
 
-1) Create a .osm file from the data on postgis
-2) Publish the .osm file produced using a semi-automatic procedure including the merge with the current data on the OpenStreetMap database
+1. Create a .osm file from the data on postgis
+2. Publish the .osm file produced using a semi-automatic procedure including the merge with the current data on the OpenStreetMap database
