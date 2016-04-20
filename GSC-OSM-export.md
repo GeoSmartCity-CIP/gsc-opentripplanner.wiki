@@ -14,7 +14,7 @@ The final goal of this service is to share in a bi-directional way the updates a
 
 **Work done**
 
-Research
+Research and development drafted.
 
 **Work remaining**
 
