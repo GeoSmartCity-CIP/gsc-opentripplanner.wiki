@@ -3,7 +3,7 @@
 **Description** 
 
 Processing  and visualisation of next departure time (as scheduled at bus stop) or estimated time to arrive (based on real-time data) of public transport vehicles.
-This functionality is aiming at providing real-time information about public transport based on two different sources:
+This functionality is aiming at providing information about public transport based on two different sources:
 * from GTFS data, available from the local public transport service, with information about the scheduled time of arrival at bus stop
 * from the real-time bus positioning service, based on the SIRI standard
 
