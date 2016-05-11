@@ -6,4 +6,4 @@ The WFS should provice the fowllowing data:
 *     Width of streets
 *     Street typologies, depending on type of buildings aside
 
-This data will b ingested in ghe GSC database and will be avaiable to the routing service.
+This data will be ingested in ghe GSC database and will be avaiable to the routing service.
