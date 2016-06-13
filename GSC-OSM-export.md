@@ -18,7 +18,7 @@ Research and development drafted.
 
 **Work remaining**
 
-Development and deployment
+Pilot must create a webgis that use the api of OSM.
 
 **Current issues**
 
