@@ -22,7 +22,7 @@ Pilot must create a webgis that use the api of OSM.
 
 **Current issues**
 
-Check with Girona about WFS-T capabilities on top of OSM-derived data, stored into PostGIS for attribute editing, like in the example of [Building "on site" data quality check](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Building-on-site-check).
+None
 
 
 ## Details
